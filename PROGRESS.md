@@ -1,3 +1,16 @@
+# 648 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Prior build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48997967762) · [Registry](content/college-profiles-local.json)
+
+24 new full guides, 0 short-answer upgrades. New York 13, New Jersey 4, Florida 4, North Carolina 1, Wisconsin 1, Pennsylvania 1. Added Albany, California enrollment guidance and school answers for Albany High and Albany Middle. No changes to templates or School Commons.
+
+- New UNITIDs in this commit are 192785, 192688, 189811, 195784, 183877, 183938, 184481, 185536, 135160, 136233, 136516, 137315, 199962, 240198, 210492, 197142, 196015, 196051, 196103, 196112, 190725, 190761, 191205, 192323.
+- Local registry validation and individual rendering passed for the new guides, including canonical links, sources, navigation, fragment targets, Blueprint and Rori. Fifteen generic pages were checked against their originals and pinned by checksum. The other nine use directory pages. The 167 distinct reference URLs are editorial citations. No live HTTP or form completion guarantee. Daemen's booking form needs a separate check.
+- Totals after this batch are 648 full guides, 1,156 short answers only, 2,052 colleges without either and 91 status reviews. Remaining full guides total 3,208. All 50 states have notes. Cities reach 1,749 with 33,487 remaining. K–12 reaches 1,650 with 121,727 remaining and 19 separate status records.
+- The 624 build at 82eabdc passed both Actions checks and Netlify preview. Its search artifact 16627836561 found 321,448 pages reachable, 4,391 indexable and 4,391 sitemap entries, no automated findings. Review 227 without recognized sources and 257 without detected Q&A, potentially overlapping. All 624 rendered guides matched registry citations, headings and canonicals. Bronx address matched schema and visible text. Six Commons frames present.
+- This batch is for draft preview only. Check hosted build, coverage artifact and preview against the new PR head on resume. No merge, production deployment or indexing claim.
+- Next check 190600, 190646, 190664, 190691, 185873, 184791, 187198, 137078, 137096, 137209 and 417327 against fresh queues and operating status. Retain holds 447847, 161864, 127389. Read the latest successful coverage and audit artifacts on every restart. Verify the current head before writing. Keep a single draft PR and never force push.
+
 # 624 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [600 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/9ee3c53f327831531e749a8360dee294b650fff4) · [Profile registry](content/college-profiles-local.json) · [Status evidence](content/college-status-review.json)
