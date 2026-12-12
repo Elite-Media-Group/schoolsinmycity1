@@ -1,3 +1,15 @@
+# 696 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [672 verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49029728746) · [Full guide registry](content/college-profiles-local.json)
+
+This batch adds 24 first guides across New York (15), Florida (6) and New Jersey (3). No upgrades or new short college notes. New city answers cover Saratoga Springs bus sharing, Bronxville residency documents, Niagara Falls records requests and Lawrenceville bus passes. No school or School Commons edits.
+
+- New UNITIDs are 136330, 137847, 194824, 195216, 195304, 195526, 196866, 197221, 185572, 186283, 186432, 196264, 192703, 192749, 193016, 193292, 191968, 193584, 193973, 195030, 136473, 136774, 137032, 137759.
+- The new total is 696 full profiles. 1,156 more have short answers only, 2,004 have neither, and 91 have a separate status review. 3,160 full profiles remain. All 50 states have notes. Cities reach 1,756 with 33,480 outstanding. K–12 remains at 1,650 with 121,727 outstanding and 19 status records.
+- Local validation passed all 24 at 320, 375, 390, 428 and 1280 px in Chromium. Reviewed 22 original templates before hashing. Of 157 distinct citations, 152 responded directly and five Ringling pages opened separately after HTTP 403. Across the last two batches, all 123 internal destinations referenced by the 48 guides were present in the prior build and all tested fragment targets resolved.
+- The [672 checkpoint](https://github.com/elitemediagroup1/schoolsinmycity1/commit/fb0b4ae82d2f27e2b40ed27c25bea711d4543b53) passed both Actions jobs and Netlify preview. Coverage artifact 16640572554 matched all 672 UNITIDs and routes. The hosted package passed the same five-width tests. Both Southeastern and Aurora returned HTTP 200 with the new answers on the preview. The menu and Rori controls passed at 320, 390 and 428 px. Audit 16641261945 reached all 321,448 pages, with 4,406 indexable documents and matching sitemap count, no automated findings or duplicate groups. Manual review remains for 227 missing source signals and 257 missing Q&A signals, possibly overlapping.
+- Check this commit’s own build and preview on resume. Keep the PR in draft. No merge, production release or indexing claim. Continue from matching hosted artifacts, with 193353, 193399, 195474, 190716, 137953, 417327 and 184612 as leads subject to verification. Hold 192110 after blocked primary pages. Keep earlier holds 447847, 161864 and 127389. Use UTF-8 blobs with verified hashes and recheck the branch before each write.
+
 # 672 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49009967808) · [Registry](content/college-profiles-local.json)

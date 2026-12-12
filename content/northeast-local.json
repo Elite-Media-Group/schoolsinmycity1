@@ -1522,5 +1522,29 @@
     "text": "For a route question, Oneonta lists Transportation at 607-433-8205. For a classroom concern, use the district’s topic chart and start with the first contact listed for that issue. Check the school level before calling. The district gives separate contacts for elementary and secondary behavior questions and lists each building’s direct number.",
     "source_label": "Oneonta district communication guide",
     "source_url": "https://www.oneontacsd.org/page/chain-of-communication"
+  },
+  "new-york/saratoga-springs": {
+    "heading": "Can another caregiver follow the Saratoga Springs bus route without using my password?",
+    "text": "Yes. In My Ride K–12, select Saratoga Springs City SD and link your student. Use the sharing option to email an invitation to the other caregiver. Each person needs a registered account. Try it together before pickup day so you can both find the estimated arrival time and the student’s bus card scans.",
+    "source_label": "Saratoga Springs bus app and family sharing",
+    "source_url": "https://www.saratogaschools.org/departments-services/transportation/id-cards-parentapp/"
+  },
+  "new-york/bronxville": {
+    "heading": "Is a signed lease enough to register a kindergartner in Bronxville?",
+    "text": "Bronxville’s 2026–27 registration page asks for at least two forms of residency evidence. A renter should scan the entire signed lease and check the second list for a document such as a pay stub showing the address. Check the district boundary and the December 1 age cutoff before collecting the health and age records for upload.",
+    "source_label": "Bronxville registration and residency checklist",
+    "source_url": "https://www.bronxvilleschool.org/district/registration"
+  },
+  "new-york/niagara-falls": {
+    "heading": "Should I use the Niagara Falls registration packet to request records from a former school?",
+    "text": "The district offers separate records forms for Niagara Falls High School, the two preparatory schools and elementary schools. Pick the form for the school that holds the record. For a new enrollment, gather the five registration documents and check the office hours for 630 66th Street before making the trip.",
+    "source_label": "Niagara Falls enrollment and records forms",
+    "source_url": "https://www.nfschools.net/parent-guardian/parent-guardian-page/register-your-child-for-school-k-12"
+  },
+  "new-jersey/lawrenceville": {
+    "heading": "Will a Lawrence Township bus pass be ready on my child’s first day?",
+    "text": "Allow time between enrollment and the first bus ride. After the registrar approves an application, the school contacts the family with a start date. Lawrence Township says a pass for an eligible student can take up to seven school days. If the start date comes first, arrange a backup ride and ask when to expect the pass.",
+    "source_label": "Lawrence Township steps after registration",
+    "source_url": "https://www.ltps.org/parents/student-registration"
   }
 }
