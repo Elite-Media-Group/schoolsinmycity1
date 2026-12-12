@@ -1,3 +1,16 @@
+# 672 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49009967808) · [Registry](content/college-profiles-local.json)
+
+Added 24 previously uncovered guides across New York (12), Florida (7), New Jersey (4) and Colorado (1). No short-answer upgrades or new short college notes. Cortland, Oneonta and Oswego gained city answers. No changes to school notes or School Commons.
+
+- New UNITIDs are 190600, 190646, 190664, 190691, 185873, 184791, 187198, 187444, 137209, 134608, 136358, 136400, 196121, 196130, 196149, 196185, 196194, 196200, 196219, 196237, 499389, 137564, 137078, 137096.
+- [Southeastern University](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/florida/southeastern-university/) now covers aviation admission, the second training location and fees. Removed the generic opening and repeated Private label through the existing renderer. [Aurora nursing](https://deploy-preview-3--schoolsinmycity.netlify.app/colleges/colorado/arizona-college-of-nursing-aurora/) now covers the switch from evening to daytime classes, transfer credit and clinical travel. On mobile, Rori sits next to Menu on legacy guides so the launcher no longer spans the Blueprint controls.
+- Validated the registry and rendered all 24 against the prior hosted inventory. Checked 22 original template hashes, seven topics per guide, 152 distinct source URLs, canonical links, internal anchors, Blueprint and Rori. Local Chromium passed all 24 at 320, 375, 390, 428 and 1280 px. Confirmed header controls do not overlap and the academic jump works. Review on physical iOS remains open.
+- After this batch, 672 full guides, 1,156 short answers only, 2,028 without either, 91 separate status records. 3,184 full guides remaining. States 50 complete. Cities 1,752 complete and 33,484 outstanding. K–12 1,650 complete and 121,727 outstanding with 19 status reviews.
+- Last hosted audit at 363c27d (artifact 16632591516) reached all 321,448 pages. All 4,401 indexable pages were in the sitemap. No automated findings. 227 pages lacked a recognized source and 257 lacked a detected Q&A. These manual review sets can overlap. Both Actions checks and Netlify preview succeeded at that parent.
+- Verify this commit against its own hosted artifacts and preview. No merge, production deployment or search indexing is implied. Preserve the draft branch. Continue from the fresh registry and queues, prioritizing 136473, 185572, 186283, 186432, 196264 and 417327 after confirming operations. Retain holds 447847, 161864, 127389. For large registry uploads, send the validated UTF-8 text as a Git blob and match its Git SHA before committing with the checkpoint. Recheck the parent before each write and never force push.
+
 # 648 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Prior build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48997967762) · [Registry](content/college-profiles-local.json)

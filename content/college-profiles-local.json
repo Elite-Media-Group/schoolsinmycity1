@@ -63188,5 +63188,2164 @@
     "status": "complete",
     "checked": "2026-12-12",
     "template_sha256": "96811ac3ed716f0385b891fb44b9eabd171350f312664544c2921cb992a347bb"
+  },
+  "190600": {
+    "description": "Explore John Jay criminology through the first sociology and statistics classes, transfer appeals, Manhattan travel and internships.",
+    "question": "When should I take sociology if I want to major in criminology at John Jay?",
+    "answer": "John Jay recommends taking SOC 101 early because most courses in the major depend on it. Plan the math sequence at the same time so a missing prerequisite does not delay statistics.",
+    "sections": {
+      "path": [
+        "Do you want to measure whether a policy works?",
+        "John Jay’s criminology students examine both the causes of crime and the consequences of public responses. Imagine comparing outcomes in two neighborhoods after a policy change. If that question appeals to you, map MAT 108 or MAT 141 before STA 250 and ask when you could tackle similar research.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if sociology appears as elective credit?",
+        "Meet an academic advisor with your final transfer report. Bring the syllabus and flag the next course you hope to take. John Jay describes separate routes for reevaluating a credit and substituting a course. Ask which decision would let you register on time.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Can a new student count on the general scholarship?",
+        "John Jay identifies its 2026–27 general application as an opportunity for students already enrolled. Build a first-term budget using confirmed awards. Ask financial aid which entering-student funds fit your situation and when a new student can apply for continuing support.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How much time belongs in a West Side commute?",
+        "Use 524 West 59th Street as the destination for your first trip. Test the walk from your subway stop at the hour you expect to arrive. Repeat the trip after an evening event before agreeing to a work shift immediately after class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could I get feedback on a policy argument?",
+        "Take a paragraph comparing two explanations for the same crime trend to the Alan Siegel Writing Center. Matriculated students can use free individual help online or in person. Ask a tutor to point out where your reader might confuse a correlation with a cause.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Which internship fits alongside a paid job?",
+        "John Jay describes paid and unpaid options, with academic credit possible in some cases. Ask a prospective supervisor what an intern actually produces, such as a research summary. Confirm the credit arrangement and weekly hours separately before giving up income from another job.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What would you ask a student guide?",
+        "Use the virtual information session for application questions and save the student-led tour for daily life. Ask where a commuter can study quietly between classes, then walk from that spot to the writing center in the New Building and time the trip.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Criminology advising",
+        "https://www.jjay.cuny.edu/academics/academic-resources-services/academic-advisement-center/major-advisement-resources/criminology-major-resources"
+      ],
+      [
+        "John Jay transfer appeals",
+        "https://www.jjay.cuny.edu/admissions/undergraduate-admissions/apply/transfer-students/transfer-advanced-standing-credits"
+      ],
+      [
+        "Scholarship eligibility",
+        "https://www.jjay.cuny.edu/admissions/tuition-financial-aid/scholarships"
+      ],
+      [
+        "Campus directions",
+        "https://www.jjay.cuny.edu/about/directions"
+      ],
+      [
+        "Alan Siegel Writing Center",
+        "https://www.jjay.cuny.edu/academics/academic-resources-services/tutoring-academic-support/alan-siegel-writing-center"
+      ],
+      [
+        "John Jay experiential learning",
+        "https://www.jjay.cuny.edu/academics/undergraduate-programs/academic-success-programs/undergraduate-foundations/sophomore-programs/experiential-learning-opportunities"
+      ],
+      [
+        "Undergraduate tours and events",
+        "https://www.jjay.cuny.edu/admissions/undergraduate-admissions/tours-events"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "CUNY John Jay College of Criminal Justice",
+    "route": "/colleges/new-york/cuny-john-jay-college-of-criminal-justice/",
+    "template_sha256": "52b64b8fdb98ac6f80367cfdc914599b28522391af3abd387ef4e8631e71584f"
+  },
+  "190646": {
+    "description": "Plan a Medgar Evers social work degree around the field application, transfer review, Brooklyn classroom locations and supervised practice.",
+    "question": "When can I start the social work field practicum at Medgar Evers?",
+    "answer": "Plan to finish at least 90 credits by the end of the semester before placement. The department also requires a field application, acceptance, qualifying grades and specific coursework, so total credits alone cannot establish eligibility.",
+    "sections": {
+      "path": [
+        "Would you enjoy working beyond individual cases?",
+        "Medgar Evers teaches generalist practice. Imagine helping a family locate services, then examining why other families cannot reach the same provider. Ask how students learn both to work with an individual and to evaluate a community program serving many households.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where does a transfer student start?",
+        "Admissions evaluates incoming credits before students meet with an academic advisor. Bring a second list showing which completed classes you think satisfy social work requirements. A gap in one prerequisite can matter more for your placement date than the overall number of credits accepted.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What might still cost money during a placement semester?",
+        "Medgar Evers points eligible New Yorkers toward Excelsior for tuition and highlights external awards for books and supplies. Build a second estimate for trips between home, campus and a potential field agency. Ask whether any available award can help cover those extra journeys.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which stop gets me closest to my first class?",
+        "The college points Bedford Avenue visitors toward Franklin Avenue. For Carroll Street, it lists President Street on the 2 or 5 and Nostrand Avenue on the 3. Look up the actual building on your schedule before choosing a transfer point on the subway.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can I fit study help around agency hours?",
+        "ACESS offers individual and group tutoring, with walk-in and Navigate360 scheduling options. Once you know your field schedule, check which subjects have tutors on campus days. Bring a practice research question and ask how to evaluate the strength of your evidence.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What should I check before the application opens?",
+        "The department lists an application window from late January through late March and a minimum overall GPA of 2.5. Review SW 231, 304, 330 and 331 with your advisor before spring registration. Ask when each grade must post for your intended field year.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Can a tour focus on the social work experience?",
+        "Recruitment offers visits tailored to academic interests. Request a stop near social work advising and ask whether someone can explain how agency assignments are made. Bring an example of your working week and ask which commitments a field student typically needs to rearrange. Discuss evening work, child care and the length of a realistic commute.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Social work BS overview",
+        "https://www.mec.cuny.edu/academic-affairs/schools/school-of-science-and-allied-health/social-work-department/social-work-bs/"
+      ],
+      [
+        "Transfer student advising",
+        "https://www.mec.cuny.edu/student-success/programs/academic-advising-center/transfer-students/"
+      ],
+      [
+        "Medgar Evers scholarships",
+        "https://www.mec.cuny.edu/financial-aid/scholarships/"
+      ],
+      [
+        "Brooklyn campus map",
+        "https://www.mec.cuny.edu/about/campus-map/"
+      ],
+      [
+        "ACESS tutoring",
+        "https://www.mec.cuny.edu/centers/academic-center-for-excellence-in-student-support/"
+      ],
+      [
+        "Field practicum eligibility",
+        "https://www.mec.cuny.edu/academic-affairs/schools/school-of-science-and-allied-health/social-work-department/requirements-for-admission-to-the-mec-bssw-internship-field-work-practicum/"
+      ],
+      [
+        "Medgar Evers campus visits",
+        "https://www.mec.cuny.edu/admissions/campus-visit/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "CUNY Medgar Evers College",
+    "route": "/colleges/new-york/cuny-medgar-evers-college/"
+  },
+  "190664": {
+    "description": "Compare Queens College design concentrations, transferring studio credits, merit aid for freshmen, the Flushing commute and arts internships.",
+    "question": "Can I study digital interfaces in the Queens College Design BFA?",
+    "answer": "Yes. Interaction Design is one of the three concentrations. Compare it with Communication Design and Animation & Illustration by asking how students in each area would approach the same creative brief.",
+    "sections": {
+      "path": [
+        "Would you rather shape a screen, a message or a story?",
+        "Imagine promoting a neighborhood film festival. Would you design the ticket experience, develop the festival’s visual identity or draw a short animated introduction? Use your choice to explore the three concentrations. Ask to see the earliest project where students begin to specialize.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I document a studio class taken elsewhere?",
+        "Check your evaluation in CUNYfirst before choosing another introductory course. Queens College requires a sealed envelope for paper transcripts. Keep the original assignment brief and a finished piece handy in case the department needs additional context to explain how your studio experience fits. Ask who reviews work from courses with unfamiliar titles.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "When should a high school senior apply for merit aid?",
+        "The Scholars page lists February 1, 2027 as the application deadline for competitive awards for full-time freshmen. It describes up to half of tuition for New York residents. Estimate your remaining costs for software and printing separately and ask about campus lab access.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which exit should a driver coming from Long Island use?",
+        "The college distinguishes the Kissena Boulevard main gate at Exit 24 from parking directions via Main Street at Exit 23 on the westbound expressway. Confirm where visitors can park, then time the walk to your destination carrying the materials you expect to bring.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How can a designer use a writing appointment?",
+        "The Writing Center offers individual support and workshops. Take a short description of your strongest project to a session. Ask whether a reader unfamiliar with the assignment can identify the audience, the problem and the reason you changed the first draft.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What kind of work could go into a portfolio?",
+        "The School of Arts connects students with cultural organizations across New York City. Before accepting a role, ask whether interns develop public materials or support internal operations. Find out whether you can display completed work and how collaborators must be credited.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I look for after the tour begins?",
+        "Guided visits start in the Jefferson Hall Welcome Center. Ask whether you can see a design workspace and find out when students can use it outside scheduled classes. The virtual tour is a useful first look if you are planning a separate department visit.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Queens College Design BFA",
+        "https://www.qc.cuny.edu/academics/art/design-bfa/"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://www.qc.cuny.edu/admissions/tce/"
+      ],
+      [
+        "Queens College Scholars",
+        "https://www.qc.cuny.edu/admissions/queens-college-scholars-application/"
+      ],
+      [
+        "Directions to Queens College",
+        "https://www.qc.cuny.edu/a/directions/"
+      ],
+      [
+        "Queens College Writing Center",
+        "https://www.qc.cuny.edu/academics/wc/"
+      ],
+      [
+        "School of Arts internships",
+        "https://www.qc.cuny.edu/academics/soa/internship/"
+      ],
+      [
+        "Queens College visits",
+        "https://www.qc.cuny.edu/admissions/visit-qc/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "CUNY Queens College",
+    "route": "/colleges/new-york/cuny-queens-college/",
+    "template_sha256": "ad213e95e3691609b012dad2261947d43f35ad15137a4d01246bd8b69535010f"
+  },
+  "190691": {
+    "description": "Check York College occupational therapy prerequisites, volunteer paperwork, fieldwork planning, financial aid and travel through Jamaica, Queens.",
+    "question": "Does applying to York College also apply me to occupational therapy?",
+    "answer": "No. The occupational therapy BS/MS has a separate application. Applicants who do not attend York must also show they completed the CUNY undergraduate transfer application for York. Check both sets of paperwork before sending transcripts.",
+    "sections": {
+      "path": [
+        "How early should I plan the combined degree?",
+        "Use the department’s admissions menu to compare the prerequisite list with the curriculum and information sessions. York requires at least 60 college credits including prerequisites. Sketch the first two years with an advisor and mark any science class offered only in certain terms.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I leave two science prerequisites until spring?",
+        "York limits the spring before admission to two outstanding OT prerequisites and allows only one natural science course among them. Returning students should also check dates. Prerequisites taken more than ten years before applying must be repeated under the published rules.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How can I prepare funding applications alongside volunteer work?",
+        "York’s scholarship office encourages early requests for recommendations and preparation of transcripts and a résumé. Start a separate calendar for scholarship deadlines and OT paperwork. Ask financial aid when your student classification changes in the combined program and how that affects each award.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How does the trip from Jamaica Station work?",
+        "York describes a choice between walking from the Long Island Rail Road station and taking the subway one stop to Parsons/Archer. Try both routes before selecting an early lab. Include the walk under the tracks and the time needed to locate your classroom.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Could I meet with a tutor between science classes?",
+        "York’s Collaborative Learning Center lets students select a tutor and check whether the meeting is online or in person. Search for your course before the first exam and bring a problem you have already attempted. Recheck hours if you take a summer prerequisite.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What distinguishes observation before applying from fieldwork later?",
+        "York requires 50 volunteer hours in an occupational therapy setting documented on its application form. Accepted students receive a separate fieldwork manual. Before choosing a volunteer site, ask who can verify your hours and how professional placements later in the degree are assigned. Check whether you will need transportation beyond the subway system.",
+        [
+          5,
+          1
+        ]
+      ],
+      "visit": [
+        "Where can I sort out two applications in person?",
+        "Start at the Welcome Center in the Academic Core Building at the Guy R. Brewer entrance. Ask a student success coordinator to review your college enrollment steps. Take questions about outstanding prerequisites and volunteer verification to the occupational therapy department for a separate answer.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "York OT admissions",
+        "https://www.york.cuny.edu/occupational-therapy/admissions"
+      ],
+      [
+        "OT program requirements",
+        "https://www.york.cuny.edu/occupational-therapy/admissions/requirements"
+      ],
+      [
+        "York scholarship planning",
+        "https://www.york.cuny.edu/scholarships"
+      ],
+      [
+        "York travel directions",
+        "https://www.york.cuny.edu/about/directions"
+      ],
+      [
+        "Collaborative Learning Center",
+        "https://www.york.cuny.edu/collaborative-learning-center"
+      ],
+      [
+        "OT fieldwork and program manuals",
+        "https://www.york.cuny.edu/occupational-therapy/about-us/york-college-bulletin"
+      ],
+      [
+        "York Welcome Center",
+        "https://www.york.cuny.edu/welcome-center"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "CUNY York College",
+    "route": "/colleges/new-york/cuny-york-college/",
+    "template_sha256": "9cb48dc2aca738eb63cb1657e67a15b316bf0b3be5777703b109fd5f124e75a3"
+  },
+  "185873": {
+    "name": "Ocean County College",
+    "route": "/colleges/new-jersey/ocean-county-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare computer science transfer and cybersecurity certificate options at Ocean County College, including fees, tutoring and the Toms River bus stop.",
+    "question": "Should I start with computer science or a cybersecurity certificate at OCC?",
+    "answer": "Ocean County College identifies computer science as a transfer pathway and offers a separate cybersecurity certificate. If a bachelor’s degree is your goal, check which certificate courses the receiving department will apply toward that major before choosing the shorter route.",
+    "sections": {
+      "path": [
+        "Which first project would help you decide?",
+        "Imagine writing an application, then figuring out how someone could misuse it. Which part would you spend another semester exploring? Bring that example to the STEM department and ask to compare a first programming assignment with a cybersecurity exercise. Check how much math each route requires.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which classes should you clear with a transfer adviser?",
+        "Walk into Advising and Transfer Services in the Student Enrollment Building, number 9, with a prospective university’s computer science requirements. Mark the OCC classes that satisfy prerequisites. Ask what happens to the graduation date if you postpone the first math class until spring.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does the posted rate include technology costs?",
+        "OCC includes a technology fee and the college/student fee in its fall 2026 rate. Individual courses can carry extra charges. Give financial aid your actual section numbers and ask what remains after grants, including any software you would need for work at home.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where will you catch the bus after class?",
+        "OCC directs NJ Transit riders to Lot 1 and says the Lot 2 stop has closed. Walk from your last classroom to the new stop. Check the return timetable after an evening lab and compare individual fares with the mobile student pass if you qualify.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Could you fit tutoring into a long break?",
+        "Find room INST 218 in building 5 before the first exam. The tutoring center limits scheduling privileges after three missed appointments in a semester. Check for help in your specific math course and learn how to cancel if your bus runs late.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Where should you look for paid experience?",
+        "OCC uses Handshake for internships and outside employment. Search entry-level technology postings and write down one skill you could demonstrate in a project. For a campus job, use the college’s separate process. Students eligible for federal work-study should contact Financial Aid.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Can you bring a project to the Makers Club?",
+        "The STEM school highlights the Makers Club for students interested in building things together. Ask whether a beginner could join a group with an unfinished idea, what equipment members can use and whether meetings fit the days you already travel to Toms River.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "OCC STEM pathways and Makers Club",
+        "https://www.ocean.edu/areas-of-study/science-technology-engineering-mathematics/"
+      ],
+      [
+        "Transfer planning and walk-in advising",
+        "https://www.ocean.edu/student-resources/advising-and-transfer-services/"
+      ],
+      [
+        "Fall 2026 tuition and course charges",
+        "https://www.ocean.edu/how-to-pay/tuition-and-fees/"
+      ],
+      [
+        "Toms River campus bus stop and pass information",
+        "https://www.ocean.edu/about/visit-us/transportation/"
+      ],
+      [
+        "Tutoring appointments and location",
+        "https://www.ocean.edu/student-resources/tutoring/"
+      ],
+      [
+        "OCC Handshake and student employment",
+        "https://www.ocean.edu/student-resources/career-services/handshake/"
+      ]
+    ],
+    "template_sha256": "b5ffccc1db84fd83ebe07a25b91a19c94d10aa8e5e777419b05c2c9eaf0a2dc4"
+  },
+  "184791": {
+    "name": "Rowan College of South Jersey-Gloucester Campus",
+    "route": "/colleges/new-jersey/rowan-college-of-south-jersey/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a sonography application at Rowan College of South Jersey’s Gloucester campus, from the 2027 portfolio window to hospital rotations and scan labs.",
+    "question": "Can I keep a full work schedule during Gloucester’s sonography program?",
+    "answer": "Start by mapping the second year. The 2027 handbook estimates around 35 hours a week for clinical and academic coursework, including hospital time and campus lectures. Travel and independent study would take additional time.",
+    "sections": {
+      "path": [
+        "Where does physics enter the training?",
+        "Gloucester’s applied associate degree puts ultrasound physics alongside abdominal sonography and the first scan lab. Ask an instructor to show how a physics concept changes an image on the screen. If you enjoy interpreting the results more than operating the equipment, ask how students divide their practice time.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What does the 2027 portfolio window mean for another application?",
+        "The handbook accepts portfolios from January 4 through February 26, 2027, with a 5 p.m. cutoff on the final day. Applicants can pursue only one selective program per cycle. Compare program requirements before choosing which portfolio to prepare and allow time to confirm receipt.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which expenses might come due before clinical work?",
+        "Build separate lines for tuition, per-credit charges and fees for the classes on the sonography plan. The handbook also assigns background check expenses to students. Get the current amount and ask whether aid will be available before the screening payment is due.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How many months of travel should you plan for?",
+        "The second-year clinical rotation starts in fall and continues for ten months. You will still travel to campus for lectures. Ask the coordinator for sample hospital locations and shift times, then check how a late return would affect the next morning’s commute to Sewell.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can an adviser meeting replace the information session?",
+        "Applicants need the session for their application year, even if they attended previously. The handbook describes a Zoom webinar and requires full attendance for credit. Reserve two uninterrupted hours and ask how to confirm attendance before sending the rest of your portfolio.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What should you ask about preparation for registry exams?",
+        "The college’s program outcomes include registry readiness and adapting a scan to an individual patient. Ask faculty which assessments measure image quality, which test interpretation and how students get feedback when they can explain a finding but struggle to capture a usable image.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Why visit before promising your summer to an employer?",
+        "The summer term includes the introductory clinical practicum, vascular ultrasound and a second scan lab. Ask to see a sample weekly timetable and the space used for supervised practice. Check which activities require daytime attendance before agreeing to summer shifts.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Gloucester sonography degree sequence",
+        "https://www.rcsj.edu/wp-content/uploads/26-AAS-Diagnostic-Medical-Sonography.pdf#page=1"
+      ],
+      [
+        "2027 application dates and limits",
+        "https://www.rcsj.edu/wp-content/uploads/2027-DMS-Handbook.pdf#page=2"
+      ],
+      [
+        "RCSJ tuition and fees by category",
+        "https://www.rcsj.edu/admissions-aid/paying-for-college/tuition-fees/"
+      ],
+      [
+        "Clinical schedule and student expenses",
+        "https://www.rcsj.edu/wp-content/uploads/2027-DMS-Handbook.pdf#page=7"
+      ],
+      [
+        "Required information sessions",
+        "https://www.rcsj.edu/wp-content/uploads/2027-DMS-Handbook.pdf#page=20"
+      ],
+      [
+        "Diagnostic Medical Sonography program",
+        "https://www.rcsj.edu/programs/diagnostic-medical-sonography-dms/"
+      ]
+    ],
+    "template_sha256": "e7860c7f7f30f09a326d99f41073f890610456784e263b543769403009a00156"
+  },
+  "187198": {
+    "name": "UCNJ Union College of Union County, New Jersey",
+    "route": "/colleges/new-jersey/union-college-of-union-county-nj/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore computer science and game development at UCNJ, including Cranford transportation, transcript review, grant eligibility and career coaching.",
+    "question": "Can I explore game development alongside computer science at UCNJ?",
+    "answer": "UCNJ’s STEM division lists both game design and development and computer science. Compare the academic maps before registering. Ask which introductory courses can count toward both options and where you would attend each class.",
+    "sections": {
+      "path": [
+        "Would you rather build a game or investigate how it works?",
+        "Ask faculty to compare two assignments involving the same game. One might focus on how a player learns the rules, another on how quickly the software responds. Find out which classes allow a student to explore both questions before choosing between the two STEM programs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who can tell you whether earlier coding classes count?",
+        "UCNJ asks transfer applicants for official transcripts from every college attended and directs them to an enrollment specialist for evaluation. Save a description of the programming language and projects in your previous course. Ask which prerequisite it satisfies before paying to repeat similar work.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What happens if you drop a class to make time for work?",
+        "UCNJ lists at least six credits per semester among the Community College Opportunity Grant requirements. The grant addresses eligible tuition and approved fees remaining after other grants. Have the aid office recalculate your award if a schedule change would leave fewer than six credits.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which trip to Cranford would work on a rainy day?",
+        "The college lists three NJ Transit bus routes and places the campus within a mile of Cranford station on the Raritan Valley Line. Compare a bus connection with the walk to 1033 Springfield Avenue. Factor in carrying a laptop home after a late class.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can you find help on days away from Cranford?",
+        "The Academic Learning Centers serve Cranford, Elizabeth and Plainfield. Students can review tutoring schedules in Canvas and request online appointments. Check which location has a tutor for your math course when a project deadline and a test fall in the same week.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How could a group project help in an interview?",
+        "Find an internship in Handshake that asks for teamwork or debugging experience. Take a short description of your game to a Career Services appointment. Practice explaining the specific bug you investigated, how the group tested your fix and which result belongs on your résumé.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should you confirm at the Cranford campus?",
+        "Visitor parking is in Lot 1A. Bring the academic map and your preferred class times to campus. Ask someone to mark which sections meet in Cranford, which might involve a different location and where you could work with teammates between classes.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "STEM programs and academic maps",
+        "https://www.ucc.edu/academics/academic-divisions/division-of-stem-science-technology-engineering-and-mathematics/"
+      ],
+      [
+        "Transfer student enrollment steps",
+        "https://www.ucc.edu/admissions/admissions-process/transfer-students/"
+      ],
+      [
+        "Community College Opportunity Grant at UCNJ",
+        "https://www.ucc.edu/tuitionfree/"
+      ],
+      [
+        "Cranford campus directions and visitor parking",
+        "https://www.ucc.edu/admissions/visit-campus/cranford-new-jersey-college-courses/"
+      ],
+      [
+        "Academic Learning Centers",
+        "https://www.ucc.edu/alc/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.ucc.edu/campus-life/career-center/"
+      ]
+    ],
+    "template_sha256": "f07f1d2eb8762a7b66bd9cd9d4ebb5ca58fd3ecae7ec038d5cb47fe3b8af46de"
+  },
+  "187444": {
+    "name": "William Paterson University of New Jersey",
+    "route": "/colleges/new-jersey/william-paterson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare professional sales and marketing at William Paterson University in Wayne, including transfer rules, scholarship timing and the National Sales Challenge.",
+    "question": "Can I earn a bachelor’s degree specifically in professional sales at William Paterson?",
+    "answer": "Yes. The Cotsakos College of Business lists separate bachelor of science degrees in professional sales and marketing. A useful way to compare them is to ask how often you would practice a customer conversation and receive feedback.",
+    "sections": {
+      "path": [
+        "How would you approach a company losing repeat customers?",
+        "Imagine interviewing a buyer who stopped ordering. Then imagine studying purchase patterns across hundreds of buyers. Bring both examples to Cotsakos and ask how professional sales, marketing and applied business analytics students might tackle the problem. Request a sample assignment from each degree that interests you.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will previous business classes get you into the next course?",
+        "The university lists a general transfer threshold of 12 college-level credits and a 2.0 GPA, with some programs setting additional conditions. Ask how your prior courses count toward the business curriculum and whether you can register for the next class while a syllabus is under review.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "When should transfer applicants ask about merit awards?",
+        "William Paterson’s scholarship page lists June 1 for fall transfers and November 1 for spring transfers. Confirm dates for your entry year and ask which records must arrive by then. Price the degree without an award first because transfer merit funding is competitive.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How do you test a short gap between Wayne classes?",
+        "The commuter office offers a live shuttle map and a free tracker. Locate both buildings from your proposed schedule. Watch where the shuttle actually travels during a class change and time the complete trip, including the walk from the stop to the classroom.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could you ask for help with your first business presentation?",
+        "Find the Academic Success Center in Cheng Library, room 111B. Bring the assignment and ask which campus resource handles presentation practice, writing feedback or help interpreting data. Request an appointment early enough to revise your pitch after you hear the feedback.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What can a sales competition tell you about recruiting?",
+        "The Russ Berrie Institute hosts the National Sales Challenge, where business executives evaluate students from competing universities. Ask how William Paterson chooses its representatives and whether students outside the team can observe practice sessions or meet employers through other institute activities.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What feedback would you get after an unsuccessful pitch?",
+        "Ask the institute for an example of a practice conversation in which the buyer declined. Find out whether students can review their questions, try a different response and repeat the exercise. Compare the opportunities available to first-year students with those reserved for competitors.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Cotsakos undergraduate business degrees",
+        "https://www.wpunj.edu/ccob/undergraduate/"
+      ],
+      [
+        "Transfer credits and admission requirements",
+        "https://www.wpunj.edu/admissions/undergraduate/transfer-students/transfer-credit-process-and-procedure"
+      ],
+      [
+        "Institutional scholarships and transfer deadlines",
+        "https://www.wpunj.edu/admissions/undergraduate/funding-your-education/scholarships/scholarshipsinstitutional.html"
+      ],
+      [
+        "Wayne campus shuttle tracking",
+        "https://www.wpunj.edu/commuter/shuttle-bus-transportation"
+      ],
+      [
+        "Academic Success Center location",
+        "https://www.wpunj.edu/academics/asc/contact.html"
+      ],
+      [
+        "Russ Berrie Institute National Sales Challenge",
+        "https://rbisaleschallenge.wpunj.edu/"
+      ]
+    ],
+    "template_sha256": "645ddee56bdbd58c18a50c81025b370215be1edd024db4961b1ace0ba8f5087e"
+  },
+  "137209": {
+    "description": "Compare automotive tracks at Seminole State, line up a Ford dealership sponsor and plan travel between class and dealership training.",
+    "question": "Does Seminole State find a Ford dealer for every ASSET applicant?",
+    "answer": "Students need a Ford dealership sponsor. The college offers help locating an employer if needed. Start that conversation while you work on your automotive application so you can assess the commute before accepting an assignment.",
+    "sections": {
+      "path": [
+        "Would you prefer to specialize right away?",
+        "Seminole State offers two manufacturer tracks, Ford ASSET and GM ASEP, plus TACT for broader training. Ask which vehicles each group uses when learning to diagnose a fault. If you are drawn to alternative fuels, compare how much time each group spends with hybrid systems.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What if you just received a license?",
+        "The automotive checklist requests a current three-year driving report but explicitly allows applicants with shorter driving histories. You need a valid Florida license and must be 18 before the first work assignment. Check your birthday against that rotation and submit the separate automotive application.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What does a merit applicant need to file?",
+        "Seminole State says its scholarship applicants must send FAFSA results to the college even when an award does not require demonstrated need. Ask the program about any tools required before your first placement and compare that purchase date with the expected release of scholarship funds.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can one transit plan cover both destinations?",
+        "The Sanford/Lake Mary directions describe Scout rides through the FreeBee app within Seminole County service zones. Check your dealer address separately. A workable trip to the college on a classroom day could still leave you short of a ride for the first service appointment.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you work through the math?",
+        "The Academic Success Center offers free math and writing tutoring at Sanford/Lake Mary and online. Take a sample calculation from class and identify where you lost track of the units. Ask about online availability during weeks when your dealership schedule keeps you away from campus.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How does a dealership rotation build experience?",
+        "Ford ASSET alternates college instruction with work at a Ford or Lincoln dealership. Before choosing a sponsor, ask how technicians assign work to trainees, who checks each repair and how feedback reaches the instructor before your next classroom block begins.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What would you compare in the shop?",
+        "Ask to see how students move from a customer complaint to an equipment reading on a Ford vehicle. Then ask a TACT instructor how students tackle the same problem across several makes. Compare the troubleshooting decisions each trainee gets to make independently.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Ford ASSET sponsorship and training",
+        "https://www.seminolestate.edu/automotive/technology/asset"
+      ],
+      [
+        "Automotive Engineering Technology tracks",
+        "https://www.seminolestate.edu/catalog/programs/auto-aas"
+      ],
+      [
+        "Automotive admission checklist",
+        "https://www.seminolestate.edu/catalog/student-info/admissions/limited-access"
+      ],
+      [
+        "College scholarship requirements",
+        "https://www.seminolestate.edu/financial-aid/types-of-aid/scholarships"
+      ],
+      [
+        "Sanford/Lake Mary transportation",
+        "https://www.seminolestate.edu/slm/directions"
+      ],
+      [
+        "Academic Success Center locations",
+        "https://www.seminolestate.edu/academic-success"
+      ]
+    ],
+    "name": "Seminole State College of Florida",
+    "route": "/colleges/florida/seminole-state-college-of-florida/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "template_sha256": "40d69c13fd01c26923573680c07e06b7d4e41054d03258648c52fbeec3810a8b"
+  },
+  "134608": {
+    "description": "Explore agriculture at Indian River State College, from transfer planning and lab costs to farm management and choosing the right Fort Pierce location.",
+    "question": "Can I start an agriculture bachelor’s degree at Indian River State College with an AA?",
+    "answer": "Yes. Indian River presents agriculture as an Associate in Arts transfer pathway. Pick a possible bachelor’s major early so an adviser can compare the science courses you take here with the prerequisites for that major.",
+    "sections": {
+      "path": [
+        "Why does farm management involve economics?",
+        "The agriculture pathway brings biology and chemistry together with economics. Consider a nursery deciding whether to expand greenhouse production. You might enjoy investigating plant growth but also need to weigh the cost of extra space. Compare the science and business requirements at your intended transfer school.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Who should set up the application account?",
+        "Indian River asks for a personal email address and cell number unique to the applicant. A parent helping siblings apply should let each student supply separate contact details. If you attended another college and plan to seek financial aid, add those transcripts to your checklist.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What could Promise leave unpaid?",
+        "For 2027 graduates, check the qualifying schools and home education rules for Indian River, Martin, Okeechobee and St. Lucie counties. Promise excludes lab fees, books and supplies. Ask for a list of expenses for each planned science course before setting your first semester budget.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which Fort Pierce destination should you map?",
+        "Massey Campus, the main academic and student services hub, is at 3209 Virginia Avenue. The Blackburn Education Building is on Avenue D. Match each section to its actual building before committing to a work shift immediately after your last class in Fort Pierce.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can you keep tutoring when your schedule changes?",
+        "The college offers free tutoring on campus and online. When a chemistry lab ends too late for your usual study group, check whether a virtual session covers the same topic. Bring one worked problem and ask the tutor to check your method before trying another.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How could you test a management role?",
+        "Indian River identifies greenhouse and aquaculture operations among the settings where managers coordinate daily work. Choose one setting and take a local posting to Career Services. Practice explaining how you would schedule staff around a harvest and report the associated costs to a supervisor.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should you bring to a transfer meeting?",
+        "Print the entry requirements for two agriculture majors at Florida public universities. Ask an adviser to mark the courses both accept and identify the first semester when the plans split. Check whether deciding late would force you to wait another term for a required laboratory.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Agriculture AA and transfer options",
+        "https://irsc.edu/program/agriculture/"
+      ],
+      [
+        "Applying for an associate degree",
+        "https://irsc.edu/admissions/apply/associate-degree/"
+      ],
+      [
+        "Promise 2027 coverage and eligibility",
+        "https://irsc.edu/admissions/promise/"
+      ],
+      [
+        "Massey and other campus locations",
+        "https://irsc.edu/about/campuses/"
+      ],
+      [
+        "Academic and career resources",
+        "https://irsc.edu/programs/academic-resources-support/"
+      ]
+    ],
+    "name": "Indian River State College",
+    "route": "/colleges/florida/indian-river-state-college/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "template_sha256": "c62e5ddb114001cac810d8a99003a40420aa8be871d941adfc92c6ccd1ef9984"
+  },
+  "136358": {
+    "description": "Plan for Palm Beach State’s Dental Hygiene AS at Loxahatchee Groves, including admission requirements, clinical facilities and two years of expenses.",
+    "question": "Should I visit Lake Worth to see Palm Beach State’s dental hygiene clinic?",
+    "answer": "Visit Loxahatchee Groves for Dental Hygiene. The college opened its dental education facility there in 2025. A trip to the Lake Worth address on the general college listing would miss the program’s clinic and simulation labs.",
+    "sections": {
+      "path": [
+        "How much room is there for a job?",
+        "The college describes an 88-credit, full-time associate degree spanning 21 months with a fall start. Before deciding how many hours to work, ask for a schedule from a clinical term. Compare that week with a term dominated by lectures and prerequisite science classes.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should you check before choosing code 2151?",
+        "The general application uses 2151 for Dental Hygiene. The program lists a high school diploma or GED, a cumulative GPA of at least 2.0 and grades of C or higher in prerequisite natural sciences. Request a separate review of transfer labs and confirm how seats are awarded.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Why budget beyond the tuition table?",
+        "As checked in December 2026, the program estimates approximately $7,000 for the first year and $6,500 for the second for Florida residents, including instruments, uniforms, books and tuition. Ask which purchases come before aid arrives. Avoid adding tuition again when comparing the estimate with your award.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Which meetings require the trip west?",
+        "Some coursework is available online, while the program lists in-person instruction at Loxahatchee Groves. Test the route at your likely clinic arrival time and allow for setup. Ask the coordinator whether additional community service activities require transportation to another location during the same week.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Can a tutor help with technical reading?",
+        "Enrolled students can book reading help through Navigate up to five days ahead. Take a dense passage from an assigned chapter and practice separating terminology from the sequence of steps it describes. Check the online drop-in option if your clinic schedule changes unexpectedly.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "What belongs in an early career conversation?",
+        "PBSC lists community clinics and private practices among possible workplaces. Ask the career center for a mock interview tailored to one setting. Practice explaining a community outreach experience while leaving out patient details. Advisers can meet by phone or online as well as in person.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "What should you look for inside the facility?",
+        "Ask an instructor to trace a learning sequence from the simulation lab to the clinic. Find out when students use the X-ray suite, how instructors evaluate readiness and whether students can reserve extra simulation practice before working directly with patients.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Dental Hygiene AS requirements and facilities",
+        "https://pbsc.edu/programs/dental-hygiene-as.php"
+      ],
+      [
+        "Center for Career and Transfer Success",
+        "https://pbsc.edu/career-center/"
+      ],
+      [
+        "Learning Center appointment guide",
+        "https://pbsc.edu/slc/frequently-asked-questions.php"
+      ],
+      [
+        "PBSC tuition and fee tables",
+        "https://pbsc.edu/student-account-services/tuition-fees.php"
+      ]
+    ],
+    "name": "Palm Beach State College",
+    "route": "/colleges/florida/palm-beach-state-college/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "template_sha256": "def07bccfcfeae724abf6debc31b445cb0261c2483761c39ee8e356613738661"
+  },
+  "136400": {
+    "description": "Compare professional pilot training with aviation administration at Pasco-Hernando State College and check flight fees, approvals and campus travel.",
+    "question": "Does the standard tuition bill cover PHSC flight training?",
+    "answer": "Plan for separate flight costs. In December 2026, PHSC listed $64,579.80 as a reference total for flight fees. The college warns that actual hours and prices can vary. Obtain a current estimate before committing funds.",
+    "sections": {
+      "path": [
+        "Do you want to fly or manage operations?",
+        "PHSC offers different routes into aviation. Professional Pilot Technology combines flight training with subjects such as meteorology and aircraft systems. East Campus lists Aviation Administration. Compare a day making weather decisions for a flight with a day coordinating airport operations before choosing a degree plan.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Whose approval do you need before starting?",
+        "Professional Pilot Technology uses selected admission. The aviation program director must approve entry, and the college flags medical and security requirements along with the financial commitment. Ask for the current checklist and establish which items must be complete before scheduling training with the contracted provider.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What happens if training takes longer?",
+        "Request the current rate for an extra block of instructor and aircraft time. Ask financial aid which charges your award covers and how withdrawing from a course could affect your progress calculation. PHSC includes withdrawals after the drop period when counting attempted hours.",
+        [
+          0,
+          5
+        ]
+      ],
+      "daily": [
+        "How many destinations should you plan for?",
+        "The college’s New Port Richey address tells you little about an aviation commute. East Campus in Dade City identifies aviation in Building E. Confirm the location of your assigned classroom, the on-campus training devices and the outside provider’s flight appointments before mapping a weekly schedule.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "What if the weather coursework gets difficult?",
+        "PHSC offers free tutoring in person and remotely. Check which math topics tutors can cover and reserve time around flight appointments. Bring an example calculation from meteorology to identify the underlying math skill, then review the aviation application with your course instructor.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "How can you compare entry requirements for jobs?",
+        "Use Handshake to collect a sample of aviation internships and job listings. Highlight where employers specify certificates, experience or additional flight hours. Ask a career adviser to compare those requirements with the qualifications you expect to hold at graduation and identify gaps in your plan.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "What should you ask during a simulator visit?",
+        "PHSC describes free student access to basic and advanced aviation training devices. Ask how reservations work, when instructors are available and which sessions carry separate charges. Have the program show how practice on campus fits into the provider’s itemized flight training estimate.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Professional Pilot Technology selection and fee breakdown",
+        "https://phsc.edu/academics/programs/transportation/pilot"
+      ],
+      [
+        "Transportation degree options",
+        "https://phsc.edu/academics/programs/transportation"
+      ],
+      [
+        "East Campus in Dade City",
+        "https://phsc.edu/about/locations/dade-city"
+      ],
+      [
+        "Academic Success Center tutoring",
+        "https://academic-success.phsc.edu/node/4"
+      ],
+      [
+        "Career Services appointments and Handshake",
+        "https://career-services.phsc.edu/resources/faq"
+      ],
+      [
+        "Financial aid progress and attempted credits",
+        "https://financial-aid.phsc.edu/start/satisfactory-academic-progress"
+      ]
+    ],
+    "name": "Pasco-Hernando State College",
+    "route": "/colleges/florida/pasco-hernando-state-college/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "template_sha256": "a79736c4ad071dcc1f84bec13ead7b4b8ead27df739d604ef77eb1f5168ab804"
+  },
+  "196121": {
+    "name": "SUNY Brockport",
+    "route": "/colleges/new-york/suny-brockport/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore dance auditions at SUNY Brockport, compare performance and liberal arts options, and budget for travel between rehearsals and home.",
+    "question": "Can I audition for a Brockport dance minor by video?",
+    "answer": "Yes. Brockport requires an audition even for the minor and gives video submissions the same consideration as campus auditions. Check the current recording instructions before reserving a studio.",
+    "sources": [
+      [
+        "Dance major and minor",
+        "https://www.brockport.edu/academics/dance/major-minor/"
+      ],
+      [
+        "Undergraduate audition instructions",
+        "https://www.brockport.edu/academics/dance/auditions/"
+      ],
+      [
+        "Brockport 2026–27 estimates",
+        "https://www.brockport.edu/scholarships-aid/tuition-costs/cost-previous-26-27/"
+      ],
+      [
+        "Housing license for 2026–27",
+        "https://www.brockport.edu/life/residential-life/housing-license/"
+      ],
+      [
+        "Writing tutoring",
+        "https://www.brockport.edu/academics/tutoring/writing/"
+      ],
+      [
+        "Dance BFA career options",
+        "https://www.brockport.edu/academics/dance/bfa-major/"
+      ],
+      [
+        "Dance department and events",
+        "https://www.brockport.edu/academics/dance/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much room will another subject have?",
+        "Take your proposed second major to a dance adviser. Compare one semester in the BFA with the same term in the BA or BS. Brockport offers styles from ballet to African dance, so mark the classes you want to keep if two requirements overlap.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When is the trip to Hartwell worth making?",
+        "Brockport holds undergraduate auditions on campus twice a year. If a visit would mean missing a performance at home, review the video option first. Ask what the camera must capture and how to confirm that the department can open your file.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How expensive could evening rehearsals make commuting?",
+        "The 2026–27 estimate for New York students living with a parent allows $2,180 for transportation. For an approved commuter, try pricing a week with two separate trips on rehearsal days. Include the ride home when the person who usually drives you is unavailable.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can I count on moving home after freshman year?",
+        "Brockport generally expects first-time students to live on campus for four consecutive semesters, or three for spring entrants. If you hope to move home during the second year, check the exemption paperwork and await a decision before changing your transportation arrangements.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who could help with a dance presentation?",
+        "Writing tutors work on presentations as well as papers. Bring a short explanation of a dance phrase and ask the tutor to describe the movement back to you. A listener unfamiliar with the piece can help identify terms that need a demonstration.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could I pursue company management?",
+        "The BFA department lists company management and arts administration among careers graduates have pursued. Ask a faculty adviser how to gain experience scheduling rehearsals or preparing a production budget. Compare that experience with the performance credits you want to complete before graduation.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Can I see a class in action?",
+        "The department has hosted open classes during Dance Awareness Days. Ask whether the next event overlaps your visit or a regular class accepts observers. Watch how instructors demonstrate an unfamiliar movement and how much time students have to practice after feedback. Compare that pace with a class at your current studio.",
+        [
+          6
+        ]
+      ]
+    },
+    "template_sha256": "7b8db2e461e06ca8538c0d2c1fde6018a626ab8a79b037d548866f0c50504912"
+  },
+  "196130": {
+    "name": "SUNY Buffalo State University",
+    "route": "/colleges/new-york/buffalo-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare Buffalo State hospitality concentrations, transfer options and the hours of work experience needed to finish the degree.",
+    "question": "Can I use a restaurant job toward Buffalo State’s hospitality requirement?",
+    "answer": "Ask the department to review the job duties first. The program requires 400 hours of industry experience before graduation. Bring your start date, weekly schedule and supervisor’s contact information.",
+    "sources": [
+      [
+        "Hospitality concentrations and transfer partners",
+        "https://hospitality.buffalostate.edu/programs"
+      ],
+      [
+        "Transfer admission requirements",
+        "https://suny.buffalostate.edu/admissions/transferrequirements"
+      ],
+      [
+        "Financial aid calculations",
+        "https://financialaid.buffalostate.edu/how-aid-awarded"
+      ],
+      [
+        "Residence requirements and exceptions",
+        "https://residencelife.buffalostate.edu/residential-communities"
+      ],
+      [
+        "Writing support appointments",
+        "https://tutoring.buffalostate.edu/writing"
+      ],
+      [
+        "Industry experience and internships",
+        "https://hospitality.buffalostate.edu/opportunities"
+      ],
+      [
+        "Hospitality and Tourism department",
+        "https://hospitality.buffalostate.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather plan a menu or manage the dining room?",
+        "Buffalo State separates Culinary Arts from Restaurant and Institutional Management. A third option focuses on hotels and tourism. Pick a convention dinner and decide which job interests you most, from coordinating guest arrivals to organizing kitchen production. Compare that choice with each concentration’s courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I prepare a transfer application?",
+        "Buffalo State sets a minimum cumulative GPA of 2.0 for transfer consideration and also looks at available space. If your associate program appears on the hospitality department’s partner list, bring the exact degree title and catalog year to check which agreement applies.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What can make a work placement expensive?",
+        "Buffalo State uses the cost of attendance and Student Aid Index to calculate financial need. Compare the transportation allowance with actual trips to a placement. Price a return journey after an evening shift and ask financial aid which costs the budget already anticipates.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can I commute after transferring?",
+        "The residence office lists transfer students among the exceptions to its housing requirement. If you are entering directly from high school instead, check the rules for commuting from a parent’s home within 35 miles. Compare that trip with travel to prospective work sites.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Could a tutor help with a guest complaint response?",
+        "Buffalo State offers writing support through its Academic Center for Excellence. Bring a practice reply to a disappointed hotel guest with identifying information removed. Ask the tutor to point out where your explanation feels unclear or leaves the reader wondering who will follow up.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How early should I start logging hours?",
+        "Ten hours each week would take 40 weeks to reach the program’s 400-hour requirement. Before accepting a shift pattern, ask which duties qualify, who signs each record and whether the department recognizes any employment completed before you entered the major.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "How much responsibility can a student take on?",
+        "The department highlights leadership in student organizations alongside internship opportunities. Ask to speak with a student who helped run an event. Which decisions could the group make about spending or staffing, and what did the students change when attendance differed from their estimate? Ask how a new member could help with the next event.",
+        [
+          6
+        ]
+      ]
+    },
+    "template_sha256": "910199b42f12e6acfbf819b1417485ff3bd1bb6c511ed8da1f631c6b16c0c3ab"
+  },
+  "196149": {
+    "name": "State University of New York at Cortland",
+    "route": "/colleges/new-york/suny-cortland/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore SUNY Cortland outdoor recreation concentrations, field experiences at Raquette Lake, internship planning and costs for students transferring in.",
+    "question": "Can I study outdoor recreation at Cortland if I want to manage a camp?",
+    "answer": "Yes. Camp management is one concentration within Outdoor Recreation. Compare it with outdoor leadership if you are deciding between managing a whole season and leading individual trips.",
+    "sources": [
+      [
+        "Outdoor Recreation concentrations",
+        "https://www2.cortland.edu/departments/recreation/outdoor-recreation"
+      ],
+      [
+        "Degree Works transfer audit",
+        "https://www2.cortland.edu/offices/advisement-and-transition/transfer-credit-services/new-students/transferdwaudit.dot"
+      ],
+      [
+        "Tuition and cost breakdown",
+        "https://www2.cortland.edu/cost-aid/student-accounts-office/tuition-and-costs/index.dot"
+      ],
+      [
+        "Residence hall options",
+        "https://www2.cortland.edu/offices/residence-life/housing-information/"
+      ],
+      [
+        "Learning Center walk-in schedule",
+        "https://www2.cortland.edu/offices/asap/tutoring/Walk-In-Tutoring/"
+      ],
+      [
+        "Curricular internship directory",
+        "https://www2.cortland.edu/offices/career-services/internships/curricular-internships-list"
+      ],
+      [
+        "Raquette Lake programs",
+        "https://www2.cortland.edu/off-campus/outdoor-education-facilities/raquette-lake/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do you want to manage a site or interpret it for visitors?",
+        "A student who loves one particular park could take several routes at Cortland. Natural resource recreation management and environmental and cultural interpretation are separate concentrations. Ask for a sample project from each and compare the time spent managing land with time spent teaching visitors.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When will I know how my earlier coursework applies?",
+        "Cortland evaluates transfer courses officially after the admissions deposit. Monitor your email for notice that the audit is available. In Degree Works, compare Class History with the requirements for the concentration you selected. Flag any recreation course recorded only as elective credit.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How do I build a budget for a field semester?",
+        "Begin with Cortland’s 2026–27 table for your residency and housing arrangement. The full-time undergraduate figures assume at least 12 credits. Ask the department about transportation, meals away and equipment for your specific field course before adding those amounts to the college estimate.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where would wet gear go after a trip?",
+        "Cortland lists corridor, suite and apartment arrangements. Find out which choices are open to your class year and where residents can dry boots or store bulky packs. Check when your housing obligation ends before comparing those spaces with apartments near campus.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "What if a field day conflicts with tutoring?",
+        "Walk-in tutoring operates in arrival order and counts toward the weekly professional tutoring limit of one hour per course. Check the schedule before leaving campus for a trip. Bring one part of a field report and a specific question about organizing observations.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could a summer camp position earn academic credit?",
+        "Career Services includes Outdoor Recreation in its curricular internship directory. Ask the departmental contact to review the job before you accept. Compare a counselor position with one that includes staff scheduling and program assessment, then find out what supervision the college requires.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Will my concentration take me to the Adirondacks?",
+        "Cortland’s Raquette Lake center hosts academic and student programs in the Adirondacks. Ask which course or organization arranged the last trip for students in your concentration. Find out when participants travel, where they stay and what responsibilities they take on during the program. Ask whether the department lends any equipment for that trip.",
+        [
+          6
+        ]
+      ]
+    },
+    "template_sha256": "020e27d2a6c7ef993c319526199f508b1a4dafb1a1b5c54bb47cbac9a7891d8f"
+  },
+  "196185": {
+    "name": "SUNY Oneonta",
+    "route": "/colleges/new-york/suny-oneonta/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how SUNY Oneonta students use weather station records, compare forecasting and climate research, and plan transfer credit and internship costs.",
+    "question": "Could I study decades of local weather observations at SUNY Oneonta?",
+    "answer": "Yes. The Meteorology program describes a rooftop station with daily observations dating back to 1981. Ask faculty how undergraduates gain access to the records and check for gaps before choosing a research question.",
+    "sources": [
+      [
+        "Meteorology BS and degree map",
+        "https://suny.oneonta.edu/academics/majors-programs/meteorology"
+      ],
+      [
+        "Transfer credit and reevaluation",
+        "https://suny.oneonta.edu/admissions/transfer/transferring-credit"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://suny.oneonta.edu/cost-aid/tuition-fees"
+      ],
+      [
+        "Residence policies and room choices",
+        "https://suny.oneonta.edu/residential-experience-and-housing/housing-options"
+      ],
+      [
+        "Student Learning Center writing assistance",
+        "https://suny.oneonta.edu/student-learning-center/writing-assistance"
+      ],
+      [
+        "Earth and Atmospheric Sciences opportunities",
+        "https://suny.oneonta.edu/earth-and-atmospheric-sciences/student-opportunities"
+      ],
+      [
+        "Sky observation room and rooftop station",
+        "https://suny.oneonta.edu/earth-and-atmospheric-sciences/facilities"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do I prefer tomorrow’s forecast or a long-term climate question?",
+        "Oneonta’s Meteorology major combines forecasting opportunities with climate coursework and undergraduate research. Try explaining one unusually warm day, then decide what additional evidence you would need to discuss an entire decade. Ask an adviser which classes teach students to handle those different time scales.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if my previous science class appears as an elective?",
+        "Oneonta distinguishes a departmental elective from general elective credit. After acceptance, check your preliminary DegreeWorks audit and keep the syllabus and lab schedule together. If you expected the class to satisfy a Meteorology requirement, ask which department should review it before selecting another lab.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does the resident estimate cover?",
+        "For 2026–27 Oneonta lists $26,071 in annual billed costs for a full-time New York undergraduate including housing and meals. Compare tuition, fees and residence charges separately with your offer. Keep a second list for supplies, trips home and other expenses outside the bill.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Should I plan for two years in a residence hall?",
+        "Oneonta’s four-semester rule applies to newly admitted single, full-time first-year students younger than 21 who live apart from custodial guardians. Check your circumstances with housing. If you prefer a shared room, discuss how roommates might handle different schedules for early observations and evening study.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How can I explain a forecast clearly?",
+        "The Writing Center offers half-hour consultations through Tracktion. Bring a short forecast and the chart behind it. Ask a reader which time period and location they understood and where they felt uncertain. Try rewriting that sentence without losing the limits of the prediction.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can I afford a forecasting internship away from campus?",
+        "The department directs students to faculty advisers for decisions about internship credit and identifies the Helen and Michael Casper Fellowship as a possible funding source. Ask when funding decisions arrive and compare that timing with any housing deposit the placement would require.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I look for during a facilities tour?",
+        "Ask a student to describe the sky from the observation room before showing you measurements from the rooftop station. Which details could a person see that an instrument might miss? Ask when students first collect their own data and how they flag an unusual reading.",
+        [
+          6
+        ]
+      ]
+    },
+    "template_sha256": "11d28529d65b756725ebbc459030488225a4203ec9b0a045f2c6cef891aa7634"
+  },
+  "196194": {
+    "name": "State University of New York at Oswego",
+    "route": "/colleges/new-york/suny-oswego/",
+    "description": "Explore broadcast and digital media at SUNY Oswego, from a first assignment with student media to transfer credits, studio access and the ride home.",
+    "question": "Can I work in both television and radio at SUNY Oswego?",
+    "answer": "Oswego points Broadcast and Digital Media students to WTOP-TV and WNYO radio for practical experience. Contact each student team to find out when a newcomer can train and whether the shifts fit around classes.",
+    "sections": {
+      "path": [
+        "Would you enjoy the work before airtime?",
+        "Oswego’s BA includes copywriting, media management and broadcast journalism alongside audio and video production. Try writing a thirty-second news update about a campus event and then a promotional spot for it. Which facts belong in both, and which version would you rather produce every week?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where will your previous production classes count?",
+        "Oswego treats applicants with more than eleven college credits earned after high school as transfers. Read the evaluation for where each credit lands. If a video course appears among electives, bring the syllabus to advising and ask about the next production course you can enter.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What room does the estimate assume?",
+        "The 2026–27 housing and dining estimate uses a double room and includes residential services and a meal plan. Request a revised amount if you expect a different arrangement. After applying grants and scholarships, leave space for travel home and any equipment you cannot borrow.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can you get home after an evening show?",
+        "With the required campus ID and sticker, Oswego students can take Centro campus and city routes free. The Syracuse trip has a reduced fare. Check the last departure from your actual stop against the time the crew finishes packing up after a broadcast.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could you test a script?",
+        "Drop-in writing assistance covers creative projects including scripts. When others are waiting, sessions have a twenty-minute limit. Bring one scene with a question about voice or audience, then read it aloud again after revising to see whether it fits the slot.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Which jobs would help you build a reel?",
+        "Oswego’s media career resources include internship searches and professional associations. Compare a regional news placement with a communications role at a nonprofit. Ask who would edit your first assignment and whether you could retain a clip to show a future employer.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Why see two buildings on one tour?",
+        "Hewitt Hall houses the department’s multicamera studios. WTOP and WNYO work out of the Marano Campus Center. Ask what training opens each space, who can reserve a studio for an independent project and how often first-year students get behind a camera.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Broadcast and Digital Media BA",
+        "https://ww1.oswego.edu/programs/undergraduate/broadcast-and-digital-media-ba"
+      ],
+      [
+        "Transfer credit evaluation",
+        "https://ww1.oswego.edu/advisement/transferring-credit"
+      ],
+      [
+        "Oswego undergraduate costs",
+        "https://ww1.oswego.edu/tuition-and-aid/undergraduate-tuition-and-costs"
+      ],
+      [
+        "Centro routes and student fares",
+        "https://ww1.oswego.edu/transportation"
+      ],
+      [
+        "Drop-in writing help",
+        "https://ww1.oswego.edu/ols/student-services/group-services/drop-writing-assistance"
+      ],
+      [
+        "Media career resources",
+        "https://ww1.oswego.edu/career-services/communication-media-and-arts-career-community"
+      ],
+      [
+        "Hewitt Hall and Marano Campus Center",
+        "https://ww1.oswego.edu/communication-studies/media-production-facilities"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "eba1d9b509b1c63c3c578738baa51498c07d73aeec1738750481beeb208e56fd"
+  },
+  "196200": {
+    "name": "SUNY College at Potsdam",
+    "route": "/colleges/new-york/suny-potsdam/",
+    "description": "Plan an archaeological studies degree at SUNY Potsdam around field school, summer expenses, transfer credits, museum experience and travel in the North Country.",
+    "question": "Should a SUNY Potsdam archaeology student keep a summer free?",
+    "answer": "Yes. The major requires field school, and the department describes a four-week option offered every other summer. Ask which session fits your graduation plan before agreeing to a summer job.",
+    "sections": {
+      "path": [
+        "What could a meal tell you about a settlement?",
+        "Potsdam’s archaeological studies program draws on several departments to explore questions about past lives through physical evidence. Ask how a student might combine an interest in food with the study of landscapes. Which classes would help distinguish what people grew from what they traded?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can advanced coursework free up a semester?",
+        "Potsdam requires official exam score reports for credit consideration and reviews IB subjects individually. Send the reports to Undergraduate Admissions. Ask an adviser to put awarded credits on your degree plan and identify any prerequisite you still need before the next available field school.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which costs fall outside the academic year?",
+        "Potsdam lists full-time in-state tuition of $7,070 for 2026–27 before housing, meals and fees. Request a separate summer field budget that includes transportation and supplies. Ask financial aid when any summer award would be confirmed and what you would owe before departure.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Will the Bear Shuttle cover your errands?",
+        "Students ride the Bear Shuttle free with a valid college ID. The college points to connections at Walmart for other routes around the region. Plan the trip in both directions and check whether the schedule continues during the summer weeks you expect to be in Potsdam.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who can help with an unfamiliar archive?",
+        "Potsdam’s library research guide offers help from librarians at Crumb and Crane. Bring one question about an excavation and the title of a report you have already found. Ask how to locate related maps, check publication dates and cite the original evidence.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What happens to an object after excavation?",
+        "Previous anthropology and archaeology interns have worked at Potsdam Public Museum and the New York State Museum. Ask the department about current opportunities to practice cataloging or preparing exhibits. Find out how much of a placement involves public interpretation and how much involves collections work.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What would you learn during four weeks outside?",
+        "The field school covers surveying, mapping and excavation. On a visit, ask to follow a sample site drawing from field notes to a finished map. Ask how tasks rotate among students and what arrangements are possible if you need an alternative to the published dates.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Archaeological Studies program",
+        "https://www.potsdam.edu/academics/programs-study/archaeological-studies"
+      ],
+      [
+        "Exam and transfer credit",
+        "https://www.potsdam.edu/admissions/transferring-credits"
+      ],
+      [
+        "Potsdam cost of attendance",
+        "https://www.potsdam.edu/admissions/financial-aid/undergraduate-cost-attendance"
+      ],
+      [
+        "Bear Shuttle and public transit",
+        "https://www.potsdam.edu/current/bear-shuttle"
+      ],
+      [
+        "Library research guidance",
+        "https://library.potsdam.edu/ways102"
+      ],
+      [
+        "Previous anthropology internships",
+        "https://www.potsdam.edu/academics/AAS/depts/Anth/internships-careers"
+      ],
+      [
+        "Field school schedule and skills",
+        "https://www.potsdam.edu/academics/AAS/depts/Anth/applied-learning/archaeology-field-school"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "bded47f45d16439a38a74b93e3e7acb2efb5b9798164eb63d1b532cb67a79cbe"
+  },
+  "196219": {
+    "name": "SUNY at Purchase College",
+    "route": "/colleges/new-york/suny-purchase-college/",
+    "description": "Compare dance concentrations at Purchase College, prepare for the audition and check rehearsal travel, performance spaces, fees and academic support.",
+    "question": "Can I study choreography as well as performance at Purchase College?",
+    "answer": "Yes. The Conservatory of Dance lists dance composition alongside ballet and dance performance. Dance production is also available by application. Ask when students choose a concentration and what work faculty want to see.",
+    "sections": {
+      "path": [
+        "Would you rather stage a piece or perform it?",
+        "Purchase combines contemporary dance training with classical foundations. Ask to see a sample week for a composition student and a ballet student. Mark technique classes, time spent creating movement and rehearsal obligations. Look closely at when a student can find dancers to try out original work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What opens the audition calendar?",
+        "After applying, submit the dance résumé, photograph and nonrefundable $65 audition fee through the admissions portal to access on-campus registration. The full-body photograph can be taken without hiring a professional. Review the separate artistic recommendation instructions before asking a teacher to write for you.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should a commuter compare offers?",
+        "Purchase publishes separate 2026–27 estimates for students living on and off campus, split by residency. Use the correct annual column and deduct confirmed gift aid. Add shoes, rehearsal clothing, rail fares and occasional late rides to see how much commuting could save over two semesters.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Does the shuttle run when rehearsals end?",
+        "The Loop connects campus with White Plains and Port Chester during fall and spring classes. Check the route for your train station and allow time to change after rehearsal. Ask how students travel if a performance call falls during a break in regular service.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could you work on an artist statement?",
+        "The Learning Center lists tutors by specialty, including college writing and creative writing. Bring a short account of a dance you made and ask the reader to describe the movement they imagine. Their response can show where a concrete detail would help more than another abstract phrase.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What else can you do with a dance portfolio?",
+        "Purchase’s career guide includes choreography and instruction and points students toward ArtsWestchester. Compare a teaching application with a performance opportunity. Ask what permission you need to record rehearsals and whether a lesson plan, rehearsal excerpt or finished piece best demonstrates your contribution.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "How does a studio piece reach the stage?",
+        "The Dance Theatre Lab hosts student concerts each semester and has a 265-seat configuration. Ask a guide how performance slots are assigned, who handles lighting and sound, and how much time students get to adjust spacing on the stage before an audience arrives.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Conservatory of Dance",
+        "https://www.purchase.edu/academics/dance/"
+      ],
+      [
+        "Dance application and audition",
+        "https://www.purchase.edu/admissions/apply-to-purchase/dance/"
+      ],
+      [
+        "Purchase tuition and fees",
+        "https://www.purchase.edu/offices/student-financial-services/tuition-and-fees/"
+      ],
+      [
+        "The Loop shuttle routes",
+        "https://www.purchase.edu/offices/parking-and-transportation/buses/campus-shuttles/"
+      ],
+      [
+        "Learning Center tutor specialties",
+        "https://www.purchase.edu/offices/learning-center/meet-our-tutors/"
+      ],
+      [
+        "Dance career options",
+        "https://www.purchase.edu/offices/career-development/explore-majors-careers/major-and-career-possibilities/dance/"
+      ],
+      [
+        "Dance Building facilities",
+        "https://www.purchase.edu/academics/dance/facilities/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "ac9f3f433832872e20785572275aacc2d66875d27e6a3ffe09933d6ed0f04047"
+  },
+  "196237": {
+    "name": "SUNY Old Westbury",
+    "route": "/colleges/new-york/suny-old-westbury/",
+    "description": "Explore SUNY Old Westbury’s Media and Communications BA, student outlets, internship credits and the commute from Hicksville on the Long Island Rail Road.",
+    "question": "Does SUNY Old Westbury require a portfolio for the Media and Communications BA?",
+    "answer": "The department encourages a portfolio but describes it as optional. Its degree requirements include four internship credits. Save examples from both classes and your placement so you can choose your strongest pieces later.",
+    "sections": {
+      "path": [
+        "Which side of a news story interests you?",
+        "Old Westbury brings journalism and media production together in its BA. Imagine covering a proposed change to a bus route. Would you prefer interviewing riders, checking public documents or editing the video? Ask an adviser which writing and production classes would let you practice all three.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Has your associate degree posted?",
+        "If your last semester was still underway when you applied, Old Westbury asks you to send another transcript. Look for the completed associate degree on your degree evaluation. Review it with an adviser before registering for a class that appears similar to one you already passed.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Does missing orientation remove the charge?",
+        "Old Westbury’s 2026–27 undergraduate fee table says new students pay the orientation fee even if they miss the session. Check which charges repeat each semester and separate them from first-year expenses. Ask how much of your aid remains available for commuting after the bill is settled.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can you commute by rail for a studio class?",
+        "The university runs a free shuttle between campus and the Hicksville Long Island Rail Road station during the fall, winter, spring and summer semesters. Work backward from a morning recording session to pick a train. Check the return connection for an evening when editing runs late.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "When should you book a second reader?",
+        "The Writing Center recommends appointments around midterms and during the final three weeks of classes. If you commute, compare online and in-person availability. Bring a reported piece and ask the tutor to flag where a reader might confuse an interviewee’s opinion with an established fact.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Where could you publish a first piece?",
+        "The Catalyst publishes student journalism, OWWR streams audio and video, and the Media Innovation Center produces programs including documentaries. Choose one outlet to approach with a story idea. Ask about editorial feedback, equipment access and whether a newcomer can shadow an experienced producer before taking a shift.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "How will an internship fit around campus work?",
+        "The BA page lists past areas of internship work from film production to public relations. On a visit, ask how students arrange the four credits, when a supervisor must approve the placement and which work samples can be shared after a client project ends.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Media and Communications BA requirements",
+        "https://www.oldwestbury.edu/programs-courses/media-and-communications-ba"
+      ],
+      [
+        "Transfer student checklist",
+        "https://www.oldwestbury.edu/division/office-academic-affairs/office-registrar/transfer-credit-policies-and-procedures-0-0-0-2-1"
+      ],
+      [
+        "Undergraduate charges for 2026–27",
+        "https://www.oldwestbury.edu/division/division-business-finance/bursar/undergraduate-costs/2026-2027-undergraduate-tuition-fees"
+      ],
+      [
+        "Hicksville shuttle",
+        "https://www.oldwestbury.edu/division/division-business-finance/transportation-services"
+      ],
+      [
+        "Writing Center appointments",
+        "https://www.oldwestbury.edu/writing-center/visit-center"
+      ],
+      [
+        "Old Westbury student media",
+        "https://www.oldwestbury.edu/programs-courses/media-and-communications-ba/student-media"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "66996411c3334cb0cdaa5243190eadd138e8f3e32434083f40e1d7d32fcbaeec"
+  },
+  "499389": {
+    "description": "See when Aurora nursing classes move to daytime, which prior science courses could count and how to budget for clinical travel in the Denver area.",
+    "question": "Can I keep a daytime job throughout the Aurora nursing degree?",
+    "answer": "Plan for a schedule change. Arizona College of Nursing offers evening general education classes in Aurora, but core nursing classes move to daytime hours. Ask for the date of that transition on your own degree plan before promising an employer fixed shifts.",
+    "sections": {
+      "path": [
+        "What changes after the first part of the BSN?",
+        "A student starting from scratch can take general education courses within Aurora’s three-year bachelor’s program. Some introductory classes combine online and campus work. Compare a week of those courses with a week that includes nursing labs and clinical practice. Which parts of each week could you rearrange?",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Could prior coursework move the schedule change closer?",
+        "List your math and science courses by completion date. The college considers grades of B or higher earned within five years of acceptance in those subjects. Submit transcripts for review and ask how the result affects your first daytime term. Check the HESI A2 testing requirements separately.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How would a shorter degree plan affect the household budget?",
+        "Run the college’s net price calculator, then ask financial aid to revise the estimate using your accepted credits. Compare the savings on tuition with any reduction in earnings if daytime nursing courses begin sooner. Separate grants from loans when calculating the difference.",
+        [
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Will the same commute work for clinical days?",
+        "The campus offers free parking near I-225 and Parker Road. That helps on classroom days. Ask which clinical locations recent Aurora students traveled to and how early they had to arrive. Test one of those journeys from home before choosing a transit pass or carpool.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can you repeat a difficult skill?",
+        "Aurora advertises open lab time and tutoring. Ask a current student how to reserve practice time after a demonstration and when an instructor can observe a second attempt. Check whether a study partner could meet you there between class and your ride home.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "What comes between the BSN and an RN job?",
+        "Ask the career team to walk through a recent graduate’s timeline from final clinical work through the NCLEX-RN and state licensing process. Find out which exam preparation is available after classes end and when local employers typically interview candidates awaiting licensure.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "What should you see at the Vaughn Way campus?",
+        "Confirm check-in for Suite 525 at 3131 South Vaughn Way. Bring two weekly calendars, one for evening classes and one for the nursing sequence. Ask the tour host to show you the simulation space and mark where a student could practice between scheduled sessions.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Aurora BSN classes and lab access",
+        "https://arizonacollege.edu/aurora-colorado-nursing-school/"
+      ],
+      [
+        "Aurora campus location and parking",
+        "https://arizonacollege.edu/aurora-colorado-nursing-school/location/"
+      ],
+      [
+        "Aurora student questions",
+        "https://arizonacollege.edu/aurora-colorado-nursing-school/faq/"
+      ],
+      [
+        "Transfer credit review",
+        "https://arizonacollege.edu/admissions/credit-transfer-info/"
+      ],
+      [
+        "Aid and net price calculator",
+        "https://arizonacollege.edu/admissions/financial-aid/"
+      ]
+    ],
+    "name": "Arizona College of Nursing-Aurora",
+    "route": "/colleges/colorado/arizona-college-of-nursing-aurora/",
+    "checked": "2026-12-12",
+    "status": "complete"
+  },
+  "137564": {
+    "description": "Compare Southeastern University’s Lakeland aviation degree with its minors, plan for flight fees and see how campus life fits around trips to Lakeland Linder.",
+    "question": "Does admission to Southeastern University secure a pilot training spot?",
+    "answer": "No. SEU makes a separate aviation admission decision. Students pursuing flight training also have steps to complete with KingSky Flight Academy before their first flight at Lakeland Linder International Airport.",
+    "sections": {
+      "path": [
+        "Do you want to fly or manage aviation operations?",
+        "On the Lakeland campus, compare the professional pilot bachelor’s program with the minors in aviation management and operations. The pilot degree includes instrument, commercial and flight instructor training. Ask an adviser to outline a route for managing airport operations if you have little interest in flying professionally.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which acceptance are you waiting for?",
+        "Ask your SEU counselor for the aviation requirements and KingSky checklist when you apply. If you already hold a pilot certificate, request a written evaluation. Have the program mark which requirements it satisfies and which courses would still be on your schedule in the first year.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Which price table applies to a Lakeland student?",
+        "Start with the main campus undergraduate estimate for tuition, housing and meals. SEU publishes a separate tuition model for the KingSky partner site. Add flight fees to the semesters in which you would take each course and ask about the price of additional training time.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "How much time should you leave between locations?",
+        "Some residents in Buena Vida can reach classes within their building. Flight training involves a separate trip to Lakeland Linder. Time that journey around a proposed flight block and ask what transportation students without cars use when the training schedule changes.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "How would you find a group outside aviation?",
+        "Main campus students attending college for the first time can use SEU’s First Year Experience. Ask how those meetings fit around flight blocks. To get a sense of the Christian community, check whether a Monday campus tour with chapel at The House is available during your visit.",
+        [
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "How might instructor training lead to work?",
+        "SEU describes the possibility of building flight hours as a certified instructor while finishing academic courses. Ask career services who hires those instructors, how students apply and what happens if no opening is available. Keep anticipated instructor earnings out of your essential tuition budget.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "What should an aviation preview include?",
+        "SEU lists an aviation preview separately from its general campus tours. Confirm where to check in and whether your visit includes the airport. Bring a sample semester plan and ask a student what happened the last time weather disrupted a flight before an afternoon class.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SEU aviation degrees, admission and flight fees",
+        "https://seu.edu/academics/jcbcl/aviation-programs/"
+      ],
+      [
+        "Lakeland visits and aviation previews",
+        "https://seu.edu/admission/visit/"
+      ],
+      [
+        "First Year Experience and career services",
+        "https://seu.edu/news/student-life/supporting-your-journey-student-services-at-seu/"
+      ],
+      [
+        "Main campus undergraduate costs",
+        "https://seu.edu/admission/financial/financial-traditional-undergraduate/"
+      ],
+      [
+        "Living on campus in Lakeland",
+        "https://seu.edu/news/campus-life/your-guide-to-living-on-campus-at-seu/"
+      ]
+    ],
+    "name": "Southeastern University",
+    "route": "/colleges/florida/southeastern-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "8ec8b66520a86ba93790d7148bf9322567bf7fbbb4842bf32281cb8981f47cb6"
+  },
+  "137078": {
+    "description": "Find the active environmental science pathway at St. Petersburg College, compare transfer requirements and see where Bay Pines research and Seminole field visits fit.",
+    "question": "Can new students still start the environmental science A.S. at St. Petersburg College?",
+    "answer": "SPC has closed the A.S. to new students and directs applicants to an environmental science A.A. transfer plan. Before choosing that route, check whether its science prerequisites match the bachelor’s program you want.",
+    "sections": {
+      "path": [
+        "Where does the environmental science plan lead?",
+        "SPC built the A.A. plan around Track 1 of Environmental Science and Policy at the University of South Florida. If another university is on your list, put its required biology, chemistry and math courses beside the SPC plan. Mark any differences before choosing your first lab.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What if you have already taken a lab course?",
+        "Have your former college send an official transcript directly to SPC. For Florida public institutions, SPC prefers electronic EDI delivery. Check how both the lecture and lab appear after evaluation and ask an adviser whether they fulfill the intended transfer prerequisites.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How many trips are in your budget?",
+        "SPC’s 2026–27 cost tables include a transportation allowance. Work out your own figure with an actual weekly schedule. A lecture and lab on separate days may mean an extra round trip. Compare the total with a section that pairs both meetings on one day.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Which science location belongs in your route planner?",
+        "Bay Pines STEM Center sits beside the Intracoastal Waterway at 4723 Bay Pines Terrace in St. Petersburg. The Natural Habitat Park is at the separate Seminole Campus. Check each section’s meeting location before assuming you can make a tight connection between classes.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who could help you turn a question into a project?",
+        "Bay Pines offers laboratory equipment to students in relevant marine and environmental courses, and the property has environmental sensors. Ask a science instructor which courses use those tools. Bring a specific idea, such as comparing water conditions on two different sampling days.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could a conservation internship count for credit?",
+        "Search Hire SPC Titans through Canvas for local placements. Before agreeing to a start date, take the position description to advising. SPC has an internship course checklist and an application window for students seeking credit. Verify how the course would fit into your A.A.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What can you learn on a self-guided visit?",
+        "At 9200 113th Street North in Seminole, try the public boardwalk at Natural Habitat Park. Note one feature you would like to study and ask how students collect data there. Confirm access separately for any Bay Pines lab you hope to see.",
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Environmental science A.S. enrollment notice",
+        "https://www.spcollege.edu/future-students/degrees-training/science-and-mathematics/science/environmental-science-technology-as-degree"
+      ],
+      [
+        "Environmental science A.A. transfer plan",
+        "https://spcollege.edu/future-students/degrees-training/science-and-mathematics/science/environmental-science-aa-transfer-plan"
+      ],
+      [
+        "Official transcript submission",
+        "https://www.spcollege.edu/future-students/admissions/transcripts"
+      ],
+      [
+        "SPC cost of attendance",
+        "https://www.spcollege.edu/financial-aid/apply-for-financial-aid/cost-of-attendance"
+      ],
+      [
+        "Bay Pines STEM Center",
+        "https://www.spcollege.edu/friends-partners/about/locations/bay-pines-stem-center"
+      ],
+      [
+        "Seminole Campus and Natural Habitat Park",
+        "https://www.spcollege.edu/friends-partners/about/locations/seminole-campus"
+      ],
+      [
+        "Internships and Hire SPC Titans",
+        "https://spcollege.edu/current-students/student-affairs/student-support-resources/career-development-services/internships"
+      ]
+    ],
+    "name": "St Petersburg College",
+    "route": "/colleges/florida/st-petersburg-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "acd8e8a92cf42f7fc622e63a0eb058d431eaffecf09a6b67409b10aaf5d0947d"
+  },
+  "137096": {
+    "description": "Explore Santa Fe College’s Teaching Zoo in Gainesville, from keeper duties and program selection to student tours, costs and the zoo management bachelor’s route.",
+    "question": "Do Santa Fe College students actually care for the animals at the Teaching Zoo?",
+    "answer": "Yes. Students in the Zoo Animal Technology A.S. work as keepers under professional supervision. Their responsibilities extend beyond animal care to maintaining habitats and explaining the collection to visitors at the Northwest Campus in Gainesville.",
+    "sections": {
+      "path": [
+        "Would you enjoy the work between feedings?",
+        "Imagine a day split among maintaining an enclosure, talking with a school group and caring for animals. Santa Fe’s associate program includes all three kinds of work. On a visit, ask a student to describe the task they found most surprising in their first term.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which application date matters for the zoo?",
+        "The college describes a limited-entry program with 60 places per starting group. Find your intended start term on the zoo calendar and confirm the current application deadline with the adviser. Review the performance standards, including the first keeper lab’s lifting assessment, before accepting a place.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Which expenses could arrive before a tuition deadline?",
+        "Start with the lower-division rate for your residency category on Santa Fe’s tuition schedule. The zoo also requires specific health records and annual testing documentation. Ask when those records are due and whether you need to budget for appointments before the first term.",
+        [
+          5,
+          1
+        ]
+      ],
+      "daily": [
+        "Where should you start your commute test?",
+        "The Teaching Zoo shares the Northwest Campus at 3000 NW 83rd Street with student services and other academic programs. Get the exact meeting point from the zoo before traveling. Time the walk from there to a possible general education class and ask when keeper duties begin.",
+        [
+          4,
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Who can help you map the first semester?",
+        "The zoo lists a dedicated program adviser separately from the team handling public visits. Request an appointment after your student tour. Bring previous coursework and work commitments so you can discuss how general education courses and supervised animal care would fit together.",
+        [
+          6,
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "Could a keeper move toward facility management?",
+        "Santa Fe’s Organizational Management bachelor’s degree includes a Zoo and Aquarium Management concentration. It covers topics such as exhibit management and conservation education. Ask how your associate work would apply, then compare a keeper position with a management role at a facility you admire.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Which tour gives you time with a student?",
+        "Request a Potential Student Tour at least a week ahead. The hour-long visit pairs prospective students in ninth grade or above with a current student. Ask how the student divides time between public programs and animal care and how that schedule changes during school breaks.",
+        [
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Zoo degrees and career paths",
+        "https://www.sfcollege.edu/zoo/become-a-zookeeper/"
+      ],
+      [
+        "Entry and performance requirements",
+        "https://www.sfcollege.edu/zoo/become-a-zookeeper/before-you-apply.html"
+      ],
+      [
+        "Cohort dates and deadlines",
+        "https://www.sfcollege.edu/zoo/become-a-zookeeper/dates-and-deadlines.html"
+      ],
+      [
+        "Potential Student Tour",
+        "https://www.sfcollege.edu/zoo/become-a-zookeeper/potential-student-tour.html"
+      ],
+      [
+        "Northwest Campus resources",
+        "https://www.sfcollege.edu/northwest/"
+      ],
+      [
+        "Tuition and payment calendar",
+        "https://www.sfcollege.edu/finance/student/tuition-dates-schedules.html"
+      ],
+      [
+        "Teaching Zoo contacts",
+        "https://www.sfcollege.edu/zoo/contact.html"
+      ]
+    ],
+    "name": "Santa Fe College",
+    "route": "/colleges/florida/santa-fe-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "template_sha256": "706a78b62a6de256d821763f212215e2f47eb5940bd0e59b4c6cd03b2664fd9e"
   }
 }

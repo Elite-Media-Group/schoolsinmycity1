@@ -1504,5 +1504,23 @@
     "text": "There are ten minutes between the two regular dismissal bells in 2026–27. Vergennes Elementary finishes at 2:55 p.m. and the middle and high school at 3:05 p.m. Morning starts are even closer, at 8:05 and 8:10. Ask each office when its pickup line opens and where an older student can wait if you get held up.",
     "source_label": "Addison Northwest start and end times",
     "source_url": "https://www.anwsd.org/for-families/back-to-school-information"
+  },
+  "new-york/cortland": {
+    "heading": "What should I have beside me when I open Cortland’s student registration form?",
+    "text": "Gather two residency documents, proof of the child’s age and a current photo ID for the parent or guardian. Keep the previous school’s contact information and medical paperwork handy too. Cortland provides separate links for pre-K and kindergarten. If a document is missing, contact Central Registration at the Kaufman Center before starting a second application.",
+    "source_label": "Cortland student registration checklist",
+    "source_url": "https://www.cortlandschools.org/register"
+  },
+  "new-york/oswego": {
+    "heading": "Does calling the Oswego bus office update a student’s home address?",
+    "text": "Start with Central Registration for a move. Oswego’s transportation office cannot process an address change. If the home address is staying the same and you need a different pickup arrangement, check the separate alternate transportation form. The district posts English and Spanish guides for checking bus information in My Ride K–12.",
+    "source_label": "Oswego address changes and alternate transportation",
+    "source_url": "https://www.oswego.org/transportation"
+  },
+  "new-york/oneonta": {
+    "heading": "Which Oneonta office should I contact about a bus question or an issue at school?",
+    "text": "For a route question, Oneonta lists Transportation at 607-433-8205. For a classroom concern, use the district’s topic chart and start with the first contact listed for that issue. Check the school level before calling. The district gives separate contacts for elementary and secondary behavior questions and lists each building’s direct number.",
+    "source_label": "Oneonta district communication guide",
+    "source_url": "https://www.oneontacsd.org/page/chain-of-communication"
   }
 }

@@ -19,3 +19,25 @@
 .guide-hero .official-logo-box { flex-shrink: 0; }
 .campus-guide .guide-links a { display: inline-block; padding-block: .3rem; }
 .guide-hero h2.advisor-lede { color: #fff; font-size: clamp(1.1rem, 2.2vw, 1.4rem); line-height: 1.42; letter-spacing: normal; font-weight: 600; }
+
+/* Keep Rori beside Menu in the sticky header, clear of the guide and its actions. */
+@media (max-width: 640px) {
+  .school-hub-page:has(.chat-toggle.rori-launcher) header .brand img {
+    width: min(39vw, 170px);
+  }
+  .school-hub-page .chat-toggle.rori-launcher {
+    top: 13px;
+    bottom: auto;
+    right: 88px;
+    width: auto;
+    min-height: 44px;
+    padding: 6px 12px 6px 7px;
+    gap: 6px;
+    box-shadow: 0 3px 10px rgba(32, 32, 55, .15);
+  }
+  .guide-hero .school-actions a { scroll-margin-block: 6rem; }
+}
+@media (max-width: 379px) {
+  .school-hub-page .chat-toggle.rori-launcher { padding-inline: 10px; }
+  .school-hub-page .chat-toggle.rori-launcher img { display: none; }
+}
