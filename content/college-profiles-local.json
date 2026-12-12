@@ -69709,5 +69709,2153 @@
     "status": "complete",
     "name": "Western Piedmont Community College",
     "route": "/colleges/north-carolina/western-piedmont-community-college/"
+  },
+  "188854": {
+    "description": "Plan an AMDA New York musical theatre audition, compare certificate costs and map rehearsals between the West 61st and West 54th Street buildings.",
+    "question": "Can I study singing, acting and dance together at AMDA in New York?",
+    "answer": "Yes. The American Musical and Dramatic Academy combines all three in its four-semester Integrated Conservatory certificate. The New York program moves from individual training to ensemble work and an original showcase. Ask how the accelerated calendar would affect your breaks between terms.",
+    "sections": {
+      "path": [
+        "Will I have room to concentrate on one skill?",
+        "The Integrated Conservatory follows a fixed curriculum. Individual voice training continues as students move into duets, trios and larger groups. If you already sing confidently but have little dance experience, ask how instructors assess movement skills and what extra practice is realistic during ensemble rehearsals.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I pair my audition pieces?",
+        "Prepare a musical theatre song excerpt of 60 to 90 seconds or 32 bars and an English monologue lasting 60 to 90 seconds. Both pieces must be in English. Try a song that shows a change of mind and a speech that calls for a different physical choice.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does a year of training cost before aid?",
+        "AMDA’s 2026–27 undergraduate budget lists $49,500 in tuition for two semesters and $300 in fees. The certificate runs four semesters. Ask which award amounts renew for the second pair and how the required first-year food plan appears on your bill if you live off campus.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How far will I carry rehearsal gear?",
+        "The Strat residence hall is on West 70th Street, the main building on West 61st and additional rehearsal spaces on West 54th. Try the walk with the bag you expect to carry. Check whether a stop at your room between classes is realistic before choosing housing.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who can help if rehearsals crowd out other activities?",
+        "AMDA assigns each student a Student Success Advisor. Bring the week leading up to a group performance and ask where to find campus activities you could still attend. If preparation regularly spills into the evening, discuss which New York support services could help you reorganize practice time.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I use the showcase after graduation?",
+        "Before the final showcase, ask which performance materials you may keep or share. Have Student Success review your résumé and arrange a mock interview. Practice explaining how you changed a scene after feedback from a partner, a useful detail that a cast credit alone cannot convey.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I inspect beyond the theater?",
+        "Start with the virtual tour of 211 West 61st Street. For an in-person visit, request a look at the studios and library at 250 West 54th Street too. Ask how students book space to rehearse a duet and where they can work with recorded accompaniment.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Integrated Conservatory certificate in New York",
+        "https://www.amda.edu/programs/undergraduate/conservatory-integrated/"
+      ],
+      [
+        "Musical theatre audition requirements",
+        "https://www.amda.edu/admissions-aid/undergraduate/audition/musical-theatre-audition-details/"
+      ],
+      [
+        "2026–27 undergraduate costs and food plans",
+        "https://www.amda.edu/financial-aid-scholarships/undergraduate/tuition-costs/"
+      ],
+      [
+        "New York studios, housing and campus map",
+        "https://www.amda.edu/campuses/new-york/"
+      ],
+      [
+        "Student Success advising and career preparation",
+        "https://www.amda.edu/student-life/student-success/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "American Musical and Dramatic Academy",
+    "route": "/colleges/new-york/american-musical-and-dramatic-academy/"
+  },
+  "189282": {
+    "description": "Compare full-time and part-time second-degree nursing in East Harlem, including prerequisite dates, semester bills, simulation practice and career interviews.",
+    "question": "Can I earn a second bachelor’s in nursing part time at Mount Sinai Phillips School of Nursing?",
+    "answer": "Yes. The 2026–27 handbook describes a seven-semester option over 27 months alongside the accelerated four-semester plan over 15 months. Both include clinical practice. Ask about assignment times before assuming the longer option will fit a particular work schedule.",
+    "sections": {
+      "path": [
+        "Which route matches my prior training?",
+        "The second-degree program prepares graduates of other fields for nursing practice and the NCLEX-RN. Nurses who are already registered should look at the separate RN-BSN route. If you are changing careers, compare how the same second-degree curriculum distributes clinical work across four or seven semesters.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How old can my lab courses be?",
+        "Check the dates on chemistry, both anatomy and physiology courses, microbiology and nutrition. The handbook specifies five years for these subjects and allows individual review of courses taken six to eight years ago. Request that review before paying to repeat a course, and confirm NursingCAS has each transcript.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Which full-time semester needs the most cash?",
+        "The 2026–27 full-time second-degree table lists $18,090 in tuition and fees for semester three, when students take 16 credits. The four-semester total is $63,940 before aid. Ask for a term-by-term aid estimate and budget separately for travel and the income you may give up during clinical work.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Which address should I use for a trial commute?",
+        "Use 148 East 126th Street near Lexington Avenue for the school. Older materials may use the former Beth Israel name. Try the trip to East Harlem at an early class hour, then ask about travel to assigned clinical sites before committing to a lease near campus.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "Where should I take a question after a difficult lab?",
+        "Start with your assigned faculty adviser to identify the skill you need to revisit. Moodle lists tutoring information, including peer sessions. Bring an example of the reasoning you found difficult. The handbook excludes review of exam content during tutoring, so focus on the underlying concept.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "How does the school connect students with employers?",
+        "Student Services arranges final-semester interviews with Mount Sinai Health System talent acquisition staff to discuss opportunities. Prepare an example of adapting to feedback during a rotation without sharing patient details. Ask which roles require licensure by the interview date and which allow later documentation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask to see in the simulation center?",
+        "Ask whether visitors can see how a practice session moves from a simulated inpatient room into a discussion of decisions. Find out how students receive feedback and when they can return for extra practice. Part-time applicants should check whether those times overlap their workday.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "2026–27 student handbook and second-degree requirements",
+        "https://www.mountsinai.org/files/MSHealth/Assets/MSH/MSPSON-Student-Handbook.pdf#page=20"
+      ],
+      [
+        "East Harlem campus and simulation facilities",
+        "https://www.mountsinai.org/about/newsroom/2022/mount-sinai-phillips-school-of-nursing-is-renamed-and-unveils-new-facilities-in-upper-manhattan"
+      ],
+      [
+        "Mount Sinai’s August 2026 accreditation announcement",
+        "https://www.mountsinai.org/about/newsroom/2026/mount-sinai-phillips-school-of-nursing-earns-accreditation-from-middle-states-commission-on-higher-education"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Mount Sinai Phillips School of Nursing",
+    "route": "/colleges/new-york/mount-sinai-phillips-school-of-nursing/"
+  },
+  "190071": {
+    "description": "See how Cochran’s four-semester nursing degree combines coursework in Yonkers, Westchester clinical placements and separate general education charges.",
+    "question": "Where would I take general education classes while studying nursing at Cochran?",
+    "answer": "Cochran School of Nursing works with Westchester Community College for general education. If you still need those courses, Cochran says you will register at the community college and pay its rates. Get a transcript review before building a budget for the Yonkers program.",
+    "sections": {
+      "path": [
+        "What would the four semesters prepare me to do?",
+        "Cochran awards an Associate in Science in Nursing. Compare its day and evening options by marking the hours available for preparation before each clinical assignment. If you ultimately want a bachelor’s degree, bring the associate course list to a potential transfer destination for an early evaluation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which documents take the most time to collect?",
+        "Transfer applicants need syllabi and evidence of lab experience alongside transcripts. Request those materials while you can still reach former instructors. Check off the medical terminology course or certificate requirement and schedule either Kaplan or TEAS testing early enough to finish by the application deadline.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Could a hospital connection change the bill?",
+        "Cochran lists different tuition discounts for current Riverside Health System employees and qualifying relatives. Ask which documents establish eligibility and how the amount changes in year two. Request a financial aid estimate that separates Cochran charges from any Westchester Community College tuition still to come.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Does the trip to Yonkers cover every clinical day?",
+        "Students gain experience at St. John’s Riverside Hospital and other Westchester affiliate sites. Ask for examples of recent reporting times for the evening option. Test whether you can leave work, reach an affiliate and get home even when the trip differs from your classroom commute.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "What support is available between classes and shifts?",
+        "Student Services offers academic help and counseling, and the school operates a food pantry with Feeding Westchester. If your schedule leaves little time on campus outside class, ask when you can pick up groceries and how to arrange a remote counseling appointment through BetterMynd.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "What comes between graduation and an RN job?",
+        "Graduates are eligible to take the NCLEX-RN. Ask faculty how students schedule preparation around the last rotation. When comparing openings, check the licensure deadline for each employer and whether the position calls for additional education after hiring. Build those dates into your search calendar.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to an information session?",
+        "Contact admissions at 967 North Broadway in Yonkers for the next session date. Bring your previous college course list and a work calendar. Ask which prerequisites must be finished before you apply and which remaining general education classes could fit alongside the evening nursing sequence.",
+        [
+          4,
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Associate degree, clinical locations and licensure",
+        "https://cochranschoolofnursing.us/admissions/"
+      ],
+      [
+        "Transfer documentation and admissions exams",
+        "https://cochranschoolofnursing.us/admissions/requirements/"
+      ],
+      [
+        "Tuition, family discounts and general education charges",
+        "https://cochranschoolofnursing.us/admissions/summaryofcost/"
+      ],
+      [
+        "Student Services and Feeding Westchester",
+        "https://cochranschoolofnursing.us/student-services/"
+      ],
+      [
+        "Yonkers information sessions and contact details",
+        "https://cochranschoolofnursing.us/admissions/contact-info/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Cochran School of Nursing",
+    "route": "/colleges/new-york/cochran-school-of-nursing/"
+  },
+  "190576": {
+    "description": "Plan a Digital Humanities MA at the CUNY Graduate Center, including capstone choices, program fees, library access and commuting to Fifth Avenue.",
+    "question": "Can I finish the CUNY Graduate Center’s Digital Humanities MA with a project?",
+    "answer": "Yes. The 30-credit degree offers a capstone project or a thesis. At the Graduate Center in Manhattan, you can combine a humanities question with mapping, digital publishing or teaching methods. Ask who could supervise the kind of project you want to build.",
+    "sections": {
+      "path": [
+        "How much of the degree can I design?",
+        "The program reserves 12 credits for electives within the field and nine for free electives chosen with an adviser. Imagine tracing a neighborhood’s history through old newspapers. Pair a mapping class with digital textuality, then look for a history seminar that could help interpret gaps in the record.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What could my two recommenders contribute?",
+        "Digital Humanities requires two letters beyond the general application requirements. GRE scores are optional. Consider one reader who has seen you make an argument from conflicting sources and another who knows how you revise collaborative work. Give each a short account of a project you hope to pursue.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Is nine credits enough for flat-rate tuition?",
+        "The Graduate Center considers nine credits full time for master’s students, but the resident semester rate in the Digital Humanities table begins at 12 credits. Include the $100 per-credit excellence fee in either calculation. Ask which aid applies to master’s students before relying on a fellowship estimate.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Which train puts me closest to my seminar?",
+        "For 365 Fifth Avenue, compare the 6 at 33rd Street with Herald Square and Penn Station at 34th Street. If you work outside Manhattan, test the walk after your usual inbound train. Include time to retrieve library materials before the start of an evening class.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "What if the project becomes too large?",
+        "Student Counseling Services offers academic consultation and workshops. Ask for help dividing a difficult term into smaller deadlines. Take a separate question to your adviser about scope, such as whether a single decade of newspaper coverage would give you enough evidence for the proposed capstone.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "How can I explain a digital project to an employer?",
+        "Career Planning and Professional Development offers individual advising and connects students to employers through Handshake. Bring a working sample and a one-page explanation of your role. Practice describing a choice about missing data to a museum hiring manager who may never have used your software.",
+        [
+          3,
+          0
+        ]
+      ],
+      "visit": [
+        "Can I try the library scanners on a visit?",
+        "Check Mina Rees Library identification rules before traveling. Ask whether you qualify for entry as a prospective student and what documentation you need. If admitted to the library, look at the second-floor digitization equipment and ask which materials you may scan for a public project.",
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Digital Humanities MA requirements",
+        "https://gc.catalog.cuny.edu/programs/DIGHUM-MA/requirements-Dd3Dr"
+      ],
+      [
+        "Graduate Center tuition and program fees",
+        "https://gc.catalog.cuny.edu/tuition-and-fees/tuition-and-fees"
+      ],
+      [
+        "Fellowships and financial assistance",
+        "https://gc.catalog.cuny.edu/tuition-and-fees/financial-assistance"
+      ],
+      [
+        "Graduate student counseling and career services",
+        "https://gc.catalog.cuny.edu/student-resources/support-services"
+      ],
+      [
+        "Mina Rees Library facilities and transit",
+        "https://libguides.gc.cuny.edu/visit"
+      ],
+      [
+        "Library identification and visitor access",
+        "https://libguides.gc.cuny.edu/access/library-access"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "CUNY Graduate School and University Center",
+    "route": "/colleges/new-york/cuny-graduate-school-and-university-center/"
+  },
+  "187046": {
+    "name": "Thomas Edison State University",
+    "route": "/colleges/new-jersey/thomas-edison-state-university/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Map a New Jersey community college degree to Thomas Edison State University’s 3+1 pathway, online coursework, tuition options and support for working adults.",
+    "question": "Can I stay at my community college for a third year before finishing at Thomas Edison State University?",
+    "answer": "Yes. Through TESU/NJ 3+1 Pathways, students can bring up to 90 community college credits into a participating bachelor’s program and finish online. Ask TESU to identify the third-year courses that will meet your degree requirements before you register locally.",
+    "sources": [
+      [
+        "TESU/NJ 3+1 Pathways",
+        "https://www.tesu.edu/degrees-programs/bachelors/3plus1/index.php"
+      ],
+      [
+        "Undergraduate application and credit evaluation",
+        "https://www.tesu.edu/admissions/requirements/undergraduate.php"
+      ],
+      [
+        "Undergraduate tuition comparison",
+        "https://www.tesu.edu/tuition-financial-aid/tuition-fees/undergraduate-comparison.php"
+      ],
+      [
+        "Online courses and sample classroom",
+        "https://www.tesu.edu/degrees-programs/courses/online/index.php"
+      ],
+      [
+        "Academic support and writing feedback",
+        "https://www.tesu.edu/student-resources/support.php"
+      ],
+      [
+        "Career Development Job Hunters Club",
+        "https://www.tesu.edu/events/recurring/job-hunting-club.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which courses should I leave for TESU?",
+        "Start with the requirements still open after your associate degree. Set aside the advanced coursework TESU expects you to complete, then match the remaining spaces to local classes. If you completed workplace training, ask about credit review before paying for a class covering familiar material.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How do I identify myself as a 3+1 applicant?",
+        "TESU directs students to select the TESU/NJ 3+1 Pathways Program as their partner affiliation in step five of the application. Request official transcripts from every college you attended. Check Student Self-Service for missing records before relying on an evaluation to plan another term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Would spreading nine credits over two terms cost more?",
+        "TESU’s undergraduate comparison switches from per-credit pricing to a flat rate at nine credits in a single term. Price six credits followed by three against taking all nine together. Ask your community college how the joint aid arrangement works and when responsibility for your award changes.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How much does an online class tie me to Trenton?",
+        "For the online final year, build a calendar around the course format. TESU describes mentor-guided classes lasting eight or twelve weeks with online proctoring when exams are required. Check exam windows and where you could take a proctored test without interruption during a busy workweek.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Who could help me return to academic writing?",
+        "TESU describes Copyleaks feedback on originality and citation. Before your first paper, ask a mentor how to use the feedback in that class. Try explaining a familiar workplace process with a published source, then review where your wording or attribution needs attention before submitting it.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "Can I meet other adults changing careers?",
+        "Career Development hosts a weekly Job Hunters Club for students and alumni. Bring a posting in your intended field and one example of a problem you solved at work. Ask which details make sense to someone outside your industry and which need a clearer explanation.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What could I learn from a virtual visit?",
+        "Test the sample online course before choosing a start month. Find the first assignment, locate a discussion and work out how you would contact the mentor. Take your questions to admissions with a calendar showing when your final community college grades and TESU start date might overlap.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "663417024f7c1d1dbf2fbc6e0c60d977373e798cdc76edb5047909394d4f2c9a"
+  },
+  "186645": {
+    "name": "Raritan Valley Community College",
+    "route": "/colleges/new-jersey/raritan-valley-community-college/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Compare Raritan Valley’s optician training options in Branchburg, including supervised clinic work, apprenticeship eligibility, county tuition and bus service.",
+    "question": "Do I need an optical job before studying Ophthalmic Science at Raritan Valley?",
+    "answer": "RVCC reserves its apprenticeship route for people already employed in the field and registered with the state board. If you are starting from scratch, explore the four-semester Associate of Applied Science, which includes laboratory work, a supervised optical clinic and an internship.",
+    "sources": [
+      [
+        "Ophthalmic Science degree, clinic and apprenticeship",
+        "https://www.raritanval.edu/programs/career-enhancement/health-profession-programs/ophthalmic-science/"
+      ],
+      [
+        "Application, transcripts and registration",
+        "https://www.raritanval.edu/admissions/apply-to-rvcc/"
+      ],
+      [
+        "Tuition and county chargebacks",
+        "https://www.raritanval.edu/paying-for-college/tuition-fees/"
+      ],
+      [
+        "Getting to RVCC by transit",
+        "https://www.raritanval.edu/student-experience/getting-to-rvcc/"
+      ],
+      [
+        "College Center tutoring and study space",
+        "https://www.raritanval.edu/student-experience/support/tutoring-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How soon would I start working with lenses?",
+        "The Branchburg curriculum introduces lens materials and fabrication equipment in the first semester. Later work includes analyzing prescriptions and helping people choose eyewear. If you enjoy making precise adjustments but feel less confident talking to customers, ask how students practice explaining those choices before clinic work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I bring to registration?",
+        "Transfer applicants should arrange for their college transcript and watch for placement instructions by email. Take your previous math and physics course outlines to an adviser. Ask how those classes align with the first two semesters of Ophthalmic Science and which lab sections must be taken alongside lectures.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Could I qualify for a lower rate outside Somerset or Hunterdon?",
+        "For fall 2026, RVCC lists $198 per credit for in-county students and $278 for out-of-county students. If your New Jersey county college lacks this program, ask about chargeback approval before budgeting at the higher rate. Review remaining lab expenses with a financial aid coach.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Can I reach the optical lab without driving?",
+        "Hunterdon County’s LINK 23 connects the college with Flemington and Somerville Train Station. Match return departures to the end of lab. RVCC warns that classes meet on some holidays when buses do not run, so mark those dates and arrange a backup ride early.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could a study group meet between lectures?",
+        "The Tutoring Center in C-170 on the first floor of the College Center has space to work with classmates. Try a study session on the math behind an optics problem. Ask the staff which tutors can help with the calculations and save equipment questions for your lab instructor.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "How does the internship differ from the campus clinic?",
+        "At the college clinic, student opticians serve the RVCC community under a licensed optician’s supervision. The fourth semester includes time in an optician’s practice. Ask how much of that placement covers business operations and how students receive feedback on their conversations with clients.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What could I ask an instructor to demonstrate?",
+        "Request a demonstration with sample frames. How would someone’s workday or hobbies affect the choice of frame and lens materials? Then ask to see where students learn fabrication and where they practice fitting, so you can judge how much you enjoy each side of the work.",
+        [
+          0
+        ]
+      ]
+    },
+    "template_sha256": "a823d2c3125a1a0c0467c168481e4de4d6255b4b4f2d7918aaf759dbb1daf674"
+  },
+  "184348": {
+    "name": "Drew University",
+    "route": "/colleges/new-jersey/drew-university/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Plan a theatre path at Drew University in Madison, from design portfolios and arts scholarships to late rehearsals, New York travel and backstage internships.",
+    "question": "Can I apply for Drew’s arts scholarship with stage designs instead of an acting audition?",
+    "answer": "Yes. Drew’s theatre options include images of completed designs or plans for work such as scenery, lighting and costumes. Recipients may major outside the arts but must keep participating, stay in good academic standing and enroll in at least 12 credits each semester.",
+    "sources": [
+      [
+        "Theatre Arts and Musical Theatre options",
+        "https://drew.edu/academics/theatre-arts/"
+      ],
+      [
+        "Drew Scholarship for the Arts portfolio requirements",
+        "https://drew.edu/admissions-and-aid/student-financial-services/financial-aid-scholarships/grants-scholarships/drew-scholarship-for-the-arts/"
+      ],
+      [
+        "College of Liberal Arts tuition, housing and meals",
+        "https://drew.edu/admissions-and-aid/undergraduate-admissions/tuition-fees/"
+      ],
+      [
+        "Madison campus and train directions",
+        "https://drew.edu/maps-directions/"
+      ],
+      [
+        "First-year residence halls",
+        "https://drew.edu/campus-life/residence-life-housing/residence-halls/"
+      ],
+      [
+        "Registrar guidance on transfer credit",
+        "https://drew.edu/academic/office-of-the-registrar/transfer-credit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Should I focus on production or musical theatre?",
+        "Consider what you would want to contribute to a new musical. Drew’s Musical Theatre minor brings acting, movement and voice together with opportunities to create original work. If you are more curious about the space in which performers move, ask Theatre Arts about design and technical assignments.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When should I submit a design portfolio?",
+        "Prepare the images before sending your Common Application. Drew makes the arts scholarship application available through the student portal after receiving the admissions application, and the deadline matches your chosen admission plan. Label collaborative work so a reviewer can identify the design choices you made personally.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How much would the award cover?",
+        "Drew lists $1,500 a year for the arts scholarship in addition to academic merit awards. For 2026–27, College of Liberal Arts tuition for 12 to 21 credits is $24,775 per semester. Compare annual grants against both semesters and add general and technology fees, meals and housing separately.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Could I commute to Madison for rehearsals?",
+        "Drew’s directions from New York Penn Station use the Morris–Essex line to Madison and a walk along Kings Road and Madison Avenue. Time that route all the way to rehearsal. Look up evening departures for the return and compare the last workable train with a production week schedule.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How would I meet people outside the theatre?",
+        "First-year residents live in units for new students. Ask a current resident which activities bring the floor together on days without evening rehearsals. If you will share a room, talk through late returns and where you could work on a model without disturbing someone who has an early class.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Which theatre internships should I compare?",
+        "Drew describes opportunities in design and technical work as well as arts administration and casting. Ask what a student in each role could show a future employer. A lighting plan, a rehearsal schedule and a record of production expenses demonstrate different skills even when they support the same show.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should a transfer student check in Madison?",
+        "Ask the registrar about any courses marked TN. Drew uses that code when approval is on file but the final transcript is missing, so those credits do not yet count. Then ask Theatre Arts which prior production credits would let you start a more advanced assignment immediately.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "028744a5b52899b47a16c16e5a62c93aa9278149047d3a596347d655044e3bee"
+  },
+  "191339": {
+    "name": "Genesee Community College",
+    "route": "/colleges/new-york/genesee-community-college/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Explore veterinary technology at Genesee Community College in Batavia, from selective admission and residency paperwork to clinic externships and tutoring.",
+    "question": "Does acceptance at Genesee Community College include a seat in Veterinary Technology?",
+    "answer": "No. Genesee reviews Veterinary Technology applicants separately. The published fall admission procedure calls for completing application steps by January 15 and ranking eligible candidates. Check the dates for your entering class with the program’s admissions contact, especially if you are already a GCC student.",
+    "sources": [
+      [
+        "Veterinary Technology fall admission procedure",
+        "https://www.genesee.edu/wp-content/uploads/Procedure-300.7-Veterinary-Technology-Program-Admissions-Procedures.pdf#page=2"
+      ],
+      [
+        "Admissions contacts by program",
+        "https://www.genesee.edu/admissions/admissions-directory/"
+      ],
+      [
+        "Tuition and Certificate of Residence",
+        "https://www.genesee.edu/pay-for-college/tuition-and-fees/"
+      ],
+      [
+        "Batavia directions and transportation",
+        "https://www.genesee.edu/about/campuses/batavia/"
+      ],
+      [
+        "Learning Center and veterinary models",
+        "https://www.genesee.edu/about/offices-departments/tutoring-center/"
+      ],
+      [
+        "Animal Clinic Externship 1",
+        "https://www.genesee.edu/academics/courses/vet201/"
+      ],
+      [
+        "Animal Clinic Externship 3",
+        "https://www.genesee.edu/academics/courses/vet203/"
+      ],
+      [
+        "Batavia campus map",
+        "https://www.genesee.edu/wp-content/uploads/2022/07/GCC_Batavia_Campus_Map.pdf#page=1"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How can I tell whether clinic work is a fit?",
+        "Read the description of VET201 before planning a semester around animal care. The first externship includes observation of practice operations, laboratory work, imaging and surgery. Think about whether the routines that keep a clinic running interest you as much as time spent directly with animals.",
+        [
+          5
+        ]
+      ],
+      "admission": [
+        "Which records should I have reviewed first?",
+        "Use GCC’s May 2024 procedure to check chemistry, biology and placement requirements. Ask the Veterinary Technology admissions contact to review lab credits from another college. Current GCC students should check the program change process. A waiting list place expires after the admission cycle, so plan a second option.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why could my tuition double even if I live in New York?",
+        "GCC requires a valid Certificate of Residence each academic year. For fall or spring 2026–27, full-time New York resident tuition is $2,625 per semester with the certificate and $5,250 without it. Request it from your county and confirm the correct charge before subtracting financial aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where would my trip to class end?",
+        "The main campus at 1 College Road is about three miles from the city of Batavia. If you arrive by intercity bus, check the local connection to campus. For an externship day, get the practice address before assuming the same ride will get you there on time.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "How can I study anatomy with other students?",
+        "Meet at the Learning Center in the Alfred C. O’Connell Library. Students can use veterinary and anatomical models there. Take turns identifying structures without notes, then check the tutoring schedule for help with the topics that still cause confusion. GCC also offers free online appointments.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What changes by the third externship?",
+        "VET203 requires at least a C in VET202. Its learning outcomes include applying classroom knowledge in practice and protecting confidential information. Ask a supervisor how to describe your contributions in an interview without identifying a client or patient, and what evidence of progress the supervisor can share.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Batavia visit?",
+        "The campus map places the Veterinary Technology office in D319. Arrange a conversation before making the trip. Ask how students get assigned to practices and what happens to the externship sequence if they need to repeat a course. Then locate the library and try the walk between appointments.",
+        [
+          7,
+          4,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "133386": {
+    "description": "Explore Daytona State College’s photography degree, studio and darkroom access, transfer evaluation, scholarships and housing in Daytona Beach.",
+    "question": "Do Daytona State photography students still work with film?",
+    "answer": "Yes. The Photographic Technology associate degree covers film and digital photography. Students can work in a black-and-white darkroom as well as digital studios where a camera feeds images directly to a computer for review.",
+    "sections": {
+      "path": [
+        "Would I prefer a studio shoot or a printing lab?",
+        "At Daytona State you can try both. The photography program pairs studio lighting with printing and color work, and its labs support experimental processes such as cyanotypes. Ask to compare two prints from the same image and see how paper or processing changes the result.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I bring in photography credits from a quarter system?",
+        "Daytona State converts quarter credits into semester credits. Degree applicants must send official transcripts from each previous college. Collect the syllabus and examples of work from your most advanced studio course so you can discuss whether it covers the skills expected in the next class.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What should I price before buying a camera?",
+        "The 2026–27 fee schedule lists laboratory charges that vary by course. Request a supply list and ask which cameras students can borrow before buying a kit. Incoming students can pursue Foundation scholarships by completing the FAFSA and the separate Foundation application.",
+        [
+          2,
+          5,
+          0
+        ]
+      ],
+      "daily": [
+        "Would living on campus give me more studio time?",
+        "The Daytona Beach residence hall offers furnished suites with utilities and Wi-Fi included. Its proximity helps only if the studio is available when you need it. Compare evening lab access with your commute and ask where you can store borrowed equipment securely between sessions.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me research an exhibition idea?",
+        "A Daytona librarian can help locate reliable sources on a photographer whose work you want to study. Bring a sample image and ask how to trace its original publication. Take your draft exhibition notes to the Writing Center for help explaining the connection to your own photographs.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "What could I show a commercial studio when applying for work?",
+        "The program includes Capture One Pro certification training and portfolio development. Save a lighting diagram, a contact sheet and the finished image from one assignment. Practice explaining what changed between the first and final frames and ask an instructor to critique that explanation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I look for on a photography tour?",
+        "Ask to follow a single assignment from a tethering cart in the studio through a color-managed editing station to the final print. Where does a student reserve each space, and how much time should a beginner allow for another attempt if the first print disappoints?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Photographic Technology AS facilities and curriculum",
+        "https://www.daytonastate.edu/academic-departments/college-of-arts-and-sciences/mike-curb-college-of-music-entertainment-art/school-of-digital-media-production/photographic-technology.html"
+      ],
+      [
+        "Transfer course evaluation",
+        "https://www.daytonastate.edu/enrollment-information/transcriptions-records/transfer-course-evaluation.html"
+      ],
+      [
+        "Tuition and instructional fees",
+        "https://daytonastate.edu/tuition-and-fees/"
+      ],
+      [
+        "Library and tutoring services",
+        "https://www.daytonastate.edu/library-and-tutoring/"
+      ],
+      [
+        "Daytona Beach residence hall",
+        "https://daytonastate.edu/on-campus/housing/index.html"
+      ],
+      [
+        "Foundation scholarships",
+        "https://www.daytonastate.edu/Scholarships/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Daytona State College",
+    "route": "/colleges/florida/daytona-state-college/",
+    "template_sha256": "862309601ee4659dc3eff86d26dfa6b9ef34b82a71a540b8307e9266e6a03424"
+  },
+  "482936": {
+    "description": "Consider data science at Florida Polytechnic University in Lakeland, including transfer records, peer tutoring, transportation and analytics internships.",
+    "question": "How much programming is involved in Florida Poly’s data science degree?",
+    "answer": "The bachelor’s program uses Python, R and SQL databases alongside mathematics and statistics. Students also work with tools such as Tableau to show what their analysis means. Ask to see the code and the presentation from one assignment.",
+    "sections": {
+      "path": [
+        "Would I enjoy the parts of data science before modeling?",
+        "Florida Poly combines data mining and machine learning with statistics and optimization. Try choosing a question about Lakeland travel times and deciding which measurements would actually answer it. If figuring out what a dataset leaves out interests you as much as writing code, explore the degree further.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I apply while my last transfer course is underway?",
+        "Florida Poly requests official high school records and transcripts from each college attended. If you submit a transcript during a term, send another official copy when final grades appear. Ask when the department can evaluate a math class whose grade is still pending.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Is the published annual budget realistic for a lighter course load?",
+        "Florida Poly’s 2026–27 on-campus estimate assumes 30 credits and includes housing and meals. Some courses have additional charges. Run the net price calculator, then ask financial aid to revise your estimate for the credits you expect to take and the awards you can keep at that load.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Will the Campus Cruiser get me to an early class?",
+        "The posted on-campus service runs Monday through Thursday from 10 a.m. to 2 p.m. during fall and spring classes. It skips summer. Check your term’s map and walk the route from a permitted parking lot if your first class begins before the shuttle starts.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "When should I get help with a difficult statistics course?",
+        "Florida Poly offers free peer tutoring and coaching on time management. The tutoring center lists closures during reading days and finals week. Schedule a review before then and bring a problem you solved two ways so a tutor can help locate where the answers diverge.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "What does an analytics internship look like near Lakeland?",
+        "Florida Poly features an analytics internship at Publix. Use that example to ask how a student moves from a classroom dataset to a business question. For your own application, prepare a short analysis with a chart and explain one decision the evidence supports and one it cannot resolve.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What can I learn from a student project demonstration?",
+        "Ask a data science student to show how they judged whether a model worked. Did another method give a different answer? Ask them to explain one error to someone unfamiliar with programming. That conversation tests how much practice you would get communicating uncertainty alongside technical results.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Data science bachelor’s program",
+        "https://floridapoly.edu/academics/programs/data-science/"
+      ],
+      [
+        "Transfer application records",
+        "https://floridapoly.edu/admissions/transfer/"
+      ],
+      [
+        "Undergraduate tuition and budget",
+        "https://floridapoly.edu/admissions/undergraduate-tuition/"
+      ],
+      [
+        "Student Success Center",
+        "https://floridapoly.edu/academics/resources/student-success/"
+      ],
+      [
+        "Parking and shuttle services",
+        "https://floridapoly.edu/about/campus/parking-transportation/"
+      ],
+      [
+        "Undergraduate financial aid",
+        "https://floridapoly.edu/admissions/undergraduate-financial-aid/"
+      ],
+      [
+        "Internship experience and student examples",
+        "https://floridapoly.edu/academics/internship-experience/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Florida Polytechnic University",
+    "route": "/colleges/florida/florida-polytechnic-university/",
+    "template_sha256": "bdbf80861f4a0e79c132b188d72c5e3c307c834905e6ed2cb35c7ddd411f2509"
+  },
+  "135188": {
+    "description": "Map a Lake-Sumter State College nursing route through Leesburg or South Lake, from prerequisites and clinical travel to RN licensure and online study.",
+    "question": "Can I study nursing in Leesburg and later finish a bachelor’s online?",
+    "answer": "Yes. Lake-Sumter offers in-person associate nursing courses at Leesburg and South Lake, plus a separate online RN to BSN program. Check the bachelor’s entry requirements and plan for travel during the clinical part of the associate degree.",
+    "sections": {
+      "path": [
+        "How long should I allow before the first nursing term?",
+        "Lake-Sumter estimates up to three semesters for prerequisites, followed by three to four semesters in the nursing program. Bring prior science credits to advising and ask which prerequisites remain. Put the next available start beside each missing class so you can see which one controls your timeline.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Does getting a college email mean I have a nursing seat?",
+        "Your Lake-Sumter email lets you complete the separate program application. The nursing checklist includes a mandatory information session, an advising meeting and a HESI or TEAS exam. Check the deadline for receiving exam results before choosing a testing date and confirm that earlier transcripts arrived.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "How much of the nursing budget covers equipment?",
+        "Lake-Sumter estimates roughly $15,750 for tuition, course and laboratory fees and equipment combined. Request the itemized figure at an information session. Ask which supplies you need immediately, then compare those payment dates with expected grants and any Foundation scholarship you receive.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Should I plan every trip around the Leesburg campus?",
+        "The college lists clinical partners including Orlando Health and UF Health alongside its two classroom locations. Ask when students learn their assigned sites and starting times. Try the route from home to a possible clinical location as well as the drive to campus before arranging childcare.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I fit in a study session in Leesburg?",
+        "The campus hours page places the Learning Center in Room 101 of the Stearns Library and Learning Success Center. Check the hours against your lab schedule and ask which prerequisite subjects have tutoring available. Reserve time with advising separately to discuss how a course change would affect eligibility.",
+        [
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "What changes after the associate degree?",
+        "Graduation makes students eligible to take the NCLEX-RN. Passing that exam is a step toward licensure. If you want to move into leadership, examine the online bachelor’s capstone, which brings together research, policy and population health. Ask when a new graduate can apply while awaiting licensure.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I ask at the Health Sciences Center?",
+        "Request a look at the nursing skills lab during a Leesburg visit. Find out how students book extra practice before a skills assessment and who can observe them. Ask where a South Lake student would complete the same practice if the Leesburg schedule conflicts with work.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Associate nursing applications and estimated expenses",
+        "https://www.lssc.edu/as-nursing/"
+      ],
+      [
+        "Leesburg support hours and rooms",
+        "https://www.lssc.edu/about-us/locations/leesburg/leesburg-hours-of-operation/"
+      ],
+      [
+        "Academic advising appointments",
+        "https://www.lssc.edu/student-resources/academic-advising/"
+      ],
+      [
+        "Leesburg campus and Health Sciences Center",
+        "https://www.lssc.edu/about-us/locations/leesburg/"
+      ],
+      [
+        "RN to BSN curriculum and entry criteria",
+        "https://www.lssc.edu/rn-to-bsn-nursing/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Lake-Sumter State College",
+    "route": "/colleges/florida/lake-sumter-state-college/",
+    "template_sha256": "4af0519f43019204a69b8819d83bbef5425687fb1109aaf368bb99a62b082964"
+  },
+  "133979": {
+    "description": "Compare chemistry study and academic support at Florida Memorial University in Miami Gardens. Check housing deposits and the latest accreditation decision.",
+    "question": "What should I check before paying a Florida Memorial University deposit?",
+    "answer": "Verify the accreditor’s latest decision for your entry term, confirm your academic plan with the department and request a housing decision. Florida Memorial has separate enrollment and housing deposits, and the university warns that room availability is limited.",
+    "sections": {
+      "path": [
+        "Which chemistry plan should I ask for?",
+        "The 2026–27 catalog lists both a chemistry bachelor’s degree and a radiochemistry concentration. The general chemistry plan emphasizes independent research and communicating results. Ask for a side-by-side course list showing where the two plans diverge and which advanced classes run only once a year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do my high school college credits make me a transfer applicant?",
+        "Florida Memorial includes dual enrollment students who are still in high school among first-time freshmen. The admissions review considers schoolwork, activities and service, with an optional essay. Ask for a separate evaluation of college credit before registering for a science course you might have already completed.",
+        [
+          4
+        ]
+      ],
+      "cost": [
+        "Why does my estimated budget exceed my bill?",
+        "FMU distinguishes billed tuition and fees from indirect expenses such as supplies and transportation. Calculate your weekly trip costs to Miami Gardens and ask for a first-term list of lab materials. Subtract confirmed grants and scholarships from the whole budget before deciding whether you need a loan.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "When can I count on a room?",
+        "Housing is first come, first served. New students must complete the housing application and pay both an enrollment deposit and a nonrefundable housing deposit to be considered. Ask when assignments arrive and price a backup commute. Residents also need Business Office clearance before collecting a key.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "How can I get through a week with several lab reports?",
+        "Academic Services offers tutoring and academic coaching. Take your laboratory schedule to a coach and plan separate blocks for interpreting results, drafting figures and revising explanations. Ask which tutors cover your current chemistry course and whether they are available before your first major report comes due.",
+        [
+          1,
+          0
+        ]
+      ],
+      "career": [
+        "What experience belongs on my first science résumé?",
+        "The chemistry program expects students to use instruments and communicate research. Pick an assignment where your interpretation changed after reviewing the evidence. Take it to the career center for résumé coaching and practice explaining your own contribution to a team project in a mock interview.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I verify with admissions during a visit?",
+        "The commission’s October 29, 2026 roll still listed Florida Memorial University in Miami Gardens on probation for good cause. A review was scheduled for December 2026. Check the commission’s directory and request the latest written decision with its effective date for your entry term before paying a deposit.",
+        [
+          6,
+          7,
+          8
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "FMU undergraduate catalog for 2026–27",
+        "https://www.fmu.edu/wp-content/uploads/2026/09/Undergraduate-Catalog-2026-2027-Updated-090226.pdf#page=10"
+      ],
+      [
+        "Academic Services and coaching",
+        "https://www.fmu.edu/about-fmu/administration/academic-affairs/office-of-the-provost/academic-services/"
+      ],
+      [
+        "University billing and cost of attendance",
+        "https://www.fmu.edu/admissions/financial-aid/tuition-and-fees/"
+      ],
+      [
+        "Career Services and Workforce Development",
+        "https://www.fmu.edu/florida-memorial-university-career-workforce-development-center/"
+      ],
+      [
+        "First-time freshman admissions",
+        "https://www.fmu.edu/admissions/first-time-freshman-students/"
+      ],
+      [
+        "Housing deposits and application",
+        "https://www.fmu.edu/student-engagement/housing-and-residence-life/room-deposit-and-application/"
+      ],
+      [
+        "December 2025 accreditation disclosure",
+        "https://www.fmu.edu/wp-content/uploads/2025/12/FMU_SACSCOC_Statement_12-22-25.pdf#page=1"
+      ],
+      [
+        "Commission on Colleges and Universities institution search",
+        "https://commissioncu.org/institutions/"
+      ],
+      [
+        "October 2026 accreditation roll, page 10",
+        "https://commissioncu.org/wp-content/uploads/2026/10/Roll_of_Member_and_Candidate_Institutions_2026.pdf#page=10"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Florida Memorial University",
+    "route": "/colleges/florida/florida-memorial-university/",
+    "template_sha256": "ab5a802cef4425dd1ca22db2486f1b5c668b0ce8debe3035cfa8c8c8be519044"
+  },
+  "199023": {
+    "description": "Explore forestry at Montgomery Community College in Troy, with questions about fieldwork, transport, transfer credit and careers serving woodland owners.",
+    "question": "Can I study forestry at Montgomery Community College in Troy?",
+    "answer": "Yes. The North Carolina Community College System lists Montgomery among the colleges offering Forestry Management Technology. Ask the Troy program for its upcoming field schedule and local course list before choosing a start term.",
+    "sections": {
+      "path": [
+        "Would you enjoy the records as much as the woods?",
+        "The state pathway includes possible topics ranging from tree identification and timber measurement to purchasing and record keeping. Imagine spending one day collecting measurements and another explaining their significance to a landowner. Ask Montgomery for an example of an assignment that connects both parts of the job.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What if your goal is a forestry bachelor’s degree?",
+        "Montgomery offers both technical training and university preparation. Ask enrollment staff to help compare these routes before filing your College Foundation of North Carolina application. Complete residency determination and gather transcripts. Have your intended university identify which forestry courses would meet major requirements and which would be electives.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Which costs depend on time outdoors?",
+        "Start with the FAFSA and review federal grants and independent scholarships through the state system. Then ask the Troy department for a list of required field gear. Separate equipment students can borrow from items they must purchase and leave room for travel beyond your regular drive to campus.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Does every class start on Page Street?",
+        "Use 1011 Page Street in Troy to time the trip to campus in the Uwharrie area. A field day could change your departure time considerably. Find out whether students meet there first, whether transportation is arranged and when you could reliably be back for an afternoon shift.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "How can you get comfortable with field notes?",
+        "Take a practice tree inventory to an academic advisor and ask where you can get help checking units and organizing observations. Find a classmate willing to swap records. See whether each of you could identify the same tree using only the location and description the other recorded.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "What problems are local landowners trying to solve?",
+        "NC State Extension advertised a November 5, 2026 workshop at Montgomery on wildlife habitat and assistance with land management costs. Use that agenda to prepare for a career conversation. Ask how a forestry technician would gather useful evidence when a property owner values both timber and wildlife.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "What should you ask to see in Troy?",
+        "Request a look at a sample forest map and the student records behind it. Which observations were collected in teams? Ask how instructors evaluate individual work and whether students can attend future landowner programs like the one Extension scheduled for Capel Hall.",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "North Carolina system listing for Montgomery in Troy",
+        "https://www.nccommunitycolleges.edu/students/what-we-offer/colleges/montgomery-community-college/"
+      ],
+      [
+        "Forestry Management Technology and participating colleges",
+        "https://www.nccommunitycolleges.edu/students/what-we-offer/programs/forestry-management-technology/"
+      ],
+      [
+        "State enrollment steps and transcripts",
+        "https://www.nccommunitycolleges.edu/students/enrollment-and-registration/"
+      ],
+      [
+        "North Carolina community college aid options",
+        "https://www.nccommunitycolleges.edu/students/paying-for-college/"
+      ],
+      [
+        "Academic and career advising in the state system",
+        "https://www.nccommunitycolleges.edu/students/student-services/"
+      ],
+      [
+        "NC State Extension’s November 2026 landowner workshop at Montgomery",
+        "https://montgomery.ces.ncsu.edu/news/lrw/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Montgomery Community College",
+    "route": "/colleges/north-carolina/montgomery-community-college/"
+  },
+  "199953": {
+    "description": "Choose between Wilson Community College transfer pathways, compare teacher preparation options and plan your first advising appointment on Herring Avenue.",
+    "question": "How do I choose between the AA and AS at Wilson Community College?",
+    "answer": "Start with the transfer guide for your intended university major. Wilson recommends checking its math, science and elective preferences before choosing an associate degree. Future teachers can compare dedicated teacher preparation versions of both degrees.",
+    "sections": {
+      "path": [
+        "Which transfer plan keeps two majors open?",
+        "Wilson lists general arts and science degrees alongside teacher preparation options and a fine arts route in music. If you are weighing teaching against a subject major, put both university guides side by side. Circle shared requirements and identify the first semester when the recommended classes differ.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should you bring to your first advising session?",
+        "Wilson accepts applications through CFNC and offers an in-person option in Building F, Room 100. Complete any required placement work and submit your records. Take both your Transfer Degree Plan and the university’s Transfer Guide to advising so someone can check the exact course choices with you.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Would a cheaper semester cost more by graduation?",
+        "Wilson includes transportation and dependent expenses in its cost of attendance discussion. Compare two schedules using actual trips and childcare hours. Ask financial aid staff how a lighter load affects your award, then check whether delaying a prerequisite could mean paying for another term of commuting.",
+        [
+          1,
+          0
+        ]
+      ],
+      "daily": [
+        "How practical is a gap between classes in Wilson?",
+        "Route your first visit to the main campus at 902 Herring Avenue. Walk from Student Development to a likely classroom and time the trip back. If your ride leaves hours after class, ask where you could join a study group or attend an online tutoring appointment privately.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Where should you turn when a transfer class gets difficult?",
+        "Wilson’s current student page separates Online Tutoring from Wolf Techs Support. If a math assignment opens but the reasoning is unclear, take one worked attempt to tutoring. If you cannot access the assignment, record the error for technical support and let your instructor know what happened.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "How could you test a career choice before transferring?",
+        "Wilson works with employers in the region. Ask Career Services how to arrange a conversation with someone who uses your proposed major locally. A future science teacher could compare a school day with a day in industry and ask each person which college experience proved most useful.",
+        [
+          2,
+          3
+        ]
+      ],
+      "visit": [
+        "What makes a transfer planning visit productive?",
+        "Bring one hypothetical change to your schedule. If a required science course fills, which substitute would still satisfy your destination department? Ask an advisor to show you where to verify that answer and how to revisit the plan if you switch from general science to teacher preparation.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Wilson transfer planning, application and teacher preparation options",
+        "https://www.wilsoncc.edu/programs/future-college-transfer-students/"
+      ],
+      [
+        "Expenses included in Wilson’s student aid budget",
+        "https://www.wilsoncc.edu/about-us/consumer-information/general-information/consumer-information-financial-aid/"
+      ],
+      [
+        "Wilson advising, online tutoring and campus addresses",
+        "https://www.wilsoncc.edu/admissions/current-students/"
+      ],
+      [
+        "North Carolina system profile of Wilson Community College",
+        "https://www.nccommunitycolleges.edu/students/what-we-offer/colleges/wilson-community-college/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Wilson Community College",
+    "route": "/colleges/north-carolina/wilson-community-college/"
+  },
+  "199722": {
+    "description": "Plan an agribusiness visit to Southeastern Community College in Whiteville, from the Cartrette classrooms to the greenhouse and NCWorks Career Center.",
+    "question": "Where can I see both sides of agribusiness at Southeastern Community College?",
+    "answer": "Ask to visit the Cartrette Building and the greenhouse in Whiteville. Southeastern lists agribusiness and the Small Business Center in Cartrette and identifies the greenhouse as a place for practical work by agribusiness students.",
+    "sections": {
+      "path": [
+        "Are you interested in plants, business or both?",
+        "Compare the Intro to Horticulture certificate with the Agribusiness Technology diploma and degree. The broader program combines agriculture with accounting, marketing and personnel decisions. Ask which route would let you follow a crop from a production decision through to a price a customer would pay.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "How do you restart after a break from Southeastern?",
+        "If more than a year has passed since you took courses, SCC calls for an updated application. Check whether your residency determination will expire before your return term. Bring your old course list to advising and ask how much remains under the specific credential you want now.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What should you verify before budgeting for farm classes?",
+        "Southeastern requests official transcripts and lists 002964 as its FAFSA school code. Ask the aid office to compare eligibility for the introductory certificate and the longer degree. Find out whether any greenhouse supplies are bought separately and how seasonal work hours would fit a work-study offer.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How far apart are the stops in your college day?",
+        "Mark a parking area, Cartrette and the greenhouse on the campus map. Walk that route before accepting a tight change between classes. During a longer break, try the Williamson Library for group study or stop at the Nesmith Student Center to locate the bookstore and fitness center.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How can you plan access for different learning spaces?",
+        "SCC describes an in-person or phone meeting with its Student Counselor as part of requesting accommodations. Ask what documentation to prepare. Describe a classroom activity and a greenhouse activity separately so the conversation covers movement between locations as well as participation at each station.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Would you prefer to run a business or work for one?",
+        "Take the same crop budget to two conversations. Ask the Small Business Center in Cartrette how a new grower might test demand. At the NCWorks Career Center in A Building, ask which local roles involve inventory, purchasing or sales and what applicants should be able to demonstrate.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What could a greenhouse tour tell you about the coursework?",
+        "Ask an instructor to describe a recent growing decision students made. Did they track labor time or lost plants? Find out whether students took those figures back into a business class and how they explained the difference between the expected and actual cost of production.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Southeastern Agribusiness Technology credentials",
+        "https://sccnc.edu/programs/agribusinesstechnology/"
+      ],
+      [
+        "SCC application and returning student requirements",
+        "https://sccnc.edu/admissions/step-to-apply/"
+      ],
+      [
+        "Whiteville financial aid instructions and school code",
+        "https://sccnc.edu/paying-for-college/financial-aid/"
+      ],
+      [
+        "Requesting accommodations with the Student Counselor",
+        "https://sccnc.edu/admissions/accessible-services/"
+      ],
+      [
+        "SCC map, greenhouse and student services locations",
+        "https://sccnc.edu/about-scc/location-and-map/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Southeastern Community College",
+    "route": "/colleges/north-carolina/southeastern-community-college/"
+  },
+  "199838": {
+    "description": "Read the Vance-Granville Community College restaurant certificate schedule, compare lab and credit hours, and check Henderson and Oxford travel needs.",
+    "question": "How much kitchen time is in Vance-Granville’s Restaurant Hospitality Certificate?",
+    "answer": "The 16-credit plan lists six lab hours and two class hours for Culinary Skills I. Menu Design has two more lab hours. Request the actual meeting blocks and addresses before agreeing to restaurant shifts.",
+    "sections": {
+      "path": [
+        "Does the certificate match the restaurant role you want?",
+        "The six courses reach beyond food preparation to purchasing, service and hospitality personnel management. A server considering supervision might value that combination. If your main interest is pastry, compare the exact certificate list with the wider culinary curriculum and ask where you would get dedicated baking practice.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Where do you start if you have taken culinary classes elsewhere?",
+        "VGCC lists its main admissions office in Building 8 in Henderson and provides transfer equivalency information through admissions. Bring the syllabus and documented lab hours for any previous skills class. Ask who evaluates the practical component before dropping Culinary Skills I from your proposed schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How should you price a short credential?",
+        "Give the financial aid office the certificate code C55150R and your proposed credits for each term. Confirm that the specific program qualifies for the aid you expect. Find out whether uniforms or supplies are purchased separately and include any income lost during a long kitchen block.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Will you be driving to Henderson or Oxford?",
+        "The college’s main campus is in Henderson, while its culinary program contact is listed at the Masonic Home for Children in Oxford. Confirm the room and street address for each section directly. A program office address alone cannot tell you where every class will meet.",
+        [
+          5,
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Can you get help after a restaurant shift?",
+        "The Academic Success and Tutoring Center offers free campus tutoring with subjects varying by location. Upswing provides online math and writing support around the clock. Try calculating the cost per serving from a sample supplier invoice, then ask a tutor to check your conversion between package and portion sizes.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "What would show a manager you understand service?",
+        "Pair a menu you designed with a purchasing decision you can defend. Explain to a classmate acting as the manager how a price change would affect the dish and what the server should know. Ask culinary faculty which entry roles would let you practice both customer communication and kitchen work.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should you ask during a culinary visit?",
+        "Request a walkthrough of a Culinary Skills I session. When do students arrive to prepare their stations, and how late does cleanup run? Ask whether partners change, where classmates can practice menu planning together and which assignments give each student a chance to lead.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Restaurant Hospitality Certificate course and lab hours",
+        "https://www.vgcc.edu/sequence/restaurant-hospitality-certificate/"
+      ],
+      [
+        "VGCC application routes and Henderson admissions office",
+        "https://www.vgcc.edu/how-to-apply/"
+      ],
+      [
+        "Campus financial aid offices and forms",
+        "https://www.vgcc.edu/fao/"
+      ],
+      [
+        "Academic Success and Tutoring Center and Upswing",
+        "https://www.vgcc.edu/asc/"
+      ],
+      [
+        "Restaurant Hospitality overview and culinary program contact",
+        "https://www.vgcc.edu/program/restaurant-hospitality/"
+      ],
+      [
+        "Campus directions and maps",
+        "https://www.vgcc.edu/about-us/campuses/"
+      ],
+      [
+        "Culinary Arts contact in Oxford and certification information",
+        "https://www.vgcc.edu/areas-of-study/vgonline/professional-licensure-disclosure-statements/"
+      ]
+    ],
+    "checked": "2026-12-12",
+    "status": "complete",
+    "name": "Vance-Granville Community College",
+    "route": "/colleges/north-carolina/vance-granville-community-college/"
+  },
+  "196680": {
+    "name": "Excelsior University",
+    "route": "/colleges/new-york/excelsior-university/",
+    "description": "Plan an online liberal arts BS at Excelsior University around transfer evaluations, electives, weekly discussions and the cost of credits you still need.",
+    "question": "Can I finish Excelsior University’s liberal arts BS with seven new credits?",
+    "answer": "Possibly. Excelsior allows up to 113 transfer credits toward this 120-credit degree. The deciding factor is how your prior work fills individual requirements. Request a degree evaluation before budgeting for just seven credits.",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "sources": [
+      [
+        "Excelsior liberal arts BS requirements",
+        "https://www.excelsior.edu/program/bachelor-of-science-online-liberal-arts-degree/"
+      ],
+      [
+        "Official transcript delivery",
+        "https://www.excelsior.edu/admissions/transcripts-and-documents/"
+      ],
+      [
+        "Undergraduate tuition and evaluation fees",
+        "https://www.excelsior.edu/costs-and-financing/undergraduate/"
+      ],
+      [
+        "Online course schedules",
+        "https://www.excelsior.edu/courses-and-exams/"
+      ],
+      [
+        "Writing Center and Brainfuse",
+        "https://www.excelsior.edu/support-resources/the-writing-center/"
+      ],
+      [
+        "Student career development resources",
+        "https://www.excelsior.edu/career-development/students/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Should I add the logistics management concentration?",
+        "The concentration assigns 15 credits to a defined area and leaves 62 elective credits. The plan without a concentration allows 77 electives. Ask for both evaluations if you already have varied college coursework. Studying inventory and distribution could be useful for a warehouse supervisor even if it adds a term.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When should I order my college transcripts?",
+        "Ask each prior institution to deliver an official transcript directly to Excelsior. The registrar specifies issuance within three weeks before delivery. Check for missing documents promptly because Excelsior lists a $300 evaluation charge for later transfers that takes effect 30 days after admission to the degree program.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What does one more three-credit class cost?",
+        "At the posted non-nursing undergraduate rate of $510 per credit, tuition for three credits comes to $1,530. Academic services and technology add another $204 at the listed rates. Check whether you qualify for an adjustment and ask how a one-course term affects your aid before adding materials to that estimate.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How flexible is a class if I work rotating shifts?",
+        "The liberal arts BS runs asynchronously online. Excelsior still expects weekly assignments and discussion responses, and most courses run eight or fifteen weeks. Lay out a sample eight-week syllabus alongside your busiest shift rotation. Leave a second window for replies after classmates have posted their contributions.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I get feedback on an online paper?",
+        "Use the Online Reading Comprehension Lab if the sticking point is identifying the author’s argument. After drafting your response, open Brainfuse through Canvas in MyExcelsior to request writing feedback. Send the rubric with your draft and leave yourself time to make changes before the weekly deadline.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "How can I explain a broad degree to an employer?",
+        "Ask Career Services for the Big Interview access code. Practice answering a question about a difficult workplace decision by drawing on a liberal arts assignment. Identify the competing views you weighed, the evidence you trusted and how you would explain your recommendation to someone who disagreed.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a virtual visit?",
+        "Bring a list of transferred courses and ask an adviser to point out the unfilled major core, general education and university requirements. Then ask for a demonstration of one weekly discussion. Seeing when classmates can respond will help you decide whether to enroll in two courses at once.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "385415": {
+    "name": "Albert Einstein College of Medicine",
+    "route": "/colleges/new-york/albert-einstein-college-of-medicine/",
+    "description": "Plan for Einstein’s MD program in the Bronx, including the Gottesman scholarship, Eastchester housing, clinical rotations, specialty advising and application dates.",
+    "question": "Does the Gottesman scholarship cover housing for Einstein MD students?",
+    "answer": "No. The scholarship covers MD tuition and educational and technology fees. Students still have to budget for rent, meals and other living costs in the Bronx and maintain academic progress under Einstein’s policies.",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "sources": [
+      [
+        "Gottesman Scholarship Fund coverage",
+        "https://einsteinmed.edu/education/student-finance/gottesman-scholarship-fund-md-students"
+      ],
+      [
+        "MD student cost of attendance",
+        "https://einsteinmed.edu/education/student-finance/cost-attendance-md-students"
+      ],
+      [
+        "Clinical phase and specialty preparation",
+        "https://einsteinmed.edu/education/md-program/md-curriculum/clinical-phase"
+      ],
+      [
+        "Einstein MD application process",
+        "https://einsteinmed.edu/education/md-program/md-admissions/how-to-apply"
+      ],
+      [
+        "Eastchester student housing",
+        "https://einsteinmed.edu/life-einstein/for-students/campus-life/student-housing"
+      ],
+      [
+        "Academic support and peer network",
+        "https://einsteinmed.edu/education/life-einstein/for-students/academic-support-counseling"
+      ],
+      [
+        "Office of Student Affairs",
+        "https://einsteinmed.edu/education/life-einstein/for-students/student-support-offices/student-affairs"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much time will I have to explore specialties?",
+        "Einstein’s clinical curriculum includes twelve weeks in internal medicine and primary care, four in neurology and two elective blocks of two weeks each. If you are considering a field with limited required exposure, ask when elective requests are due and whether you can explore it before choosing later rotations.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Which application dates belong on my calendar?",
+        "Einstein lists October 15 for the AMCAS application and December 1 for supporting materials. Confirm the cycle dates before arranging letters and use school code 120 to identify Einstein. Reapplicants should also check the limit because the college excludes candidates after two unsuccessful applications to its MD program.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "How much money will I need before classes start?",
+        "The Gottesman fund established in March 2024 leaves living expenses to the student. Request the current cost of attendance and separate recurring bills from move-in purchases and travel. Ask Student Finance when funds for living expenses would arrive relative to your first rent payment and insurance charges.",
+        [
+          0,
+          1
+        ]
+      ],
+      "daily": [
+        "What should I bring to Eastchester Road?",
+        "The three Eastchester residence towers at 1925, 1935 and 1945 Eastchester Road offer unfurnished apartments. Ask for a floor plan before buying a desk or bed. Compare the cost of furnishing a shared apartment with an off-campus option and check travel times to potential clinical assignments from both addresses.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Who can help me adjust to the first exam cycle?",
+        "Einstein’s Peer Support Network connects students with classmates who can listen and offer help. Ask how a peer arranged study time while settling into the Bronx. For recurring difficulties, bring a sample study schedule to Academic Support and Counseling and discuss which habits to change before the next assessment.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "When should I connect my capstone to residency plans?",
+        "The final 18 months include capstone completion and residency preparation alongside increasing supervised patient responsibilities. Use Student Affairs career advising to identify when you need faculty feedback on the project. Ask which deadlines may fall during demanding rotations and protect writing time before those blocks begin.",
+        [
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask a student on the Bronx visit?",
+        "Ask a student to describe the journey from an Eastchester apartment to an early clinical assignment and back for an evening commitment. Which parts of the routine changed during service learning? Ask where students working on related capstones can meet if their rotations take them to different sites.",
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  },
+  "192961": {
+    "name": "St. Peter's Hospital College of Nursing",
+    "route": "/colleges/new-york/st-peter-s-hospital-college-of-nursing/",
+    "description": "Check the evening and weekend nursing route at St. Peter’s in Albany, including advanced standing, clinical travel, Hudson Valley coursework and tuition.",
+    "question": "Can I enroll in evening nursing at St. Peter’s straight out of high school?",
+    "answer": "The evening and weekend route requires substantial prior college work, including prerequisite courses. Have admissions review your credits first. St. Peter’s in Albany is the campus offering this option within the two-school system.",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "sources": [
+      [
+        "Associate degree schedules and clinical requirements",
+        "https://www.sphp.com/careers/schools-of-nursing/academic-programs/associate-degree"
+      ],
+      [
+        "Schools of Nursing admissions checklist",
+        "https://www.sphp.com/careers/schools-of-nursing/admissions"
+      ],
+      [
+        "Nursing and Hudson Valley estimated charges",
+        "https://www.sphp.com/careers/schools-of-nursing/admissions/estimated-costs"
+      ],
+      [
+        "Financial aid programs and scholarships",
+        "https://www.sphp.com/careers/schools-of-nursing/admissions/financial-aid-opportunities"
+      ],
+      [
+        "Albany college address and contact details",
+        "https://www.sphp.com/location/st-peters-hospital-college-nursing"
+      ],
+      [
+        "Advising and learning resources",
+        "https://www.sphp.com/careers/schools-of-nursing/current-students"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How soon will I be in a clinical setting?",
+        "The hospital-based associate program introduces clinical rotations in the first semester. If you are comparing the daytime route with advanced standing, ask for separate sample calendars. The evening and weekend plan spreads nursing requirements across four and a half academic semesters, so identify the shorter session before promising extra shifts at work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What has to arrive for fall consideration?",
+        "The published deadlines distinguish the March 1 daytime application from the May 31 evening and weekend application at St. Peter’s. Confirm dates for your intended year. Allow time to have the TEAS score, transcripts, essay and application fee submitted in accordance with the school’s postmark rule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Why are two tuition schedules in the estimate?",
+        "St. Peter’s lists nursing charges separately from Hudson Valley Community College course costs. Ask Student Services to mark which institution bills each course on your plan. Check the residency category used for Hudson Valley, then ask financial aid how grants and scholarships would apply across those charges.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Will a commute to New Scotland Avenue cover the whole week?",
+        "Use 714 New Scotland Avenue in Albany to time a trip for a campus appointment. Evening and weekend students attend labs in person and complete weekend clinical instruction at affiliated sites. Ask for likely reporting times and check your earliest weekend transportation option before committing to a Friday closing shift.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How do I get help before a difficult term gets away from me?",
+        "Student Services builds a Nursing Curriculum Plan with new students, and an adviser is assigned at registration. Bring the plan to an early meeting with the Learning Resource Coordinator. Ask how to use library resources and ATI materials alongside the topics your instructors are covering that week.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What connects first-semester rotations to the RN exam?",
+        "St. Peter’s prepares students for the NCLEX on the registered nursing pathway. Ask a faculty adviser how clinical feedback is reviewed across semesters and when to begin using the library’s exam resources. Request an example of the milestones a student must meet between graduation and entering an RN position.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask at the Albany office?",
+        "Confirm where to meet before heading to Room 111. Take a typical weekend work roster and ask staff to mark the weekends needed for clinical attendance and lab practice. Ask Student Government how part-time students stay in touch with classmates when some evening material is taught remotely.",
+        [
+          4,
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "193201": {
+    "name": "Mildred Elley School-Albany Campus",
+    "route": "/colleges/new-york/mildred-elley-school-albany-campus/",
+    "description": "Compare Mildred Elley’s Albany medical assistant degree and certificate, including Central Avenue transportation, hands-on classes, tuition and job search support.",
+    "question": "How much sooner could I finish the Albany medical assistant certificate than the degree?",
+    "answer": "Mildred Elley describes a potential 14-month certificate and a 20-month Albany associate degree curriculum. Ask for projected completion dates for your specific class schedule before counting on a six-month difference.",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "sources": [
+      [
+        "Albany programs, transportation and facilities",
+        "https://www.mildred-elley.edu/campuses/albany/"
+      ],
+      [
+        "Medical assistant degree and certificate",
+        "https://www.mildred-elley.edu/academics/medical-assistant/"
+      ],
+      [
+        "Mildred Elley admissions process",
+        "https://www.mildred-elley.edu/admissions/"
+      ],
+      [
+        "Albany campus tuition, fees and expenses",
+        "https://www.mildred-elley.edu/financial-aid/albany-campus-tuition-fees-expenses/"
+      ],
+      [
+        "Tutoring and career services",
+        "https://www.mildred-elley.edu/student-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How should I compare the two medical assistant options?",
+        "The Albany Associate in Occupational Studies combines administrative and clinical work. The degree description includes medical law and ethics, anatomy and physiology, and cardiovascular coursework. Compare those classes with the clinical certificate outline and identify how much time each route devotes to patient records and office responsibilities.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which program should I name in an admissions appointment?",
+        "Ask for the Albany Clinical Medical Assistant Certificate or the Medical Assistant associate degree by its full name. The campus also lists a separate noncredit phlebotomy course. If you have already taken that course, request written confirmation of any effect on your degree requirements before budgeting for fewer classes.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How can I compare tuition across programs of different lengths?",
+        "Albany’s fee page lists a general rate of $553 per credit with exceptions for certain other programs. Request the billable credits for each medical assistant route, then add the application, processing and applicable lab charges. Ask for a separate aid estimate for each credential so you can compare remaining costs.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "What is the trip to the Albany classroom like?",
+        "Look for the DMV building at 855 Central Avenue. The campus identifies West Mall Station on Central Avenue as the stop outside and offers free parking in front and behind the building. Compare the reduced student bus pass with driving costs and check return service after your latest scheduled lab.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I work on anatomy terminology between classes?",
+        "Visit the Phelps Learning Center and student library during a break and ask which spaces are open during your usual commute window. The Student Success and Tutoring Center offers workshops and individual sessions. Take a set of confusing terms to a tutor and ask for help building a review routine.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "How can I prepare for a medical office interview?",
+        "Albany advertises continuing job placement assistance after graduation. Bring two job descriptions to Career Services, one emphasizing office records and one emphasizing clinical responsibilities. Practice explaining which duties you have rehearsed in a supervised lab and ask for feedback on how to represent that experience accurately on a résumé.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I check in the EKG lab during a tour?",
+        "Ask which Albany medical assistant classes use the equipment and how much practice time each student gets. Find out when a student can repeat a supervised exercise after feedback. Walk from the lab to the computer room and ask where students complete electronic documentation assignments between scheduled classes.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "433174": {
+    "name": "Carolinas College of Health Sciences",
+    "route": "/colleges/north-carolina/carolinas-college-of-health-sciences/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Map five semesters of radiologic technology at Carolinas College in Charlotte, from the admissions scorecard to clinical travel and the ARRT exam.",
+    "question": "Can I keep a fixed weekday job during radiologic technology at Carolinas College?",
+    "answer": "It may be difficult. The 2026–27 admissions guide allows weekday assignments between 7 a.m. and 9 p.m. Clinical work starts in semester two at 16 to 24 hours a week. Check a sample timetable with your employer before committing.",
+    "sources": [
+      [
+        "Radiologic technology degree and clinical sites",
+        "https://atriumhealth.org/education/carolinas-college-of-health-sciences/academic-programs/radiologic-technology"
+      ],
+      [
+        "2026–27 radiologic technology admissions guide",
+        "https://atriumhealth.org/-/media/chs/files/education/carolinascollegeofhealthsciences/2026-2027-rad-tech-admissions-guide-02192026.pdf#page=10"
+      ],
+      [
+        "Carolinas College financial aid",
+        "https://atriumhealth.org/education/carolinas-college-of-health-sciences/financial-aid"
+      ],
+      [
+        "Virtual tutoring policy",
+        "https://cdn.atriumhealth.org/education/carolinas-college-of-health-sciences/-/media/cchs/policies-and-procedures/student-affairs-policies/tutoring.pdf?hash=30CB59BD0BF6789694A21ED43BBDCE80&rev=a9badfd483dd489991d613490d03ff67#page=1"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What happens between the classroom and the imaging room?",
+        "The Charlotte associate degree spans 72 credits over five semesters. Courses include Imaging and Radiation Physics, and the college reports more than 1,150 hours of guided practice. Ask a student how a principle learned in physics affected the way they assessed an image during supervised training.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which transcript will carry the most weight?",
+        "The 2026–27 program guide uses high school GPA for students with fewer than 24 college credits and considers grades from all colleges for the college calculation. If you are close to that threshold, ask when credits are counted and whether pending grades can affect your review.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How do I budget for the second semester?",
+        "The college lists federal, state and institutional aid and scholarships as possibilities for degree students. Ask financial aid to lay out disbursements over all five semesters. Run a separate budget for the point when clinical hours begin and you may need to give up paid shifts.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Can I reach more than one clinical site?",
+        "Atrium Health Mercy and Atrium Health Pineville both appear on the clinical list. Try planning a trip from the same Charlotte apartment to each location for an early arrival. Check the return options after an evening assignment and ask when students receive their actual locations.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help with the science?",
+        "Carolinas College offers free virtual tutoring for students having academic difficulty. Ask which sessions cover the math in your imaging coursework. Student success coordinators can also help with study strategies, useful when the same week includes lectures, clinical practice and preparation for a lab assessment.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "What comes after the associate degree?",
+        "The college says graduates are eligible for the American Registry of Radiologic Technologists exam. Ask how instructors connect feedback from clinical sites to exam preparation. Compare a hospital rotation with an orthopedic setting by asking what changes in patient interaction, pace and the skills supervisors evaluate.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at an information session?",
+        "Request a recent second-semester calendar. Which days combined travel to a clinical site with class, and how often did start times change? Ask students when they found time to practice together once clinicals began. Use their example to test your childcare, transportation and work arrangements.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "445708": {
+    "name": "Johnson & Wales University-Charlotte",
+    "route": "/colleges/north-carolina/johnson-and-wales-university-charlotte/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Plan a Culinary Arts AAS at Johnson & Wales in Charlotte with kitchen training, a 12-credit internship, toolkit charges and commuter resources.",
+    "question": "Does the Charlotte Culinary Arts AAS at Johnson & Wales require an internship?",
+    "answer": "Yes. The Charlotte program includes a required 12-credit internship. Ask which kitchen skills students need before placement and when you should start applying if you need a site accessible from home.",
+    "sources": [
+      [
+        "Charlotte Culinary Arts AAS",
+        "https://www.jwu.edu/academics/programs/culinary-arts-aas/"
+      ],
+      [
+        "Transfer admissions and DegreeSight",
+        "https://www.jwu.edu/admissions-aid/transfer-admissions/"
+      ],
+      [
+        "Charlotte commuter spaces",
+        "https://www.jwu.edu/student-life/charlotte/commuters/"
+      ],
+      [
+        "Charlotte tuition and fees for 2026–27",
+        "https://catalog.jwu.edu/financingyourdegree/tuitionfees/charlotte/charlotte.pdf#page=1"
+      ],
+      [
+        "Academic Success Center locations",
+        "https://catalog.jwu.edu/handbook/studentservices/academicsuccesscenter/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Is this a fit if I want to run a kitchen?",
+        "Charlotte pairs cooking techniques with food safety, teamwork and menu costing. Try pricing one dish for a group and then changing an ingredient when the supplier raises prices. If protecting the margin interests you as much as the finished plate, ask to see a menu project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How much of my previous coursework will count?",
+        "Select Charlotte in the DegreeSight transfer calculator to explore possible matches. JWU accepts unofficial transcripts for the application and requests official records before enrollment after admission. Ask whether transferred classes actually move your first kitchen lab or internship forward and which courses still have to run in sequence.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Which kitchen expenses should I plan for?",
+        "Charlotte's 2026–27 estimate lists $45,408 in annual tuition and a $460 uniform and toolkit fee. The catalog describes a nonrefundable charge during the first two semesters. Ask Student Financial Services how it appears on each bill and compare your aid offer with the remaining equipment and housing costs.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Where could I spend a gap between labs?",
+        "For eligible commuters, the Academic Center has a fourth-floor lounge and the Wildcat Center has the Den. Check where you can change clothes and store equipment before planning a long day downtown. Confirm your eligibility to live off campus before putting down an apartment deposit.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Is academic help close to the commuter lounge?",
+        "The Charlotte Academic Success Center is in Suite 410 of the Academic Center. Stop by with a costing worksheet and ask which resources cover unit conversions and percentages. Find a time between labs to work through the numbers with classmates while the recipe is fresh in your mind.",
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "career": [
+        "What makes a useful internship placement?",
+        "Compare kitchens by what you would actually do during service. Ask each supervisor how often students rotate stations, who checks their progress and whether they see purchasing or inventory work. Confirm with JWU how those duties would meet the requirements for the 12 credits.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I watch for during a Charlotte visit?",
+        "Ask to observe the end of a kitchen lab. How long does it take a team to finish service, clean up and get feedback? Walk from the lab to your next stop with that extra time in mind. Ask how students fit culinary competitions around regular coursework.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "199883": {
+    "name": "Watts College of Nursing",
+    "route": "/colleges/north-carolina/watts-college-of-nursing/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Explore the Durham BSN at Watts College of Nursing, including prerequisite timing, nursing transfer limits, semester charges and travel to clinical sites.",
+    "question": "Can I apply to Watts College of Nursing while taking prerequisites online?",
+    "answer": "Yes. Watts allows pending prerequisites at application and accepts online, hybrid and in-person courses from accredited institutions. The two-year nursing program itself requires full-time study and has no online option. Confirm your outstanding course matches before enrolling.",
+    "sources": [
+      [
+        "Watts BSN admissions FAQ",
+        "https://wattscollegeofnursing.edu/admissions/faq/"
+      ],
+      [
+        "General education course requirements",
+        "https://wattscollegeofnursing.edu/admissions/general-education-requirements/"
+      ],
+      [
+        "2026–27 nursing costs and aid",
+        "https://wattscollegeofnursing.edu/financial-information/"
+      ],
+      [
+        "Watts 2025–26 catalogue and student services",
+        "https://wattscollegeofnursing.edu/sites/default/files/90021_Watts-College-of-Nursing-Catalogue-2025-26_9.10.25.pdf#page=25"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much time should I allow for the degree?",
+        "Watts describes two years of full-time nursing study. Map the general education courses you still need separately. For example, the humanities and fine arts requirement totals seven credits with a specified split. Check the category for each existing course before assuming two survey classes cover everything.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I finish a nursing degree I started elsewhere?",
+        "Watts limits nursing transfer credit from accredited and approved RN programs to 30 hours and requires the final two nursing semesters at Watts. Request a review of your nursing record alongside your general education credits. Ask where the accepted work places you in the next available cohort.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why do the first and last bills look different?",
+        "The 2026–27 table shows $10,500 in tuition each semester, a $150 uniform charge in the first and a $200 graduation charge in the last. Review recurring software, resource and parking charges with the financial aid counselor and ask which expenses come due before aid arrives.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Is a ride to Trent Drive enough?",
+        "The Durham college lists 311 Trent Drive. Its 2025–26 catalogue also makes students responsible for transportation to clinical assignments in the Duke system and surrounding communities. Request the current site list and compare a shared ride to class with a backup trip for an early clinical start.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "How do students stay connected during rotations?",
+        "The college catalogue describes the Watts Association of Nursing Students along with library, technology and academic services. Ask a student member how the group schedules events when classmates are at different sites. Find out whom to contact if a software problem interrupts preparation for an assessment.",
+        [
+          3,
+          2
+        ]
+      ],
+      "career": [
+        "How can I explore different nursing settings?",
+        "Ask faculty to describe how students receive feedback across clinical locations. Compare the communication a preceptor expects in a hospital with what a community assignment might require. Ask the nursing student association about meeting recent graduates who can explain how they evaluated supervision in a first job.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "What would make a Durham visit useful?",
+        "Take your transcript and ask for a sample week that includes lab, clinical work and an exam. Where would you need to report each morning and how much time would you have to move between sites? Check whether your parking payment covers the locations on that schedule.",
+        [
+          0,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "199458": {
+    "name": "Mid-Atlantic Christian University",
+    "route": "/colleges/north-carolina/mid-atlantic-christian-university/",
+    "status": "complete",
+    "checked": "2026-12-12",
+    "description": "Compare ministry concentrations at Mid-Atlantic Christian University in Elizabeth City, from community college credit and block tuition to residence life and internships.",
+    "question": "Can I combine Biblical Studies with youth ministry at Mid-Atlantic Christian University?",
+    "answer": "Yes. MACU's four-year Ministry program pairs Biblical Studies and Ministry majors. The university describes a youth and family ministry concentration built from 15 credits of relevant coursework. Ask which electives run during your intended semesters.",
+    "sources": [
+      [
+        "Ministry majors and concentrations",
+        "https://www.macuniversity.edu/academics/bachelor-programs/ministry/"
+      ],
+      [
+        "Transfer credit policy",
+        "https://www.macuniversity.edu/academics/registrars-office/transfer-credit-policy/"
+      ],
+      [
+        "Tuition and housing charges for 2026–27",
+        "https://www.macuniversity.edu/admissions/future-students/financial-aid/tuition-and-fees/"
+      ],
+      [
+        "Residence halls and student staff",
+        "https://www.macuniversity.edu/student-life/dormitories/"
+      ],
+      [
+        "MACU Counseling Center",
+        "https://www.macuniversity.edu/student-life/counseling-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What if I am deciding between preaching and youth work?",
+        "The Ministry degree offers both BA and BS options. MACU specifies 12 preaching credits for that concentration and 15 for youth and family ministry. Compare the work of preparing a sermon with designing a series for families. Ask whether you can sample both before committing your remaining electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I check community college coursework?",
+        "MACU directs North Carolina and Virginia community college students to a course equivalency table. Mark likely matches on your transcript and ask the registrar to distinguish requirements already met from elective credit. Then have an adviser check how much space remains for your preferred ministry concentration.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Would a heavier semester lower my overall cost?",
+        "For 2026–27 MACU lists $8,625 per semester for 12 to 18 undergraduate credits. Compare a 12-credit internship term with a heavier classroom term. Ask financial aid how your award changes at each load and whether shifting a course could avoid an extra semester without crowding out fieldwork.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "What should I compare in the residence halls?",
+        "MACU lists shared kitchen access and laundry facilities on each floor. The 2026–27 double room and board option includes 18 meals per week. If your ministry work will take you away on weekends, check dining hours and ask residents how they share kitchen space when they return.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Who can I turn to while living on campus?",
+        "Resident assistants and hall directors can help connect students with additional support. MACU lists Christian counselors in Heritage Hall and the Lewis Welcome Center and a remote option for students unable to use campus appointments. Ask how to arrange a private meeting around an internship schedule.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "How can I use the ministry internship to test a career?",
+        "Ask a potential supervisor to describe one responsibility you would own from preparation through follow-up. A student considering youth work might ask how they would plan a session, involve families and review feedback. Find out how often the supervisor and faculty adviser discuss your progress.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask in Elizabeth City?",
+        "Request two recent internship examples, one nearby and one requiring travel. How did students get to early Sunday commitments, and which weekly meetings were mandatory? Ask to compare those calendars with a residence hall event schedule so you can see when you would have time with classmates.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
   }
 }
