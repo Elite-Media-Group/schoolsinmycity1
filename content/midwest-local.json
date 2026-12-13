@@ -1678,5 +1678,17 @@
     "text": "Open each child’s tiles in the Skyward Parent Portal. For 2026–27, School City of Mishawaka lists Technology at Home and Annual Health for both groups. New families also complete the CHIRP immunization form. Returning families have a Returning Student Form instead. If you moved, take proof of residency to the school office to update the address.",
     "source_label": "School City of Mishawaka annual enrollment forms",
     "source_url": "https://www.mishawakaschools.com/families/general-information/annual-enrollment-forms"
+  },
+  "indiana/north-manchester": {
+    "heading": "Which Manchester district should I choose when I add a child to FinalForms?",
+    "text": "Check for North Manchester, Indiana, before entering your information. Manchester Community Schools warns that other districts use the same name. For 2026–27, families with an existing FinalForms account can sign in and add a child there. First-time families can follow the district’s new account guide in English or Spanish.",
+    "source_label": "Manchester Community Schools registration guides",
+    "source_url": "https://www.mcs.k12.in.us/en-US/registration"
+  },
+  "indiana/franklin": {
+    "heading": "Why can I see only one of my children in Franklin’s Stopfinder app?",
+    "text": "Ask the school to check your email address in each child’s PowerSchool record. Franklin Community Schools uses an invitation to activate Stopfinder for bus schedules. If your link expired or never arrived, request a new one from transportation@franklinschools.org. The district also directs transportation questions to that inbox.",
+    "source_label": "Franklin Community Schools transportation and Stopfinder",
+    "source_url": "https://franklinschools.org/departments"
   }
 }
