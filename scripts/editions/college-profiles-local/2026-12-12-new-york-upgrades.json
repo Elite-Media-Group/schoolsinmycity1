@@ -1,0 +1,2235 @@
+{
+  "135081": {
+    "name": "Keiser University-Ft Lauderdale",
+    "route": "/colleges/florida/keiser-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Fort Lauderdale campus location, facilities and departments",
+        "https://www.keiseruniversity.edu/fort-lauderdale/"
+      ],
+      [
+        "Undergraduate admission and transfer-credit questions",
+        "https://www.keiseruniversity.edu/admissions/faq/"
+      ],
+      [
+        "Tuition, cost of attendance and net price guidance",
+        "https://www.keiseruniversity.edu/financial-services/tuition/"
+      ],
+      [
+        "Financial aid planning and campus financial services",
+        "https://www.keiseruniversity.edu/financial-services/"
+      ],
+      [
+        "Career development services for students and graduates",
+        "https://www.keiseruniversity.edu/student-services/career-development/"
+      ],
+      [
+        "Student Services resources",
+        "https://www.keiseruniversity.edu/student-services/"
+      ],
+      [
+        "Disability accommodation process",
+        "https://www.keiseruniversity.edu/americans-with-disabilities-act/"
+      ],
+      [
+        "Fort Lauderdale admissions address and contact information",
+        "https://www.keiseruniversity.edu/contact/"
+      ]
+    ],
+    "question": "Which Keiser campus should I contact if I want the Fort Lauderdale programs rather than the residential Flagship experience?",
+    "answer": "Use the Fort Lauderdale admissions office at 1500 Northwest 49th Street, Fort Lauderdale, FL 33309. Keiser lists this as its Fort Lauderdale campus, with classrooms, computer and medical labs, a library, student services and a career center. The residential Flagship campus is a separate Keiser location in West Palm Beach, so name Fort Lauderdale when requesting program, cost or visit information.",
+    "description": "Compare Keiser’s Fort Lauderdale programs, transfer review, commuting setup, financial planning, accommodations and career support before enrolling.",
+    "sections": {
+      "path": [
+        "How should I compare programs at the Fort Lauderdale campus?",
+        "Start with the campus program list, then ask to see the lab or classroom used by the specific major you are considering. Fort Lauderdale combines associate, bachelor’s and graduate study with computer and medical labs, but availability and required practical experiences differ by program. Ask the admissions counselor to map each clinical, internship or laboratory requirement onto a term-by-term plan.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a transfer applicant send for review?",
+        "Request official transcripts from every prior college and ask which courses apply to the intended Fort Lauderdale program before accepting an enrollment schedule. Keiser says applicable courses from accredited institutions generally require a grade of C or better, while the Dean of Academic Affairs makes the final evaluation. Applicants also need documentation of high school graduation or an equivalent credential unless the applicable transfer policy provides otherwise.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What number should I compare before deciding?",
+        "Use Keiser’s net price calculator for an initial estimate, then request a written aid offer and billing schedule for the exact program and campus. The calculator includes tuition, required fees and estimated living and transportation allowances but does not replace the FAFSA or a final award. Ask Financial Services which program-specific supplies, examinations, uniforms or clinical costs are outside the estimate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What will a normal day at Fort Lauderdale require?",
+        "The campus is on Northwest 49th Street near Commercial Boulevard, with on-site parking and access from Interstate 95 and Florida’s Turnpike. Before choosing a schedule, test the trip during the hours you expect to attend and ask whether laboratories, clinical preparation or student-service appointments occur outside regular class time. Confirm the room and building entrance for an evening visit rather than assuming every department follows the same hours.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Who can help if coursework or access needs become a barrier?",
+        "Begin with the Fort Lauderdale Department of Student Services for academic and referral resources. For disability-related adjustments, contact the disability services coordinator early and ask what documentation is required for the particular accommodation. Do this before the first laboratory or clinical assignment so the school has time to evaluate the request and explain any program-specific technical standards.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether the career focus is practical for me?",
+        "Bring a draft résumé and a target job description to Career Development. Students can receive résumé feedback, interview coaching, professional-development workshops, access to job postings and employer events. Ask which employers recruit from the Fort Lauderdale program you are considering and what practical experience students complete before graduation; placement services are support, not a guarantee of employment.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Fort Lauderdale visit?",
+        "Ask admissions to show you the teaching lab for your intended program, the library, student services and the career center at 1500 Northwest 49th Street. Confirm that the program is offered at Fort Lauderdale in the delivery format and start month you need. If you are comparing it with Keiser’s Flagship campus, ask each location separately about housing, transportation, fees and student activities.",
+        [
+          0,
+          7
+        ]
+      ]
+    },
+    "template_sha256": "d8965d60e9b03f9a91db552d9042b686761f79631804f72f2a33551c16f50591"
+  },
+  "385619": {
+    "name": "Everglades University",
+    "route": "/colleges/florida/everglades-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Boca Raton main campus location, programs and transportation",
+        "https://www.evergladesuniversity.edu/locations/contact-boca-raton/"
+      ],
+      [
+        "Undergraduate degree options and delivery formats",
+        "https://www.evergladesuniversity.edu/undergraduate-programs/"
+      ],
+      [
+        "Undergraduate, graduate and international admissions",
+        "https://www.evergladesuniversity.edu/admissions/"
+      ],
+      [
+        "Current tuition and fee schedule",
+        "https://www.evergladesuniversity.edu/tuition-and-fees/"
+      ],
+      [
+        "Orientation, tutoring, transportation and career support",
+        "https://www.evergladesuniversity.edu/student-services/"
+      ],
+      [
+        "Financial Services and federal aid participation",
+        "https://www.evergladesuniversity.edu/financial-services/"
+      ],
+      [
+        "Boca Raton open houses and visit contact",
+        "https://www.evergladesuniversity.edu/open-houses/"
+      ],
+      [
+        "Library databases and student access",
+        "https://www.evergladesuniversity.edu/library/"
+      ],
+      [
+        "Transfer-credit rules in the university catalog",
+        "https://www.evergladesuniversity.edu/catalog.pdf#page=128"
+      ]
+    ],
+    "question": "Can I commute to Everglades University’s Boca Raton campus without relying only on a car?",
+    "answer": "Yes. Everglades describes its Boca Raton main campus at 5002 T-REX Avenue as accessible by Tri-Rail and public bus as well as Interstate 95, and it provides free parking for drivers. Test the final connection from the station or bus stop at the time your classes end, especially if you are considering evening courses.",
+    "description": "Plan an Everglades University degree around Boca Raton commuting, four-month semesters, transfer evaluation, online options and adult-student support.",
+    "sections": {
+      "path": [
+        "Should I study on campus, online or combine the two?",
+        "Compare the same major in each available format before choosing. Everglades lists undergraduate subjects ranging from construction and aviation to sustainability, healthcare administration and marine resources, with many programs available at Boca Raton or online. Ask for a sample schedule showing which courses require a campus presence and whether changing formats later would affect sequence or completion time.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How should I approach a transfer-credit review?",
+        "Submit official transcripts early and request a course-by-course evaluation before building a completion estimate. The catalog explains that some courses in Florida’s statewide numbering system may transfer when they are equivalent, while internships, practica, study abroad and certain applied courses can require individual review. Ask admissions to identify both the credits accepted and the remaining course sequence in writing.",
+        [
+          2,
+          8
+        ]
+      ],
+      "cost": [
+        "What costs belong in my semester comparison?",
+        "Everglades charges tuition by scheduled credits in a 16-week semester and lists separate application, registration, education, laboratory and other possible fees. Use the current fee page and net price process, then ask Financial Services to calculate the exact program plan after accepted transfer credit. Include books, commuting and any period in which a lighter course load changes aid eligibility.",
+        [
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "How should I test the Boca Raton commute?",
+        "The main campus provides parking and is reachable from Tri-Rail and public bus service. Make a trial trip during the class period you expect to use, then ask whether the final connection is practical after an evening class. Students balancing work should also compare that commute with an online section before committing to every term in one format.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get help with writing, research or an online course?",
+        "Student Services points students to academic tutoring and online tutoring, while the library provides databases, electronic books and journals both on campus and remotely. Take an actual assignment to the tutoring service early in the term rather than waiting for a poor grade. Online students should also confirm help-desk hours and how to contact an instructor when a platform problem affects a deadline.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can I make the career focus specific to my goal?",
+        "Use the career tools available through Student Services to search postings and prepare application materials, then ask for examples tied to your exact major rather than a general list of employers. For a specialized field such as aviation, construction or marine resources, ask which projects, credentials or prior experience employers expect and whether the program contains an internship or applied capstone.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I ask at a Boca Raton open house?",
+        "Tour the classrooms, computer labs, library and student lounge, then meet both admissions and Financial Services. Bring your unofficial transcripts for an initial conversation but confirm that an official evaluation will follow. Ask for the next start date, a sample weekly schedule and the precise last-mile route from Tri-Rail or the bus stop before leaving.",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "template_sha256": "1868bacbc0f9c7733e9067c87e235e5af5080b36630f2b6cebb950b46822f372"
+  },
+  "428170": {
+    "name": "Southeastern College-West Palm Beach",
+    "route": "/colleges/florida/southeastern-college-west-palm-beach/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current Boynton Beach main campus address and programs",
+        "https://www.sec.edu/about/campuses/boynton-beach/"
+      ],
+      [
+        "2026–27 catalog history of the West Palm Beach campus move",
+        "https://www.sec.edu/pdf/catalog/2026-2027-SEC-Catalog-September-Edition.pdf#page=20"
+      ],
+      [
+        "Programs offered at the Boynton Beach main campus",
+        "https://www.sec.edu/pdf/catalog/2026-2027-SEC-Catalog-September-Edition.pdf#page=155"
+      ],
+      [
+        "General and program admission requirements",
+        "https://www.sec.edu/admissions/"
+      ],
+      [
+        "Financial aid counseling and Boynton Beach net price calculator",
+        "https://www.sec.edu/admissions/financial-aid/"
+      ],
+      [
+        "Orientation, advising and placement assistance",
+        "https://www.sec.edu/student-services/"
+      ],
+      [
+        "Diagnostic Medical Sonography curriculum and clinical rotations",
+        "https://www.sec.edu/academic-program/diagnostic-medical-sonography/"
+      ],
+      [
+        "Boynton Beach open house information",
+        "https://www.sec.edu/admissions/open-house/"
+      ],
+      [
+        "Boynton Beach program accreditation and approvals",
+        "https://www.sec.edu/admissions/accreditation/"
+      ]
+    ],
+    "question": "Is Southeastern College’s former West Palm Beach main campus still located in West Palm Beach?",
+    "answer": "No. Southeastern College’s current catalog says the West Palm Beach campus moved in January 2025. The school now identifies it as the Boynton Beach main campus at 1747 N. Congress Avenue, Boynton Beach, FL 33426. Use that address and the Boynton Beach program list when planning a visit or application.",
+    "description": "Reconcile Southeastern College’s former West Palm Beach name with its current Boynton Beach location, program approvals, clinical schedules and costs.",
+    "sections": {
+      "path": [
+        "Which programs are actually offered at the relocated main campus?",
+        "Use the current Boynton Beach list rather than an older West Palm Beach catalog. The 2026–27 catalog includes diploma and associate options in fields such as HVAC, medical assisting, practical nursing, diagnostic medical sonography, nursing, radiologic technology and surgical technology. Ask admissions to confirm the exact credential, delivery format and next cohort because the college notes that not every program is offered at every location.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Does every applicant follow the same admission process?",
+        "No. General admission includes proof of high school completion and an entrance examination or qualifying SAT or ACT results, while health programs can add prerequisites, minimum grades, background checks, drug screening or other technical requirements. Request the current handbook for the specific Boynton Beach program and make a checklist before paying or scheduling prerequisites.",
+        [
+          3,
+          6
+        ]
+      ],
+      "cost": [
+        "How should I estimate the real program cost?",
+        "Start with the Boynton Beach net price calculator, then ask the campus financial-aid director for an itemized estimate covering tuition, education fees, books, uniforms, equipment, examinations and transportation to clinical sites. Federal aid eligibility does not mean every cost will be covered. Compare the estimate with the exact program length and ask how withdrawal or a repeated course would change the balance.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Could clinical training change my work schedule?",
+        "Yes. Several health programs include clinical rotations or externships, and the available site and shift may not match regular classroom hours. For sonography, the curriculum combines laboratory instruction with multiple clinical rotations. Before enrolling, ask when clinical days begin, how far students may travel, whether reliable transportation is required and which expenses remain the student’s responsibility.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Who helps if I struggle after starting?",
+        "Student Services provides orientation, academic and career advising, and referrals to community resources. Attend orientation with a written weekly schedule and identify the person responsible for tutoring or academic coaching in your program. If work, transportation or family obligations threaten attendance, contact advising before missing a clinical or laboratory requirement.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What should I verify about licensure and placement?",
+        "Ask how the Boynton Beach program’s approval or accreditation connects to the examination required for your intended occupation. The school lists specific approvals for nursing and accreditation for selected sonography and surgical technology programs, but these vary by program and campus. Student Services offers placement assistance, while the college expressly does not guarantee employment or licensure.",
+        [
+          5,
+          8
+        ]
+      ],
+      "visit": [
+        "How do I avoid visiting the old West Palm Beach address?",
+        "Schedule with the Boynton Beach main campus and use 1747 N. Congress Avenue. At an open house, ask to see the exact laboratory used by your intended program and meet admissions, financial aid and Student Services. Confirm the campus name on every document because older records and the existing route may still say West Palm Beach.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "189097": {
+    "name": "Barnard College",
+    "route": "/colleges/new-york/barnard-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Design Center equipment and orientation",
+        "https://barnard.edu/design-center"
+      ],
+      [
+        "Barnard admission procedures and deadlines",
+        "https://catalog.barnard.edu/barnard-college/admissions/"
+      ],
+      [
+        "Need-based aid and cost estimators",
+        "https://barnard.edu/costs-and-aid"
+      ],
+      [
+        "New-student housing applications and assignments",
+        "https://barnard.edu/reslife/new-students/applications-and-assignments"
+      ],
+      [
+        "Peer Academic Coaching",
+        "https://barnard.edu/academic-coaching"
+      ],
+      [
+        "Beyond Barnard career and fellowship support",
+        "https://barnard.edu/beyond-barnard/our-work"
+      ],
+      [
+        "Campus and class visit options",
+        "https://barnard.edu/admissions/visit-our-campus"
+      ],
+      [
+        "Barnard curriculum requirements",
+        "https://barnard.edu/curriculum"
+      ]
+    ],
+    "question": "What should I do before bringing a sewing or laser-cutting project to Barnard’s Design Center?",
+    "answer": "Complete the Design Center’s one-time safety orientation before starting work in the space. Its equipment includes sewing and embroidery machines, laser and vinyl cutters, and 3D printers. Check the center’s tool-training requirements for the particular equipment your design needs.",
+    "description": "Compare Barnard’s liberal arts curriculum, Columbia course access, need-based aid, Manhattan housing, Design Center projects and career support.",
+    "sections": {
+      "path": [
+        "How should I test the Barnard–Columbia academic relationship?",
+        "Start with Barnard’s Foundations requirements, then search the Barnard and Columbia course listings for a subject you may pursue. Note whether each promising class is a Barnard, Columbia or jointly offered course and ask an adviser how registration priority works. That produces a realistic first-semester plan instead of assuming every course will be available every term.",
+        [
+          7
+        ]
+      ],
+      "admission": [
+        "What changes if Barnard is my binding first choice?",
+        "Early Decision is binding and uses a November 1 deadline, while Regular Decision is nonbinding and uses a January 1 deadline. Before choosing Early Decision, complete Barnard’s cost estimators and discuss the possible family contribution. Barnard says domestic first-year admission is need-blind, but transfer and international review can be need-aware.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Does Barnard award merit scholarships?",
+        "Barnard says its institutional aid is based on demonstrated need rather than merit alone and that it meets full demonstrated need through a package that may include grants, loans and work. Submit the required aid materials with the admission application, and compare the estimate with travel, books and personal costs before treating the package as affordable.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Do first-year students have to live on campus?",
+        "Campus housing is not required, but Barnard strongly encourages it for the first year. New students receive housing instructions after activating their Barnard and Columbia accounts, and assignments are not prioritized by how early an application arrives. Compare the residence-hall plan with an actual off-campus commute before declining housing.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where can I get help organizing a demanding week?",
+        "Barnard’s Peer Academic Coaches offer one-to-one help with study strategies, time management, goals and the transition to college. Bring a real weekly schedule, assignment list and outside commitments to the session. Ask the coach to help identify the first conflict to address rather than waiting until several deadlines overlap.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can I use career advising before I know what job I want?",
+        "Yes. Beyond Barnard supports early exploration as well as internships, jobs, fellowships and on-campus work. Start with a Peer Career Advisor and a draft résumé, then ask which campus role or short-term project would let you test an interest without prematurely choosing a career path.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I add to a standard campus tour?",
+        "Register in advance and look for an academic-year class visit in a subject you may study. Also ask whether the Design Center is accessible during your visit and what orientation a student needs before using a specific tool. Compare the walk from a residence hall to the classroom and resource you expect to use most.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "9b3cbb895cc07db85956c7857efd50fab39cf23e9a4588dd3f36a7d93bad3ea4"
+  },
+  "189501": {
+    "name": "Brooklyn Law School",
+    "route": "/colleges/new-york/brooklyn-law-school/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Safe Harbor Clinic",
+        "https://www.brooklaw.edu/academics/clinics-and-externships/in-house-clinics/safe-harbor/"
+      ],
+      [
+        "J.D. curriculum and program structure",
+        "https://www.brooklaw.edu/academics/jd-program/"
+      ],
+      [
+        "Admission programs and application resources",
+        "https://www.brooklaw.edu/admissions"
+      ],
+      [
+        "Financial aid, grants and repayment counseling",
+        "https://www.brooklaw.edu/admissions/financial-aid/"
+      ],
+      [
+        "Feil Hall and first-year housing",
+        "https://www.brooklaw.edu/student-life/residence-life/"
+      ],
+      [
+        "Academic Success support",
+        "https://www.brooklaw.edu/academics/academic-success/"
+      ],
+      [
+        "Career and professional development",
+        "https://www.brooklaw.edu/careers"
+      ],
+      [
+        "Clinics, hybrid externships and field placements",
+        "https://www.brooklaw.edu/academics/clinics-and-externships/"
+      ],
+      [
+        "On-campus admission visits and class observation",
+        "https://www.brooklaw.edu/admissions/visit-us/on-campus/"
+      ]
+    ],
+    "question": "What kind of client work have Brooklyn Law students done in Safe Harbor?",
+    "answer": "Safe Harbor students work with immigrant young people on matters such as Special Immigrant Juvenile Status and related immigration relief under faculty supervision. Ask the clinic which case responsibilities students currently handle and what prerequisite courses or application steps apply before counting it in an academic plan.",
+    "description": "Compare Brooklyn Law’s three- and four-year J.D. paths, clinics, Downtown Brooklyn housing, financial aid and career preparation.",
+    "sections": {
+      "path": [
+        "When should I begin planning clinics and externships?",
+        "Use the required first-year curriculum to build research, writing and analytical foundations, then map upper-level prerequisites for two clinics or practice areas that interest you. Brooklyn Law offers in-house clinics, hybrid externships and placements at outside offices. Ask how seminar time, client work and travel differ before building a semester around one.",
+        [
+          1,
+          7,
+          0
+        ]
+      ],
+      "admission": [
+        "Should I compare the three-year and part-time four-year J.D. before applying?",
+        "Yes. The schedules affect how quickly you progress, how much work you can carry outside school and the tuition structure used for aid planning. Ask Admissions for a representative first-year schedule in each format, then compare it with your commute, employment obligations and the time you would need for legal writing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How should a public-interest applicant evaluate the aid offer?",
+        "Separate scholarships and grants from loans, then request one-to-one financial aid counseling about repayment. Brooklyn Law also describes loan-repayment assistance and public-service forgiveness resources. Model payments under more than one starting salary and ask which awards have renewal conditions before relying on them.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can I secure law-school housing for my first year?",
+        "Admitted students, including part-time students, can receive first-year housing when they submit the Feil Hall application and nonrefundable deposit by April 15. Tour more than one apartment layout and compare the housing charge with an off-campus lease, utilities and commuting. Confirm the current contract dates before paying.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get help improving exam writing?",
+        "The Academic Success program supports students from entry through bar admission with workshops and individual advising. Bring a practice answer or course outline to a meeting and ask for feedback on issue spotting, rule explanation and time allocation. Use that advice on another timed problem rather than waiting for final exams.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect classroom interests with New York legal work?",
+        "The Career and Professional Development office offers individual counseling, employer programs and alumni connections, while clinics and externships place students in courts, agencies, firms and organizations. Identify one practice area and ask both offices which first-year activity, summer role and upper-level clinic would form a coherent sequence.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Can I observe a first-year class before deciding?",
+        "Brooklyn Law invites prospective students to register for an admission presentation, student-led perspective and, when offered, a 1L class observation. Ask the ambassador how students move between the main building, Feil Hall and externship sites. Leave enough time to walk the surrounding Downtown Brooklyn route yourself.",
+        [
+          8,
+          4
+        ]
+      ]
+    }
+  },
+  "190044": {
+    "name": "Clarkson University",
+    "route": "/colleges/new-york/clarkson-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Mechanical and aerospace student project teams",
+        "https://www.clarkson.edu/academics/schools-colleges/engineering/mechanical-aerospace/about/student-work"
+      ],
+      [
+        "Undergraduate engineering programs and team experience",
+        "https://discover.clarkson.edu/undergraduate-engineering/"
+      ],
+      [
+        "Financial aid types and deadlines",
+        "https://clarkson.edu/admissions-aid/financial-aid"
+      ],
+      [
+        "Housing, dining and residential requirement",
+        "https://www.clarkson.edu/student-life/housing-dining"
+      ],
+      [
+        "Academic, health and student support services",
+        "https://clarkson.edu/student-life/student-support-services"
+      ],
+      [
+        "Career Center resources and professional-experience requirement",
+        "https://www.clarkson.edu/student-life/student-support-services/career-center/career-center-students"
+      ],
+      [
+        "Undergraduate visits, events and tours",
+        "https://www.clarkson.edu/admissions-aid/undergraduate/visits-events-tours"
+      ],
+      [
+        "Solinsky Engineers Program",
+        "https://www.clarkson.edu/admissions-aid/undergraduate/tuition-costs/scholarships-grants-loans/solinsky-engineers-program"
+      ]
+    ],
+    "question": "Can a first-year Clarkson engineering student join a vehicle design team?",
+    "answer": "Yes. Clarkson describes its student engineering project teams as open to students who bring engineering, business, accounting, research, building or other skills. Ask a team what work a new member can own during the first semester and how its meeting calendar fits the introductory course schedule.",
+    "description": "Plan a Clarkson engineering path around project teams, four-year Potsdam housing, financial aid, academic support and required professional experience.",
+    "sections": {
+      "path": [
+        "How early can I move from classwork into engineering design?",
+        "Clarkson’s project teams let students contribute from the beginning, while later courses such as an aerospace capstone use team design on a defined problem. Visit two teams before choosing one and ask what new members actually build, analyze or document. A role that uses your present skills while teaching a new one is more useful than joining only for the project name.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Is there a separate opportunity for incoming engineering students?",
+        "The Solinsky Engineers Program considers eligible incoming engineering students for an award paired with mentoring, research and company exposure. Review the current major and academic criteria, submit any requested work by the published deadline and ask whether changing engineering majors later affects participation.",
+        [
+          7
+        ]
+      ],
+      "cost": [
+        "How should I read student employment in a Clarkson aid package?",
+        "Treat student employment as wages earned during the term, not an immediate reduction in the bill. Separate grants and scholarships from loans and work, then verify the renewal conditions for each award. If you hope to join a demanding design team, ask whether the expected work schedule still leaves enough project and study time.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can I plan to commute instead of living at Clarkson?",
+        "Clarkson describes Potsdam as a four-year residential campus. Before making an off-campus plan, read the current residency and exemption rules and ask Residence Life whether your circumstances qualify. Compare residence options by distance from laboratories, team workspaces and late-evening commitments rather than room price alone.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who can help if engineering coursework starts moving too quickly?",
+        "Clarkson connects undergraduates with a professional adviser, a first-year mentor and Student Success resources. Bring an exam, problem set and weekly schedule to a support meeting so the discussion can distinguish a content gap from a time-management problem. Ask early enough to use tutoring or coaching before the next assessment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What counts toward Clarkson’s professional-experience requirement?",
+        "The Career Center says undergraduates complete a professional experience before graduation and directs students to internships, cooperative education, research and other options. Ask your program to confirm which experience fits the requirement before accepting it, then use Handshake and a career appointment to compare timing, compensation and academic credit.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should an engineering applicant request during a Potsdam visit?",
+        "Register for an undergraduate tour and ask whether you can add a faculty, support-office or project-team conversation. Clarkson’s visits include academic and social spaces, athletics and a residence-hall room. Bring one technical question for a student team and one schedule question for Residence Life so the visit tests both academic fit and daily routine.",
+        [
+          6,
+          0,
+          3
+        ]
+      ]
+    },
+    "template_sha256": "4fa051a1f49e6009af9025b13ef4699e72a116ed666846e2426facadd7aa9f10"
+  },
+  "190099": {
+    "name": "Colgate University",
+    "route": "/colleges/new-york/colgate-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Wilderness Adventure equipment guidance",
+        "https://www.colgate.edu/current-students/welcome-new-students/pre-orientation-programs/wilderness-adventure/equipment-and"
+      ],
+      [
+        "Wilderness Adventure program overview",
+        "https://www.colgate.edu/current-students/welcome-new-students/pre-orientation-programs/wilderness-adventure"
+      ],
+      [
+        "Application requirements and aid commitment",
+        "https://www.colgate.edu/admission-aid/apply"
+      ],
+      [
+        "Financial aid application and merit-aid policy",
+        "https://www.colgate.edu/admission-aid/financial-aid/apply-aid"
+      ],
+      [
+        "Guaranteed undergraduate housing",
+        "https://www.colgate.edu/student-life/housing-and-dining/student-housing"
+      ],
+      [
+        "Faculty adviser and administrative dean support",
+        "https://www.colgate.edu/student-life/advising-and-support"
+      ],
+      [
+        "Career Services four-year development approach",
+        "https://www.colgate.edu/success-after-colgate/career-development/career-services-staff"
+      ],
+      [
+        "Campus tours and information sessions",
+        "https://www.colgate.edu/admission-aid/visit"
+      ]
+    ],
+    "question": "Do I need to buy all the gear for Colgate’s Wilderness Adventure?",
+    "answer": "No. Check the trip-specific packing list before purchasing anything because Colgate’s equipment guidance identifies items participants may borrow or rent and items they need to provide. Ask program staff about availability and fit early, especially for footwear or specialized gear.",
+    "description": "Compare Colgate’s liberal arts path, need-based aid, four-year housing, dual advising, career support and optional Wilderness Adventure.",
+    "sections": {
+      "path": [
+        "How can a pre-orientation trip help me test Colgate life?",
+        "Wilderness Adventure places new students in a small outdoor group with trained student leaders before the semester. No previous wilderness experience is required. Choose a trip by activity and difficulty rather than by destination alone, and ask leaders how participants handle different experience levels, medical needs and the transition back to campus.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "How should financial need affect my Colgate application plan?",
+        "Colgate says it meets full demonstrated need for admitted students, but its admission process is need-aware. Submit the aid forms by the deadline for your application round and use the current calculator before choosing a binding plan. Ask Financial Aid how a change in family circumstances would be reviewed.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Can I count on an academic merit scholarship?",
+        "No. Colgate states that its financial aid is based on demonstrated need and that it does not award academic merit scholarships. Compare grants, work and loans in the offer and add travel to Hamilton, books and personal expenses. If Wilderness Adventure has a fee, ask about its separate aid process rather than assuming the academic-year award covers it.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Will I need to find off-campus housing after my first year?",
+        "Colgate guarantees university housing to enrolled undergraduates, and nearly all students live on campus across four years. First- and second-year students are also connected through Residential Commons. Ask how room selection and commons placement work, and compare walking time to the academic buildings you are most likely to use.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who helps with academic decisions and personal disruptions?",
+        "Colgate uses a dual-adviser model: a faculty adviser focuses on academic direction while an administrative dean helps connect students with resources when academic or personal challenges arise. Meet both before a crisis and ask which office handles tutoring, accessibility, course changes and leaves so you know where to start.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "When should I begin using Career Services?",
+        "Career Services describes a four-year process built around self-assessment, exploration and skill development. In the first year, bring two possible interests to an appointment and ask for one course, campus role or short experience that tests each. Keep notes on what energized you so later internship choices reflect evidence rather than a title alone.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What can I learn during a two-hour Colgate visit?",
+        "The standard experience combines a welcome session with a student-led campus tour. Ask the guide to show the route between a first-year residential area, a likely classroom and Benton Hall’s career resources. If Wilderness Adventure matters to you, ask how participants arrive, store belongings and move into housing afterward.",
+        [
+          7,
+          1,
+          4
+        ]
+      ]
+    },
+    "template_sha256": "7d94838526e0afe4414d71d3dd05cea677667a31490adb47306586420ae98722"
+  },
+  "190372": {
+    "name": "The Cooper Union for the Advancement of Science and Art",
+    "route": "/colleges/new-york/cooper-union/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "First-year and transfer application paths",
+        "https://cooper.edu/admissions/applying-to-cu"
+      ],
+      [
+        "2026–27 tuition, fees and half-tuition scholarship",
+        "https://cooper.edu/admissions/sfs/student-accounts/tuition-fees"
+      ],
+      [
+        "First-year residence availability",
+        "https://cooper.edu/students/student-affairs/residence-life/first-year-student-residence"
+      ],
+      [
+        "Student disability accommodations",
+        "https://cooper.edu/students/student-affairs/disability"
+      ],
+      [
+        "Career counseling and appointments",
+        "https://cooper.edu/students/career-center/student-resources/career-counseling"
+      ],
+      [
+        "Campus tours and building entrances",
+        "https://cooper.edu/admissions/visit"
+      ],
+      [
+        "Saturday Program eligibility and application",
+        "https://cooper.edu/academics/outreach-and-pre-college/saturday-program/FAQs"
+      ],
+      [
+        "Student affairs, clubs and wellness resources",
+        "https://cooper.edu/students"
+      ]
+    ],
+    "question": "Who can apply to Cooper Union’s Saturday Program?",
+    "answer": "The free Saturday Program is for New York City public high school students. Read the current FAQ and application instructions before planning around it, because admission to this pre-college art program is separate from undergraduate admission to Cooper Union.",
+    "description": "Compare Cooper Union’s art, architecture and engineering application paths, East Village housing, 2026–27 cost and career support.",
+    "sections": {
+      "path": [
+        "Do all Cooper Union applicants follow the same process?",
+        "No. First-year applicants use the Common App, but the required materials and testing differ among art, architecture and engineering. Start on the school-specific instructions, then make a checklist for its supplements rather than borrowing another school’s portfolio or testing plan.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "When should I choose between art, architecture and engineering?",
+        "Choose before you build the application calendar. Cooper lists different early-decision dates for engineering and for art or architecture, while the regular-decision deadline is shared. Attend a school-specific information session and ask which work product best demonstrates how you think in that discipline.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Does the half-tuition scholarship make Cooper free?",
+        "No. For 2026–27, Cooper lists full tuition of $44,550 and a half-tuition scholarship of $22,275 for each admitted student. Build a complete budget that also includes fees, housing, food, materials and travel, then compare need-based aid rather than treating the scholarship as the final price.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Can I count on living in the residence hall throughout college?",
+        "Do not build a four-year plan around campus housing. Cooper says first-year housing is limited and students should assume it will not be available after year one. Compare the residence application with a commute now, and ask current students how they search for later housing near the East Village.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "How should I request an academic or housing accommodation?",
+        "Contact Student Disability Services and formally register the request with supporting documentation. Do this before a studio, laboratory or residence issue becomes urgent, and explain the exact barrier you expect so the office can discuss an effective accommodation with the relevant school.",
+        [
+          3,
+          7
+        ]
+      ],
+      "career": [
+        "Where can I test a career idea before graduation?",
+        "Book a career-counseling appointment through 12twenty or email the Center for Career Development. Bring one possible role and a sample project. Ask which internships, alumni conversations or graduate-school events would help you decide whether to deepen that path or test a different one.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify on an East Village visit?",
+        "Register for a campus tour and note that Cooper’s schools occupy different buildings. Ask to see the spaces used by your intended school and locate the Enrollment Services entrance on East 6th Street. If housing matters, compare the walk to the residence hall rather than assuming every tour enters it.",
+        [
+          5,
+          2
+        ]
+      ]
+    },
+    "template_sha256": "4d091701413753f6fa332e6d39470fffab4f5164041f7aa15267758ee6dacf2c"
+  },
+  "190503": {
+    "name": "Culinary Institute of America",
+    "route": "/colleges/new-york/culinary-institute-of-america/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate application requirements and portal",
+        "https://www.ciachef.edu/undergraduate-application-requirements/"
+      ],
+      [
+        "Hyde Park tuition and fees effective July 1, 2026",
+        "https://www.ciachef.edu/cia-tuition/"
+      ],
+      [
+        "Career and academic advising and externship support",
+        "https://www.ciachef.edu/center-for-career-academic-advising/"
+      ],
+      [
+        "Hyde Park residence options",
+        "https://www.ciachef.edu/new-york-housing/"
+      ],
+      [
+        "Hyde Park academic support in the Library Learning Commons",
+        "https://www.ciachef.edu/library-learning-commons/"
+      ],
+      [
+        "New York student services",
+        "https://www.ciachef.edu/new-york-student-services/"
+      ],
+      [
+        "Hyde Park admissions tours and events",
+        "https://www.ciachef.edu/cia-new-york-admissions-tours-and-events/"
+      ],
+      [
+        "Public visits and student-run dining",
+        "https://www.ciachef.edu/cia-campus-visit-new-york/"
+      ]
+    ],
+    "question": "Can visitors eat on the Culinary Institute’s Hyde Park campus without a reservation?",
+    "answer": "Do not assume a campus tour includes a table. CIA directs public visitors to its Hyde Park visitor information for current restaurant hours and reservations, while prospective-student tours are booked through Admissions. Check both schedules before the trip.",
+    "description": "Plan a CIA Hyde Park degree around hands-on kitchens, a required industry experience, 2026–27 charges, housing and academic support.",
+    "sections": {
+      "path": [
+        "How should I compare CIA’s degree options?",
+        "Begin with the kind of work you want to practice every week: culinary arts, baking and pastry, food business, applied food studies or culinary science. Then compare the curriculum and campus for that exact degree. Ask an admissions counselor where hands-on kitchen work gives way to business, science or liberal-arts coursework.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I gather before submitting an undergraduate application?",
+        "Use CIA’s requirements page and application-status portal as the checklist. Arrange for official transcripts to come from the school, complete the essay if it was not included in the first submission and monitor the portal for missing items. Keep your personal admissions counselor’s contact information for questions.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Will I pay regular tuition during the externship semester?",
+        "CIA’s Hyde Park tuition page says students do not pay tuition during the internship or externship semester, but they remain responsible for transportation, housing and meals. Price those three items for likely work locations before deciding that the away term will automatically cost less.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Should I live on the Hyde Park campus?",
+        "Freshmen can reach the housing application through the admitted-student portal, and CIA also points students to an off-campus listing service. Compare a residence plan with the hours of early kitchen labs, your transportation options and what happens to housing during the externship term.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Where can I get help with both written work and kitchen coursework?",
+        "Start at the Hilton Library’s Learning Commons for academic support, tutoring and study resources. For health, accessibility or personal concerns, use the New York student-services directory. Bring a specific assignment or skill gap so staff can direct you to the right form of help.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How early should I prepare for the industry semester?",
+        "Meet with Career and Academic Advising before the search feels urgent. CIA uses Culinary Connect for approved opportunities and advising for the application process. Compare sites by duties, supervision, housing and transportation—not just the employer name—and ask how each role fits your degree plan.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Can one Hyde Park trip cover admissions and a meal?",
+        "Yes, if you schedule the pieces separately. Register for an admissions tour or event, then check current public dining information and reserve a student-run restaurant if required. Ask on the tour which kitchens serve your program and where students receive career and academic advising.",
+        [
+          6,
+          7,
+          2
+        ]
+      ]
+    }
+  },
+  "190567": {
+    "name": "CUNY City College",
+    "route": "/colleges/new-york/cuny-city-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "B.Arch and BA undergraduate application instructions",
+        "https://ssa.ccny.cuny.edu/admissions/undergraduate/ug-b-arch-admissions/"
+      ],
+      [
+        "Five-year Bachelor of Architecture curriculum",
+        "https://ssa.ccny.cuny.edu/programs-centers/undergraduate-programs/b-arch/"
+      ],
+      [
+        "Spitzer undergraduate admissions FAQ",
+        "https://ssa.ccny.cuny.edu/admissions/undergraduate/faq/"
+      ],
+      [
+        "Undergraduate architecture costs",
+        "https://ssa.ccny.cuny.edu/admissions/undergraduate/ug-cost-of-attendance/"
+      ],
+      [
+        "The Towers housing and transit",
+        "https://www.ccny.cuny.edu/towers"
+      ],
+      [
+        "CCNY AccessAbility Center",
+        "https://www.ccny.cuny.edu/accessability"
+      ],
+      [
+        "Spitzer career services and mentorship",
+        "https://ssa.ccny.cuny.edu/resources/other-resources/career-services/"
+      ],
+      [
+        "Spitzer tours and undergraduate information sessions",
+        "https://ssa.ccny.cuny.edu/admissions/undergraduate/u-info-sessions/"
+      ]
+    ],
+    "question": "Do current City College students need the Creative Challenge to switch into architecture?",
+    "answer": "Yes. The Spitzer School says current CCNY students seeking to change into the B.Arch must complete the Creative Challenge, just like freshman and transfer applicants. The B.Arch admits for fall only, so verify the current February deadline before planning the switch.",
+    "description": "Compare City College’s B.Arch and urban-studies routes, Creative Challenge, studio costs, optional Manhattan housing and career support.",
+    "sections": {
+      "path": [
+        "Is the B.Arch the only built-environment route at City College?",
+        "No. Spitzer offers the professional five-year B.Arch and a BA in Urban Studies and the Built Environment. The B.Arch centers a sequenced studio curriculum; the BA has a different application path and does not require the Creative Challenge. Compare both against the work and credential you want.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What changes if I am applying to the B.Arch?",
+        "The B.Arch requires both the CCNY application and Spitzer’s Creative Challenge for fall entry. Transfer students from NAAB-accredited programs may also need a portfolio for studio-credit review. Save syllabi and work samples because transfer credit is evaluated after admission, not promised beforehand.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What belongs in an architecture budget beyond tuition?",
+        "Start with CCNY’s current undergraduate tuition and fee schedule, then use Spitzer’s cost page to identify program expenses. Ask students about model materials, printing, software and late studio travel. Compare those variable costs with aid and low- or zero-textbook options before each term.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Do architecture students have to live on campus?",
+        "No. Spitzer says housing is optional. The Towers is a short walk from campus and is offered first-come, first-served to full-time students; it is also near the A, D and 1 trains. Compare suite cost and application timing with the commute you would actually make after a late studio.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "Where should I take an accommodation request?",
+        "Register with CCNY’s AccessAbility Center rather than trying to negotiate every course separately. Describe barriers in studios, shops, critiques or field visits, and ask how approved accommodations are communicated. Keep your academic advisor involved if the accommodation affects a sequenced studio plan.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How can I connect studio work to an internship?",
+        "Use Spitzer’s annual career fair, mentorship opportunities and portfolio events to test how your projects read to employers. Bring one project at several stages, not just a polished image, and ask a mentor which technical or communication skill should be stronger before internship applications.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I see before choosing the B.Arch?",
+        "Register for a Spitzer tour or information session. Ask to see studios, maker spaces and the architecture library, then walk to The Towers or your subway stop at the time you would normally leave campus. Ask an advisor how the first-year studio schedule differs from the BA route.",
+        [
+          7,
+          4,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "86c9d3a59691f638c786bdcb628d5d0cf8433f11b43864b0e22a8f43c2ad3a00"
+  },
+  "191126": {
+    "name": "Fashion Institute of Technology",
+    "route": "/colleges/new-york/fashion-institute-of-technology/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "FIT admissions and program pathways",
+        "https://www.fitnyc.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition, housing and meal-plan charges",
+        "https://catalog.fitnyc.edu/undergraduate/expensesandfinancialaid/tuitionandfees/"
+      ],
+      [
+        "Undergraduate admissions FAQ and campus visits",
+        "https://www.fitnyc.edu/admissions/faq.php"
+      ],
+      [
+        "Career and Internship Services",
+        "https://catalog.fitnyc.edu/undergraduate/instructionalprograms/careerandinternshipcenter/"
+      ],
+      [
+        "FIT Residential Life and residence-hall options",
+        "https://www.fitnyc.edu/life-at-fit/residential-life/"
+      ],
+      [
+        "Student-success office directory",
+        "https://www.fitnyc.edu/about/administration/emss/directory.php"
+      ],
+      [
+        "Museum group-tour and classroom-visit rules",
+        "https://www.fitnyc.edu/museum/visit/groups/"
+      ],
+      [
+        "Recently admitted undergraduate next steps",
+        "https://www.fitnyc.edu/admissions/welcome/recently-admitted-students/"
+      ]
+    ],
+    "question": "How do I book a school group tour of the Museum at FIT?",
+    "answer": "Outside groups must arrange a weekday tour in advance. The museum limits a time slot to one group of no more than 25 and asks for requests between two weeks and three months before the visit. Send your affiliation and at least three possible dates and times; payment is due at least three weeks before the scheduled tour.",
+    "description": "Plan an FIT application, compare associate- and bachelor-level costs, understand Chelsea housing, and connect studio work to internships and museum learning.",
+    "sections": {
+      "path": [
+        "Should I begin with an associate or bachelor’s pathway?",
+        "FIT organizes undergraduate study across design, art, fashion, business and communications, but the correct entry point depends on your prior college work and intended major. Compare the curriculum sequence for the exact program rather than assuming every applicant enters a four-year track. Ask admissions which portfolio, essay or prerequisite work applies to your chosen degree level.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I prepare beyond the SUNY application?",
+        "FIT reviews academic preparation and each program’s required materials. Some Art and Design applicants need a portfolio, while other majors use different supplemental work. Start early enough to confirm document and portfolio deadlines, and use an information session to ask whether your current coursework shows the preparation expected for that specific major.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Which FIT price should I use in my budget?",
+        "Use the rate for both your residency and degree level. For 2026–27, associate-level and baccalaureate-level tuition differ, and out-of-state rates are higher than New York rates. Add the housing style, required meal plan and supplies for your studio courses before comparing aid offers; residence charges are not included in the tuition figure.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "What changes if I live in Chelsea instead of commuting?",
+        "FIT has four residence halls with traditional rooms and apartment-style suites near West 27th and West 31st Streets. Meal-plan requirements depend on the room and building, and housing is not guaranteed. Compare a residence assignment with the time, fare and late-evening reliability of your commute before accepting internships or studio sections with long hours.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Who helps me turn an admission offer into a workable first semester?",
+        "Recently admitted students receive instructions for mandatory academic advisement and registration through their FIT email. The Academic Advisement Center, tutoring, counseling, disability support and Residential Life have separate offices. Bring a draft schedule and a list of material-heavy courses to advising so you can discuss both academic load and practical costs.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How early should I approach Career and Internship Services?",
+        "Start before you need an internship. The office offers career counseling, search coaching, job listings, fairs and support for credit-bearing internship enrollment. Ask how an internship fits your major’s sequence and what approval is required before accepting a placement, especially if the work hours could conflict with studio access or critique days.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Can I combine an admissions tour with the Museum at FIT?",
+        "Treat them as two reservations. Admissions offers information sessions and campus tours on selected weekdays and Saturdays, while outside museum groups follow separate advance-booking rules and weekday time slots. Confirm both appointments before arranging transportation, and leave time to walk from the admissions meeting to the museum entrance.",
+        [
+          2,
+          6
+        ]
+      ]
+    },
+    "template_sha256": "36747caa275120c32f8b92a43259d51a30d15b1b435a82364e0893085a35afb4"
+  },
+  "191533": {
+    "name": "Hartwick College",
+    "route": "/colleges/new-york/hartwick-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Pine Lake Environmental Campus",
+        "https://www.hartwick.edu/campus-life/pine-lake-environmental-campus/"
+      ],
+      [
+        "Campus housing options and Pine Lake eligibility",
+        "https://www.hartwick.edu/campus-life/housing/living-on-campus/campus-housing-options/"
+      ],
+      [
+        "2026–27 tuition, fees, room and board",
+        "https://www.hartwick.edu/academics/student-services/office-of-student-accounts/"
+      ],
+      [
+        "Admissions, rolling review and aid",
+        "https://www.hartwick.edu/admissions/"
+      ],
+      [
+        "Career development and internships",
+        "https://www.hartwick.edu/academics/student-services/career-services-and-internships/"
+      ],
+      [
+        "Campus visit options",
+        "https://www.hartwick.edu/admissions/ways-to-visit/"
+      ],
+      [
+        "FlightPath education model",
+        "https://www.hartwick.edu/academics/flightpath/"
+      ],
+      [
+        "Guidance Team and student support",
+        "https://www.hartwick.edu/academics/guidance-team/"
+      ]
+    ],
+    "question": "Can Hartwick students live at Pine Lake as well as study there?",
+    "answer": "Yes. Pine Lake offers rustic and sustainably designed housing as well as research, classes and recreation. Residents must be in good academic standing with a GPA above 2.25, may not be under college disciplinary sanction and must provide their own transportation, so confirm both eligibility and a reliable travel plan before choosing it.",
+    "description": "Compare Hartwick’s FlightPath, transparent 2026–27 costs, required campus housing, Pine Lake living and career coaching in Oneonta.",
+    "sections": {
+      "path": [
+        "How does FlightPath affect the courses and experiences I choose?",
+        "FlightPath connects academic planning, personal support and career preparation rather than leaving those decisions until senior year. Use your first meetings to identify a possible major, one skill to build and an experience such as research, J Term or an internship. Ask how a three-year or four-year plan would change the timing of prerequisites and experiential work.",
+        [
+          6,
+          7
+        ]
+      ],
+      "admission": [
+        "When will Hartwick review my application?",
+        "Hartwick uses rolling review beginning in late summer and says applicants with the application and supporting documents complete can receive an admission and merit decision within about a week. Confirm that transcripts and other required items have arrived before relying on that timeline, and compare the scholarship notice with the full financial-aid offer.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What belongs in a 2026–27 Hartwick budget?",
+        "The published annual charges list $22,500 for tuition, a $1,000 comprehensive fee, $8,900 for a standard double room and $7,600 for the unlimited board plan. Other room types cost differently, including Pine Lake spaces. Add books, transportation and personal expenses, then compare the net amount after grants and scholarships rather than the advertised tuition alone.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Is Pine Lake practical without a car?",
+        "Do not assume the natural setting works like a main-campus residence hall. Pine Lake residents must provide their own transportation, and the choice adds a regular trip to classes and activities in Oneonta. Before selecting it, map an early class, an evening event and winter travel, then ask a current resident how they handle rides and groceries.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Who helps if my academic plan and daily routine stop fitting together?",
+        "Hartwick’s Guidance Team brings together academic advice, career insight and personal support. The college also points students to success coaching, writing help, tutoring and accessibility services. Bring the team a weekly schedule rather than only a course list so the conversation includes study time, work, travel and wellness.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Can I begin career planning in the first year?",
+        "Yes. Hartwick integrates strengths assessment, career planning, skill building and networking into first-year and FlightPath work. Career coaches can review application materials, prepare you for interviews and help with internship searches. Ask for one exploratory step before committing to a field, such as an alumni conversation or short project.",
+        [
+          4,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I inspect beyond the main campus tour?",
+        "Choose a visit format that matches your decision: daily tours, open houses, accepted-student programs and nursing-focused visits offer different access. If Pine Lake matters to you, ask admissions whether it can be added or visited separately. Verify the transportation requirement and compare a Pine Lake room with a main-campus option before ranking housing preferences.",
+        [
+          1,
+          5
+        ]
+      ]
+    },
+    "template_sha256": "cb23ad9ea0daaf660781a0fb1bb485d1749dd5605779e7497c2c0112ef17b7e4"
+  },
+  "191630": {
+    "name": "Hobart William Smith Colleges",
+    "route": "/colleges/new-york/hobart-and-william-smith-colleges/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "HWS admissions, deadlines and application choices",
+        "https://www.hws.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition, scholarships and aid",
+        "https://www.hws.edu/admissions/tuition-scholarships-and-aid/"
+      ],
+      [
+        "Admissions, expenses and financial-aid catalogue",
+        "https://www.hws.edu/catalogue/admissions-expenses-and-financial-aid.aspx"
+      ],
+      [
+        "HWS housing requirement and office",
+        "https://www.hws.edu/offices/housing/"
+      ],
+      [
+        "Center for Teaching and Learning",
+        "https://www.hws.edu/centers/ctl/"
+      ],
+      [
+        "Salisbury Center for career and experiential education",
+        "https://www.hws.edu/centers/career-services/default.aspx"
+      ],
+      [
+        "R/V William Scandling teaching and outreach",
+        "https://www.hws.edu/centers/finger-lakes-institute/william-scandling.aspx"
+      ],
+      [
+        "Campus visit information",
+        "https://www.hws.edu/admissions/visit/"
+      ]
+    ],
+    "question": "Does Hobart and William Smith’s research vessel work with high school groups?",
+    "answer": "Yes. The 65-foot R/V William Scandling supports HWS teaching and research and also serves high-school outreach, including Science on Seneca participants. Outside schools and other educational groups may be invited to use it for appropriate programs, but availability and arrangements need to be confirmed with the Finger Lakes Institute.",
+    "description": "Plan an HWS application, Geneva housing, lake-based research, academic support and a funded internship or research experience.",
+    "sections": {
+      "path": [
+        "Can lake research become part of an undergraduate course?",
+        "Introductory and advanced HWS courses use the R/V William Scandling to study the physical, chemical, biological and geological properties of lakes. Upper-level students may also conduct faculty-supervised independent research. Ask a department when students first board the vessel and which courses or research roles require prerequisites.",
+        [
+          6
+        ]
+      ],
+      "admission": [
+        "Which HWS application plan fits my timeline?",
+        "HWS accepts the Common Application and Coalition Application without an application fee, required standardized scores or a supplemental essay. Published first-year options include Early Decision, Early Action and Regular Decision with different deadlines. Compare the binding commitment of Early Decision with the flexibility of Early Action before submitting.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What should I compare after receiving an HWS aid offer?",
+        "For 2026–27, HWS lists $68,414 in tuition and fees and $18,668 for housing and food before aid. Travel, books and personal spending vary. Compare grants, scholarships, work and loans separately, then ask the financial-aid office how an internship, research trip or off-campus program could change your billed and indirect costs.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Should I plan to rent an apartment in Geneva?",
+        "HWS treats residential life as part of its liberal-arts education and generally requires students to live on campus. Review residence neighborhoods and any exemption process before pursuing a lease. On a visit, compare a room’s location with your likely academic buildings, dining and the Finger Lakes Institute rather than choosing on appearance alone.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where can I take a difficult paper or course plan?",
+        "The Center for Teaching and Learning supports student enrichment and disability services from the second floor of the library. Bring a specific assignment, draft or study problem so staff can direct you to the right support. If a course includes fieldwork, discuss access needs early enough for the faculty member and support office to plan.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How does the guaranteed internship or research opportunity work?",
+        "The Salisbury Center uses its Pathways program to connect interests and skills with professional options and says students can pursue a guaranteed internship or research placement with funding support. Meet with a counselor early to learn the eligibility, preparation and deadlines rather than assuming every placement or expense is automatically covered.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Geneva visit?",
+        "Reserve the admissions tour, then ask whether you can also speak with a department tied to your interests. A prospective environmental or science student should ask when the R/V William Scandling normally operates and how weather affects field plans. Compare travel time among residence halls, the library, career center and lake facilities.",
+        [
+          6,
+          7
+        ]
+      ]
+    },
+    "template_sha256": "e3c933d43a57cb3b8c894592d6e708a9522d8f7641a6983f29c0fb4433ab23c0"
+  },
+  "191931": {
+    "name": "Iona University",
+    "route": "/colleges/new-york/iona-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate admissions, deadlines and campus tours",
+        "https://www.iona.edu/admissions-financial-aid"
+      ],
+      [
+        "2026–27 undergraduate tuition and cost of attendance",
+        "https://www.iona.edu/offices/student-financial-services/costs-attendance/undergraduate-tuition"
+      ],
+      [
+        "Residential Life housing options",
+        "https://www.iona.edu/offices/office-residential-life/housing-options"
+      ],
+      [
+        "Residential Life frequently asked questions",
+        "https://www.iona.edu/offices/office-residential-life/frequently-asked-questions"
+      ],
+      [
+        "Academic advising, accessibility and tutoring support",
+        "https://www.iona.edu/academics/academic-support-services"
+      ],
+      [
+        "Gerri Ripp Center for Career Development",
+        "https://www.iona.edu/academics/career-development"
+      ],
+      [
+        "Internship planning and search guidance",
+        "https://www.iona.edu/offices/gerri-ripp-center-career-development/jobinternships-search/internships"
+      ],
+      [
+        "2024 Bloomberg Global Trading Challenge team",
+        "https://www.iona.edu/news/iona-university-students-place-top-3-percent-bloomberg-global-trading-challenge"
+      ]
+    ],
+    "question": "What does an Iona Finance Club competition look like?",
+    "answer": "In the 2024 Bloomberg Global Trading Challenge, five Iona finance students used Bloomberg Terminals to set assumptions, develop a strategy and trade a virtual $1 million inside the competition’s closed network. The faculty-advised team finished 81st among 2,424 teams, giving students a time-limited way to practice research, teamwork and investment decisions.",
+    "description": "Compare Iona’s New Rochelle costs, first-year housing, academic support and internships while testing business interests through applied projects.",
+    "sections": {
+      "path": [
+        "How can I test finance before committing to that career?",
+        "Combine coursework with a bounded project such as the Finance Club’s Bloomberg challenge, where students must turn research into team decisions. Ask when new members can use the trading floor or join a competition team and what preparation is expected. Compare that experience with an internship before choosing a specialized path.",
+        [
+          7
+        ]
+      ],
+      "admission": [
+        "Which application deadline should I use?",
+        "Iona publishes Early Decision, two Early Action rounds and Regular Decision for first-year applicants. Admission is holistic, test scores are optional and personal interviews are strongly encouraged. Choose a round based on readiness and whether you can make a binding commitment, then use the interview to explain the work or experiences behind your interests.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What is the difference between the resident and commuter budgets?",
+        "For 2026–27, full-time undergraduate tuition is $47,960 and fees are $2,210 before aid. Iona’s estimated budget adds much more for a resident’s living expenses than for a commuter, while the transportation estimates differ. Use your actual route and housing plan instead of treating either published allowance as a guaranteed bill.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Where do first-year students usually live?",
+        "Incoming first-year students are typically placed in East, Loftus or Rice Hall. Housing assignments are sent after the agreement and roommate process, and a preferred roommate does not guarantee a particular building. Compare room layout, meal-plan needs and walking distance, then ask how late classes or activities fit the hall’s location.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Who helps if I am undecided or need accommodations?",
+        "The Center for Advising and Academic Services advises incoming first-year, transfer and exploratory students before declared majors move to departmental advising. Accessibility Services handles academic and housing accommodations after acceptance. Contact the relevant office early, especially when documentation or a housing arrangement must be reviewed before assignment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How should I use Iona’s location in an internship search?",
+        "Career coaches help students assess interests, prepare résumés and interviews, search Handshake and pursue internships. A New York metro location expands possibilities but does not remove travel constraints. Map the trip, weekly hours and academic-credit requirements before accepting an opportunity, and ask whether a shorter job shadow could test the field first.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I confirm on a New Rochelle tour?",
+        "Iona tours include academic, residential and co-curricular spaces. Ask to compare the buildings most relevant to your program with one of the first-year halls and the career center. If you may commute, travel at the time your likely classes would start and price the full trip before deciding that living at home is cheaper.",
+        [
+          0,
+          2,
+          5
+        ]
+      ]
+    },
+    "template_sha256": "7c4169c0454de0209e93da5a0ffad4668b8fbdeb1388db786c0faf97f8c8c37b"
+  },
+  "192192": {
+    "name": "Keuka College",
+    "route": "/colleges/new-york/keuka-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Field Period planning and international options",
+        "https://admissions.keuka.edu/help/academics/field-period"
+      ],
+      [
+        "2026–27 undergraduate cost of attendance",
+        "https://www.keuka.edu/fa/undergraduate-tuition-fees/2026-2027-cost-attendance"
+      ],
+      [
+        "First-year admission and scholarship information",
+        "https://www.keuka.edu/admissions/freshman"
+      ],
+      [
+        "Campus and virtual visit registration",
+        "https://apply.keuka.edu/portal/visit?tab=events"
+      ],
+      [
+        "Field Period registration and timing",
+        "https://admissions.keuka.edu/help/academics/registration"
+      ],
+      [
+        "Housing and campus-life policies",
+        "https://www.keuka.edu/help/life"
+      ],
+      [
+        "Health Sciences curriculum and annual internships",
+        "https://www.keuka.edu/academics/programs/health-sciences"
+      ],
+      [
+        "Admissions counselor and personalized visit guidance",
+        "https://www.keuka.edu/admissions/meet"
+      ]
+    ],
+    "question": "Can a Keuka College student complete a Field Period outside the United States?",
+    "answer": "Yes. Keuka permits Field Period experiences abroad, but the experience still needs an approved proposal, learning goals and the required registration. Start with the Field Period office before committing to travel so the placement, supervision and academic requirements are settled first.",
+    "description": "Plan Keuka College around its annual Field Period, residential rules, 2026–27 costs and the practical support needed to turn an internship into a useful next step.",
+    "sections": {
+      "path": [
+        "How should Field Period affect my choice of major?",
+        "Every Keuka student completes a Field Period each year, so compare programs by the kinds of placements you could realistically pursue, not only by course titles. Health Sciences, for example, explicitly builds an annual internship into the degree. Ask a faculty member for recent placement examples and whether the same experience could help you test employment, graduate study or a change of concentration.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should I settle with an admissions counselor before applying?",
+        "Ask how your high school record will be reviewed for admission and merit aid, then discuss the major you are considering and the support you may need. If you have dual-enrollment or other college credit, request a preliminary explanation of how it may fit. A personalized visit is also a good time to ask when first-year students begin planning their first Field Period.",
+        [
+          2,
+          7
+        ]
+      ],
+      "cost": [
+        "Which Keuka costs belong in my comparison worksheet?",
+        "Use the 2026–27 cost page to separate tuition and fees from housing, food and estimated personal expenses. The published figures differ for students living on and off campus, but Keuka’s residential rules may limit that choice. Compare your actual aid offer with the billed charges, then add transportation and any Field Period expenses that are not covered by an employer.",
+        [
+          1,
+          5
+        ]
+      ],
+      "daily": [
+        "Can I plan to live off campus right away?",
+        "Keuka describes itself as a residential campus and generally requires students to live on campus through senior year, subject to listed exceptions. Residence-hall students also participate in a meal plan, while students in Strong Hall and the Keuka Park Apartments can choose a modified plan. Confirm the rule that applies to your age and family situation before comparing leases.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Who should review a Field Period plan before I accept a placement?",
+        "Begin with your faculty adviser and the Field Period process, then confirm the registration deadline and financial-aid implications with the appropriate offices. Put the expected duties, schedule, supervision and learning goals in writing. If the placement requires travel or housing away from Keuka Park, ask who approves those arrangements and what backup exists if the position changes.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "When do most students complete Field Period?",
+        "Keuka reports that about 70 percent of students use the January term and about 30 percent complete the requirement in summer. That split matters when comparing paid work, travel and housing. Build two possible calendars, ask when proposals are due, and decide whether a shorter January experience or a longer summer placement better supports the skill you want to demonstrate.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I add to a Keuka campus tour?",
+        "Use an official visit to see the academic spaces for your intended program and a residence option you could actually receive. Ask an admissions counselor how students locate and approve Field Period placements, and bring a sample idea to discuss. Keuka also advertises virtual sessions on majors, admission and financial aid if you need answers before traveling.",
+        [
+          3,
+          7,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "01fb2b682bfc88f3e54cc8689d45a30955409901228a5242eceec3c0f0edaaa0"
+  },
+  "192819": {
+    "name": "Marist University",
+    "route": "/colleges/new-york/marist-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Fashion students’ New York Fashion Week production experience",
+        "https://www.marist.edu/w/news-marist-students-produce-new-york-fashion-week-show-get-unmatched-real-world-experience"
+      ],
+      [
+        "Undergraduate admission information",
+        "https://www.marist.edu/undergraduate-admission"
+      ],
+      [
+        "First-year financial-aid application steps",
+        "https://www.marist.edu/financial-aid/freshman/apply-for-aid"
+      ],
+      [
+        "Housing application and accommodation FAQs",
+        "https://www.marist.edu/student-life/campus/housing/faqs"
+      ],
+      [
+        "Accommodations and Accessibility services",
+        "https://www.marist.edu/academics/academic-resources/accommodations-accessibility"
+      ],
+      [
+        "Center for Career Services",
+        "https://www.marist.edu/academic-resources/career-services"
+      ],
+      [
+        "Fashion internship preparation",
+        "https://www.marist.edu/communication-arts/fashion/internships"
+      ],
+      [
+        "Poughkeepsie campus visit options",
+        "https://www.marist.edu/admission/visit/in-person"
+      ],
+      [
+        "Marist in Manhattan internship program",
+        "https://www.marist.edu/academics/internships/marist-in-manhattan"
+      ]
+    ],
+    "question": "How can Marist fashion production experience become more than a line on a résumé?",
+    "answer": "Treat the production as evidence of a specific skill. Marist students working on a New York Fashion Week show have handled real production responsibilities, while the fashion internship process asks students to prepare a résumé and work with Career Services. Save a schedule, design decision or problem you solved, then turn it into a concise portfolio case study.",
+    "description": "Compare Marist University’s Poughkeepsie experience, fashion and internship pathways, housing process, aid steps and support before choosing a program.",
+    "sections": {
+      "path": [
+        "Should I choose Marist for a major or for its industry access?",
+        "Start with the curriculum and then test how the experiential options fit it. Fashion students can combine studio or merchandising work with productions and internships, while Marist in Manhattan places eligible students in a four-day-per-week internship setting. Ask which opportunity is normal for your program, which is competitive and how it affects the courses you can take that term.",
+        [
+          0,
+          6,
+          8
+        ]
+      ],
+      "admission": [
+        "Does every Marist program use the same application requirements?",
+        "No. Complete the university admission process, but check the intended program for supplemental work. Fashion Design applicants, for example, have a separate design-project requirement. Ask Admissions whether your program has a portfolio, audition, prerequisite or earlier deadline before assuming the general application is the whole file.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "What should I check after Marist sends an aid offer?",
+        "Log in to the student portal and complete every outstanding financial-aid requirement after depositing. Compare grants, loans and work expectations with the cost of your housing choice and any program-specific expenses. Fashion courses, travel to New York City and an unpaid internship can create different out-of-pocket needs, so ask which costs are billed and which require a separate personal budget.",
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "How do incoming students handle housing and a medical accommodation?",
+        "Incoming first-year and transfer students complete the housing and room-selection forms through StarRez. A student requesting a medical housing accommodation must also submit the designated form to Accommodations and Accessibility. Start both processes early and ask whether the housing decision will be complete before you need to make travel or roommate plans.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Is approved accommodation support the same as Marist’s Learning Support Program?",
+        "No. Students seeking standard accommodations identify themselves to the Office of Accommodations and Accessibility and provide documentation. The fee-based Learning Support Program is a separate option with its own application. Ask which services are included with approved accommodations and which require admission to the additional program before comparing the cost and level of support.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "When should I begin preparing for a Marist internship?",
+        "Use Career Services before applications open to refine a résumé and identify whether a placement can carry academic credit. The fashion internship guidance specifically directs students without a résumé to Career Services, and the Manhattan program has its own eligibility rules. Ask how many credits you need, who approves the placement and whether funding is available for an unpaid or underpaid role.",
+        [
+          5,
+          6,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I compare during a Poughkeepsie visit?",
+        "Register for the visit format that matches your stage, then see the academic building, residence options and transportation points you would use. If you are considering fashion, ask whether studios and production spaces are available on that date. Also ask how students travel between Poughkeepsie and New York City for internships or events rather than treating the city connection as automatic.",
+        [
+          7,
+          0,
+          8
+        ]
+      ]
+    },
+    "template_sha256": "2c06fa5684db39a44814fc54e43cb282d162ceae45a52121500f4a7aed011820"
+  },
+  "194392": {
+    "name": "Paul Smiths College of Arts and Science",
+    "route": "/colleges/new-york/paul-smith-s-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Visitor Interpretive Center programs and ecosystems",
+        "https://www.paulsmiths.edu/vic/about/"
+      ],
+      [
+        "First-year application and aid guidance",
+        "https://www.paulsmiths.edu/apply-for-admission/first-year-applicants/"
+      ],
+      [
+        "Tuition and fee planning",
+        "https://www.paulsmiths.edu/cost-aid/tuition-fees/"
+      ],
+      [
+        "Housing, dining and Adirondack preparation",
+        "https://www.paulsmiths.edu/life-at-paul-smiths/housing-dining/"
+      ],
+      [
+        "Center for Academic and Career Success",
+        "https://www.paulsmiths.edu/academics/academic-resources/center-for-academic-and-career-success/"
+      ],
+      [
+        "Accepted-student deposit, aid and housing steps",
+        "https://www.paulsmiths.edu/admitted/"
+      ],
+      [
+        "Campus visit planning",
+        "https://www.paulsmiths.edu/apply-for-admission/visit-paul-smiths/"
+      ],
+      [
+        "In-person campus and VIC visit details",
+        "https://www.paulsmiths.edu/apply-for-admission/visit-paul-smiths/in-person/"
+      ],
+      [
+        "Higher Education Opportunity Program support",
+        "https://www.paulsmiths.edu/academics/academic-resources/heop/"
+      ]
+    ],
+    "question": "Can a family explore Adirondack habitats while visiting Paul Smith’s College?",
+    "answer": "Yes. The college’s Visitor Interpretive Center provides trails and educational experiences focused on Adirondack ecosystems. Treat it as a separate part of the visit: check current hours and activity conditions, then allow enough time to compare the outdoor setting with the academic and residential parts of campus.",
+    "description": "Evaluate Paul Smith’s College through its Adirondack field setting, residential expectations, academic and career support, current costs and an in-person visit that includes the VIC.",
+    "sections": {
+      "path": [
+        "Is the Adirondack setting part of the curriculum or just the scenery?",
+        "That depends on the program, so ask for a recent assignment rather than relying on the view. The VIC supports education, recreation and research around Adirondack ecosystems, while the college offers programs ranging from ecology and forestry to hospitality and culinary study. Ask how often your intended major uses the campus landscape, nearby employers or field facilities in required courses.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "How are first-year applicants considered for scholarships?",
+        "Paul Smith’s says it reviews the admission application for merit scholarships using the student’s overall GPA. Submit the requested academic record and ask when the award will appear. Students who may qualify for HEOP should discuss its separate academic and financial eligibility requirements early rather than assuming regular admission automatically includes that support.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "Which costs need an Adirondack-specific reality check?",
+        "Separate the college’s direct tuition, fee, housing and dining charges from transportation, clothing and personal supplies. A student living in a rural, winter environment may need different travel and equipment than one attending an urban campus. Use the official tuition page and aid offer, then price the route home and the gear your academic program actually requires.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I plan for before living on campus?",
+        "Complete the housing application by the admitted-student deadline and check whether you qualify to request off-campus housing before signing anything. The housing guidance also recommends preparing a car emergency kit for Adirondack conditions. Ask how often you would need a vehicle for your program, where students without cars obtain supplies and which dining hours fit early fieldwork.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Can one office help with both classes and career planning?",
+        "The Center for Academic and Career Success combines academic coaching, tutoring, study support, writing help, career exploration and résumé development. Bring a semester plan and one possible career direction to an early appointment. Ask for help connecting the courses you find difficult with the skills an internship or summer job will expect.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I test whether an outdoor or hospitality career fits?",
+        "Ask the career team and a faculty member to identify a small first experience, such as a campus job, field project, employer visit or short placement. Use the VIC and other campus operations to observe both public-facing and behind-the-scenes work. Keep notes on the physical setting, schedule and tasks you enjoyed before committing to a narrower specialty.",
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "How should I divide an in-person Paul Smith’s visit?",
+        "Reserve the official campus experience first, then add time for the VIC rather than trying to squeeze both into one short tour. See a residence hall, dining location and the academic facilities for your likely major. Ask how winter changes transportation and field activities, and confirm which VIC trails or programs are operating on the day you travel.",
+        [
+          6,
+          7,
+          0,
+          3
+        ]
+      ]
+    },
+    "template_sha256": "3e5487e281b738f5bb53793595d82aeb9bcb869ac1f363769265246fbbffc7f7"
+  },
+  "196246": {
+    "name": "State University of New York at Plattsburgh",
+    "route": "/colleges/new-york/suny-plattsburgh/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Canadian Studies minor requirements",
+        "https://www.plattsburgh.edu/programs/canadian-studies-minor.html"
+      ],
+      [
+        "First-year admission process",
+        "https://www.plattsburgh.edu/admissions/first-year/"
+      ],
+      [
+        "Accepted-student aid, deposit and housing steps",
+        "https://www.plattsburgh.edu/admissions/accepted-students/"
+      ],
+      [
+        "Tuition and fee information",
+        "https://www.plattsburgh.edu/cost-aid/tuition/"
+      ],
+      [
+        "Access and Opportunity Programs",
+        "https://www.plattsburgh.edu/plattslife/student-support/"
+      ],
+      [
+        "Career Development Center",
+        "https://www.plattsburgh.edu/plattslife/careers/"
+      ],
+      [
+        "Campus visit and transportation options",
+        "https://www.plattsburgh.edu/admissions/visit/"
+      ],
+      [
+        "University profile and residential setting",
+        "https://www.plattsburgh.edu/about/school-profile.html"
+      ],
+      [
+        "Open house advising and financial-services access",
+        "https://www.plattsburgh.edu/admissions/visit/open-house.html"
+      ]
+    ],
+    "question": "Can study abroad count toward SUNY Plattsburgh’s Canadian Studies minor?",
+    "answer": "Potentially, but do not assume a travel course will count automatically. The Canadian Studies program encourages students to discuss study-abroad work with the program coordinator. Bring the proposed course description before enrolling and obtain written confirmation of how it would satisfy the minor.",
+    "description": "Plan SUNY Plattsburgh around its Canadian Studies options, residential North Country setting, public-college costs, support network and career preparation.",
+    "sections": {
+      "path": [
+        "How could Canadian Studies fit alongside another major?",
+        "The minor lets students examine Canada through more than one discipline, making it useful for interests such as business, politics, environmental work, language or cross-border communities. Map the required and elective courses against your major before adding it. Ask which courses rotate, whether study abroad could substitute for an elective and how often French preparation matters for your goals.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Is a test score required for first-year admission?",
+        "SUNY Plattsburgh describes its undergraduate process as test optional, including nursing. Review the current first-year checklist, submit the requested academic materials and use the applicant portal to monitor the file. If you are interested in EOP, nursing or another structured pathway, ask whether additional eligibility review or earlier action applies.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I compare SUNY Plattsburgh’s published price?",
+        "Start with the official tuition and fee schedule, then add the housing, food, books, transportation and personal estimates that apply to you. New York residents should also check the FAFSA, TAP and Excelsior steps listed for accepted students. Compare grants separately from loans and confirm whether any award depends on full-time enrollment, residency or living on campus.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What does a residential campus in Plattsburgh mean for travel?",
+        "Plattsburgh is a small-city residential campus, and the visit office notes Amtrak and Greyhound access for students traveling from downstate. Compare those schedules and fares with driving before deciding how often you expect to go home. Submit the housing application promptly after depositing because placements are handled on a first-come, first-served basis.",
+        [
+          2,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where should I go if I need tutoring or an accommodation?",
+        "Access and Opportunity Programs connects students with the Learning Center, Accessibility Resources Office, EOP and other support. The Learning Center offers free tutoring and study help, while ARO handles academic and housing accommodations. Contact the relevant office before arrival so documentation, assistive technology or housing questions are not left until classes begin.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How early can I use the Career Development Center?",
+        "You do not need to wait until senior year. Use the center for career exploration, résumé and cover-letter coaching, internship searches and graduate-school planning. Bring one Canadian Studies interest or another academic theme to the conversation and ask which regional, cross-border or remote opportunities could help you test it through actual work.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Plattsburgh open house?",
+        "Use the visit to compare the residential experience, North Country travel and the department supporting your intended program. Open house includes access to Admissions, Academic Advising and Student Financial Services, so bring your transcript questions and a draft cost worksheet. If Canadian Studies interests you, ask whether a program representative can explain course rotation and study-abroad approval.",
+        [
+          6,
+          8,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "4844eac5d5b874d5f6d3a201d0ce1e4a5c16564f4ea121eabfd097a9ad3b4e68"
+  },
+  "183789": {
+    "name": "Berkeley College-Woodland Park",
+    "route": "/colleges/new-jersey/berkeley-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "2026–27 Woodland Park campus description",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/overview/campuses/woodland-park/index.html"
+      ],
+      [
+        "Woodland Park campus programs and services",
+        "https://berkeleycollege.edu/campuses/woodland-park/index.html"
+      ],
+      [
+        "2026–27 tuition and financial-aid process",
+        "https://berkeleycollege.edu/admissions/tuition-financial-aid/index.html"
+      ],
+      [
+        "Admission and transfer-credit FAQ",
+        "https://berkeleycollege.edu/academics/faq/index.html"
+      ],
+      [
+        "Academic, career and basic-needs support",
+        "https://berkeleycollege.edu/about/stronger-students-stronger-outcomes/index.html"
+      ],
+      [
+        "Berkeley programs and student resources",
+        "https://berkeleycollege.edu/about/at-a-glance/index.html"
+      ],
+      [
+        "2026 New Jersey open-house information",
+        "https://berkeleycollege.edu/events/2026/10/new-jersey-open-house.html"
+      ],
+      [
+        "Woodland Park campus staff",
+        "https://berkeleycollege.edu/catalogs/undergraduate-2026-2027/administration-faculty-staff/staff/woodland-park/index.html"
+      ]
+    ],
+    "question": "What makes Berkeley College’s Woodland Park location different from its other campuses?",
+    "answer": "Woodland Park is the suburban New Jersey campus at 44 Rifle Camp Road, with parking, classrooms, medical and computer labs, dining, a library, the Center for Academic Success, a fitness room and a Veterans Resource Center. Confirm that your exact program and required courses are offered there before planning a commute.",
+    "description": "Check program location, transfer credit, commuting costs and internship support at Berkeley College’s Woodland Park campus.",
+    "sections": {
+      "path": [
+        "Can I build from one Berkeley credential into another?",
+        "Berkeley describes stackable credentials as a route from certificates to associate, bachelor’s and graduate study within the same institution. That can simplify planning, but it does not mean every program or course is available at Woodland Park each term. Ask for a term-by-term map showing the campus or online format for every required course.",
+        [
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "How should a transfer student protect prior credit?",
+        "Berkeley’s admission FAQ says applicants must list all previously attended postsecondary institutions for transfer credit to be considered. Request an official evaluation before committing and compare it with the remaining program sequence. Ask which transferred courses satisfy major requirements and which count only as electives.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Which financial-aid code applies to Woodland Park?",
+        "Berkeley lists the New Jersey federal school code for Woodland Park and its other New Jersey locations. Its aid process moves from creating an FSA ID and filing the FAFSA to verification and review of the package. Compare the final bill with commuting, parking, books and any program-specific equipment before choosing a start term.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Is Woodland Park designed for commuting?",
+        "The campus is in a suburban setting with campus parking and access to major highways. Do a test drive at the time your classes would meet and ask whether laboratory, tutoring or student events extend beyond the hours you expect to be on campus. Build a backup transportation plan before accepting a schedule with tightly spaced classes.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get help with study habits or a difficult course?",
+        "Woodland Park has a Center for Academic Success, and Berkeley describes tutoring and study-skills support as part of its student-success structure. Ask whether tutoring for a specific course is in person, online or appointment-based. Bring an actual assignment or weekly schedule so the session can address a concrete barrier.",
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How early does career preparation begin?",
+        "Many Berkeley programs include an internship, practicum or job-related assignment, and Woodland Park students work with Career Services. Meet the career office before the required experience to identify prerequisites, scheduling constraints and possible employers. Ask how the placement connects to your program and what assistance is available with résumés and interviews.",
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify at a Woodland Park open house?",
+        "Use the visit to confirm where your intended classes, labs and support offices are located. Speak separately with Admissions, Financial Aid and the Center for Academic Success, then ask a program representative about transfer credit and internship timing. If you will commute, test the route and parking instead of relying only on a campus tour.",
+        [
+          1,
+          6,
+          0
+        ]
+      ]
+    },
+    "template_sha256": "c0e01f178753b27739c5eb360123255893f07bd81a8fa269cec4690a854bff21"
+  },
+  "183822": {
+    "name": "Bloomfield College of Montclair State University",
+    "route": "/colleges/new-jersey/bloomfield-college-of-montclair-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Bloomfield College identity, programs and campus contact",
+        "https://www.montclair.edu/academics/schools-colleges/bloomfield-college"
+      ],
+      [
+        "Bloomfield first-year enrollment checklist",
+        "https://inside.montclair.edu/incoming-students/bloomfield-first-year-student-checklist"
+      ],
+      [
+        "Bloomfield and Montclair housing options",
+        "https://www.montclair.edu/campus-life/campus-housing-residence-life"
+      ],
+      [
+        "Bloomfield academic advising and career education",
+        "https://inside.montclair.edu/colleges-schools-research/bloomfield/office-dean/bloomfield-college-center-student-success/center-academic-advising-and-career-education"
+      ],
+      [
+        "Red Hawk Advantage and tuition-free programs",
+        "https://www.montclair.edu/admissions-aid/undergraduate-admissions/tuition-free-programs"
+      ],
+      [
+        "Bloomfield campus visit and tour options",
+        "https://www.montclair.edu/admissions-aid/visit-and-tour"
+      ],
+      [
+        "Bloomfield campus services and EOF overview",
+        "https://inside.montclair.edu/colleges-schools-research/bloomfield"
+      ],
+      [
+        "Bloomfield Educational Opportunity Fund",
+        "https://inside.montclair.edu/colleges-schools-research/bloomfield/bloomfield-educational-opportunity-fund-eof"
+      ]
+    ],
+    "question": "Is Bloomfield still a separate college after becoming part of Montclair State University?",
+    "answer": "Bloomfield operates as Bloomfield College of Montclair State University at 467 Franklin Street in Bloomfield. Students receive the smaller-campus setting and Bloomfield-specific advising and services while also using resources connected to Montclair State. Apply and communicate through the Bloomfield admission pathway when that is the campus experience you want.",
+    "description": "Compare Bloomfield’s smaller-campus pathway with Montclair resources, from admission and aid to housing, advising and career preparation.",
+    "sections": {
+      "path": [
+        "Who may benefit from Bloomfield’s academic structure?",
+        "Bloomfield emphasizes personalized support within a close-knit campus and offers the Bloomfield Boost pathway for some conditionally admitted students. Boost uses a structured first-year curriculum focused on quantitative reasoning and effective writing. Ask whether you would enter the standard curriculum or Boost and how either path reaches your intended major.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I make sure I am enrolling at the Bloomfield campus?",
+        "Use the Bloomfield admission contact and accepted-student checklist rather than assuming every Montclair process is identical. The checklist covers the enrollment deposit, placement and other pre-arrival steps. Confirm the campus, major and any conditions of admission in writing before submitting a nonrefundable deposit.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Could a New Jersey student qualify for tuition-free support?",
+        "The Red Hawk Advantage Award can cover up to four semesters of tuition and fees for eligible New Jersey students at Bloomfield or Montclair, subject to its income, enrollment and aid-application rules. It does not automatically cover housing or every personal expense. File the FAFSA or qualifying state application and ask for a written breakdown of charges the award does and does not cover.",
+        [
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Is housing located on the Bloomfield campus?",
+        "Montclair’s housing information includes Bloomfield-campus options, including traditional first-year housing and smaller house-style arrangements. Housing can become first-come, first-served after the priority deposit timing. Compare the residence, meal-plan requirement and distance from your classes before choosing between living in Bloomfield and commuting.",
+        [
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "Who supports a first-year student who is falling behind?",
+        "Bloomfield’s Center for Academic Advising and Career Education assigns professional advisers to first-year and undeclared students and offers coaching in time management, study planning and problem-solving. Appointments can be in person or virtual. Bring your current schedule and one specific obstacle so the adviser can connect you with the right academic or campus resource.",
+        [
+          3,
+          6
+        ]
+      ],
+      "career": [
+        "When does career planning begin at Bloomfield?",
+        "The advising and career center uses a four-year pathway that begins with major exploration and continues through internship preparation, professional skill development and employment or graduate-school planning. First-year students can receive individualized career coaching. Ask what milestone you should complete this semester and how Handshake fits into the campus process.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "How do I tour Bloomfield rather than only Montclair?",
+        "Choose a visit option identified for Bloomfield College and use the Bloomfield admission contact if the calendar is unclear. During the tour, compare classrooms, residence options and the Center for Student Success, then ask how often your program requires travel to Montclair. A student ambassador can help explain which resources feel local and which require a second campus.",
+        [
+          5,
+          0,
+          3
+        ]
+      ]
+    },
+    "template_sha256": "bdaf355cda1d9c619985db0f0368f511c9cee981831610274012ec8f52ac1f3e"
+  },
+  "197133": {
+    "name": "Vassar College",
+    "route": "/colleges/new-york/vassar-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "English fieldwork and internship credit rules",
+        "https://www.vassar.edu/english/courses-and-requirements/faq"
+      ],
+      [
+        "Vassar admission and application overview",
+        "https://www.vassar.edu/admission/"
+      ],
+      [
+        "Need-based financial aid and calculators",
+        "https://www.vassar.edu/admission/financial-aid/"
+      ],
+      [
+        "2026–27 tuition, housing and dining charges",
+        "https://www.vassar.edu/admission/financial-aid/tuition/"
+      ],
+      [
+        "New-student housing and academic-resource FAQ",
+        "https://www.vassar.edu/new-students/faqs"
+      ],
+      [
+        "Residential education and peer support",
+        "https://offices.vassar.edu/residential-life/office-and-structure/residential-education/"
+      ],
+      [
+        "Center for Career Education",
+        "https://www.vassar.edu/career-education"
+      ],
+      [
+        "Internship Grant Fund guidance",
+        "https://www.vassar.edu/career-education/funding-fellowships/internship-grant-fund-igf-faqs"
+      ],
+      [
+        "In-person campus visit registration",
+        "https://www.vassar.edu/admission/visit/in-person/"
+      ]
+    ],
+    "question": "Could work in radio, theater or advertising count toward Vassar’s English major?",
+    "answer": "Potentially, but the work must be approved in advance through Vassar’s experiential-learning process and clearly involve English-related reading, evaluation and writing. The English Department specifically identifies television, theater, radio and advertising as possible settings. Ask what written work and supervision you must document before accepting the position.",
+    "description": "Plan a Vassar path that connects an open liberal-arts curriculum with residential life, need-based aid and carefully approved fieldwork.",
+    "sections": {
+      "path": [
+        "How freely can I shape an academic path at Vassar?",
+        "Vassar does not impose a general-education distribution checklist, so compare several departments before declaring a direction. That flexibility also puts more responsibility on you to build a coherent sequence. Bring two possible course combinations to an adviser and ask which one better prepares you for advanced work or study away.",
+        [
+          1,
+          4
+        ]
+      ],
+      "admission": [
+        "Will visiting campus affect the admission decision?",
+        "Vassar says it does not use demonstrated interest in admission. Use a visit to test your own fit instead of treating it as an admissions performance. Ask a student how often they work across departments and whether the open curriculum made first-year course selection easier or more complicated.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "What should I compare beyond Vassar’s listed tuition?",
+        "Vassar’s 2026–27 page separates tuition, housing and dining, fees, and an allowance for books, personal costs and transportation. The college says it meets full demonstrated need for admitted students who apply for aid under its rules. Run the estimator, then ask Student Financial Services how campus employment, health insurance and travel would appear in your own package.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I expect a standard first-year room?",
+        "Most first-year students live in doubles or triples, but Vassar’s nine residential houses do not share one standard floor plan. Housing assignments generally appear in July. Wait for the specific house and room information before buying storage, and ask whether any item on your list should be shared with a roommate.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who helps when residential and academic problems overlap?",
+        "Student Fellows help first-year students adjust, while Community Fellows support returning students and connect residents with campus resources. House-based staff can be a useful first stop when a problem affects both coursework and daily life. Ask how to reach your fellow after hours and which concerns should go directly to a dean, counselor or accessibility office.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How should I budget for an unpaid summer experience?",
+        "The Center for Career Education supports internship planning, and its Internship Grant Fund has its own eligibility and budgeting rules. Build a realistic budget for housing, food and transportation before accepting an unpaid role. Ask whether the position needs separate academic approval and whether another Vassar funding program is more appropriate for faculty research.",
+        [
+          6,
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What will I actually see on an admission visit?",
+        "Vassar requires advance registration for its in-person program, which ordinarily combines an information session with a student-led walking tour. The admission office is in the Bartlett Center, with designated visitor parking nearby. Ask to compare two residential houses and identify the academic building you would use most often rather than judging the campus only from the main tour route.",
+        [
+          8
+        ]
+      ]
+    },
+    "template_sha256": "7ab7583e191cb610c98b53a197ce4cd0e64cf1ddb410bc2ad0d152140d4adf4c"
+  },
+  "197197": {
+    "name": "Wagner College",
+    "route": "/colleges/new-york/wagner-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Senior Learning Community faculty guide",
+        "https://wagner.edu/academics/files/2023/02/Senior_Learning_Community_Faculty_GuideUpdatedSpring22-1.pdf#page=4"
+      ],
+      [
+        "First-year learning community and experiential work",
+        "https://wagner.edu/new-students/files/2023/05/186-New-Student-Guide-Updates-23-12.20.2022.pdf#page=3"
+      ],
+      [
+        "Wagner curriculum and learning-community requirements",
+        "https://catalog.wagner.edu/academics/program-curriculum"
+      ],
+      [
+        "Wagner admission policies",
+        "https://catalog.wagner.edu/admission-aid/admissions"
+      ],
+      [
+        "Cost and financial-aid overview",
+        "https://catalog.wagner.edu/admission-aid/financial-aid"
+      ],
+      [
+        "Current Wagner course catalog and internship-bearing coursework",
+        "https://catalog.wagner.edu/courses"
+      ],
+      [
+        "Academic advising, accessibility and housing contacts",
+        "https://my.wagner.edu/ICS/"
+      ],
+      [
+        "Campus community and student-life support",
+        "https://catalog.wagner.edu/camp-life/camp-community"
+      ]
+    ],
+    "question": "Does Wagner’s learning-community model include work beyond a regular classroom?",
+    "answer": "Yes. The first-year model connects linked courses with experiential learning, while the Senior Learning Community joins advanced work in the major with an internship or research experience and a substantial paper or presentation. Ask how the outside experience is scheduled and assessed in the specific learning community you are considering.",
+    "description": "Follow Wagner’s learning-community sequence from first-year field experience to a senior internship or research project on Staten Island.",
+    "sections": {
+      "path": [
+        "How does the Wagner Plan change a four-year schedule?",
+        "Wagner’s curriculum moves through first-year, intermediate and senior learning communities rather than treating experiential work as an optional add-on. Review the major checklist alongside the core because some requirements can overlap while others cannot. Ask which learning communities are offered in your first semester and how placement works when a popular theme fills.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What should I clarify before choosing Wagner?",
+        "Admission review considers academic preparation, extracurricular work and the broader contribution an applicant may make to the campus community. Before enrolling, ask whether your intended major has a separate audition, portfolio, clinical or progression requirement. Transfer applicants should also request a written evaluation showing where prior courses fit the Wagner Core and major.",
+        [
+          3,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I compare aid with the full Staten Island budget?",
+        "Wagner’s cost materials separate tuition, housing, fees and other expenses while explaining scholarships, grants, loans and work-study. Compare the net amount after grants with transportation, books and personal expenses rather than looking only at a scholarship headline. Ask whether your award changes if you move off campus or reduce your course load.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Who handles a first-year schedule or housing problem?",
+        "Wagner directs first-year advising and scheduling questions to Academic Advising and Accessibility, while Residential Education handles housing assignments. Keep those contacts separate when a registration hold and a room issue happen at the same time. Check the student portal early enough to resolve holds before your preferred classes close.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Where do I start if I need academic or access support?",
+        "Academic Advising and Accessibility is the first contact for first-year scheduling and disability-related questions. Campus Life and the dean’s office coordinate programs and services outside class. Bring documentation and a list of barriers early, then ask which accommodations require faculty follow-up before the semester begins.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "When should I begin planning the senior internship?",
+        "Wagner’s current catalog includes internship-bearing coursework, and the Senior Learning Community can pair advanced work in the major with an internship or research experience and a capstone. Discuss possible sites before senior registration. Ask how many hours the placement requires, who approves it and what deliverable will connect the experience to your major.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I test during a Staten Island visit?",
+        "Walk from a residence hall to the classrooms used by your intended major, then ask how students reach experiential placements elsewhere in Staten Island or New York City. Meet an admission counselor to review program-specific requirements. A current student can best explain whether fieldwork feels integrated with the linked courses or competes with them for time.",
+        [
+          1,
+          3,
+          7
+        ]
+      ]
+    },
+    "template_sha256": "b3f8ac34185850dc993a9c77b15d2d67c4b73642dd1f28785817575bed8aa928"
+  }
+}

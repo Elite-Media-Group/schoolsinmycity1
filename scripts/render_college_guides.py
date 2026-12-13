@@ -134,6 +134,12 @@ def render_guide(output, row, profile, original, *, namesake=False):
                          ('property="og:title"', title)]:
         output = re.sub(r'<meta\b(?=[^>]*'+field+r')[^>]*>',
                         lambda _: f'<meta {field} content="{value}">', output, count=1)
+    if '<meta name="viewport"' not in output:
+        output = output.replace(
+            '</head>',
+            '<meta name="viewport" content="width=device-width, initial-scale=1"></head>',
+            1,
+        )
     return output.replace('</head>', '<link rel="stylesheet" href="/assets/college-guide.css"></head>', 1)
 
 
@@ -171,3 +177,4 @@ def verify_guide(markup, uid, profile):
         required += ['href="/blueprint.html"', 'href="/rori.html"']
     if any(item not in markup for item in required) or 'SIMC Fit Score' in markup:
         raise ValueError(f'Rendered college guide failed review for {uid}')
+
