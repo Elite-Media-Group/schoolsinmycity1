@@ -145,6 +145,21 @@ def import_directory(archive, existing=()):
         })
     return sorted(records, key=lambda r:(r["state"],r["city"].casefold(),r["name"].casefold(),r["unitid"]))
 
+def load_inventory(path):
+    """Load the last verified HD2024 normalization when NCES is unavailable."""
+    records = json.loads(Path(path).read_text(encoding="utf-8"))
+    required = {"unitid","name","city","state","stateCode","stateSlug","path","canonical",
+                "source","vintage","street","zip","county","control","level","setting","size",
+                "resources"}
+    if (not isinstance(records,list) or len(records) != 3947
+            or {r.get("stateCode") for r in records} != set(STATES)
+            or any(required - set(r) or r.get("vintage") != "IPEDS HD2024 (2024–25)"
+                   for r in records)
+            or len({r["unitid"] for r in records}) != len(records)
+            or len({r["path"] for r in records}) != len(records)):
+        raise ValueError("Invalid frozen HD2024 college inventory")
+    return records
+
 esc = html.escape
 
 def link(url, label):
@@ -384,12 +399,15 @@ def remove_medaille_recruitment_card(content):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--archive",type=Path,required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--archive",type=Path)
+    source.add_argument("--inventory-json",type=Path)
     parser.add_argument("--root",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     args = parser.parse_args()
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
-    records = import_directory(args.archive, existing)
+    records = (import_directory(args.archive, existing) if args.archive
+               else load_inventory(args.inventory_json))
     attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
     profiles = load_profiles(args.root, records, args.out)
     notes_file = args.root / "content/college-local.json"
@@ -521,3 +539,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
