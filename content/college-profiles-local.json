@@ -80991,5 +80991,1216 @@
         ]
       ]
     }
+  },
+  "172954": {
+    "description": "Compare robotics and welding programs at Anoka Technical College. Plan around the spring start, lab commute, transfer credits and the full electronics degree cost.",
+    "question": "Will a January start change when I finish Anoka Tech’s Robotic and Electronic Engineering Technology degree?",
+    "answer": "Yes. Anoka Tech offers an August and a January start, but warns that students starting in spring need extra time because of prerequisites. Ask for both course sequences before choosing a start date.",
+    "sources": [
+      [
+        "Robotic and Electronic Engineering Technology AAS",
+        "https://www.anokatech.edu/programs/robotic-electronic-engineering-technology/"
+      ],
+      [
+        "Robotic and Laser Welding options",
+        "https://www.anokatech.edu/programs/robotic-laser-welding/"
+      ],
+      [
+        "Anoka Technical College credentials by program",
+        "https://www.anokatech.edu/programs/"
+      ],
+      [
+        "Highway 10 campus visits and enrollment appointments",
+        "https://www.anokatech.edu/visit"
+      ],
+      [
+        "Peer and online tutoring",
+        "https://www.anokatech.edu/student-services/tutoring-services/"
+      ],
+      [
+        "Anoka Tech transcript instructions",
+        "https://www.anokatech.edu/admissions/"
+      ],
+      [
+        "Two-semester budget for 2026–27",
+        "https://www.anokatech.edu/tuition-fees/budget-estimate-cost"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which robotics lab should I visit first?",
+        "If you want to understand how computers and machines communicate, start with the 72-credit electronics AAS. If your interest centers on joining materials in a production setting, compare the Robotic and Laser Welding degree and its shorter certificate option. Ask to see what each student builds or tests in the first term.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What if my earlier classes were in another state?",
+        "Anoka Tech automatically receives transcripts from other Minnesota State institutions. Have outside colleges send official records directly to the Records Office. Ask whether a transferred electronics course clears a specific prerequisite in time for the next lab, especially if you are considering the January start.",
+        [
+          5,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate the program estimate from one year of living costs",
+        "Anoka Tech estimates $16,565 in tuition and fees for the full electronics degree using 2026–27 rates. Its general two-semester budget uses a different time period. Ask financial aid to map grants against your actual part-time or full-time schedule and add transportation for every term that requires lab work.",
+        [
+          0,
+          6
+        ]
+      ],
+      "daily": [
+        "Try the commute after a long lab",
+        "The campus is at 1355 West Highway 10 in Anoka. The college identifies bus, train and driving options. If you plan to take transit, check the connection between your stop and the lab entrance, then look up the next departure in case you need extra project time.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Keep a technical study group going",
+        "Pair a classmate’s explanation of a circuit with a sketch of your own and compare where the two differ. Ask about free peer tutoring for the math behind the problem. Online tutoring through D2L offers another option when your work schedule limits time on campus.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Show how you found the problem",
+        "Anoka Tech lists electronics technician and technologist roles. For a job interview, save a short account of a lab problem that includes what you expected, what you observed and which explanation you eliminated first. Ask an instructor whether an employer would understand the result without seeing your equipment.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for Enrollment Services",
+        "Could a part-time student take the same lab sections as a full-time classmate? Which missed prerequisite would delay graduation the longest? Request a weekday enrollment appointment by video if you want a preliminary schedule before traveling to Anoka for a lab visit.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "name": "Anoka Technical College",
+    "route": "/colleges/minnesota/anoka-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-12"
+  },
+  "173115": {
+    "description": "Explore Northwest Technical College’s IT Support diploma and AAS in Bemidji. Compare coursework, tuition by format and housing through Bemidji State.",
+    "question": "Can I finish an IT Support diploma at Northwest Technical College and return for a degree later?",
+    "answer": "Yes. In June 2026, NTC announced a 31-credit Information Technology Support diploma that applies toward a 60-credit AAS. Students who finish the diploma can return for the remaining 29 credits.",
+    "sources": [
+      [
+        "June 2026 announcement of the IT Support credentials",
+        "https://www.ntcmn.edu/news/2026/06/23/new-ntc-academic-programs-address-student-demand-and-regional-employer-needs/"
+      ],
+      [
+        "Application and transcript rules in Bemidji",
+        "https://www.ntcmn.edu/admissions/prospective-students/how-to-apply/"
+      ],
+      [
+        "Northwest Technical College tuition and fees",
+        "https://www.ntcmn.edu/myntc/financial-aid/tuition-fees/"
+      ],
+      [
+        "Bemidji State housing for NTC students",
+        "https://www.ntcmn.edu/myntc/campus-life/housing-dining/"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://www.ntcmn.edu/myntc/academic-resources/tutoring/"
+      ],
+      [
+        "NTC Career Advancement and Handshake",
+        "https://www.ntcmn.edu/myntc/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would I learn by staying a second year?",
+        "The two-semester diploma introduces the help desk, operating systems, technical writing and networking. The AAS adds server administration, scripting and remote troubleshooting alongside interpersonal communication. Consider whether you prefer resolving a user’s immediate problem or understanding the shared systems behind repeated requests from several departments.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do earlier college credits change the paperwork?",
+        "NTC waives the high school or GED transcript requirement for applicants who have completed at least 24 college credits. Minnesota State transcripts arrive automatically when the application is processed. Request official records from other colleges and ask which classes satisfy diploma requirements before deciding how many terms to budget.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Does the course format affect tuition?",
+        "For 2026–27, NTC lists a standard rate of $216.69 per credit for residents and nonresidents and $233.16 for distance tuition. Check each section’s rate and add technology and other fees. Ask how taking a break between credentials would affect your next financial aid application.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Could I live at Bemidji State while enrolled here?",
+        "NTC students can apply to live in Bemidji State University residence halls. Before signing up, map the trip to 905 Grant Avenue SE at your earliest class time. If you only need temporary lodging for in-person coursework, check short-stay availability for spring 2027 with the housing office.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Practice explaining a fix to another person",
+        "The Student Success Center offers individual and small-group tutoring. Take a technical writing assignment and ask a classmate to follow your explanation without verbal hints. Mark where they hesitate. If you are studying away from Bemidji, check which subjects are available through Tutor.com in D2L.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Compare job postings before choosing a stopping point",
+        "Use Handshake to find a help desk opening and a position involving server work. Highlight the requirements you could demonstrate after the diploma. Ask Career Advancement which work samples could show both technical reasoning and the ability to explain a solution to a frustrated customer.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Questions before committing to both credentials",
+        "Which second-year courses run only once a year? Ask an advisor how a returning student would get back into sequence after working for a term. Find out which classes require a trip to campus and which have distance sections in your intended start term.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "name": "Northwest Technical College",
+    "route": "/colleges/minnesota/northwest-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-12"
+  },
+  "454865": {
+    "description": "Compare radiologic technology and radiation therapy at Cambridge in Delray Beach. Plan for clinical travel, campus-specific aid paperwork and lab visits.",
+    "question": "Does Cambridge’s Palm Beach campus offer both radiologic technology and radiation therapy?",
+    "answer": "Yes. The Delray Beach campus lists separate associate degrees and training labs for both. Radiologic technology focuses on diagnostic imaging. Radiation therapy prepares students to work with cancer patients on a treatment team.",
+    "sources": [
+      [
+        "Palm Beach area campus in Delray Beach",
+        "https://www.cambridgehealth.edu/campus/palm-beach-area-medical-school/"
+      ],
+      [
+        "Radiologic Technology associate degree",
+        "https://www.cambridgehealth.edu/radiologic-technology-program/"
+      ],
+      [
+        "Radiation Therapy associate degree",
+        "https://www.cambridgehealth.edu/radiation-therapy-program/"
+      ],
+      [
+        "Cambridge admissions guidance",
+        "https://www.cambridgehealth.edu/admissions/"
+      ],
+      [
+        "2026–27 catalog and Delray Beach addendum",
+        "https://www.cambridgehealth.edu/tuition-expenses/"
+      ],
+      [
+        "Cambridge financial aid and school codes",
+        "https://www.cambridgehealth.edu/financial-aid/"
+      ],
+      [
+        "Online tutoring and Career Services",
+        "https://www.cambridgehealth.edu/student-resources/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which patient interaction interests you more?",
+        "A radiologic technologist might help a patient through an unfamiliar imaging appointment. A radiation therapist works under a radiation oncologist and may see the same patient repeatedly during treatment. Cambridge describes both programs as taking about two years. Consider which kind of interaction you would like to practice in a lab.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Ask for the Delray Beach requirements",
+        "Cambridge admissions staff can review curriculum choices and enrollment steps. Take the exact degree name to your appointment and open the 2026–27 catalog alongside the Delray Beach addendum. Ask which prerequisites you already meet and which documents must arrive before you can be considered for the next class.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "Which school code goes on the aid application?",
+        "Cambridge lists 040834 for Palm Beach in Delray Beach, shared with Miami and Atlanta. Orlando has a different code. Confirm your program and campus with an aid officer, then ask for a cost breakdown that separates grants, loan offers and expenses you pay directly during clinical training.",
+        [
+          5,
+          0
+        ]
+      ],
+      "daily": [
+        "Allow time for a second commute",
+        "Labs are at the Linton Boulevard campus, but Cambridge works with clinical partners across South Florida. Time your trip to 5150 Linton Boulevard, Suite 340. Before setting a work schedule, ask how much notice students get about clinical locations and whether an assignment can change during a term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I review a difficult concept?",
+        "The Delray Beach library has case studies and audiovisual resources, and students can meet instructors there for help. Bring a question from a recent lab to that meeting. For a week when travel limits your campus time, check the online tutoring options and archived sessions.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Check the route from graduation to a first interview",
+        "Ask Career Services about employer requirements during the application process. If you choose radiation therapy, discuss how graduates prepare for the registry examination. Use the student portal’s interview resources to practice describing your clinical responsibilities without sharing identifying information about patients.",
+        [
+          0,
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring the same question to both labs",
+        "How does an instructor evaluate communication with a nervous patient? Ask to compare the first supervised exercise in each lab. Find out how students get feedback before their clinical assignments and when they can practice a difficult skill again.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    },
+    "name": "Cambridge College of Healthcare & Technology",
+    "route": "/colleges/florida/cambridge-college-of-healthcare-and-technology-454865/",
+    "status": "complete",
+    "checked": "2026-12-12"
+  },
+  "486239": {
+    "description": "Compare San Ignacio University’s hospitality degrees in Doral. Check the credit difference, admissions paperwork and how to combine classes with event work.",
+    "question": "How do San Ignacio University’s two hospitality degrees differ?",
+    "answer": "The associate degree covers 60 credits with a focus on hotels, restaurants and events. The 120-credit bachelor’s also highlights revenue management and marketing. Ask for a written credit comparison if you plan to earn the shorter degree first.",
+    "sources": [
+      [
+        "Hospitality Management bachelor’s degree",
+        "https://sanignaciouniversity.edu/en/programa/bachelors-degrees/hospitality-management/"
+      ],
+      [
+        "Hospitality Management associate degree",
+        "https://sanignaciouniversity.edu/en/programa/associate-degrees/hospitality-management/"
+      ],
+      [
+        "Admission process and document review",
+        "https://sanignaciouniversity.edu/en/admision/proceso-de-admision/"
+      ],
+      [
+        "San Ignacio financial aid instructions",
+        "https://sanignaciouniversity.edu/en/admision/matricula/ayuda-financiera/"
+      ],
+      [
+        "Doral address and contact hours",
+        "https://sanignaciouniversity.edu/contactanos/"
+      ],
+      [
+        "SIU Student Club and university life",
+        "https://sanignaciouniversity.edu/en/vida-universitaria/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather run an event or set its price?",
+        "Think about a hotel hosting a wedding on a busy weekend. One problem is coordinating the dinner and guest arrivals. Another is deciding how many rooms to set aside at a group rate. Compare how the two hospitality programs teach those decisions and ask to see examples of student work.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I prepare for the admissions meeting?",
+        "San Ignacio directs prospective students to arrange an appointment to discuss their program. Undergraduate applicants need a high school diploma or equivalent. If your records come from outside the United States, ask which documents need evaluation by a NACES member, what translation is necessary and what you will pay.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Build a budget for each degree",
+        "Ask Financial Services for separate estimates covering 60 and 120 credits. San Ignacio lists 042169 as its FAFSA code. Match the grants in your offer to the terms they cover. If you plan to work in hospitality between degrees, ask how a break would affect your funding when you return.",
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      "daily": [
+        "Map the commute to Doral",
+        "The university lists its Miami-area campus at 3905 NW 107th Avenue, Suite 301, in Doral. Use that address when checking a trip to a hotel or restaurant job. Confirm the actual class location and meeting times before assuming that the office’s published hours describe your course schedule.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Try helping with a smaller event first",
+        "The Student Club holds sports and social activities on and off campus. Ask how a new member could help with registration or guest communication. International students can also ask the university’s support team about joining activities while settling into a new academic routine.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Show an employer how you make choices",
+        "Prepare two sample bookings for the same meeting space. Explain how changing the guest count affects staffing, food costs and expected revenue. Ask a hospitality instructor which figures a hotel manager would want to see and how a recent graduate might demonstrate that reasoning during an interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Questions for an appointment on NW 107th Avenue",
+        "Can students work on a real event before they finish the associate degree? Which bachelor’s assignments use hotel revenue figures? Ask to compare a typical week in each program and confirm the language of instruction for the sections you hope to take.",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    },
+    "name": "San Ignacio University",
+    "route": "/colleges/florida/san-ignacio-university/",
+    "status": "complete",
+    "checked": "2026-12-12"
+  },
+  "214689": {
+    "name": "Pennsylvania State University-Penn State Altoona",
+    "route": "/colleges/pennsylvania/pennsylvania-state-university-penn-state-altoona/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore the rail transportation engineering BS at Penn State Altoona, from early math and science courses to the summer research program and senior showcase.",
+    "question": "When do the rail engineering courses begin in Penn State Altoona’s suggested plan?",
+    "answer": "The first courses with the RTE prefix appear in the third year of the sample plan. Earlier semesters build the math, physical science and engineering background for that work. Ask an adviser how your starting math placement affects the sequence.",
+    "sections": {
+      "path": [
+        "Is there a way to explore rail research earlier?",
+        "Altoona describes a ten-week summer research program for undergraduate students in engineering and related fields. Projects can involve sensing, sustainable materials and data analysis. Ask which openings suit students who have completed introductory physics and which require more experience with programming or modeling.",
+        [
+          7,
+          0
+        ]
+      ],
+      "admission": [
+        "Could I transfer after starting engineering elsewhere?",
+        "Altoona treats students who have attempted or completed at least 18 credits after high school at a regionally accredited college as transfers. Request official records from every institution where you attempted coursework. Compare your math and lab courses with the rail plan before estimating the semesters left.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Do I need to file another application for campus scholarships?",
+        "Penn State Altoona lists campus scholarships for incoming and continuing students that require no separate application. The financial aid office decides eligibility. Build a budget from confirmed awards and ask how a change in your planned course load would affect aid for the following semester.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How do I get from Ivyside to downtown?",
+        "Amtran connects the two parts of campus during the day and evening. If you plan to arrive by rail or intercity bus, start a practice trip at the Altoona Transportation Center on 11th Avenue. Check the return connection against the end of an afternoon lab.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I work on a difficult problem set?",
+        "Free tutoring is based in room 125 on the first floor of Eiche Library. Ask which math and science courses are covered this term. Bring your drawing or calculation along with the problem statement so the tutor can help you identify where your reasoning changed direction.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I compare field and office work?",
+        "Use Nittany Lion Careers to compare internships involving site observations with postings focused on data analysis. Through LionLink, look for someone who has tried both. Ask how much travel each role involves and what a supervisor expects a student to document by the end of a shift.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask about a senior project?",
+        "Altoona’s December 2026 Engineering Showcase announcement included rail transportation engineering capstones. Ask to see a recent team’s initial brief and final presentation. Find out who defined the problem, how the team tested a proposed change and what it learned from the organization involved.",
+        [
+          1
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Altoona rail engineering degree plan",
+        "https://bulletins.psu.edu/undergraduate/colleges/altoona/rail-transportation-engineering-bs/rail-transportation-engineering-bs_suggestedacademicplantext.pdf#page=1"
+      ],
+      [
+        "December 2026 Engineering Showcase notice",
+        "https://www.psu.edu/news/altoona/story/penn-state-altoona-host-fall-2026-engineering-showcase-dec-11"
+      ],
+      [
+        "Transfer application documents",
+        "https://altoona.psu.edu/transfer-students/admissions-process"
+      ],
+      [
+        "Altoona scholarship review",
+        "https://altoona.psu.edu/tuition-financial-aid/scholarships-awards"
+      ],
+      [
+        "Ivyside and downtown transportation",
+        "https://altoona.psu.edu/downtown/parking-transportation"
+      ],
+      [
+        "Eiche Library tutoring",
+        "https://altoona.psu.edu/student-success/student-success-center/tutoring"
+      ],
+      [
+        "Internship search resources",
+        "https://altoona.psu.edu/student-success/student-success-center/academic-internships/student-resources"
+      ],
+      [
+        "Rail infrastructure research program",
+        "https://altoona.psu.edu/academics/bachelors-degrees/rail-transportation-engineering/smart-sustainable-infrastructure-using-rail-living-laboratory"
+      ]
+    ]
+  },
+  "214801": {
+    "name": "Pennsylvania State University-Penn State Abington",
+    "route": "/colleges/pennsylvania/pennsylvania-state-university-penn-state-abington/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan for the 480-hour human services internship at Penn State Abington, including grade requirements, the Rydal shuttle and the effect on paid work.",
+    "question": "How much of the semester would I spend at an internship in Penn State Abington’s rehabilitation and human services major?",
+    "answer": "The major requires a full semester internship worth 12 credits and totaling 480 hours. Spread evenly across 15 weeks, that would be 32 hours a week at the placement before adding travel. Ask your proposed site about its actual schedule.",
+    "sections": {
+      "path": [
+        "Would I prefer counseling or running a program?",
+        "Abington lists graduate pathways in clinical or school counseling and healthcare administration. Think about a family struggling to reach an appointment. Would you want to work directly with them on obstacles or redesign the way the agency schedules visits? Ask how the undergraduate coursework prepares students for both roles.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which credits matter if I am transferring?",
+        "Abington uses an 18-credit threshold for transfer applicants based on college work after high school. The internship has a later checkpoint of 105 credits, a minimum 2.0 GPA and at least a C in each RHS class. Review transferred courses with an adviser against those requirements.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Could I keep my regular job during placement?",
+        "Abington explains that internships can be paid or unpaid and some organizations offer stipends. Use the hours your employer can actually accommodate to estimate lost wages. If you enter as a first-year student, scholarship review is automatic, but confirm any renewal terms for the internship semester.",
+        [
+          6,
+          3
+        ]
+      ],
+      "daily": [
+        "Would a Friday evening class work with the train?",
+        "The fall 2026 and spring 2027 timetable lists the last Friday shuttle from campus to Rydal Train Station at 6:10 p.m. Check that departure against the end of class and the train connection. Plan a separate route for an internship away from campus.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get feedback on my writing?",
+        "The Chaiken Center provides Starfish scheduling instructions for both tutoring and writing appointments. Bring an assignment prompt and a fictional case example. Ask a reader to point out where your description shifts from an observation to an assumption about the person you are describing.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How should I compare two placement offers?",
+        "Abington expects the setting to reflect your professional goals. Ask each supervisor how often you would observe staff, work with clients and receive feedback. Check with your adviser that the duties fit the major before choosing the agency that offers the easier commute.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What should I ask a senior during a visit?",
+        "Request a realistic account of the first month at a placement. Which classroom assignment helped most, when did responsibilities increase and how did they track their hours? Ask what arrangements they made with the site when a holiday interrupted the regular workweek.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Abington rehabilitation and human services degree",
+        "https://www.abington.psu.edu/academics/majors-at-abington/rehabilitation-human-services"
+      ],
+      [
+        "RHS internship eligibility",
+        "https://www.abington.psu.edu/academics/majors-at-abington/rehabilitation-human-services/rhs-internship"
+      ],
+      [
+        "Abington transfer applicant criteria",
+        "https://www.abington.psu.edu/admissions/who-are-you/transfer-students"
+      ],
+      [
+        "Incoming first-year scholarship review",
+        "https://www.abington.psu.edu/tuition-financial-aid/merit-scholarships-first-year-students"
+      ],
+      [
+        "Fall 2026 and spring 2027 shuttle schedule",
+        "https://www.abington.psu.edu/campus-life/parking-and-transportation/bus-van-transportation/bus-van-schedules"
+      ],
+      [
+        "Chaiken Center tutoring",
+        "https://www.abington.psu.edu/academics/academic-support/chaiken-center-student-success/tutoring"
+      ],
+      [
+        "Internship pay and planning",
+        "https://www.abington.psu.edu/campus-life/careers/students-alumni/internships/faq"
+      ]
+    ]
+  },
+  "461865": {
+    "name": "Best Care College",
+    "route": "/colleges/new-jersey/best-care-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare practical nursing and the LPN to RN bridge at Best Care College in East Orange, with questions about recent employment, class hours and clinical travel.",
+    "question": "Can I enter Best Care College’s registered nursing degree straight from high school?",
+    "answer": "No. The associate program is an LPN to RN bridge. Best Care requires a current practical nursing license and documentation of three months of full-time LPN work within the past two years, among other requirements. Newcomers can investigate the separate practical nursing program.",
+    "sections": {
+      "path": [
+        "How quickly would I move from class into clinical work?",
+        "The practical nursing curriculum lists 1,500 hours over 52 weeks, excluding holidays and vacation. The first level already includes 105 clinical hours in Fundamentals of Practical Nursing. Ask for a sample week showing how clinical time fits around anatomy, classroom instruction and laboratory sessions.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Would my current nursing experience qualify for the bridge?",
+        "Request an official transcript from your practical nursing program and check whether it meets Best Care’s approval or accreditation criteria. If your working hours have varied, ask what employment records the college will accept. The bridge also includes a preadmission exam and an interview.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What expenses come before the first class?",
+        "The practical nursing page lists a $2,000 initial payment covering items including books, uniforms and lab fees. The bridge has a different payment schedule. Request the current agreement for your program, ask which aid sources apply and set aside money for later examination costs.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Can I plan around an evening job?",
+        "Best Care advertises day and evening practical nursing classes. Check the trip to 68 South Harrison Street in East Orange, then ask where clinical sessions meet. Get the earliest reporting time for those sessions before promising an employer that all your mornings will be free.",
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help outside class?",
+        "The college resources page links its library and open materials for nursing fundamentals and other subjects. Ask a faculty member which resource matches the first unit and how students arrange a study group or individual feedback when a work shift prevents them from staying after class.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What comes after finishing practical nursing?",
+        "The program prepares graduates to sit for the NCLEX-PN. Ask how graduates move from completing classes to applying for their first positions. If the bridge is a longer-term goal, discuss how to document qualifying employment before counting on an immediate return to school.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "What should I confirm before traveling for an interview?",
+        "Call the East Orange office to confirm your program, available seats and next start date. Ask for a written explanation of the attendance and makeup policies. For the bridge, Best Care lists extra costs for making up missed clinical experiences. Ask how soon another clinical slot might become available.",
+        [
+          3,
+          2,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "East Orange programs and class formats",
+        "https://www.bestcarecollege.edu/"
+      ],
+      [
+        "Practical nursing hours and fee schedule",
+        "https://www.bestcarecollege.edu/licensed-practical-nursing-program"
+      ],
+      [
+        "LPN to RN admission and expenses",
+        "https://www.bestcarecollege.edu/associate-of-science-in-registered-nursing"
+      ],
+      [
+        "East Orange office contact details",
+        "https://www.bestcarecollege.edu/contact"
+      ],
+      [
+        "College library and open learning resources",
+        "https://www.bestcarecollege.edu/resources"
+      ]
+    ]
+  },
+  "482556": {
+    "name": "DeVry University-New Jersey",
+    "route": "/colleges/new-jersey/devry-university-new-jersey/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an evening schedule at DeVry University’s Iselin location and check which classes meet in person, how credits transfer and what support is available online.",
+    "question": "Can I complete every class in person at DeVry University’s Iselin location?",
+    "answer": "Do not count on an entirely classroom-based schedule. DeVry describes online and hybrid study in New Jersey. Hybrid students come to campus during selected weeks, and the university says substantial online coursework is required even in site-based programs.",
+    "sections": {
+      "path": [
+        "How can I tell whether Technical Management fits?",
+        "DeVry’s Technical Management bachelor’s curriculum allows qualifying earlier coursework to fill elective space. Compare that flexibility with the depth you want in project management or finance. Ask Iselin staff which courses in your preferred specialization actually meet locally before choosing it for the classroom experience.",
+        [
+          2,
+          0
+        ]
+      ],
+      "admission": [
+        "Can work training change my graduation plan?",
+        "DeVry offers a free transcript evaluation and considers eligible prior learning, including professional certifications and workplace training. Bring the record of what you completed. Ask for a list separating credits applied to requirements from credits applied to electives, then identify the courses you still need.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What cost would decrease if I transferred more credits?",
+        "Start with your remaining credit hours and the rate for your program. DeVry’s attendance estimate also includes living costs and transportation. Ask Student Central how a shorter schedule would affect scholarships and grants and which fees or supplies would still be due in the first session.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Could I reach class after work?",
+        "Iselin lists typical weekday class hours between 6 and 10 p.m. and free parking on the premises. Drive to 517 Route 1 South at rush hour and time the walk from parking to Suite 1000. Check the return trip separately if someone else needs the car.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "How would I meet classmates between campus weeks?",
+        "The Iselin commons has booths for small meetings, computers and a printer. Agree on a place to review group work when everyone is in the building. For individual help from home, the library describes how to reach Tutor.com through the Tutoring tab in Canvas.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "What could I ask a career adviser to review?",
+        "DeVry offers individual coaching for résumés, interviews and job searches. Bring a project you helped coordinate at work and a posting for a role you want. Practice explaining one decision you owned and ask which skills you should demonstrate in a future course project.",
+        [
+          7,
+          2
+        ]
+      ],
+      "visit": [
+        "When would a visit be most useful?",
+        "Advisers meet on campus during selected weeks of each session. Arrange a visit when an adviser is available and bring a sample work calendar. Ask them to mark the actual classroom dates for two prospective courses and show how online participation fits between meetings.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Iselin class times and student facilities",
+        "https://www.devry.edu/about/campus-locations/new-jersey/iselin.html"
+      ],
+      [
+        "New Jersey study formats",
+        "https://www.devry.edu/about/campus-locations/new-jersey.html"
+      ],
+      [
+        "Technical Management bachelor’s curriculum",
+        "https://www.devry.edu/online-programs/bachelors-degrees/technical-management.html"
+      ],
+      [
+        "DeVry transfer evaluations",
+        "https://www.devry.edu/admissions/transfer-applicants.html"
+      ],
+      [
+        "Tuition and estimated expenses",
+        "https://www.devry.edu/tuition-financial-aid/tuition-and-expenses.html"
+      ],
+      [
+        "Financial assistance options",
+        "https://www.devry.edu/tuition-financial-aid/financial-aid.html"
+      ],
+      [
+        "Library tutoring access",
+        "https://libguides.devry.edu/main/tutoring"
+      ],
+      [
+        "Individual career coaching",
+        "https://www.devry.edu/career-resources/career-services.html"
+      ]
+    ]
+  },
+  "212656": {
+    "name": "Geneva College",
+    "route": "/colleges/pennsylvania/geneva-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore engineering projects at Geneva College in Beaver Falls, including work with local clients, transfer scholarship terms and internship credit.",
+    "question": "Can Geneva College engineering students work on a problem for a local business?",
+    "answer": "Yes. The Pinkerton Center for Technology Development connects science and engineering students and instructors with organizations that need technical help. Geneva also describes industry sponsorship of senior design and classroom projects.",
+    "sections": {
+      "path": [
+        "Would I prefer a client brief or a competition?",
+        "The engineering department describes projects ranging from bridge improvements to Solar Splash, where students design, build and race boats. Compare the appeal of improving a design against a fixed set of racing rules with the challenge of discovering what a local client actually needs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "If I arrive with junior standing, can I start advanced engineering courses?",
+        "Geneva bases class standing on accepted credits. The registrar separately decides which courses meet degree requirements and which count as electives. Ask a faculty adviser to mark any gaps in your math and engineering sequence before using junior status to predict a graduation date.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I read the four-year scholarship figures?",
+        "For transfer students entering in 2027–28, Geneva lists the Tower Scholarship at $13,500 a year for cumulative transfer GPAs from 3.00 through 3.49. Ask how many terms of funding you could use based on your own remaining requirements and what renewal conditions apply.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which walks should I try in Beaver Falls?",
+        "Use the campus map to walk from a residence under consideration, such as Clarke Hall, to the Science and Engineering Building. Add a stop at the Rapp Technical Design Center. Check whether you could get to the dining hall in Alexander Hall between project meetings.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where could I find help with the first calculation I miss?",
+        "Geneva provides free peer tutoring for most undergraduate courses to students enrolled in them. Request a tutor through the Student Success Center in myGeneva. Bring an example where the result seems implausible and ask how to check your units before redoing the whole calculation.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Should I take an internship for credit?",
+        "Geneva describes both credit and noncredit options. Qualifying students seeking credit need the registrar’s Internship 493 form. Before signing an offer, ask which academic requirement the experience would satisfy, who would supervise the work and what you could include in a portfolio afterward.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask to see from a past team?",
+        "Request an early sketch and a later prototype from a sponsored project. Ask what changed after the first client meeting, how the team tested its assumptions and whether the students were able to observe the design in use after handing it over. Find out who made the final presentation.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Engineering projects and the Pinkerton Center",
+        "https://www.geneva.edu/dept/engineering/"
+      ],
+      [
+        "Transfer credit policy",
+        "https://www.geneva.edu/admissions/transfers/transfer_policy"
+      ],
+      [
+        "2027–28 scholarship schedule",
+        "https://www.geneva.edu/financial-aid/scholarships-grants"
+      ],
+      [
+        "Beaver Falls campus map",
+        "https://www.geneva.edu/about-geneva/campus_map"
+      ],
+      [
+        "Residence hall directory",
+        "https://www.geneva.edu/student-life/residence-life/residence-halls/"
+      ],
+      [
+        "Peer tutoring requests",
+        "https://www.geneva.edu/student-life/academic-support/peer-tutoring"
+      ],
+      [
+        "Internship credit procedures",
+        "https://www.geneva.edu/calling-career/pages/career-internship"
+      ]
+    ]
+  },
+  "190840": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan a Dutchess Community College start in Poughkeepsie with a SUNY New Paltz teaching goal, including admissions, advising and living on campus.",
+    "question": "Can I start at Dutchess Community College and transfer to SUNY New Paltz for teaching?",
+    "answer": "SUNY New Paltz lists Dutchess as a joint teacher education partner. Ask both colleges for the current course plan for your intended grade level and subject before registering at Dutchess. Confirm the requirements for entering the teaching program separately.",
+    "sections": {
+      "path": [
+        "Which associate degree would advance my teaching goal?",
+        "Dutchess offers AA, AS and AAS degrees as well as certificates. Start with the age group you hope to teach. Ask an adviser to match that goal to a specific degree and identify courses that would build depth in a subject you might teach later.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What do I need to do before registration?",
+        "Choose the new and transfer student application if you are seeking a degree or certificate. Dutchess recommends using a personal email address because a high school account may block messages. Schedule an admissions conversation for application questions and contact the Academic, Career and Transfer Center for registration help.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Which costs could a transfer agreement reduce?",
+        "A June 2022 announcement described an application fee waiver for qualifying Dutchess graduates applying to New Paltz. Confirm whether the waiver still applies to your entry term. For the larger tuition expense, compare grants and scholarships at Dutchess with a separate aid estimate for the bachelor’s years.",
+        [
+          4,
+          2
+        ]
+      ],
+      "daily": [
+        "Would I want to live on Pendell Road?",
+        "Dutchess has a suite-style residence hall at its Poughkeepsie campus. Compare a day commuting to 53 Pendell Road with living near classes and staying for a club meeting. Include the cost of meals and the trip home on weekends if you expect to work there.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "How could I return to school while working?",
+        "Dutchess offers admissions appointments by video, phone or on campus. Adults ages 25 to 55 can also look into evening Project Advance sessions. Bring a list of times you can reliably attend class and ask which first-semester requirements have sections that fit those hours.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "How can I prepare for classroom experience?",
+        "Ask the joint teacher education advisers when students first observe a classroom and who arranges school visits. If you already work with children, bring a description of your duties. Find out what experience the program recognizes and which assignments must take place in a supervised school setting.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What would make a visit useful before I enroll?",
+        "Take a sample first-year schedule to the Academic, Career and Transfer Center. Ask which course you could move if a section fills. Then ask how to reach a New Paltz adviser to verify that the replacement would keep your teaching plans on track.",
+        [
+          1,
+          4,
+          5
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "SUNY overview of Dutchess Community College",
+        "https://www.suny.edu/campuses/dutchess/?view=ada"
+      ],
+      [
+        "DCC admissions appointments and Project Advance",
+        "https://connect.sunydutchess.edu/portal/virtual_meeting"
+      ],
+      [
+        "DCC campus life and aid for families",
+        "https://info.sunydutchess.edu/parent/"
+      ],
+      [
+        "Dutchess application types",
+        "https://connect.sunydutchess.edu/apply/"
+      ],
+      [
+        "SUNY New Paltz transfer agreement from 2022",
+        "https://sites.newpaltz.edu/news/2022/06/dutchess-cc-transfer-agreement/"
+      ],
+      [
+        "New Paltz articulation and teacher education partners",
+        "https://www.newpaltz.edu/acadaff/articulation/"
+      ]
+    ],
+    "name": "Dutchess Community College",
+    "route": "/colleges/new-york/dutchess-community-college/"
+  },
+  "190983": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan an undergraduate research experience at Elmira College, from Term III fieldwork and project approval to transfer credits and internship interviews.",
+    "question": "Can I do field research through Elmira College’s spring Term III?",
+    "answer": "Yes. Elmira describes faculty-led travel opportunities for field research in subjects including biology, environmental science and the social sciences. Ask which courses are running in your spring term and what the trip would cost beyond tuition.",
+    "sections": {
+      "path": [
+        "Would I enjoy collecting evidence away from campus?",
+        "Elmira gives the example of sampling plants and animals while studying Caribbean ecology. Compare that kind of field course with joining a faculty research project closer to home. Ask where your responsibility begins, how the group records observations and what analysis you would complete after returning.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How much time would a transfer student have for research?",
+        "Elmira requires at least 30 credits completed at the college, including at least 15 in the major. Entering as a junior can still mean more than 60 credits remain. Have the department mark prerequisite courses on a term calendar before choosing a research semester.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Could an extra spring course increase my bill?",
+        "Elmira’s 2026–27 tuition page lists a 7.5-credit threshold for additional charges during Term III. Price the proposed spring schedule with the bursar. Separate extra tuition from transportation and lodging, then ask which expenses a financial aid award can cover and when trip deposits are due.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Where could I work between classes as a commuter?",
+        "Elmira directs commuters to Campus Safety at 710 Park Place for parking permits and ID cards. Watson 106 has seating and a refrigerator. Walk from your likely parking lot to that room and the library to see whether you could stay on campus through an afternoon research meeting.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who can help before I interview people for a project?",
+        "Talk with a faculty mentor about the Human Research Review Board before contacting participants. Elmira requires advance approval for human subjects research intended for public presentation, even when participants cannot be identified in the analysis. A student conference can matter when deciding which review you need.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "How would I explain a research project in an interview?",
+        "Bring a poster or a short project summary to Career Services. Ask for a practice interview in which you explain an unexpected result to someone outside the field. Use Elmira’s AlumniFire network to learn which local employers value data collection, presentation or project coordination skills.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at a student research presentation?",
+        "Find a project that interests you and ask how the student first approached the faculty mentor. Did the group set the question together? Ask how often they met, what they did when evidence was missing and which course prepared the student to present the results.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Elmira student research and fieldwork",
+        "https://www.elmira.edu/academics/research-at-ec"
+      ],
+      [
+        "Transfer degree requirements",
+        "https://www.elmira.edu/admissions/transfer-admissions"
+      ],
+      [
+        "Undergraduate tuition and costs",
+        "https://www.elmira.edu/affordability/undergraduate-tuition-aid/undergraduate-tuition-and-costs"
+      ],
+      [
+        "Commuter resources and spaces",
+        "https://www.elmira.edu/life-at-elmira/commuting-at-elmira"
+      ],
+      [
+        "Academic support and research review",
+        "https://www.elmira.edu/academics/academic-resources/academic-support/overview"
+      ],
+      [
+        "Career and Professional Development",
+        "https://www.elmira.edu/success-after-elmira/career-professional-development/overview"
+      ]
+    ],
+    "name": "Elmira College",
+    "route": "/colleges/new-york/elmira-college/"
+  },
+  "191719": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore Hudson Valley Community College’s Dental Hygiene AAS in Troy, including selective admission, supervised clinic time, commuting and science tutoring.",
+    "question": "When do Hudson Valley Community College dental hygiene students start seeing patients?",
+    "answer": "Students must demonstrate laboratory competency before treating patients at the Robert H. Hill II Dental Hygiene Clinic in Troy. Instructors supervise and evaluate their work throughout patient appointments, and a dentist is present during clinic sessions.",
+    "sections": {
+      "path": [
+        "How much of this degree involves talking with patients?",
+        "The Dental Hygiene AAS combines preventive care with patient education. Think about explaining a new routine to someone who is anxious about a dental visit. Ask how students learn to check understanding while still completing the technical tasks evaluated in the lab and clinic.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Which science courses would count in selection?",
+        "Hudson Valley publishes a ranking form for this competitive program. It identifies a five-year window for science course points and lists microbiology among the subjects considered. Bring completion dates and grades to admissions, especially for coursework taken elsewhere. Ask which equivalents have been approved before repeating a course.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "What should I settle before using the resident rate?",
+        "The Cashier’s Office requires a valid Certificate of Residence on file for resident tuition. Ask which documents establish your permanent address and when the certificate needs renewal. Then request a program budget that separates instructional charges from clinical supplies and ask which costs qualify for aid.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Could I get to the clinic reliably from an apartment?",
+        "Hudson Valley directs students to off-campus housing. The clinic lists nearby bus lines and free parking in Troy. Check your route against the time students need to arrive for preparation. A ride that works for a patient appointment could still leave you late for setup.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "How could I fit tutoring around a clinic block?",
+        "The Science Study Center lists in-person tutoring for biology and chemistry. Check the current subject schedule before arranging a standing study group. Ask classmates to bring one difficult concept each and take the unresolved questions to a tutor while there is still time for another practice session.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can I pursue a bachelor’s degree later?",
+        "The college describes articulation agreements for Dental Hygiene graduates who want to continue beyond the associate degree. Ask which programs currently accept your clinical credits. If you plan to practice outside New York, review the college’s professional licensure disclosures for that destination before choosing a route.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What would a full teaching appointment look like?",
+        "The Hill clinic advises patients to allow two and a half hours. Ask how much additional time students spend preparing and documenting a session. Find out what happens to a student’s clinical schedule when a patient cancels and how instructors arrange feedback afterward.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Supervision at the dental hygiene clinic",
+        "https://www.hvcc.edu/dept-academic/health/dhy-clinic/index.html"
+      ],
+      [
+        "Dental Hygiene AAS and professional preparation",
+        "https://www.hvcc.edu/programs/all/health/dental-hygiene-aas/"
+      ],
+      [
+        "Certificate of Residence",
+        "https://www.hvcc.edu/cashier/cor/index.html"
+      ],
+      [
+        "Off-campus housing in Troy",
+        "https://www.hvcc.edu/campuslife/housing/index.html"
+      ],
+      [
+        "In-person science tutoring",
+        "https://www.hvcc.edu/studentservices/academic-support/learning-centers/inperson-tutoring.html"
+      ],
+      [
+        "Dental hygiene admissions ranking form",
+        "https://www.hvcc.edu/programs/all/health/pdfs/dhy-admissionsranking.pdf"
+      ],
+      [
+        "Hill clinic location and appointment length",
+        "https://www.hvcc.edu/dept-academic/health/dhy-clinic/location-hours.html"
+      ]
+    ],
+    "name": "Hudson Valley Community College",
+    "route": "/colleges/new-york/hudson-valley-community-college/"
+  },
+  "196699": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Explore SUNY Ulster’s Environmental Studies AS in Stone Ridge, including field research, the resident tuition deadline and planning a transfer into science.",
+    "question": "Can I try environmental field research at SUNY Ulster before transferring?",
+    "answer": "Yes. The Environmental Studies AS includes opportunities for field research with the New York City Department of Environmental Protection. Ask the department which projects are open to your class and how to apply for a separate internship.",
+    "sections": {
+      "path": [
+        "What would I study beyond fieldwork?",
+        "The 64-credit Environmental Studies AS includes biology, chemistry and mathematics. If you like the idea of collecting water samples, ask how much time you would also spend analyzing measurements in a lab or interpreting results on a computer. Compare those tasks with the work you enjoy outdoors.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How do I plan for a second transfer?",
+        "Students who took college courses after high school should follow the transfer application instructions and submit official transcripts from each college. Ask SUNY Ulster to identify remaining science prerequisites. Then have your intended bachelor’s program review the proposed courses before you commit to a sequence.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Can I budget for resident tuition outside Ulster County?",
+        "New York residents from other counties need a Certificate of Residence. SUNY Ulster gives a submission window from two months before the first day of classes through 30 days afterward. Check the county application process early and ask Student Accounts how a pending certificate affects your bill after aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Where would my field day start?",
+        "Use 491 Cottekill Road for the main campus in Stone Ridge. Check the campus map for parking near your first class, then ask where a field group actually meets. If you share a car, confirm both the departure time and the latest likely return before committing to a ride.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Can I get help planning a science-heavy term?",
+        "Visit the Center for Academic Planning and Support in Vanderlyn Hall, room 247. Bring a week of lab due dates and your work schedule. Ask which peer or professional staff can help with a quantitative assignment and whether a recurring session would fit between classes.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What would a field technician need to demonstrate?",
+        "SUNY Ulster identifies wetland and laboratory technician roles as possibilities. Ask the department about its DEP internship opportunities and which procedures students can practice under supervision. Find out whether you could keep a sample field log or analysis to explain your work during a future interview.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I ask about junior standing?",
+        "Graduates have transferred as juniors to destinations including SUNY New Paltz and SUNY College of Environmental Science and Forestry. Ask to compare two recent transfer plans. Which lab courses satisfied requirements for the major at each destination, and which arrived as elective credit?",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Environmental Studies AS and field research",
+        "https://www.sunyulster.edu/learn-at-suny-ulster/areas-of-study/math-science/environmental-studies.php"
+      ],
+      [
+        "Applying with prior college work",
+        "https://www.sunyulster.edu/apply-aid/how-to-apply/index.php"
+      ],
+      [
+        "Tuition and residence certificates",
+        "https://www.sunyulster.edu/apply-aid/tuition-fees/"
+      ],
+      [
+        "Stone Ridge campus directions and maps",
+        "https://www.sunyulster.edu/apply-aid/visit-us/visit-campus.php"
+      ],
+      [
+        "SUNY Ulster and DEP internship opportunities",
+        "https://www.sunyulster.edu/"
+      ],
+      [
+        "Center for Academic Planning and Support",
+        "https://www.sunyulster.edu/student-support/academic-support/center-academic-planning-support-caps/index.php"
+      ]
+    ],
+    "name": "Ulster County Community College",
+    "route": "/colleges/new-york/ulster-county-community-college/"
   }
 }
