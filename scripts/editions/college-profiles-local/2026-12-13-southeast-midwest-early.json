@@ -1,0 +1,637 @@
+{
+  "144175": {
+    "name": "City Colleges of Chicago-Olive-Harvey College",
+    "route": "/colleges/illinois/city-colleges-of-chicago-olive-harvey-college/",
+    "status": "complete",
+    "description": "Compare automotive and diesel training at Olive-Harvey College in Chicago, check math placement and plan a Saturday commute to the Woodlawn campus.",
+    "checked": "2026-12-13",
+    "question": "Can I start with a certificate in auto repair at Olive-Harvey and keep the degree open?",
+    "answer": "Yes. Olive-Harvey offers basic and advanced certificates in Automotive Technology and an associate degree. Ask an advisor to mark the courses shared by all three so your first semester works for either a job search or a longer stay in school.",
+    "sources": [
+      [
+        "Olive-Harvey Automotive Technology",
+        "https://www.ccc.edu/olive-harvey/departments/automotive-technology/"
+      ],
+      [
+        "Credit admissions and placement",
+        "https://www.ccc.edu/olive-harvey/departments/admissions/"
+      ],
+      [
+        "Olive-Harvey Financial Aid",
+        "https://www.ccc.edu/olive-harvey/departments/financialaid/"
+      ],
+      [
+        "Woodlawn campus directions",
+        "https://www.ccc.edu/olive-harvey/menu/getting-there/"
+      ],
+      [
+        "Tutoring locations and appointments",
+        "https://www.ccc.edu/olive-harvey/departments/Tutoring/"
+      ],
+      [
+        "Transportation programs at Olive-Harvey",
+        "https://www.ccc.edu/olive-harvey/departments/College-to-Careers-Program/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which vehicles would I work on?",
+        "Automotive Technology covers passenger cars, SUVs and light trucks. Olive-Harvey also has a separate Diesel Technology program. If a fleet job interests you, bring a description of the vehicles that employer services and ask which program gives you practice on those systems.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Will my earlier math course count for placement?",
+        "After you apply, an admissions specialist can review your college transcript. A C or better in an equivalent math or English course may qualify you for a placement exemption. Check each subject separately against the automotive department’s entry requirements before choosing classes at orientation.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much would the first set of classes cost?",
+        "Tuition depends on the credits you take each term. Bring two possible course loads to Financial Aid in the One-Stop Student Center, room 1410. Ask which grants apply to the particular certificate you want and what you would owe before buying tools or supplies.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Can I get to a Saturday shop class?",
+        "Automotive sections can meet on Saturdays. Check the actual section time against weekend service on CTA routes 28 and 106. Drivers enter from 103rd Street, even though the college has a Woodlawn Avenue address. Lot B is the second lot from that entrance.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I brush up on math?",
+        "Take a measurement problem you tried on your own to the Math Emporium in room 3115. Olive-Harvey offers free tutoring and lists appointments and drop-in options in Navigate. Online sessions could spare you another trip to campus between shop days.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How would I show a shop what I can do?",
+        "The department names service technician and mechanic roles as options. Ask an instructor which diagnostic assignments you can save. A short explanation of a symptom, the checks you made and what you found could give you a concrete example to discuss in an interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "When does each student get a turn in the shop?",
+        "Ask to see where beginning automotive students practice diagnosis. How many people share a vehicle during a typical session? Who checks your work before you move on to another system? If you have to miss a Saturday, when could you repeat the hands-on work before the next class builds on it?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "144740": {
+    "name": "DePaul University",
+    "description": "Compare DePaul’s two Chicago Quarter options, time the trip between Lincoln Park and the Loop, and plan tuition and internship credit around the quarter calendar.",
+    "route": "/colleges/illinois/depaul-university/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do I need to arrive early for DePaul’s Chicago Quarter?",
+    "answer": "Only one of the two course formats starts early. Discover Chicago opens with five days of fieldwork before autumn classes begin. Explore Chicago fits the regular ten-week calendar and includes at least three excursions.",
+    "sources": [
+      [
+        "Discover and Explore Chicago",
+        "https://academics.depaul.edu/liberal-studies/first-year-program/Pages/chicago-quarter.aspx"
+      ],
+      [
+        "Transfer admission",
+        "https://www.depaul.edu/admission/transfer-student-admission"
+      ],
+      [
+        "Undergraduate tuition and fees",
+        "https://www.depaul.edu/tuition-and-aid/undergraduate-tuition-and-fees"
+      ],
+      [
+        "Travel between campuses",
+        "https://www.depaul.edu/student-life/chicago/get-around-chicago"
+      ],
+      [
+        "Writing Center services",
+        "https://catalog.depaul.edu/student-handbooks/undergraduate/university-resources/the-writing-center/"
+      ],
+      [
+        "Liberal Arts and Social Sciences internship credit",
+        "https://las.depaul.edu/las-and-you/internships/earn-academic-internship-credit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a topic and a pace",
+        "Discover Chicago packs at least 28 meeting hours into Immersion Week, then continues for seven weeks. Explore Chicago meets four hours each week. Both include Common Hour, where students discuss the transition to college. Compare two sections that interest you and check their field dates against any shifts you’ve already agreed to work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When a transfer has to wait for fall",
+        "Most transfer applicants can choose their starting quarter under DePaul’s rolling admission process. The School of Music and The Theatre School consider transfers for fall only. If you finish community college in December, ask your department which spring courses you could still take locally and how they would count.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare three quarters with a summer option",
+        "DePaul’s undergraduate tuition package covers 12 to 18 credit hours in fall, winter and spring. Summer falls outside that arrangement. Use the rates for your program and entry year to compare taking a course in summer with fitting it into a lighter winter quarter. Ask financial aid to price both schedules.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Time a trip between classrooms",
+        "DePaul estimates about 20 minutes between Lincoln Park and the Loop on the Red Line and about 30 on the Brown or Purple Line. Add the walks at both ends and a wait on the platform before deciding whether two classes fit on the same afternoon.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Bring a question before you have a draft",
+        "The Writing Center offers free help from undergraduate and graduate tutors. If a Chicago Quarter excursion leaves you with pages of observations, take the assignment and your notes to an appointment. Ask a tutor to help you identify which details could support a single argument.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Match an internship to the quarter",
+        "In Liberal Arts and Social Sciences, check whether your department offers an internship course. Another option for approved work is CLD 250, an online four-credit course that fulfills experiential learning credit. The work and enrollment must overlap, so compare the employer’s dates with the quarter before accepting.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask about the end of a field trip",
+        "Ask a Chicago Quarter student where the last excursion ended and how long it took to reach the next class. Then ask an adviser to mark the Lincoln Park and Loop courses on a sample first-year schedule. Which days would actually require a trip downtown?",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "146348": {
+    "name": "Kankakee Community College",
+    "route": "/colleges/illinois/kankakee-community-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Compare Kankakee Community College classes in Watseka, Bradley and Kankakee, review prior credits and plan where to get tutoring during a transfer degree.",
+    "question": "Can I start a Kankakee Community College transfer degree closer to home in Watseka or Bradley?",
+    "answer": "Both extension centers offer college credit classes. Watseka also has registration and advising. Bring a proposed first semester to KCC and check which sections you can take locally, which require a trip to Riverfront and how each course counts toward your intended major.",
+    "sources": [
+      [
+        "KCC transfer checklist",
+        "https://www.kcc.edu/student-resources/transfer/"
+      ],
+      [
+        "Riverfront and extension centers",
+        "https://catalog.kcc.edu/locations"
+      ],
+      [
+        "KCC catalog tuition rates",
+        "https://catalog.kcc.edu/tuition"
+      ],
+      [
+        "Miner Memorial Library tutoring",
+        "https://www.kcc.edu/library/tutoring/"
+      ],
+      [
+        "Charlton Career Center",
+        "https://catalog.kcc.edu/career-services"
+      ],
+      [
+        "Steps for credit students",
+        "https://www.kcc.edu/admissions/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read two university transfer guides side by side",
+        "KCC participates in the Illinois Articulation Initiative for general education. The more revealing comparison is often the first math or science class your major requires. Pick two possible universities and mark the KCC courses both recommend. If the lists differ, ask which choice keeps the next course in reach at either school.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Request a review of earlier credits",
+        "New credit students need official transcripts. KCC treats emailed copies as unofficial. If you attended another college, also request an evaluation of that coursework. KCC advises allowing eight to ten weeks for review. Ask an advisor how to handle registration if a prerequisite is still under review when seats open.",
+        [
+          0,
+          5
+        ]
+      ],
+      "cost": [
+        "Price a three-credit class by district",
+        "KCC lists $155 in tuition and $19 in fees per credit for district residents. That puts a three-credit course at $522 before books or any course-specific charges. The catalog lists separate rates for other Illinois residents and out-of-state students. Verify which rate applies to your address before pricing the whole term.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Count trips to each location",
+        "The North Extension Center is on North Bradley Boulevard in Bradley. The South Extension Center is on East Walnut Street in Watseka. If you split time with Riverfront in Kankakee, look for a day when you can combine a class there with a bookstore visit and financial aid appointment.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Find help between campus days",
+        "At Riverfront, head upstairs in Miner Memorial Library for free drop-in tutoring at the Student Success Center. From home, check when a tutor for your subject is available by video or chat. You can also submit a draft online. Leave extra time for feedback over weekends.",
+        [
+          1,
+          3
+        ]
+      ],
+      "career": [
+        "Use local jobs to narrow a major",
+        "The Charlton Career Center offers career interest assessments and help finding internships and part-time work. Choose two listings from Handshake or Career Coach and bring them to an appointment. Ask which duties you could try in an entry-level role while you work on the transfer requirements.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Try planning a week from Watseka",
+        "At the South Extension Center, ask an advisor to pull up one course you need next term. Can you attend every meeting and take the exams in Watseka? If the following course meets only at Riverfront, how early would you need to change your work schedule?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "244446": {
+    "name": "Georgia Piedmont Technical College",
+    "route": "/colleges/georgia/georgia-piedmont-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Explore Georgia Piedmont’s opticianry degree, from lens fabrication to supervised work experience, with scholarship steps and a guide to the Clarkston locations.",
+    "question": "Will I learn to make eyeglasses in Georgia Piedmont’s opticianry degree?",
+    "answer": "Yes. Students practice turning lens blanks into finished lenses and mounting them in frames. Separate courses cover helping a customer choose frames, taking measurements and adjusting eyewear.",
+    "sources": [
+      [
+        "Opticianry associate degree curriculum",
+        "https://www.gptc.edu/college-catalog/current/programs/opticianry-associate-of-a-6834d110304f89.84270587"
+      ],
+      [
+        "Transfer and transient applications",
+        "https://www.gptc.edu/future-students/admissions/transfer-and-transient-students"
+      ],
+      [
+        "Foundation scholarship instructions",
+        "https://www.gptc.edu/future-students/paying-for-college/scholarships"
+      ],
+      [
+        "Campuses and learning centers",
+        "https://www.gptc.edu/about-us/campuses-centers"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://www.gptc.edu/current-students/student-support-services/student-success-center"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.gptc.edu/current-students/student-support-services/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How soon can I start making lenses?",
+        "Introduction to Ophthalmic Optics, OPHD 1010, comes before the first six-credit optical laboratory course. A second six-credit lab builds on the first with multifocal lenses and frame repairs. Check when each lab runs before deciding which term to start, especially if your work shifts change seasonally.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What does my previous college work change?",
+        "Georgia Piedmont waives the high school transcript requirement for transfer applicants with at least 12 earned semester hours. Arrange official college transcripts and ask for an evaluation against the degree’s 15 general education credits. A prior algebra course could be especially useful since College Algebra is one of the math choices.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Did I finish applying for scholarships?",
+        "Registration and a Georgia Piedmont student email give you access to AwardSpring. After you submit the general application, return to the Scholarship tab to apply for individual awards. If selected, send the required donor thank-you letter so the college can release the funds to your account.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which Clarkston address should I use?",
+        "The DeKalb campus is at 495 North Indian Creek Drive. The Paul M. Starnes Center is also in Clarkston, on Montreal Road. Use the DeKalb address for a visit to Financial Aid in A-163, then confirm where each optical lab meets before arranging regular transportation.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Where can I review the math behind optics?",
+        "The Student Success Center in DeKalb’s A-211 offers free tutoring and lists help in math and physics. Bring an example from Applied Optical Theory and identify the step in the calculation that gives you trouble. For a WebEx session, email the tutor before joining.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "How does the program evaluate workplace skills?",
+        "OPHD 2190 pairs a practicum or internship with an individual training plan, written evaluation and weekly seminar. Career Services offers interview help. Practice explaining a frame adjustment to a customer, then ask how a placement supervisor would evaluate that conversation.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Could I fit the placement around my job?",
+        "At DeKalb, ask to see a sample week for OPHD 2190. Where did a recent student report for the practicum, how far was it from the seminar, and could an existing job in an optical shop meet the training requirements?",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "246813": {
+    "name": "Athens Technical College",
+    "route": "/colleges/georgia/athens-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Compare accounting credentials at Athens Technical College, check which programs qualify for aid and plan for classes and tutoring on the Athens campus.",
+    "question": "Can I study accounting online at Athens Technical College?",
+    "answer": "Athens Tech lists accounting as partially online at its Athens campus. Ask for a section schedule for the certificate, diploma or associate degree you want so you can see which days you would need to travel.",
+    "sources": [
+      [
+        "Accounting credentials and featured courses",
+        "https://athenstech.edu/program/accounting/"
+      ],
+      [
+        "Applications and start dates",
+        "https://athenstech.edu/admissions-financial-aid/admissions/apply-now/"
+      ],
+      [
+        "Pell eligibility and Georgia grants",
+        "https://athenstech.edu/admissions-financial-aid/tuition-financial-aid/"
+      ],
+      [
+        "Athens campus location and hours",
+        "https://athenstech.edu/about/locations/athens-campus/"
+      ],
+      [
+        "Free tutoring options",
+        "https://athenstech.edu/resources/academic-resources/tutoring/"
+      ],
+      [
+        "Academic Support Center schedule",
+        "https://athenstech.edu/resources/academic-resources/tutoring/academic-support-center-tutoring-schedule/"
+      ],
+      [
+        "Career Center resources",
+        "https://athenstech.edu/resources/student-resources/career-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which accounting course would help me at work?",
+        "If you already track expenses for a small business, compare the assignments in ACCT 1120, Spreadsheet Applications, with those in ACCT 1115, Computerized Accounting. Athens Tech uses workplace simulations in some courses. Ask which credential includes practice with the particular records you handle on the job.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could I begin after the semester starts?",
+        "Athens Tech takes applications throughout the year and offers some shorter sessions. Select the transfer application if you qualify as a transfer student. Before counting on a late start, have Admissions check whether a course you need is open in that session and whether your previous coursework satisfies its prerequisites.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Would a shorter certificate change my aid?",
+        "Athens Tech says most catalog diplomas and associate degrees meet Pell program requirements. Technical certificates must pass additional tests, including a minimum credit requirement. Give Financial Aid the exact accounting certificate name and ask about both Pell and Georgia’s HOPE Grant before comparing your remaining bill with the diploma option.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How much can I get done in one trip?",
+        "At 800 US Highway 29 North, start at Building H for admissions questions. The accounting chair lists an office in B-1134. Arrange a meeting before heading over, especially on Fridays when the main campus lists an earlier closing time. Allow time to find your first classroom as well.",
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "When can I get help with a ledger?",
+        "The Academic Support Center lists accounting among the subjects it covers. Free tutoring is available online and in person. Check when an accounting tutor will be there, since general center hours cover several subjects. Bring a practice ledger and mark the entry where your totals first diverged.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What do nearby employers want to see?",
+        "Use College Central Network through the Career Center to compare local bookkeeping and payroll openings. Pick one software skill that appears in several listings. Practice explaining how you used it to spot and correct an error in a class simulation.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask in B-1134?",
+        "Ask the accounting chair to show you a recent spreadsheet assignment. Could you complete it on your home computer? If it requires campus software, where could you use it after work, and would those hours overlap with accounting tutoring?",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "419244": {
+    "name": "Atlanta Institute of Music and Media",
+    "route": "/colleges/georgia/atlanta-institute-of-music-and-media/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Plan a sound design path at AIMM in Duluth with game and film audio electives, transfer deadlines, studio access and quarterly technology fees.",
+    "question": "Can I study sound for games at AIMM while learning to record music?",
+    "answer": "Yes. The Music Production and Audio for Media associate degree offers a game audio elective alongside recording and postproduction courses. If that elective is central to your decision, ask when the Duluth campus plans to run it and what you’ll need to take first.",
+    "sources": [
+      [
+        "Music Production and Audio for Media curriculum",
+        "https://aimm.edu/programs/degree/music-production/"
+      ],
+      [
+        "Transfer credit and credit by exam",
+        "https://aimm.edu/admissions/transfer-students/"
+      ],
+      [
+        "AIMM tuition and quarterly fees",
+        "https://aimm.edu/admissions/cost-of-attendance/"
+      ],
+      [
+        "Duluth studios and performance hall",
+        "https://aimm.edu/about-aimm/our-facilities/"
+      ],
+      [
+        "Disability accommodation requests",
+        "https://aimm.edu/admissions/students-with-special-needs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much room is there for sound design?",
+        "AIMM sets aside 15 of the degree’s 92 credits for electives. Sound Design for Game Audio and Sound Design for Film Audio each use three. Add the two-credit ADR and Foley course to explore replacing dialogue and creating effects, and you would still have seven elective credits to plan with an advisor.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Could my previous classes count toward the degree?",
+        "Start the credit review during admission. AIMM considers related coursework from accredited colleges with grades of 2.0 or better. Gather course descriptions and official sealed transcripts. Both the application and approval for advanced credit must happen by the end of your second week in the first quarter.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What does another quarter cost?",
+        "AIMM lists $39,100 for the production degree, which equals 92 credits at $425 each. It also lists a $250 technology fee every quarter. Have Financial Services show the number of fee payments in your proposed schedule and how your balance after grants changes if you spread classes over another quarter.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Which sessions require a trip to Duluth?",
+        "Try the commute to 2875 Breckinridge Boulevard, Suite 700, with a sample lab schedule in hand. An asterisk on the degree course list marks a possible asynchronous option. Confirm which sections actually offer it and leave room for a return trip if your group needs studio time outside class.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "When should I request studio accommodations?",
+        "AIMM asks for a disability accommodation form at least 30 days before classes begin. Send it to your admissions counselor or academic advisor and submit the required professional documentation separately. Describe a specific task, such as following a demonstration at a mixing console, so staff can discuss how access would work.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "What could go into my sound reel?",
+        "The core includes Location Sound 1 and Portfolio and Web Media. Ask whether you can save an original recording and a finished scene that uses it. In a short note for a prospective employer, identify the sounds you captured, the edits you made and any work credited to collaborators.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Can I hear the same mix in two rooms?",
+        "Ask to see the surround sound studio and a production lab on your Duluth tour. Could you compare a student project in both spaces? Find out who books the studio, when beginners can operate the console and how often an instructor listens to individual mixes.",
+        [
+          3
+        ]
+      ]
+    }
+  },
+  "447689": {
+    "name": "Georgia Gwinnett College",
+    "route": "/colleges/georgia/georgia-gwinnett-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study software development online at Georgia Gwinnett College?",
+    "answer": "Yes. GGC lists an online option for the software development concentration in its information technology bachelor’s degree. If you expect to switch concentrations or mix online and Lawrenceville classes, check the delivery format of each remaining requirement with a faculty mentor.",
+    "description": "Compare Georgia Gwinnett College IT concentrations, transfer credit, commuting costs, tutoring and internships before a Lawrenceville campus tour.",
+    "sources": [
+      [
+        "Information technology concentrations",
+        "https://www.ggc.edu/academics/degrees-and-programs/information-technology"
+      ],
+      [
+        "Transfer admission requirements",
+        "https://www.ggc.edu/admission-aid/undergraduate-admission/transfer-admission"
+      ],
+      [
+        "Cost of attendance by living arrangement",
+        "https://www.ggc.edu/admission-aid/financial-aid/cost-of-attendance"
+      ],
+      [
+        "Parking registration and decals",
+        "https://www.ggc.edu/about/departments/public-safety/parking-and-campus-regulations"
+      ],
+      [
+        "Academic Enhancement Center",
+        "https://www.ggc.edu/student-life/student-success-resources/academic-enhancement-center"
+      ],
+      [
+        "Academic internships",
+        "https://www.ggc.edu/academics/academic-support-and-opportunities/academic-internships"
+      ],
+      [
+        "Lawrenceville campus tours",
+        "https://www.ggc.edu/admissions/visit-and-learn-about-ggc"
+      ],
+      [
+        "Transfer credit review",
+        "https://www.ggc.edu/academics/registrar/transfer-credit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you like to build?",
+        "Picture a project you would enjoy explaining at an interview. Building an application points toward software development. Turning a large dataset into a chart that a client can understand draws on data science and analytics. For a mix of computing, management and marketing, look at enterprise systems. Compare the concentration requirements and check GGC’s laptop specifications before buying equipment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out where previous courses count",
+        "Transfer applicants must supply records from every college attended. With fewer than 30 transferable college credits, you also need an official final high school transcript. Once GGC posts the evaluation, open DegreeWorks with your faculty mentor. A programming class listed as an elective may leave a prerequisite unmet. GGC offers a course equivalency review request if you think the match is wrong.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Price the trips from home",
+        "GGC’s attendance budgets distinguish living with relatives from other off-campus housing. The published transportation allowance is the same across those living arrangements. Count your own round trips for a week of classes and project meetings. Compare those expenses and your actual household contribution with the individual estimate in Grizzly Den with Banner.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Make the first drive before classes",
+        "Students who drive to Lawrenceville register through the parking portal and collect a decal in Building D, room 1346. Check pickup hours if you work during the day. Walk from a designated student space to your first class to see how early you need to arrive.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Choose a tutoring format",
+        "The Academic Enhancement Center offers 45-minute individual sessions and group tutoring. Bring a specific problem and show where your reasoning stalled. On a day away from campus, open Free Online Tutoring in MyCourses and select eTutoring to reach Tutor.com.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Check internship prerequisites before accepting an offer",
+        "Search the GGC catalog using your subject prefix and the keyword “internship.” Ask the department whether your proposed project meets the course requirements and when to register. Career Services also connects students with internships outside the academic credit process.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask a student ambassador about group work",
+        "Guided visits begin at the Grizzly Welcome Center in Building D. On the walk, ask where commuters can meet teammates between classes. Where could you join an online class quietly after a morning lab? Ask to see the walk from that spot to the Academic Enhancement Center.",
+        [
+          6,
+          4
+        ]
+      ]
+    }
+  }
+}
