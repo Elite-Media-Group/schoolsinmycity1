@@ -1,3 +1,13 @@
+# 748 full college guides · December 12, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [Previous nationwide build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49042512944)
+
+- Four first full profiles upgrade short answers at Adelphi 188429, Alfred 188641, Bard 189088 and Hamilton 191515. All original answers remain. No new college short notes. Added Garden City transportation and school answers for public-361176000941 and public-361176000942. The school anchors and rendered answers matched the hosted queue.
+- Reviewed four generic originals before hashing. All four rendered guides passed Chromium at 320, 375, 390, 428 and 1280 px with mobile menu, Rori and Blueprint checks. All 26 new citations and four earlier citations returned HTTP 200.
+- Registry totals are 748 full, 1,146 short only, 1,962 unanswered and 91 status reviews. 3,108 still need guides. All 50 states have notes. Cities reach 1,760 with 33,476 outstanding. Schools reach 1,659 with 121,718 outstanding and 19 status records.
+- [1638b42](https://github.com/elitemediagroup1/schoolsinmycity1/commit/1638b42abe14958335dbccd51bb8aa15dcab6da5) passed the nationwide and Commons workflows and preview. Coverage 16645797053 matched 744 full guides. All five editorial input hashes matched the hosted package 16646285663. Audit 16646139571 reached all 321,448 pages with 4,436 statically indexable and matching sitemap count. No automated findings or duplicate groups. Check 227 missing recognized source signals and 257 missing question signals manually, allowing overlap. Six approved embeds present.
+- Verify this draft commit’s own artifacts next. Remaining leads include 185509, 186034, 247603, 191199, 132693, 133492, 133553, 134079, 190673, 190585, 190637, 190549, 485272, 495439, 441371, 461883, 399911, 487649, 110060, 441052 and 194578. Hold 490975 because [Fortis Cutler Bay](https://www.fortis.edu/campuses/florida/cutler-bay.html) says it no longer enrolls new students. Retain previous holds 189413, 197045, 199494, 417327, 192110, 447847, 161864 and 127389. Preview only. No merge, production deployment or indexing claimed.
+
 # 744 full college guides · December 12, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [720 verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49041376321) · [Full profile registry](content/college-profiles-local.json)

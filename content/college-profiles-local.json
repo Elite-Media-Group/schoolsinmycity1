@@ -71857,5 +71857,369 @@
         ]
       ]
     }
+  },
+  "188429": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare on-campus and New York City design internships at Adelphi, prepare an art portfolio and plan commuting costs from Garden City.",
+    "question": "Can I complete my Adelphi graphic design internship without traveling into Manhattan?",
+    "answer": "Yes. Adelphi lists its Performing Arts Center and university communications office among the campus options for a semester of design work. Ask which teams have openings in Garden City and what you could show in your portfolio afterward.",
+    "sections": {
+      "path": [
+        "Would I rather design a page or an interaction?",
+        "Start with a poster you like. Imagine redesigning it as a mobile ticket page, where someone has to find a date and complete a purchase. Adelphi’s graphic design BFA covers typography and image making alongside web work. Compare its studio sequence with the minor if you also want substantial coursework in another field.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Will a collection of digital work be enough?",
+        "The undergraduate art portfolio instructions call for 12 to 20 recent examples across a range of media, including at least three drawings from direct observation. Give yourself time to draw from life before submission. Ask whether a sequence of screens for one app counts as a single example.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which budget fits my living arrangement?",
+        "Adelphi’s 2026–27 estimates distinguish commuting from a parent’s home from living independently off campus. Choose the matching column, then price a month of rail tickets and ask which studio supplies the estimate includes. Check your aid offer against the bill before setting aside money for printing and materials.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How would a late critique affect my ride home?",
+        "Try the Panther Express connection to Nassau Boulevard or Mineola, depending on your rail line. Check Panther Tracker when leaving the studio and time the walk to the stop. A missed train can change whether a late class fits around an evening shift, especially with a portfolio case to carry.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Who can help me find people between classes?",
+        "Adelphi pairs incoming commuters with Commuter Assistants. Give yours the actual gap in your week and ask for a place to work with classmates or a recurring activity during those hours. A regular lunch meeting can be easier to sustain than an extra round trip on a day without classes.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which placement would improve my portfolio?",
+        "Compare a campus performance campaign with a city agency assignment. Ask each supervisor who gives feedback, how many revisions you might make and whether finished work can be shared publicly. Review Adelphi’s internship standards and the Handshake application process with a faculty member before arranging credit.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I look for in the digital imaging labs?",
+        "Ask a student to trace one project from an early sketch to a final presentation. Find out when the lab is open outside class and what software you would need at home. Then check whether a shuttle still runs after the work session you just pictured.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Adelphi graphic design degrees and internships",
+        "https://www.adelphi.edu/program/undergraduate/graphic-design/"
+      ],
+      [
+        "Art portfolio review requirements",
+        "https://www.adelphi.edu/arts-sciences/arts/art/portfolio-review/"
+      ],
+      [
+        "Panther Express and LIRR connections",
+        "https://www.adelphi.edu/visit/explore/transportation/"
+      ],
+      [
+        "2026–27 estimated cost of attendance",
+        "https://www.adelphi.edu/one-stop/educational-cost/estimated-cost-of-attendance/"
+      ],
+      [
+        "Career Center internship process",
+        "https://www.adelphi.edu/career-center/finding-employment/internship/"
+      ],
+      [
+        "Commuter Assistants",
+        "https://www.adelphi.edu/engage/commuter-students/commuter-assistants/"
+      ]
+    ],
+    "name": "Adelphi University",
+    "route": "/colleges/new-york/adelphi-university/",
+    "template_sha256": "f663723135028620946ef437aa15980ef49bf94dc36118ab4b3b642c52a21534"
+  },
+  "188641": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Compare tuition for ceramic and undecided engineering at Alfred University, then plan transfer credits, lab experience and housing in Alfred, New York.",
+    "question": "Does an undecided engineering student at Alfred pay the same tuition as a ceramic engineering major?",
+    "answer": "For New York residents, the 2026–27 rates differ. Alfred lists annual tuition of $44,300 for undecided engineering and $25,830 for Ceramic Engineering. Ask when a declared major changes billing and how your aid would adjust.",
+    "sections": {
+      "path": [
+        "What would I do with ceramics in an engineering lab?",
+        "Think about the material inside a sensor or a battery cathode. What would happen if a change in processing affected how that component worked? Alfred describes faculty-guided research beginning in the first year. Compare Ceramic Engineering with Glass Engineering Science by asking to see one experiment from each degree.",
+        [
+          6,
+          0
+        ]
+      ],
+      "admission": [
+        "Which earlier courses would shorten my degree?",
+        "Alfred offers a preliminary transfer credit review. Send the records early enough to follow up about individual courses. If you completed chemistry with a lab, bring both the lecture syllabus and the lab outline and ask which engineering course you could enter in your first semester.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "What if I change engineering fields?",
+        "The lower New York resident rate extends to Glass Engineering Science and several other named programs. Mechanical Engineering carries the higher rate. The catalog lists $44,300 for nonresidents in Ceramic Engineering as well. Request a comparison after grants, including housing, meals and fees, before choosing between offers.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Can I count on moving off campus after six semesters?",
+        "Alfred normally requires three years on campus. Even after six semesters, the waiver process includes academic, conduct and seminar conditions. A transfer student hoping to commute should ask the housing office which release applies, what documentation to submit and when to expect a decision before committing to rent.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Where could I work through a difficult problem set?",
+        "The Center for Academic Success offers free tutoring, including drop-in sessions. Take a draft calculation with the first uncertain step marked. Ask which sessions cover your particular math or science course and whether a recurring time is available around your longest afternoon lab.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How do I choose between a research role and an internship?",
+        "Ask what you would actually record, measure and explain to a supervisor. Alfred distinguishes compensation from academic credit, so a summer position needs two separate conversations. Confirm wages and hours with the employer, then take the work description to your department for a credit decision.",
+        [
+          4,
+          6
+        ]
+      ],
+      "visit": [
+        "What would a first-year researcher handle?",
+        "On a visit to the processing facilities, ask a faculty member to describe a beginner’s role in preparing a sample and testing it. How much training precedes independent work? Find out how students join a project and whether you could continue the same investigation over multiple semesters.",
+        [
+          6
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Inamori School of Engineering programs",
+        "https://www.alfred.edu/academics/colleges-schools/engineering/"
+      ],
+      [
+        "Alfred transfer admission and credit review",
+        "https://www.alfred.edu/admissions/undergraduate/transfer/"
+      ],
+      [
+        "Undergraduate tuition by program for 2026–27",
+        "https://undergraduatecatalog.alfred.edu/tuition-housing-and-meals-2026-2027"
+      ],
+      [
+        "Alfred residency requirement",
+        "https://my.alfred.edu/student-policies/residency-requirement-policy.cfm"
+      ],
+      [
+        "Career Development Center internships",
+        "https://www.alfred.edu/student-life/career-development-center/students/internships.cfm"
+      ],
+      [
+        "Center for Academic Success tutoring",
+        "https://my.alfred.edu/center-academic-success/tutoring.cfm"
+      ],
+      [
+        "Ceramic Engineering BS and research",
+        "https://www.alfred.edu/academics/undergrad-majors-minors/ceramic-engineering/"
+      ]
+    ],
+    "name": "Alfred University",
+    "route": "/colleges/new-york/alfred-university/",
+    "template_sha256": "ca3767bf7bc350ef5bb725fd98c118a58533d2a18dcdcea80c2f71b3c1829f57"
+  },
+  "189088": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "Plan the move into upper-level work at Bard College in Annandale-on-Hudson, including transfer review, Moderation papers and Senior Project support.",
+    "question": "Do transfer students at Bard College still go through Moderation?",
+    "answer": "Yes. Bard directs transfers to work with a faculty adviser on Moderation, the step where students explain their preparation and propose a direction for advanced work. The registrar separately evaluates prior credits and distribution requirements.",
+    "sections": {
+      "path": [
+        "How early do I need a Senior Project idea?",
+        "The registrar asks for two short papers. One looks back at the work you found compelling and where you need more preparation. The other looks ahead, including a possible Senior Project. Try describing a question you would willingly pursue through several courses and how a second subject might change it.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Which decisions can I make before transfer orientation?",
+        "Send final transcripts to the registrar, then keep a separate list of the classes you hope to use in your intended program. Bring it to orientation. An accepted credit may help with a distribution requirement while leaving a prerequisite unresolved. Ask your adviser to map the first two terms with you.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Would an apartment save the whole cost of room and board?",
+        "Bard’s 2026–27 schedule includes a facilities fee for students living off campus and a required meal plan for residents. Confirm permission to move before comparing prices. Ask financial aid to recalculate your budget, then include the groceries, transportation and campus meals you would actually use in a week.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Could I stay for an evening event in Annandale?",
+        "The Bard shuttle links campus with Tivoli and Red Hook. Work backward from the last return trip to your village on the day of a rehearsal or student meeting. Check service alerts before leaving and keep a legible Bard ID with you. Price a backup ride for a late finish.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who helps when a long research project stalls?",
+        "The Learning Commons takes requests for Senior Project tutoring as well as subject help and individual writing consultations. Choose the appointment around the problem. A page of notes and a missed milestone might call for a planning conversation before anyone looks closely at the sentences in your introduction.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can I connect my proposed topic to work outside college?",
+        "Take a paragraph from your forward-looking Moderation paper to the Career Development Office. Ask an adviser which internships would let you test its central question in a workplace. The office works with students at every class level and also offers workshops and BardWorks programs.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to a department visit?",
+        "Bring an example of work you would be comfortable discussing with a professor. Ask what additional materials the division wants for Moderation, who reviews them and what happens if you shift focus. The registrar’s general paper instructions leave room for separate division requirements.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Registrar’s Moderation papers",
+        "https://www.bard.edu/registrar/moderation/"
+      ],
+      [
+        "Transfer orientation and advising",
+        "https://www.bard.edu/transfer/"
+      ],
+      [
+        "Bard tuition and fees for 2026–27",
+        "https://www.bard.edu/sfs/prospective/tuition/"
+      ],
+      [
+        "Tivoli and Red Hook shuttle",
+        "https://blogs.bard.edu/transportation/?page_id=5"
+      ],
+      [
+        "Learning Commons tutoring",
+        "https://www.bard.edu/learningcommons/students/tutoring/"
+      ],
+      [
+        "Career Development Office for students",
+        "https://www.bard.edu/cdo/students/"
+      ],
+      [
+        "Bard undergraduate academics",
+        "https://www.bard.edu/academics/"
+      ]
+    ],
+    "name": "Bard College",
+    "route": "/colleges/new-york/bard-college/",
+    "template_sha256": "fdb368d8c674117705deabd443981886ebd2773556203df6919590e3adbe9c94"
+  },
+  "191515": {
+    "checked": "2026-12-12",
+    "status": "complete",
+    "description": "See how a Hamilton College history project develops, what transfers should check for credit and how to plan internship expenses and travel from Clinton.",
+    "question": "Does every history major at Hamilton College write an honors thesis?",
+    "answer": "No. Hamilton identifies a senior seminar paper and an honors thesis as ways to complete the history major’s final research experience. Both involve sustained investigation of a focused problem over a semester.",
+    "sections": {
+      "path": [
+        "How narrow would a history topic need to be?",
+        "One project Hamilton highlights investigated the grain trade in medieval England before the twelfth century. Try a similar exercise with a period you enjoy. Choose a single commodity, place and time span, then ask what evidence would survive. A semester of pursuing that puzzle is a useful test of fit.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What happens to history classes taken elsewhere?",
+        "Hamilton issues official transfer credit evaluations after admission. One Hamilton unit corresponds to four semester hours, with credits converted proportionally. Some departments require at least half the major coursework at Hamilton. Ask history faculty which courses would advance the concentration and which would count only toward total credits.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which aid policy applies to my entering class?",
+        "Beginning with the Class of 2031, Hamilton says it will meet full demonstrated financial need without loans for four years. Ask the aid office how it calculates your family contribution and which expenses remain outside the award. Transfers should confirm their class designation and remaining terms of eligibility.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How practical is a trip into Clinton without a car?",
+        "The free, student-driven Jitney runs from Sadove Circle. The daily Clinton and New Hartford route leaves on the hour, with return times tied to the individual stop. Pick a weekend errand and trace the whole trip. A late departure could cost an hour of a short afternoon away from campus.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Can I arrange writing help before a seminar deadline?",
+        "Hamilton’s Writing Center allows bookings in TracCloud up to 30 days ahead. Put a session on the calendar while you still have time to revisit sources. Bring two conflicting accounts of the same event and a draft paragraph that explains why you find one more persuasive.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could I afford a summer at a small historical society?",
+        "Hamilton offers grants for living expenses during unpaid internships and help filling a shortfall in minimally paid ones. Applications are scheduled to open in February 2027. Get a proposed work schedule, estimate housing and travel costs, and ask about eligibility before accepting an offer that depends on funding.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask in the History Department?",
+        "Ask to compare the timetable for a senior seminar with the honors route. When does a student first discuss a research question with a professor? Find out how students obtain sources held outside Clinton and what happens if the key collection is unavailable midway through the semester.",
+        [
+          0
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "History senior research projects",
+        "https://www.hamilton.edu/academics/departments/Senior-Program?dept=History"
+      ],
+      [
+        "Hamilton transfer admissions FAQ",
+        "https://www.hamilton.edu/admission/apply/transfer/transfer-faqs"
+      ],
+      [
+        "Hamilton financial aid pledge",
+        "https://www.hamilton.edu/admission/finaid/home"
+      ],
+      [
+        "Jitney routes and pickup times",
+        "https://www.hamilton.edu/campuslife/transportation/the-jitney"
+      ],
+      [
+        "Writing Center appointments",
+        "https://my.hamilton.edu/academics/centers/writing/making-and-managing-appointments-using-tutortrac"
+      ],
+      [
+        "Summer internship funding",
+        "https://www.hamilton.edu/after/careercenter/connect/sif"
+      ]
+    ],
+    "name": "Hamilton College",
+    "route": "/colleges/new-york/hamilton-college/",
+    "template_sha256": "97c6ff8283df8b27de08a68d962fb707e3b8fa58ae0af0f113aac65cb2463825"
   }
 }
