@@ -1696,5 +1696,17 @@
     "text": "Start on the district’s Infinite Campus page. AGWSR has separate instructions for new and existing families, alongside the everyday parent and student sign-ins. If one child already attends and another is starting school, check with the office before opening a second household account. A student using the district Google login is following a different set of steps from a parent registering a child.",
     "source_label": "AGWSR registration guides and portal access",
     "source_url": "https://www.agwsr.org/page/infinite-campus/"
+  },
+  "missouri/adrian": {
+    "heading": "Do returning Adrian R-III families need to verify their address again?",
+    "text": "Yes. Adrian R-III checks residency annually. For a currently enrolled student, start the annual update in the Infinite Campus Parent Portal. For a child who has never attended the district, choose New Student Registration. Before uploading a lease, check that it lists everyone living there, the rental dates and the landlord’s contact details and signature.",
+    "source_label": "Adrian R-III registration and residency documentation",
+    "source_url": "https://www.adrian.k12.mo.us/page/registration"
+  },
+  "missouri/advance": {
+    "heading": "Which link should I use to register a new student in Advance?",
+    "text": "Choose New Student Registration on the Advance R-IV homepage. Both that link and Student Information Access take families to TeacherEase, so start with the district link that matches your task. If you already have a login for a sibling and cannot add the new student, contact the central office at 573-722-3581 before setting up another account.",
+    "source_label": "Advance R-IV family links and school offices",
+    "source_url": "https://www.advancehornets.org/"
   }
 }
