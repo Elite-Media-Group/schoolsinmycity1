@@ -802,5 +802,15 @@
       "https://www.nj.gov/highereducation/colleges/closed_renamed.shtml",
       "https://coursecatalog.strayer.edu/2026-2027-addendum"
     ]
+  },
+  "110370": {
+    "name": "California College of the Arts",
+    "status": "closure_announced",
+    "checked": "2026-12-13",
+    "reason": "CCA says it is not accepting or reviewing applications and will not admit future cohorts. Its official Vanderbilt agreement says CCA will continue serving currently enrolled students and close at the end of the 2026–27 academic year. Keep this campus out of the active full-guide queue and confirm transition details directly before relying on older admissions pages.",
+    "source_urls": [
+      "https://www.cca.edu/admissions/undergraduate/",
+      "https://www.cca.edu/about/vanderbilt-agreement/"
+    ]
   }
 }
