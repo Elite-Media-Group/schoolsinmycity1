@@ -23,6 +23,7 @@ from urllib.request import Request, urlopen
 
 from k12_characteristics import enrich, read_bytes
 from school_status import status_section
+from editorial_registry import read_registry
 
 STATES = frozenset(
     "AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS "
@@ -191,11 +192,11 @@ def school_facts(row):
     return " · ".join(details)
 
 
-def attach_school_notes(schools, path):
+def attach_school_notes(schools, path, output=None):
     """Match sourced editorial to the same federal IDs used for the page anchors."""
     if not path.is_file():
         return
-    notes = json.loads(path.read_text(encoding="utf-8"))
+    notes = read_registry(path, output)
     for school in schools:
         key = f'{school["sector"].lower()}-{school["id"]}'
         if key not in notes:

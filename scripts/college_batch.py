@@ -24,6 +24,7 @@ from pathlib import Path
 import re
 from render_college_guides import REGISTRY, unique_keys, validate_profiles
 from colleges import RESOURCES, external
+from editorial_registry import read_registry
 
 
 def read(path):
@@ -93,7 +94,7 @@ def main():
         parser.error('State and identity filters apply to queue selection only.')
     if args.unflagged and not args.hd2025:
         parser.error('--unflagged requires --hd2025')
-    profiles = read(Path(REGISTRY))
+    profiles = read_registry(Path(REGISTRY))
     notes = read(Path('content/college-local.json'))
     holds = read(Path('content/college-status-review.json'))
     inventory = read(args.site / 'content/college_inventory_nationwide.json')

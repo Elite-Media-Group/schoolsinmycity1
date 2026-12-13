@@ -1,5 +1,6 @@
 """Reviewed, multi-source college guides. Short campus Q&As remain independent."""
 from datetime import date
+from editorial_registry import read_registry, unique_keys
 import hashlib
 from html import escape as esc
 import json
@@ -18,15 +19,8 @@ TOPICS = {
 REGISTRY = 'content/college-profiles-local.json'
 
 
-def unique_keys(pairs):
-    obj = dict(pairs)
-    if len(obj) != len(pairs):
-        raise ValueError('Duplicate key in college profile registry')
-    return obj
-
-
-def load_profiles(root, records):
-    profiles = json.loads((root / REGISTRY).read_text(encoding='utf8'), object_pairs_hook=unique_keys)
+def load_profiles(root, records, output=None):
+    profiles = read_registry(root / REGISTRY, output)
     return validate_profiles(profiles, records)
 
 

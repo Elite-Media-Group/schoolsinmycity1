@@ -626,7 +626,7 @@ def guide_resources(site):
 def render(args):
     writer = Directory(args.root, args.output)
     cities, schools, colleges = (read_json(path) for path in (args.cities, args.schools, args.colleges))
-    attach_school_notes(schools, args.root / 'content/school-local.json')
+    attach_school_notes(schools, args.root / 'content/school-local.json', args.output)
     attach_status_reviews(schools, args.root / 'content/school-status-review.json',
                           lambda r: f'{r["sector"].lower()}-{r["id"]}')
     notes = read_json(args.root / 'content/state-local.json')

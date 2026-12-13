@@ -391,7 +391,7 @@ def main():
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
     records = import_directory(args.archive, existing)
     attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
-    profiles = load_profiles(args.root, records)
+    profiles = load_profiles(args.root, records, args.out)
     notes_file = args.root / "content/college-local.json"
     editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
     unknown = editorial.keys() - {r["unitid"] for r in records}

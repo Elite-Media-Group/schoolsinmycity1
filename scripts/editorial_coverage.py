@@ -18,6 +18,7 @@ from cities import SOURCE as CENSUS_DOWNLOAD
 from render_college_guides import REGISTRY, load_profiles, verify_guide
 from colleges import MEDAILLE_ARCHIVE, MEDAILLE_CLOSURE_DATE, MEDAILLE_CLOSURE_SOURCE
 from k12_directory import attach_school_notes
+from editorial_registry import read_registry
 from render_directory import CITY_EDITORIAL_BATCHES, city_route, load_city_notes, make_localities, read_json
 from verify_directory import build_revisions, check_note, read_page
 
@@ -181,7 +182,7 @@ def collect(root, site, cities, schools, colleges, checked, output):
     state_notes = read_json(root/'content/state-local.json')
     school_file = root/'content/school-local.json'
     attach_school_notes(schools,school_file)
-    school_notes = read_json(school_file) if school_file.is_file() else {}
+    school_notes = read_registry(school_file) if school_file.is_file() else {}
     profiles = load_profiles(root, colleges)
     tracker = {}
     college_file = root/'content/college-local.json'
