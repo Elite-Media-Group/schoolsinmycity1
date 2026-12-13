@@ -152,14 +152,17 @@ def link(url, label):
 def metadata(obj):
     return '<script type="application/ld+json">' + json.dumps(obj,ensure_ascii=False).replace("<","\\u003c") + '</script>'
 
-def page(title, description, canonical, content, schema=""):
+def page(title, description, canonical, content, schema="", *, campus=False):
+    main_class = "campus-profile" if campus else "wrap"
+    if campus:
+        schema += '<link rel="stylesheet" href="/assets/campus-profile.css">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)} | Schools In My City</title><meta name="description" content="{esc(description)}">
 <link rel="canonical" href="{esc(canonical)}"><meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}"><meta property="og:url" content="{esc(canonical)}">
 <link rel="stylesheet" href="/assets/styles.css">{schema}</head><body class="school-hub-page premium-school-hub">
 <header><div class="wrap nav"><a class="brand" href="/index.html"><img src="/assets/schools-logo-transparent.png" alt="Schools In My City"></a><button class="menu-btn" onclick="document.body.classList.toggle('nav-open')">Menu</button><nav><a href="/k12.html">K–12</a><a href="/college.html">College</a><a href="/services.html">Services</a><a href="/states/index.html">States</a><a href="/guides.html">Guides</a><a class="btn" href="/blueprint.html">My Student Blueprint</a></nav></div></header>
-<main class="wrap">{content}</main><footer><div class="wrap"><a href="/editorial-standards.html">Editorial standards</a> · <a href="/contact.html">Contact</a></div></footer></body></html>'''
+<main class="{main_class}">{content}</main><footer><div class="wrap"><a href="/editorial-standards.html">Editorial standards</a> · <a href="/contact.html">Contact</a></div></footer></body></html>'''
 
 def college_schema(r):
     name, city, code = (r[k] for k in ("name","city","stateCode"))
@@ -174,7 +177,16 @@ def college_schema(r):
         schema["sameAs"] = r["resources"]["website"]
     return metadata(schema)
 
-def render_profile(r, distinguish=False):
+# Keep the existing public page for campuses awaiting status updates in PR #3.
+# These records should not gain shortlist actions or new visit prompts.
+LAYOUT_HOLDS = {
+    "110370", "133997", "148876", "177418", "178439", "180258",
+    "198978", "213446", "214564", "214625", "214634", "214643",
+    "214740", "214759", "214795", "214829", "453215", "486433",
+    "486488", "487393", "487409", "487418", "487445", "487454",
+}
+
+def render_profile(r, distinguish=False, *, question=None):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
@@ -206,18 +218,69 @@ def render_profile(r, distinguish=False):
         title = f"{name} | {location}, {city}, {code}"
         description = f"The 2024–25 IPEDS record for {name} lists {address}. Confirm the teaching location before visiting."
         intro = f"{name} has a separate federal directory record at {address} (IPEDS {r['unitid']})."
-    body = f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1><p class="advisor-lede">{esc(intro)}</p>'
-    body += f'<section><h2>Where is {esc(name)}?</h2><p>The address listed in the 2024–25 federal directory is <strong>{esc(address)}</strong>.'
-    if r["county"]:
-        body += f' The directory places it in {esc(r["county"])}.'
-    body += ' For a visit, confirm your building and entrance with the school before using this address for directions.</p></section>'
-    body += '<section><h2>Campus at a glance</h2>' + fact_list + '</section>'
-    body += '<section><h2>Plan your next step</h2><ul>'
+    if r["unitid"] in LAYOUT_HOLDS:
+        body = f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1><p class="advisor-lede">{esc(intro)}</p>'
+        body += f'<section><h2>Where is {esc(name)}?</h2><p>The address listed in the 2024–25 federal directory is <strong>{esc(address)}</strong>.'
+        if r["county"]:
+            body += f' The directory places it in {esc(r["county"])}.'
+        body += ' For a visit, confirm your building and entrance with the school before using this address for directions.</p></section>'
+        body += '<section><h2>Campus at a glance</h2>' + fact_list + '</section>'
+        body += '<section><h2>Plan your next step</h2><ul>'
+        for k,url in r["resources"].items():
+            body += f'<li>{link(url,LABELS[k])}</li>'
+        body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul></section>'
+        body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p>'
+        return page(title,description,r["canonical"],body,college_schema(r))
+
+    words = [w for w in name.split() if w.lower() not in ("the", "of", "at", "and", "&")]
+    initials = "".join(w[0] for w in words[:2]).upper() or name[:1]
+    tags = [r["setting"], r["size"] + " students" if r["size"] else ""]
+    if distinguish:
+        tags.append("IPEDS " + r["unitid"])
+    if question:
+        teaser = (f'<span class="pill">Campus question</span><p>{esc(question)}</p>'
+                  '<a href="#campus-answer">Read the answer ↓</a>')
+    else:
+        teaser = ('<span class="pill">Rori’s visit tip</span>'
+                  f'<p>Ask for a first-term schedule in your major. Could you get to the earliest class in {esc(city)} '
+                  'and still make it home after the last one?</p>')
+    chips = "".join(f"<span>{esc(tag)}</span>" for tag in tags if tag)
+    body = f'''<section class="school-hub-hero premium-profile-hero">
+      <div class="wrap profile-grid">
+        <div class="school-identity-panel">
+          <div class="breadcrumb" role="navigation" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)}</div>
+          <div class="school-kicker">
+            <div class="official-logo-box" aria-hidden="true"><span class="school-logo-text">{esc(initials)}</span></div>
+            <div class="school-kicker-text"><small>{esc(r["control"] or "College profile")}</small>
+              <strong>{esc(city)}, {esc(state)}</strong></div>
+          </div>
+          <h1>{esc(name)}</h1>
+          <div class="school-meta-row">{chips}</div>
+          <div class="school-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>
+            <a class="btn alt" href="/rori.html">Ask Rori</a></div>
+        </div>
+        <aside class="visit-card">
+          <img src="/assets/college-campus-advising.webp" width="1400" height="788" alt="">
+          <div>{teaser}
+          <a href="#campus-facts">See campus details ↓</a></div>
+        </aside>
+      </div>
+    </section>'''
+    county = f' · {esc(r["county"])}' if r["county"] else ""
+    label = f'<span class="pill">2024–25 IPEDS{county}</span>'
+    body += (f'<section class="wrap" id="campus-facts">{label}'
+             f'<h2>Where is {esc(name)}?</h2><p><strong>{esc(address)}</strong></p>'
+             '<p>Confirm the building and entrance with the school before you visit.</p>'
+             '<h2>Campus at a glance</h2>' + fact_list + '</section>')
+    body += '<section class="wrap"><h2>Plan your next step</h2><ul>'
+    seen = set()
     for k,url in r["resources"].items():
-        body += f'<li>{link(url,LABELS[k])}</li>'
-    body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul></section>'
-    body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p>'
-    return page(title,description,r["canonical"],body,college_schema(r))
+        if url not in seen:
+            body += f'<li>{link(url,LABELS[k])}</li>'
+            seen.add(url)
+    body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul>'
+    body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p></section>'
+    return page(title,description,r["canonical"],body,college_schema(r), campus=True)
 
 def legacy_profile(original, record):
     pattern = r"""<script\b[^>]*type=["']application/ld\+json["'][^>]*>(.*?)</script>"""
@@ -255,7 +318,9 @@ def insert_college_section(content, section, after_lede=False):
     main = re.search(r'<main\b[^>]*>(.*?)</main\s*>', content, re.I | re.S)
     if main:
         point = main.end(1)
-        if after_lede:
+        if after_lede and '<main class="campus-profile">' in content:
+            point = main.start(1) + main[1].index('</section>') + len('</section>')
+        elif after_lede:
             lede = re.search(r'<p\b[^>]*\bclass=["\'][^"\']*\badvisor-lede\b[^"\']*["\'][^>]*>.*?</p>',
                              main[1], re.I | re.S)
             if lede:
@@ -350,7 +415,10 @@ def main():
             output = insert_college_section(output, note)
         else:
             peers = cities[(r["stateCode"],r["city"].casefold())]
-            output = render_profile(r, any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold() for peer in peers))
+            namesake = any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold()
+                           for peer in peers)
+            question = editorial.get(r["unitid"], {}).get("heading")
+            output = render_profile(r, namesake, question=question)
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()
@@ -359,7 +427,8 @@ def main():
             source = urlsplit(note["source_url"])
             if source.scheme != "https" or not source.hostname or source.username or source.password:
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
-            section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
+            anchor = ' id="campus-answer"' if '<main class="campus-profile">' in output else ""
+            section = (f'<section class="wrap"{anchor}><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
             output = insert_college_section(output, section, after_lede=True)
         elif not r.get("status_review"):
