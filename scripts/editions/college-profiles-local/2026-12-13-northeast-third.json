@@ -1,0 +1,2214 @@
+{
+  "166133": {
+    "name": "Holyoke Community College",
+    "route": "/colleges/massachusetts/holyoke-community-college/",
+    "description": "Find Holyoke Community College’s downtown culinary kitchens, plan a part-time certificate, check Massachusetts aid and arrange bus travel for kitchen labs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where are the bakery and demonstration kitchen at Holyoke Community College?",
+    "answer": "Head to the HCC MGM Culinary Arts Institute at 164 Race Street in downtown Holyoke. The demonstration kitchen is in CAI 105, the bakery in CAI 108 and the dining room in CAI 116. All three are on the first floor.",
+    "sources": [
+      [
+        "Culinary Arts Institute room directory",
+        "https://www.hcc.edu/about/visit-hcc/culinary-arts-institute-%28cai%29"
+      ],
+      [
+        "Culinary Arts degree and certificate",
+        "https://www.hcc.edu/courses-and-programs/areas-of-study/culinary-arts"
+      ],
+      [
+        "Admission, readmission and guest study",
+        "https://www.hcc.edu/admission"
+      ],
+      [
+        "Free College requirements and allowances",
+        "https://www.hcc.edu/admission/free-college"
+      ],
+      [
+        "Tuition and course fees",
+        "https://www.hcc.edu/tuition-and-aid/tuition-and-fees"
+      ],
+      [
+        "PVTA bus pass and travel information",
+        "https://www.hcc.edu/about/visit-hcc/getting-here"
+      ],
+      [
+        "Writing Center services and online access",
+        "https://www.hcc.edu/courses-and-programs/academic-support/caps-tutoring/writing-center"
+      ],
+      [
+        "Culinary facilities and training options",
+        "https://www.hcc.edu/culinary-arts-at-hcc"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "When can you start in the kitchens?",
+        "Holyoke offers an applied science degree in culinary arts and a certificate that you can complete part time. The certificate starts only in fall. If you work dinner shifts, ask for the actual lab timetable for both paths and check when a missed kitchen course would be available again.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the application that matches your plans",
+        "Former HCC students away for two full semesters or longer apply for readmission. If you’re enrolled elsewhere and only want a class to bring back, HCC offers guest admission using an unofficial transcript to document prerequisites. Confirm that a kitchen section has space for guests and that your college accepts it.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Check how a part-time schedule affects aid",
+        "HCC’s Free College program can cover tuition and fees for eligible Massachusetts students without a bachelor’s degree. Culinary students need an approved program and at least six credits each semester. File the FAFSA or MASFA as applicable. Ask which course fees apply and whether a supply allowance could cover required equipment.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the ride to Race Street",
+        "HCC students taking credit courses can request an unlimited PVTA bus pass for fall and spring through the college. Watch your HCC email for activation instructions. Check the stop for the downtown institute separately from your other classrooms, and allow time after kitchen cleanup before the last bus.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Get an essay read between shifts",
+        "The Writing Center offers free help with scholarship essays as well as course assignments. Use the CAPS page in Canvas to find online tutoring, including limited Saturday hours. Bring a paragraph about a service shift and ask whether the reader can tell which problem you personally solved.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Follow a dish from prep to service",
+        "The institute has four full-service kitchens, a bakery and a student-run dining room. Ask how students rotate through those spaces. For a future restaurant owner, a particularly useful assignment might involve tracking ingredient costs, estimating portions and comparing expected sales with what guests actually ordered.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Meet the people behind each training option",
+        "After touring the first floor, head upstairs for appointments with culinary faculty in CAI 208 or Workforce Development in CAI 206. Ask each office which skills students demonstrate before finishing, how employers assess those skills and whether shorter training can count toward a later certificate.",
+        [
+          0,
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  "167288": {
+    "name": "Massachusetts College of Liberal Arts",
+    "route": "/colleges/massachusetts/massachusetts-college-of-liberal-arts/",
+    "description": "Use a Gallery 51 exhibition to explore MCLA’s arts management degree, transfer credits, housing costs and internships at cultural organizations in the Berkshires.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can MCLA students learn how a gallery works in downtown North Adams?",
+    "answer": "MCLA’s Gallery 51 on Main Street gives students hands-on experience with exhibitions and gallery operations. The gallery shows contemporary artists and takes part in local events. Check the college’s gallery information if you want to see an exhibition or ask how students get involved.",
+    "sources": [
+      [
+        "MOSAIC events and Gallery 51",
+        "https://www.mcla.edu/mcla-in-the-community/bcrc/"
+      ],
+      [
+        "Arts Management BA and minor",
+        "https://www.mcla.edu/academics/academic-departments/arts-management/"
+      ],
+      [
+        "Transfer admission and credit evaluation",
+        "https://www.mcla.edu/admission-aid/undergraduate-admission/transfer-students/"
+      ],
+      [
+        "MCLA cost of attendance for 2026–27",
+        "https://www.mcla.edu/admission-aid/financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Residential requirements and reconsideration",
+        "https://www.mcla.edu/student-life/campus-housing/Residency-Requirement/"
+      ],
+      [
+        "Trailblazer Tutor Center",
+        "https://www.mcla.edu/student-services/academic-advising-and-support/academic-support/"
+      ],
+      [
+        "Berkshire Hills internships and student projects",
+        "https://www.mcla.edu/academics/academic-departments/arts-management/arts-management-in-the-field/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Who makes an exhibition possible?",
+        "Pick a Gallery 51 exhibition and imagine planning its opening. Someone needs to secure funding, choose a date, reach an audience and decide how to measure attendance. MCLA’s Arts Management BA combines finance, marketing and fundraising with coursework in visual art, music and theatre. A minor is also available.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Find out which credits move you toward the major",
+        "Select the transfer option on the Common Application and send official transcripts from every college attended. MCLA accepts up to 75 credits toward a bachelor’s degree. Look for your degree audit about two weeks after acceptance. Check where previous business courses count before signing up for another marketing class.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What would you pay to live on campus?",
+        "MCLA’s 2026–27 financial aid budgets for Massachusetts residents estimate $34,269 for living on campus and $16,674 for commuting from home. Both include $13,174 in tuition and mandatory fees. Transfer applicants receive automatic consideration for institutional merit scholarships. Separate estimated personal expenses from billed charges when reviewing an offer.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Check your housing assignment before planning a commute",
+        "Full-time degree students generally face a three-year campus residency requirement. Admissions assigns the requirement to transfers individually. If your home is within 30 miles or you expect to transfer 75 credits, ask how that affects your assignment. Request reconsideration before committing to an off-campus lease.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Take a draft budget to Mark Hopkins Hall",
+        "The Trailblazer Tutor Center offers individual peer appointments and group sessions. Check which courses have tutors this term. Bring an event budget with one uncertain assumption, such as expected ticket sales, and practice showing how a smaller audience would change the result.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Meet the people behind the program",
+        "Students interview arts professionals for Sm[ART]Commons. Read a profile to learn how someone entered the field, then explore the Berkshire Hills Internship Program. Ask which cultural sites need help with audience outreach and which offer experience preparing exhibitions or managing an event budget.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Trace a First Friday event",
+        "Visit Gallery 51 on Main Street and ask how a recent First Friday program came together. Did students contact artists, plan a workshop or welcome guests? Walk back to campus at the time an evening event would finish to see how the trip feels.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "167312": {
+    "name": "North Shore Community College",
+    "route": "/colleges/massachusetts/north-shore-community-college/",
+    "description": "Check North Shore’s professional pilot flight fees, free college limits, FAA medical paperwork and the weekly trip from Danvers to Beverly Airport.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "When are North Shore Community College’s pilot training fees due?",
+    "answer": "For courses with a flight fee, the full fee is due at registration and your account must show it as paid before flying. The charge is separate from tuition. Check the course row carefully. For AVS204, the flight portion is optional, and students declining it should tell the college when they enroll.",
+    "sources": [
+      [
+        "Flight fees and acceptable proof of payment",
+        "https://www.northshore.edu/paying/cost/aviation-fees.html"
+      ],
+      [
+        "Pilot program scheduling and simulator lessons",
+        "https://www.northshore.edu/academics/programs/avd/faq.html"
+      ],
+      [
+        "Aviation Science Professional Pilot degree",
+        "https://www.northshore.edu/academics/programs/avd/index.html"
+      ],
+      [
+        "Aviation program application requirements",
+        "https://www.northshore.edu/academics/programs/avd/application-requirements.html"
+      ],
+      [
+        "Free college funding exclusions",
+        "https://www.northshore.edu/admissions/free-college/index.html"
+      ],
+      [
+        "Tutoring and peer coaching",
+        "https://www.northshore.edu/support/tutoring/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try ground school before committing to flight training",
+        "The Aviation Science Professional Pilot associate degree pairs flying with subjects including meteorology, navigation and aviation regulations. You can start without previous flying experience. High school students exploring the field can ask about taking AVS101, Private Pilot Ground School, through dual enrollment and joining the Aviation Club.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Leave time for the medical certificate",
+        "Applicants need proof of high school graduation or equivalent and a current first- or second-class medical certificate. The college requires a copy before final acceptance. Ask the aviation coordinator when to schedule an appointment with an FAA-approved examiner and where to submit the paperwork.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What does free college leave out?",
+        "As of December 2026, North Shore excludes pilot flight fees from free college funding. For fall 2026, AVS103 alone cost $24,480 for up to 55 flight hours. Ask about the hourly rate beyond that limit. Proof of sufficient aid or a sponsor’s payment commitment can count toward clearing the charge.",
+        [
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you get to Beverly twice a week?",
+        "Beverly Flight Center at Beverly Airport is about five miles from the Danvers campus. Students arrange their own rides and should plan to fly at least twice weekly. Some required courses meet only during business hours. Map both destinations before deciding how many daytime shifts to keep.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Rebuild a week after a cancellation",
+        "Use a peer coaching appointment to plan how you’d handle a rescheduled flight during an exam week. The Tutoring Center also offers virtual and in-person sessions. If the day’s travel makes a campus appointment difficult, check online math tutoring availability before leaving Danvers.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Ask what comes after the commercial certificate",
+        "The program prepares students for a commercial pilot certificate and instrument rating. Ask an instructor how graduates build experience after completing those milestones. If teaching appeals to you, find out what additional preparation prospective instructors need and how the optional AVS204 flight component fits.",
+        [
+          2,
+          0
+        ]
+      ],
+      "visit": [
+        "Book a simulator visit",
+        "Prospective students can arrange a free simulator lesson with an aviation peer mentor before enrolling. Contact the program coordinator to schedule it. Ask the mentor how a typical flight lesson differs from simulator practice and how instructors check progress throughout the semester.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "167835": {
+    "name": "Smith College",
+    "route": "/colleges/massachusetts/smith-college/",
+    "description": "Plan a transfer to Smith College in Northampton around the landscape studies minor, house life, financial aid deadlines and funding for unpaid internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can Smith students eat in Paradise Neighborhood if they live in another house?",
+    "answer": "Yes. Smith students come from all over campus to eat in Paradise dining rooms and attend events such as Celebration. You can arrange lunch with a friend there and still get to know your own housemates at weekly teas.",
+    "sources": [
+      [
+        "Paradise Neighborhood dining and house traditions",
+        "https://new.smith.edu/your-campus/residence-life/smith-houses/paradise-neighborhood"
+      ],
+      [
+        "Landscape studies minor and courses",
+        "https://www.smith.edu/academics/landscape-studies"
+      ],
+      [
+        "Smith College transfer eligibility",
+        "https://www.smith.edu/admission-aid/apply-smith/transfer-applicants"
+      ],
+      [
+        "Financial aid forms for transfers",
+        "https://www.smith.edu/admission-aid/tuition-aid-applicants/transfer-applicants"
+      ],
+      [
+        "Tuition and institutional grants",
+        "https://www.smith.edu/admission-aid/tuition-aid-applicants"
+      ],
+      [
+        "Jacobson Center tutoring and workshops",
+        "https://www.smith.edu/academics/integrative-learning/jacobson-center-writing-teaching-learning/student-resources"
+      ],
+      [
+        "Praxis internship funding and eligibility",
+        "https://www.smith.edu/your-campus/offices-services/lazarus-center-career-development/internships/praxis-funding"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How would you study the grounds at Smith?",
+        "Start with a landscape you see every day. Who designed the paths, where does rainwater go and which trees shade the busiest crossings? Smith’s six-course landscape studies minor pairs methods with a science choice such as hydrology or horticulture, two electives and an advanced studio or seminar alongside introductory work.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check the upper limit on transfer credit",
+        "Smith requires at least one semester at an accredited institution and excludes applicants with more than 64 transferable credits or a previous bachelor’s degree. Admitted transfers receive a credit evaluation. Ask the minor advisor which prior environmental science or design classes could meet particular requirements.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What share would your family cover?",
+        "Smith meets documented need under its own formula for admitted students who apply on time. Students receiving institutional need-based grants have loans removed from their aid packages. Review the transfer checklist for CSS Profile and FAFSA requirements and compare the remaining family contribution with your actual budget.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Follow a route between houses",
+        "Pick one Paradise dining room and try the walk from a house in another neighborhood. How long would lunch take between a morning seminar and an afternoon studio? Ask a resident which events attract friends from across campus and when the house holds its own study breaks.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Practice a public presentation",
+        "A neighborhood planning proposal has several audiences. Take the draft to an individual writing conference at the Jacobson Center and ask whether a reader can follow the proposed changes without seeing your drawings. Check for a public speaking workshop before you present the plan aloud.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Save Praxis for the right placement",
+        "An unpaid internship with a conservation organization might make sense if you can cover summer living costs. Smith generally offers one Praxis stipend across interterm and summer, with limited exceptions. Verify your eligibility and compare the responsibilities at prospective sites before deciding when to apply.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Could one site support two lines of inquiry?",
+        "Ask a landscape studies advisor to show how students interested in heritage conservation and environmental planning might approach the same campus path differently. Which methods course would serve both interests? When would a transfer student need to take it to reach the advanced studio?",
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "167899": {
+    "name": "Springfield College",
+    "route": "/colleges/massachusetts/springfield-college/",
+    "description": "Compare applied exercise science tracks at Springfield College and plan for transfer records, residence hall costs, three field experiences and graduate lab work.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What equipment is available in Springfield College’s Human Performance Lab?",
+    "answer": "The graduate clinical exercise physiology program lists a metabolic cart, a BodPod and equipment for recording muscle activity through electromyography. If you are visiting as a prospective undergraduate, ask which courses include supervised work in the lab.",
+    "sources": [
+      [
+        "Clinical exercise physiology master’s and Human Performance Lab",
+        "https://springfield.edu/graduate-programs/clinical-exercise-physiology"
+      ],
+      [
+        "Applied exercise science tracks and fieldwork",
+        "https://springfield.edu/programs/applied-exercise-science"
+      ],
+      [
+        "Transfer application documents",
+        "https://springfield.edu/admissions/transfer-admissions/transfer-application-forms"
+      ],
+      [
+        "Undergraduate living costs and billed expenses",
+        "https://springfield.edu/financial-aid/undergraduate/cost-and-fees"
+      ],
+      [
+        "Undergraduate financial aid options",
+        "https://springfield.edu/financial-aid/undergraduate"
+      ],
+      [
+        "Housing and residence life requirements",
+        "https://springfield.edu/student-life/housing-and-residence-life"
+      ],
+      [
+        "Content Tutorial Program",
+        "https://springfield.edu/academics/academic-success-center/content-tutorial-program"
+      ],
+      [
+        "Career Center jobs and internships",
+        "https://springfield.edu/academics/career-center/students/find-a-job-or-internship"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which clients would you like to work with?",
+        "Springfield’s applied exercise science major offers a strength and conditioning concentration and two tracks. Fitness management and personal training includes preparation for working individually with clients. The clinical track leaves room for prerequisite sciences that you may need for advanced study in a health field.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check where a transfer would enter the major",
+        "On-campus transfer applicants need official college transcripts and an official high school transcript or a copy of their GED certificate. Bring descriptions of any science labs to a department meeting. Ask how your previous work affects the timing of the first of three field experiences.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the college bill from fieldwork costs",
+        "Springfield’s undergraduate estimates distinguish billed expenses from items such as books and supplies. Use the residence hall budget as a starting point. Ask Financial Aid about FAFSA paperwork and separate grants from loans and work-study. Add a transportation estimate for each potential fieldwork site.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Start the day from a residence hall",
+        "Springfield’s housing policy calls for undergraduates to live on campus through junior year. Before signing a lease, verify how the rule applies to your entry year. Walk from a likely hall to class and ask how students reach early shifts at off-campus clinics or fitness centers.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Choose a tutor by course",
+        "The Content Tutorial Program uses faculty-approved tutors for individual and small-group sessions. Math and science courses and writing assignments have separate support services. Take a sample assignment to the center and ask who can help with interpreting a graph and who can review your explanation.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Try different work environments",
+        "With three fieldwork or internship experiences, you could compare a college athletics setting with a hospital or wellness program. Look in Handshake for summer openings. Ask the department whether a particular role will count and how much direct supervision you can expect at that site.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Where does graduate training begin?",
+        "At the Human Performance Lab, ask a faculty member to describe one project that uses the metabolic cart. Which tasks would an undergraduate learn in the clinical track, and which would come later in the master’s? Request a sample course sequence that connects the two.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "167905": {
+    "name": "Springfield Technical Community College",
+    "route": "/colleges/massachusetts/springfield-technical-community-college/",
+    "description": "Compare Springfield Technical Community College’s one-year optics certificate with its associate degree, including free college eligibility, parking and internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I count the optics certificate toward a degree at Springfield Technical Community College?",
+    "answer": "Yes. STCC says every course in its one-year optics and photonics certificate can apply directly to the degree. Pull up both curriculum checklists before registration so you can spot which second-year courses depend on your choices this fall.",
+    "sources": [
+      [
+        "Laser optics technology certificate checklist",
+        "https://www.stcc.edu/explore/programs/leot.coc/"
+      ],
+      [
+        "Laser optics technology associate degree",
+        "https://www.stcc.edu/explore/programs/leot.as/"
+      ],
+      [
+        "STCC application and transcript requirements",
+        "https://www.stcc.edu/apply/"
+      ],
+      [
+        "Free Community College at STCC",
+        "https://www.stcc.edu/pay-for-college/free-college/"
+      ],
+      [
+        "Student parking lots and campus access",
+        "https://www.stcc.edu/parking/"
+      ],
+      [
+        "STEM Center study space and tutoring",
+        "https://www.stcc.edu/resources/academic-support/stem-center/"
+      ],
+      [
+        "Internship approval, credit and funding",
+        "https://www.stcc.edu/resources/career-services/students/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What work would a second year add?",
+        "The certificate prepares students to assemble, test and diagnose optical and electronic systems. STCC’s two-year Associate in Science also covers design and maintenance. Compare a job in fiber optic communications with one in precision optical manufacturing and ask which additional courses would matter for each.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which records can help with placement?",
+        "After the online application, STCC accepts several forms of high school completion evidence, including an official diploma or GED scores. Send a transcript if you want your high school GPA considered for placement testing exemptions. Anyone with previous college attendance should submit official college transcripts too.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Check the six-credit threshold",
+        "For an optics student, Free Community College requires at least six credits each semester. Confirm whether your Massachusetts schooling or residency and prior degree history meet the rules. Complete the FAFSA or, if ineligible, the MASFA. Ask what supplies you must buy beyond covered tuition and fees.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Does a later lab change where you park?",
+        "As of December 2026, STCC directs students to Lots 1 and 2 before 3 p.m. and allows on-campus parking after 3 for students attending classes there. The college lists no shuttle service. Walk from the lot to the lab before choosing a tight connection after work.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a place to compare measurements",
+        "Bring classmates to the STEM Center’s group study space with a table of results. Have each person explain how they converted units and see where the answers start to differ. For extra help, check which courses have individual or group tutoring available online.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Build an internship around a specific skill",
+        "Try searching Career Coach for employers working with fiber optics or measurement equipment. Before you agree to a schedule, identify a faculty advisor to help design and oversee the experience. Ask separately about academic credit and funding, since STCC offers both possibilities subject to eligibility.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What would you show an employer?",
+        "During a lab visit, ask to see an example of a test report from a certificate course and a design assignment from the associate degree. What could a first-year student explain independently? Which equipment would you need more supervised time to learn in year two?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "168263": {
+    "name": "Westfield State University",
+    "route": "/colleges/massachusetts/westfield-state-university/",
+    "description": "Compare environmental science and wetlands study at Westfield State, with tips on transferring, commuting to field trips and reading a Massachusetts tuition waiver.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which parking permit should a Westfield State commuter buy?",
+    "answer": "Choose a Commuter Lots permit. Westfield State limits commuting students to that permit, so check the university’s parking map before your first class and plan your walk from the lot to your building.",
+    "sources": [
+      [
+        "University Police parking rules",
+        "https://www.westfield.ma.edu/offices/department-university-police/university-parking-information"
+      ],
+      [
+        "Environmental Science Department fieldwork",
+        "https://www.westfield.ma.edu/academics/environmental-science-department"
+      ],
+      [
+        "Transfer and advising questions",
+        "https://www.westfield.ma.edu/academics/academic-support/academic-advising-and-transfer-transition/faqs"
+      ],
+      [
+        "Full-time undergraduate charges",
+        "https://www.westfield.ma.edu/cost-aid/full-time-undergraduate-costs"
+      ],
+      [
+        "Wetlands Planning and Management minor",
+        "https://www.westfield.ma.edu/academics/degrees/wetlands-planning-and-management-minor"
+      ],
+      [
+        "Writing Center appointments",
+        "https://www.westfield.ma.edu/academics/academic-support/writing-center/appointments-faq"
+      ],
+      [
+        "Need-based grants and tuition waivers",
+        "https://www.westfield.ma.edu/cost-aid/types-aid/grants"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much environmental science would you like to study?",
+        "Westfield State offers an environmental science BS and a Wetlands Planning and Management minor open to students in other majors too. The department describes canoe trips on the Westfield River and visits to restoration sites. Consider whether you want fieldwork at the center of your degree or alongside another subject.",
+        [
+          1,
+          4
+        ]
+      ],
+      "admission": [
+        "Would a spring start change your field schedule?",
+        "Westfield State welcomes fall and spring transfers and cautions that the better starting term can depend on the major. Ask when Wetlands Assessment and Planning runs and which preparation you still need. Accepted credits can move you forward even though you start a new institutional GPA at Westfield.",
+        [
+          2,
+          4
+        ]
+      ],
+      "cost": [
+        "How far would a tuition waiver go?",
+        "For a full-time Massachusetts undergraduate in 2026–27, Westfield lists $970 in tuition and $11,964 in fees. The need-based Financial Aid Tuition Waiver can cover some or all of the tuition portion. Ask which grants could cover fees and how moving off campus would change eligibility for a housing grant.",
+        [
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "When should you arrive on a field day?",
+        "The university lists commuter parking at $100 for the academic year or $50 per semester as of December 2026. Find the posted Commuter Lots on the map, then locate the field trip meeting point. Allow time to carry gear across campus and ask whether the group returns to the same place.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Can someone read a draft site report?",
+        "At the Writing Center, bring the assignment and your field notes along with a draft. Ask the consultant to mark where a reader loses track of which observations came from each site. If appointments fill up before the deadline, the online scheduler has a waitlist for openings.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What work would you want to try outdoors?",
+        "The department lists environmental science internships. Compare a possible wetland assessment placement with one focused on restoring habitat. Ask potential supervisors how much time interns spend documenting conditions outside, preparing maps back at the office and explaining findings to the people managing a site.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "How did goats become part of a capstone?",
+        "Westfield features students using goats to remove invasive plants. Ask how the team measured what grew back and how long they followed the site. Could a later class pick up that work? Find out how a student who commutes would arrange repeat visits during the growing season.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "168281": {
+    "name": "Wheaton College (Massachusetts)",
+    "route": "/colleges/massachusetts/wheaton-college-massachusetts/",
+    "description": "Build a Sophomore Experience at Wheaton College in Norton, Massachusetts, with summer project ideas, transfer paperwork, aid timing and train connections.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a summer project count toward Wheaton College’s Sophomore Experience in Massachusetts?",
+    "answer": "Yes. Wheaton says qualifying internships, research and sustained volunteer work can count, including work in the summers before and after sophomore year. Check how your project fits the requirement and review Wheaton Edge funding if you’re planning a summer placement.",
+    "sources": [
+      [
+        "Wheaton Sophomore Experience",
+        "https://www.wheatoncollege.edu/academics/the-wheaton-curriculum/sophomore-experience/"
+      ],
+      [
+        "Compass Curriculum and advising",
+        "https://www.wheatoncollege.edu/academics/the-wheaton-curriculum/"
+      ],
+      [
+        "Transfer requirements",
+        "https://www.wheatoncollege.edu/admission/transfer/deadlines-and-requirements/"
+      ],
+      [
+        "Costs, payments and aid disbursement",
+        "https://wheatoncollege.edu/about-wheaton-college/offices-services/student-financial-services/costs-payments/"
+      ],
+      [
+        "Traveling to Wheaton",
+        "https://wheatoncollege.edu/about-wheaton-college/campus-and-community/our-location/traveling-to-wheaton/"
+      ],
+      [
+        "Peer academic support",
+        "https://wheatoncollege.edu/academics/academic-advising/academic-support/"
+      ],
+      [
+        "Wheaton-funded internship examples",
+        "https://wheatoncollege.edu/news/student-interns-put-knowledge-to-work/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you like to test in your second year?",
+        "The Compass Curriculum connects a Sophomore Experience to a longer academic plan you revisit with a MAP faculty advisor. Think of a question you might eventually pursue in a senior capstone. Would a course, a campus role or a summer project give you the best chance to see whether the subject still interests you?",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Who sends your transfer report?",
+        "Arrange for an official at your current or most recent college to complete the College Official’s Report through the transfer Common Application. Wheaton also requests official high school transcripts and records from every college attended. Ask how any service project already underway would fit your Sophomore Experience timeline.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "When will aid appear on the bill?",
+        "Wheaton lists a $58,400 comprehensive fee for 2027–28 covering tuition, housing, a meal plan and student activity and technology fees. Institutional aid posts at the end of each semester’s add/drop period once documentation is complete. Check InsideWheaton for missing documents and ask what balance is due before aid posts.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Which train station works for your placement?",
+        "For a trip between Norton and Boston or Providence, compare two commuter rail connections. Attleboro has scheduled GATRA service to campus. Mansfield uses on-demand GATRA GO. Wheaton lists free GATRA rides with a college ID. Check the return connection before accepting an evening shift.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How would you present work from a summer project?",
+        "Peer tutors can help you plan a project presentation or manage your time. Try explaining what you did in two minutes, then ask what needs a visual example. For a written reflection, check the tutoring schedule in insideWheaton for individual help from a faculty or peer writing tutor.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What have other students done with funding?",
+        "In summer 2024 Wheaton students worked at a Newport aquarium and the Massachusetts State House, among other sites. Compare what you would want to learn from a visitor conversation at the aquarium with what you might learn from a legislative meeting. Ask about Wheaton Edge funding before committing to either kind of placement.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What would count as sustained service?",
+        "Bring a tentative volunteer schedule to an advising conversation. How often would you need to return to the same organization? Ask what evidence of your contribution to keep and how you might use feedback from a supervisor when you revisit your academic plan.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "168342": {
+    "name": "Williams College",
+    "route": "/colleges/massachusetts/williams-college/",
+    "description": "See how a Williams College tutorial works in Williamstown, what transfer students can do with extra credits and when to request a weekly writing partner.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What does a Williams tutorial meeting look like for the student who isn’t presenting?",
+    "answer": "You and your tutorial partner meet with the instructor. While one student presents that week’s work, the other offers a critique. Preparation can mean reading a partner’s essay closely enough to challenge an argument or working through the reasoning behind a problem set.",
+    "sources": [
+      [
+        "Williams tutorial format and sample courses",
+        "https://www.williams.edu/academics/undergraduate-study/tutorials/"
+      ],
+      [
+        "Transfer credit choices",
+        "https://www.williams.edu/admission-aid/how-to-apply/transfer/transferring-credits/"
+      ],
+      [
+        "Financial aid calculators",
+        "https://www.williams.edu/admission-aid/tuition-aid/calculate-your-cost/"
+      ],
+      [
+        "Junior Advisors and first-year entries",
+        "https://dean.williams.edu/junior-advisors/"
+      ],
+      [
+        "Writing Partners and Writing Workshop",
+        "https://hub.williams.edu/peer-academic-support/the-writing-center/writing-partners-program/"
+      ],
+      [
+        "Summer research and internship funding",
+        "https://hub.williams.edu/summer-opportunities/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Could you sustain a debate for a semester?",
+        "Williams lists James Baldwin’s Song among recent tutorials. Imagine arguing that a passage gets its rhythm from music. One week you would present your reading and respond to a classmate’s objections. Next week you would listen for a claim in their argument and test it against the text.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Why would you give up transfer credit?",
+        "Admitted transfer students can relinquish approved credits to make room for more Williams courses. Those credits can still help with placement and graduation requirements such as distribution. You have until the end of your first year at Williams to decide. Lay out both schedules to see which tutorials you could add.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How would extra time change your costs?",
+        "Williams says it will meet demonstrated financial need for each year a transfer student attends. Compare your estimated family contribution over both timelines. For US citizens and permanent residents, Williams offers calculators ranging from a quick estimate based on family income and siblings in college to a more detailed net price calculation.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Who lives in a first-year entry?",
+        "An entry brings together roughly 25 to 35 first-year students in part of a residence hall with two Junior Advisors. These juniors live alongside newcomers and help them navigate campus. Ask how your entry might organize a shared meal or find a quiet place to read during a busy weekend.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Do you want feedback on one essay or several?",
+        "A Writing Workshop session could help you untangle a single argument. The Writing Partner program involves two hours each week with a tutor across assignments. That regular meeting could help you track a habit, like saving the strongest evidence for the last paragraph, through several rounds of revision.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Could a course question become summer work?",
+        "A recent tutorial on food, forests and fungi examined climate and health through food systems. The Zilkha Center lists summer grants for projects including internships and research. Ask whether you could build on a reading by interviewing local growers and writing a report they could use.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "How does the professor decide when to intervene?",
+        "Ask a tutorial instructor to describe a week when both students defended different interpretations persuasively. What did the instructor ask next? Find out when you receive feedback on your critique and how much time students usually leave between exchanging work and meeting.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "168546": {
+    "name": "Albion College",
+    "route": "/colleges/michigan/albion-college/",
+    "description": "Pair an Albion College trail walk with questions about biology fieldwork, environmental education internships, residential costs and peer tutoring.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Whitehouse Nature Center trail at Albion follows the Kalamazoo River?",
+    "answer": "Choose the River's Edge trail, a narrow, roughly seven-tenths-of-a-mile walk through the lowlands. Albion estimates around 40 minutes and warns that it can get muddy. If you would like to trace the old Jackson-Albion electric railway instead, choose the Rail trail and look for remnants of telegraph poles along the route.",
+    "sources": [
+      [
+        "Whitehouse trail descriptions",
+        "https://www.albion.edu/about/our-campus/whitehouse-nature-center/trails/"
+      ],
+      [
+        "Biology fieldwork and research",
+        "https://www.albion.edu/departments/biology/"
+      ],
+      [
+        "First-year application options",
+        "https://www.albion.edu/admission/first-year/"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://www.albion.edu/offices/financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Housing steps for admitted students",
+        "https://www.albion.edu/admission/admitted-students/next-steps/"
+      ],
+      [
+        "Cutler Center peer tutoring",
+        "https://www.albion.edu/offices/cutler-center/tutoring/"
+      ],
+      [
+        "Nature center volunteer roles",
+        "https://www.albion.edu/about/our-campus/whitehouse-nature-center/volunteer/"
+      ],
+      [
+        "Albion FAFSA guidance",
+        "https://www.albion.edu/offices/financial-aid/additional-resources/completing-the-fafsa/"
+      ],
+      [
+        "Whitehouse Nature Center exhibits",
+        "https://www.albion.edu/about/our-campus/whitehouse-nature-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Turn a trail observation into a research question",
+        "Albion biology students can conduct independent research and do fieldwork at Whitehouse Nature Center. On the Betty Beese Ecology Trail, look for the old fence rows and a former drainage ditch. Ask a professor how students might study differences between those habitats and the Kalamazoo River lowlands.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which application should you open?",
+        "First-year students can use the Albion Application or the Common Application. The separate Direct Admit option serves students from partner high schools. Confirm your school’s participation with your counselor, then check the materials listed for your application. Albion lets students upload supporting documents online.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the same meal plan on each offer",
+        "Albion’s 2026–27 budget allows $6,950 for the plan providing 21 meals each week. Actual charges depend on the plan you select, and housing costs vary by assignment. Use Albion’s FAFSA code 002235 to seek aid beyond your merit award. Include transportation and course supplies in your comparison.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Plan your walk from the residence hall",
+        "Albion requires college housing. After paying the enrollment deposit, use Briton Bound to share housing needs and roommate preferences. Roommate requests must be mutual. On your visit, time the walk from a first-year hall to the nature center so you know how early to leave for fieldwork.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Take field notes to Stockwell Library",
+        "The Cutler Center’s Peer Learning Hub occupies space on the second floor of Stockwell. Look up your course in the tutoring scheduler and reserve a session. If your field notes make sense but your lab report feels disorganized, try a peer writing consultation as well.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Try teaching before choosing an education career",
+        "Whitehouse welcomes volunteers to lead tours and help develop habitat. It also lists internships in outdoor education. Ask whether you could observe a school visit before leading an activity, then compare the preparation for teaching a group with the work involved in maintaining a trail.",
+        [
+          6,
+          8
+        ]
+      ],
+      "visit": [
+        "What can visitors see indoors?",
+        "Leave time for the wildlife observation room and live reptile and amphibian exhibits. The trails open daily from dawn to dusk, but the visitor center keeps shorter hours. Ask how students use the classroom when weather makes the river route difficult and which exhibits they help interpret.",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "168607": {
+    "name": "Alpena Community College",
+    "route": "/colleges/michigan/alpena-community-college/",
+    "description": "Map Alpena’s Concrete Technology labs and summer co-op, calculate tuition by contact hour and compare campus townhouses with commuting.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Alpena Community College students get hands-on concrete testing experience?",
+    "answer": "The Concrete Technology associate degree uses the World Center for Concrete Technology. Alpena describes the two-year program as a combination of coursework and practice with equipment, including concrete testing. Use the college’s curriculum link to see when testing courses fall in the sequence before you plan a visit.",
+    "sources": [
+      [
+        "Concrete Technology curriculum and co-op",
+        "https://container.alpenacc.edu/concretetech.php"
+      ],
+      [
+        "ACC enrollment steps and FAFSA",
+        "https://container.alpenacc.edu/admissions/apply_for_admission/index.php"
+      ],
+      [
+        "Contact hours and 2026–27 rates",
+        "https://container.alpenacc.edu/terms_and_policies/tuition.php"
+      ],
+      [
+        "Student support contacts",
+        "https://container.alpenacc.edu/admissions/current_students/student_support_contacts.php"
+      ],
+      [
+        "College Park Apartments",
+        "https://container.alpenacc.edu/admissions/housing.php"
+      ],
+      [
+        "Industry recruiting and scholarships",
+        "https://container.alpenacc.edu/concretetech/support.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What comes after concrete testing?",
+        "Alpena’s two-year applied science degree covers construction inspection, masonry, aggregates, ready-mixed concrete and precast products. Decide whether you’re more interested in solving production problems or checking work on a construction site. Ask an instructor which lab assignments would give you a taste of each role before your summer co-op.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Sort out placement before choosing lab sections",
+        "High school students should arrange for official transcripts. If you’ve attended other colleges, have each one send records to Alpena’s registrar. Ask which ACT or SAT results or previous English and math credits affect your ACCUPLACER requirements. Getting placement settled can help you build a schedule around lab times.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Count hours in the lab when estimating tuition",
+        "Alpena bills by contact hour, counting lectures and labs. Its 2026–27 associate tuition rates are $165 per contact hour in district and $262 outside the district, before fees. Ask for contact hours alongside credits for your first term. Use FAFSA code 002237 and ask the Foundation about concrete industry scholarships.",
+        [
+          2,
+          1,
+          5
+        ]
+      ],
+      "daily": [
+        "Compare a townhouse with the drive to campus",
+        "College Park Apartments on Johnson Street offers four- and five-bedroom townhouses on the Alpena campus. Tour a kitchen and ask how roommates divide grocery and utility costs. Check the lease dates against the summer co-op, especially if you might need a second place to live near an employer.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Get help interpreting test results",
+        "Alpena lists the Student Success Center in Room 111 of the Center Building as the contact for tutoring. Bring a sample lab calculation and identify whether units, arithmetic or interpreting a result caused trouble. Ask which questions a tutor can address and which need a concrete instructor.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Reserve the summer between years",
+        "The program builds an industry co-op into the summer between the first and second years. Alpena lists paid opportunities and invites employers to interview on campus. Before comparing hourly rates, ask each recruiter about travel between sites, expected shifts and who will review your work.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to see a test from two perspectives",
+        "At the World Center for Concrete Technology, ask a student what information goes into a test report. Then ask an instructor how a finisher might use those results to resolve a problem in the field. Which part of that process do first-year students handle independently?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "169080": {
+    "name": "Calvin University",
+    "route": "/colleges/michigan/calvin-university/",
+    "description": "Explore Calvin’s environmental majors, preserve jobs and stewardship houses, then plan a Grand Rapids visit around trail hours and financial aid questions.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can families visit Calvin's Ecosystem Preserve on a weekend when the interpretive center is closed?",
+    "answer": "Yes. Calvin lists free access to the trails from 7 a.m. to dusk every day, with restrooms available in the Bunker Interpretive Center's vestibule. The center itself keeps weekday hours. At the preserve entrance in Grand Rapids, look for the cul-de-sac parking lot or designated preserve spaces just north of it.",
+    "sources": [
+      [
+        "Ecosystem Preserve visitor information",
+        "https://calvin.edu/places/ecosystem-preserve"
+      ],
+      [
+        "Preserve research and student employment",
+        "https://calvin.edu/ecosystem-preserve/about-us"
+      ],
+      [
+        "First-year application checklist",
+        "https://calvin.edu/admissions/first-year-students"
+      ],
+      [
+        "Tuition by credit load",
+        "https://calvin.edu/costs"
+      ],
+      [
+        "Knight Promise and college costs",
+        "https://calvin.edu/financial-aid/how-pay-your-calvin-education"
+      ],
+      [
+        "Residence requirements",
+        "https://calvin.edu/life-calvin/residence-life"
+      ],
+      [
+        "Peer study sessions and tutoring",
+        "https://calvin.edu/student-success/academic-and-advising-support/peer-support"
+      ],
+      [
+        "Preserve House and Bunker House",
+        "https://calvin.edu/life-calvin/residence-life/theme-houses"
+      ],
+      [
+        "Environmental major advising",
+        "https://calvin.edu/geology-geography-and-environment/about-us/advising"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which questions do you want to ask outdoors?",
+        "Calvin introduced new environmental majors in fall 2026. For ecology, land management or environmental assessment, explore the Environmental Science track in Earth and Environmental Science. For policy and the relationship between people and landscapes, compare the Sustainability track in Environmental Sustainability and Geography. Ask how each uses the preserve.",
+        [
+          8,
+          1
+        ]
+      ],
+      "admission": [
+        "Include any college coursework",
+        "First-year applicants can choose Calvin’s application or the Common Application and send an unofficial high school transcript. Calvin makes test scores optional. If you took college courses while in high school, submit official college transcripts and ask an advisor which credits might apply to your preferred environmental track.",
+        [
+          2,
+          8
+        ]
+      ],
+      "cost": [
+        "Does a visit count toward your aid?",
+        "Calvin lists 2026–27 undergraduate tuition at $42,120 for 12 to 18 credits per semester. Housing and food are separate decisions. The Knight Promise includes renewable visit and FAFSA grants for new first-year students. Check qualifying events and deadlines before assuming an independent weekend trail walk counts.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Who can live near the preserve?",
+        "Calvin generally requires campus living for the first two years after high school, with exceptions including students living with parents. Juniors and seniors can explore Preserve House or Bunker House on Lake Drive. Residents meet weekly, host gatherings and commit at least 20 hours each semester to environmental stewardship.",
+        [
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Choose a study format that fits fieldwork",
+        "Drop-in Study Sessions let classmates tackle homework together with peer tutors nearby. For recurring trouble with an introductory course, Calvin also offers free individual tutoring for most 100- and 200-level classes. Check whether you can keep the weekly hour open through the entire semester before requesting a match.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What would a student job teach you?",
+        "The preserve employs Calvin students and offers research experience. It also serves school groups and families through nature programs. Ask whether openings involve collecting field observations, working with children or both. Compare those duties with the experience you would need for a conservation or environmental education internship.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Where does the public trail end?",
+        "Buiten Wildlife Sanctuary has restricted access for scientific research. On a weekday visit, stop at the Bunker Interpretive Center and ask how students gain supervised research experience there. Find out which observations you can make from public paths and which would require a class or research appointment.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "169248": {
+    "name": "Central Michigan University",
+    "route": "/colleges/michigan/central-michigan-university/",
+    "description": "Explore museum studies at Central Michigan University through classroom kits, exhibit work, internship funding and a Mount Pleasant campus visit.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What can a teacher borrow from Central Michigan University's natural history museum?",
+    "answer": "The museum lends specimens and themed classroom kits. For a biology lesson, ask about Bird Adaptations. For a unit on Michigan history, ask about the Fur Trade kit. The kits pair objects or reproductions with a teacher's manual, images and suggested activities, so students can examine evidence without a trip to Mount Pleasant.",
+    "sources": [
+      [
+        "Museum school kits and specimen loans",
+        "https://www.cmich.edu/academics/colleges/liberal-arts-social-sciences/centers-institutes/museum-cultural-natural-history/resources-educators/school-resource-kits"
+      ],
+      [
+        "Museum Studies minor",
+        "https://www.cmich.edu/program/museum-studies"
+      ],
+      [
+        "Undergraduate application steps",
+        "https://www.cmich.edu/undergraduate/apply"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://www.cmich.edu/offices-departments/office-scholarships-financial-aid/cost-of-attendance"
+      ],
+      [
+        "First-year and transfer housing",
+        "https://www.cmich.edu/student-life/housing/apply-for-housing/housing-selection-for-first-year-and-transfer-students"
+      ],
+      [
+        "Writing Center appointment formats",
+        "https://www.cmich.edu/academics/colleges/liberal-arts-social-sciences/centers-institutes/writing-center/faq"
+      ],
+      [
+        "Volunteering at the museum",
+        "https://www.cmich.edu/academics/colleges/liberal-arts-social-sciences/centers-institutes/museum-cultural-natural-history/about/volunteer"
+      ],
+      [
+        "Museum scholarships and internship awards",
+        "https://www.cmich.edu/academics/colleges/liberal-arts-social-sciences/centers-institutes/museum-cultural-natural-history/museum-studies-student-resources"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you want to explain to a visitor?",
+        "CMU’s Museum Studies minor can complement teacher education, biology or history. You’ll learn to plan exhibits and develop public programs using collections. Compare electives such as Public History and Natural History of Vertebrates. Which would better prepare you to build a lesson around an unfamiliar object?",
+        [
+          1,
+          7
+        ]
+      ],
+      "admission": [
+        "Use the transfer tool before picking electives",
+        "CMU accepts undergraduate applications on a rolling basis, but timing matters for competitive scholarships and access to housing registration. If you already have college coursework, open the transfer tool from the Museum Studies page. Bring course descriptions to advising and ask how each credit would fit your major or minor.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Look for support tied to museum work",
+        "CMU estimates $29,380 in direct costs for a lower-division student living on campus in 2026–27. The Walter P. Nickell Memorial Fund considers students in good academic standing with financial need who assist with museum projects. It gives preference to Museum Studies minors. Ask which projects qualify before applying.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Plan around a full housing contract",
+        "First- and second-year students generally live on campus. After paying the enrollment deposit, watch your CMU email for housing instructions. Students reaching four semesters of residency midway through an academic year still owe the full contract term. Check that timing before arranging an internship outside Mount Pleasant.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Read your exhibit label to someone new",
+        "CMU’s Writing Center offers in-person and video consultations as well as feedback on uploaded drafts. Use WCONLINE to reserve an appointment. For an exhibit label, tell the consultant the intended age group and ask where a reader might need help connecting an object to the story.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Test a role before the required internship",
+        "Campus museum volunteers help with outreach, exhibits and collections. Try a project that lets you compare working directly with visitors and preparing materials behind the scenes. The minor includes an internship that could take place at an archive or historic site. Ask about the museum’s competitive internship award.",
+        [
+          6,
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "How does an object travel to a classroom?",
+        "Ask whether you can see a sample kit and its teacher’s manual during your visit. What do students do to make the contents understandable to a fourth-grade class? Find out how staff prepare a loan, explain care instructions to teachers and check the materials when they return.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "169521": {
+    "name": "Delta College",
+    "route": "/colleges/michigan/delta-college/",
+    "description": "Plan a Delta College visit around Bay City’s planetarium, compare science transfer options and work out lab expenses, bus trips and paid co-op hours.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where does Delta College hold its public planetarium shows?",
+    "answer": "The Dome360 theater is inside Delta College Planetarium at the start of Center Avenue in downtown Bay City. Check the show calendar before heading there. If you’d like to see the sky outdoors too, look for a staff-led observing event and check weather conditions.",
+    "sources": [
+      [
+        "Planetarium shows and observing events",
+        "https://www.delta.edu/planetarium/"
+      ],
+      [
+        "Associate in Science transfer options",
+        "https://delta.edu/programs/associate-in-science/index.html"
+      ],
+      [
+        "Michigan Transfer Agreement requirements",
+        "https://www.delta.edu/academics/transfer/michigan-transfer-agreement.html"
+      ],
+      [
+        "Application and guided self-placement",
+        "https://delta.edu/admissions/apply.html"
+      ],
+      [
+        "2026–27 contact-hour charges",
+        "https://www.delta.edu/costs-financial-aid/tuition-costs-fees.html"
+      ],
+      [
+        "Delta FAFSA instructions",
+        "https://www.delta.edu/costs-financial-aid/fafsa.html"
+      ],
+      [
+        "Bay Metro and STARS routes",
+        "https://delta.edu/services-support/transportation.html"
+      ],
+      [
+        "Teaching and Learning Center tutoring",
+        "https://delta.edu/services-support/tutoring.html"
+      ],
+      [
+        "Paid internships and co-ops",
+        "https://www.delta.edu/services-support/career-services/internships-coop.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Fit a science lab into your transfer plan",
+        "Delta’s Associate in Science lets students build toward math-intensive majors such as engineering. The Michigan Transfer Agreement covers general education at participating colleges. Its 30-credit minimum includes two natural sciences in different subjects, one with a lab. Ask your destination department which lab would also satisfy a major requirement.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Make the most of guided self-placement",
+        "After you apply, Delta prompts most applicants to take a survey to help choose English and math courses. Guest and continuing education students are exempt. For engineering transfer, bring a target university’s calculus sequence to advising and ask when your proposed first math course would get you there.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "How many hours will Delta bill?",
+        "Delta calculates tuition by contact hour. For 2026–27 the in-district rate is $140 per contact hour, plus a $26 technology fee per contact hour and $40 registration fee per semester. Check each lab’s contact hours and course fees before comparing sections. Use federal school code 002251 on your annual FAFSA.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Match the bus to the day of your lab",
+        "Bay Metro’s Route 4 serves main campus, and Delta IDs qualify for a student discount. From Saginaw, a valid Delta ID covers fixed-route STARS rides. Delta Direct runs Monday through Thursday in fall and winter. Find another route before registering for a Friday lab or summer course.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Use the time between classes and the bus",
+        "The Teaching and Learning Center schedules free math and science tutoring online and on campus. Book a session after lab while the calculations are fresh. If you need the next bus home, try an online appointment instead. Ask whether your class has an organized study group.",
+        [
+          7,
+          6
+        ]
+      ],
+      "career": [
+        "Could paid work fit alongside six credits?",
+        "Delta’s part-time co-ops pay students to work during the semester and require at least six enrolled credits and a GPA of 2.0 or better. Career Services also lists paid internships with local businesses and nonprofits. Ask which opportunities involve explaining technical ideas to people outside your field.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Include a second stop after the show",
+        "After a Dome360 presentation, ask planetarium staff how they choose a visual explanation for a tricky science concept. Plan a separate visit to main campus with Delta’s transfer worksheet. Which courses would let you practice both the mathematics behind a demonstration and the communication skills to present it?",
+        [
+          0,
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  "169910": {
+    "name": "Ferris State University",
+    "route": "/colleges/michigan/ferris-state-university/",
+    "description": "Visit Ferris State’s Jim Crow Museum in Big Rapids, explore the history BA and check transfer records, tuition changes and Bulldog Line service.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How close to closing time can I enter the Jim Crow Museum at Ferris State?",
+    "answer": "The museum stops admitting visitors one hour before closing. Check the day’s hours and holiday closures before traveling to 825 Campus Drive in Big Rapids. Current Ferris students can enter free with a current ID. Prospective students should check ticket prices when planning a tour.",
+    "sources": [
+      [
+        "Jim Crow Museum hours, tickets and location",
+        "https://jimcrowmuseum.ferris.edu/location.htm/"
+      ],
+      [
+        "Museum mission and collections",
+        "https://jimcrowmuseum.ferris.edu/index.htm"
+      ],
+      [
+        "History BA courses and opportunities",
+        "https://www.ferris.edu/arts-sciences/departments/humanities/history-bachelor.htm"
+      ],
+      [
+        "Admission application and transcript rules",
+        "https://www.ferris.edu/admissions/application/homepage.htm/"
+      ],
+      [
+        "2026–27 tuition by earned credits",
+        "https://www.ferris.edu/administration/businessoffice/tuition-rates.htm/1000"
+      ],
+      [
+        "Ferris Pledge eligibility",
+        "https://www.ferris.edu/admissions/financialaid/scholarship/Incoming/ferris-pledge.htm"
+      ],
+      [
+        "Bulldog Line stops and schedule",
+        "https://www.ferris.edu/current-students/shuttlebus/"
+      ],
+      [
+        "Academic Support Center appointments",
+        "https://www.ferris.edu/university-college/asc/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Study an object in its historical context",
+        "The Big Rapids history BA combines U.S. and world history with research methods. Electives include African American history and the history of science and technology. If the Jim Crow Museum drew you here, ask how the Craft of History course teaches students to interpret an object alongside written accounts of its use.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Count your college credits before ordering records",
+        "Applicants with fewer than 12 completed college credits must send an official high school transcript or equivalent. Ferris also wants a transcript from each other college you attended, even if you earned no credit there. Previous Ferris coursework is already on file. Include dual enrollment when you make your list.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "What changes at 56 earned credits?",
+        "For 2026–27 Ferris charges U.S. residents $534 per undergraduate credit through 55 earned credits and $582 thereafter. Eligible Michigan first-year students entering full time in fall should check Pell Grant and Michigan Achievement Scholarship requirements for the Ferris Pledge. Transfers should ask about other grants when filing the FAFSA.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Check both ends of the Bulldog Line",
+        "The Bulldog Line connects downtown Grand Rapids with Big Rapids, stopping in Cedar Springs. On campus, compare the Puterbaugh Hall and Granger Building stops against your classes. Service follows the academic calendar and skips weekends and summer, so arrange another ride for a Saturday museum trip.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Bring two sets of reading notes",
+        "The Academic Support Center offers free tutoring through Navigate and individual or small-group study skills appointments. If two authors explain the same event differently, bring your notes on both. Ask for a way to track each claim and its evidence before you begin drafting a comparison.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "Choose between research and an internship",
+        "Advanced history students can pursue undergraduate research or an internship. Ask a faculty member what each could produce for a job application. For museum work, you might want a researched object description and an example of writing for visitors. Which option would give you feedback on both?",
+        [
+          2,
+          1
+        ]
+      ],
+      "visit": [
+        "Whose account appears beside an artifact?",
+        "The Jim Crow Museum uses objects and images to teach about racism and African American resilience. Choose one exhibit and look closely at the label. Ask staff how they established the object’s history and chose the voices that help visitors understand its impact.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "169974": {
+    "name": "Glen Oaks Community College",
+    "route": "/colleges/michigan/glen-oaks-community-college/",
+    "description": "Compare Glen Oaks agricultural equipment credentials, check where classes meet in Three Rivers and plan for tuition, housing and time in the shop.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does the Glen Oaks agricultural equipment certificate cover precision systems?",
+    "answer": "Yes. Look for AGT-122, Precision Farming Systems. The program also covers electronic controls, diagnostics and hydraulics. If a dealership job interests you, ask how students practice identifying a problem that could involve more than one of those systems.",
+    "sources": [
+      [
+        "Agricultural Equipment Technology Certificate",
+        "https://www.glenoaks.edu/programs-training/academic-programs/agriculture/agricultural-equipment-technology-certificate.php"
+      ],
+      [
+        "Agricultural Equipment Technology AAS",
+        "https://glenoaks.edu/programs-training/academic-programs/agriculture/agricultural-equipment-technology-aas.php"
+      ],
+      [
+        "Enrollment, transcripts and orientation",
+        "https://www.glenoaks.edu/admissions/getting-started/apply-and-enroll/steps-to-enroll.php"
+      ],
+      [
+        "Tuition districts and attendance budgets",
+        "https://glenoaks.edu/cost-aid/consumer-information/cost-of-attendance/index.php"
+      ],
+      [
+        "Devier Student Suites layouts",
+        "https://www.glenoaks.edu/student-life/our-campus/student-housing/suite-details.php"
+      ],
+      [
+        "Learning Commons and NetTutor",
+        "https://www.glenoaks.edu/current-students/student-support-services/support-programs/tutoring.php"
+      ],
+      [
+        "Agriculture programs and equipment specialties",
+        "https://glenoaks.edu/programs-training/academic-programs/agriculture/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Why do both options take two years?",
+        "Glen Oaks describes both the certificate and the applied associate degree as two-year options. Every certificate course counts toward the degree, which adds coursework in areas including business, communication and technical math. Compare the semester plans to see how much extra work the degree entails alongside your shop classes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Finish placement before your advising meeting",
+        "Arrange for official records to come directly from your school. A high school transcript must show your graduation date to be official. New students complete online orientation, including placement assessments, before meeting an advisor. Ask when the next daytime equipment group starts and which courses you’ll take together.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Check your county on both sides of the state line",
+        "Glen Oaks bases tuition on residency and contact hours. Some Indiana counties, including Elkhart and LaGrange, qualify for the service area rate. Confirm your classification before pricing each semester. The certificate qualifies for federal and state aid consideration. Use FAFSA code 002263 and ask about required tools or supplies.",
+        [
+          3,
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Include the trip to Three Rivers",
+        "Certificate classes meet during the day at Burnips Equipment Company in Three Rivers. If you’re considering Devier Student Suites on the Centreville campus, try the drive at class time. The furnished suites include private bedrooms and kitchens, so compare preparing meals there with commuting from home.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Get math help after a day in the shop",
+        "The Learning Commons inside E. J. Shaheen Library accepts peer tutor requests and offers walk-ins for many subjects. If your shift ends after you leave Three Rivers, open NetTutor through Canvas instead. Ask about technical math coverage and bring a calculation you tried before requesting help.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Practice explaining a repair to a customer",
+        "Local agricultural employers help shape the certificate curriculum. The associate program also covers customer service and leadership. Ask an instructor whether you can practice writing a service report for a farm owner and explaining how you reached a diagnosis. Those conversations matter if you want to supervise technicians someday.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "See what students do at each station",
+        "Ask whether you can visit the Three Rivers training site and see equipment used in Precision Farming Systems and Advanced Hydraulics. Which tasks do students perform individually? How often do they switch machines? Find out how faculty arrange practice on GPS-guided tractors during busy planting weeks.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "170532": {
+    "name": "Kalamazoo College",
+    "route": "/colleges/michigan/kalamazoo-college/",
+    "description": "Map out Kalamazoo College’s K-Plan, from choosing courses and paying for three residential years to internship stipends and senior project supervision.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a Kalamazoo College senior project be outside the student’s major?",
+    "answer": "Yes. Kalamazoo College allows Senior Integrated Projects outside a student’s major. Every project still needs a faculty supervisor. If you want to work with another department, read its project guidelines and approach a possible supervisor early to ask whether they can take on your proposal.",
+    "sources": [
+      [
+        "Registrar’s Senior Integrated Project guidelines",
+        "https://registrar.kzoo.edu/academic-planning/academic-planning-2/sip-planning/"
+      ],
+      [
+        "Exploring majors through the K-Plan",
+        "https://www.kzoo.edu/k-plan/"
+      ],
+      [
+        "First-year application materials",
+        "https://admission.kzoo.edu/how-to-apply-2/first-year-students/"
+      ],
+      [
+        "2026–27 costs and financial aid",
+        "https://finaid.kzoo.edu/cost/"
+      ],
+      [
+        "Housing and dining requirements",
+        "https://reslife.kzoo.edu/requirements/"
+      ],
+      [
+        "Writing Center consultations",
+        "https://learningcommons.kzoo.edu/writing-center/"
+      ],
+      [
+        "Summer internship stipend eligibility",
+        "https://career.kzoo.edu/students-2/internshipstipends-2/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a project that crosses departments",
+        "What if you wanted to combine psychology with oral histories of a neighborhood? Kalamazoo’s K-Plan gives you until sophomore year to declare a major. Use an early course in each field to try the methods. A Senior Integrated Project can cross departmental lines, but the faculty member you approach may require specific preparation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Who could explain how you work?",
+        "Kalamazoo uses the Common Application exclusively for first-year applicants and charges no application fee. Along with the counselor report, consider who could speak about your approach to a long assignment. K accepts alternatives to a teacher reference, including coaches and employers. Request transcripts for dual enrollment as well.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Include meals and housing in your first estimate",
+        "K lists $66,308 for tuition and fees and $13,803 for housing and food in 2026–27. Merit scholarship consideration draws on your admission application. Complete the FAFSA for need-based aid, then separate grants from loans in your offer before estimating what remains for books and trips home.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What would three residential years feel like?",
+        "K generally requires students to live and dine on campus through junior year. Walk from a residence hall to the dining center at a time you might finish class. Ask how students arrange meals around evening rehearsals or practices and how returning students choose where to live.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Try your proposal on a new reader",
+        "The Writing Center offers individual consultations with trained student writers throughout the writing process. Bring a paragraph explaining your proposed project to someone outside your department. Ask the consultant to tell you what question they think you are asking and what evidence they expect to see.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can you afford an unpaid summer internship?",
+        "K’s summer internship stipend program requires an unpaid placement of at least 240 hours and excludes organizations offering a community building internship. Check the host with the career center before accepting. At 30 hours per week, you would need eight weeks to reach the minimum.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "How much room does a senior project take?",
+        "Ask a senior to show you the term when most of their project units appeared on the schedule. K bars an overload above 3.9 units that term. Which remaining graduation requirements did they move earlier to protect time for the project?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "170587": {
+    "name": "Kirtland Community College",
+    "route": "/colleges/michigan/kirtland-community-college/",
+    "description": "Explore Kirtland’s Forest Technology degree in Grayling, from the Michigan State certificate to field days, internships, housing and transfer planning.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can Kirtland’s forestry associate degree lead to a Michigan State forestry bachelor’s?",
+    "answer": "Yes. Kirtland describes a transfer route to Michigan State’s forestry bachelor’s degree and says the credits from its completed Forest Technology AAS transfer to MSU. The Kirtland program combines online coursework with in-person lab and field sessions. Confirm your course plan with both schools if the transfer is your goal.",
+    "sources": [
+      [
+        "Forest Technology work and transfer routes",
+        "https://www.kirtland.edu/programs-we-offer/forest-technology-program/"
+      ],
+      [
+        "Michigan State partnership in Grayling",
+        "https://www.kirtland.edu/msu-institute-of-agricultural-technology-partners-with-kirtland-to-expand-forest-technology-certificate-program/"
+      ],
+      [
+        "New student enrollment and transcripts",
+        "https://www.kirtland.edu/accepted/new/"
+      ],
+      [
+        "Kirtland transfer planning tips",
+        "https://www.kirtland.edu/transferring-from-kirtland/"
+      ],
+      [
+        "Paying for classes with financial aid",
+        "https://www.kirtland.edu/paying-for-college/how-to-pay-with-financial-aid/"
+      ],
+      [
+        "Campus apartment applications and costs",
+        "https://www.kirtland.edu/campus-housing/"
+      ],
+      [
+        "Tutoring requests and appointments",
+        "https://www.kirtland.edu/tutoring/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What do you earn in Grayling?",
+        "Starting in fall 2026, the two-year partnership pairs Kirtland’s Forest Technology associate degree with Michigan State University’s Institute of Agricultural Technology certificate. It combines online coursework with guided labs and field sessions. Consider whether you want to begin working after your internship or continue toward a forestry bachelor’s degree at MSU.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Take two sets of records to advising",
+        "Have high school and college transcripts sent directly to Kirtland for evaluation before registration. For a later transfer conversation, bring unofficial copies from every college. Ask an MSU adviser to mark which bachelor’s requirements your planned associate courses satisfy and which classes you would still need after Grayling.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "cost": [
+        "Which college handles the aid?",
+        "Students in Forest Technology enroll through both institutions. Ask how each school bills tuition and who processes your FAFSA. Kirtland lets you charge eligible costs against awarded aid once the financial aid office processes all paperwork. Confirm whether required field supplies qualify before buying them and check when payment is due.",
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "A short walk to class may cover only part of the trip",
+        "Kirtland offers apartment-style housing within walking distance of campus, with limited space. Compare that option with commuting from home after you see a field calendar. Ask where students meet for off-campus work and whether you would need a ride to a forest site or mill.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Use the gap between field days",
+        "Kirtland provides free individual and small-group tutoring by appointment. A match depends on availability, so request help through Canvas as soon as you see a course where extra practice would help. Bring your field notes and a sample calculation to show where the numbers stopped making sense.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Who would you want to work for?",
+        "The program introduces consulting foresters who work with landowners and timber buyers and agency foresters who manage public land. Ask about internships in each setting. Compare who decides the goals for a stand of trees and who needs to understand the management plan you write.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow a sample management plan",
+        "Ask an instructor to show how students move from observations outdoors to a written recommendation. How much of that work happens online? Find out whether students get feedback from a local forestry professional before they submit a final version.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "171128": {
+    "name": "Michigan Technological University",
+    "route": "/colleges/michigan/michigan-technological-university/",
+    "description": "Find a Michigan Tech Enterprise team and plan transfer records, scholarship applications, shuttle trips in Houghton and a Design Expo presentation.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How soon can a Michigan Tech student join an Enterprise project team?",
+    "answer": "Michigan Tech says students can join as early as their second semester. Contact the faculty adviser or team lead and ask to attend a meeting. After a team accepts you, register for Enterprise course credit and check with your academic adviser about how it fits your plan.",
+    "sources": [
+      [
+        "Enterprise team enrollment steps",
+        "https://www.mtu.edu/enterprise/involved/how-to-join/"
+      ],
+      [
+        "Enterprise curriculum and client projects",
+        "https://www.mtu.edu/enterprise/program/what-is-enterprise/index.html"
+      ],
+      [
+        "Transfer application requirements",
+        "https://www.mtu.edu/admissions/apply/transfer/"
+      ],
+      [
+        "Financial Aid’s 2026–27 undergraduate expenses",
+        "https://www.mtu.edu/finaid/tuition/cost/"
+      ],
+      [
+        "Scholarships for prospective students",
+        "https://www.mtu.edu/finaid/students/prospective/"
+      ],
+      [
+        "Michigan Tech shuttle loops and tracking",
+        "https://www.mtu.edu/transportation/options/shuttle/"
+      ],
+      [
+        "Learning centers and career advising",
+        "https://www.mtu.edu/success/academic/support/learning-centers/"
+      ],
+      [
+        "Design Expo projects and judging",
+        "https://www.mtu.edu/enterprise/involved/expo/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you contribute to a prototype?",
+        "Michigan Tech’s Enterprise teams bring students from different majors together to work for clients. Some groups design, build and test prototypes. If an unfamiliar technical field catches your attention, ask whether the team needs someone to interview users, analyze trial results or document changes. Compare the work available to newcomers on two teams.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Which records follow you to Houghton?",
+        "Transfer applicants can use Michigan Tech’s application or the Common App. List every college where you took courses and have each send an official transcript directly. If you have yet to earn an associate degree or higher when you apply, send your official high school transcript too.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Will Enterprise credit change your bill?",
+        "Michigan Tech’s 2026–27 fall and spring tuition range covers 12 through 18 credits. Additional credits above 18 cost extra. Check the total before adding an Enterprise course. Admissions automatically considers Michigan residents for the Michigan Tech Transfer Scholarship after acceptance if they earned at least 12 college credits after high school.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Make the Memorial Union your starting point",
+        "The free Husky Shuttle runs a campus loop from the Memorial Union Building serving Daniell Heights and the Student Development Complex on fall and spring weekdays. Another loop connects Lot 24. Follow a bus on the live tracker and check whether the last run works with a team meeting.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Who can help you describe your role?",
+        "Career advisers offer both walk-in help and scheduled appointments, including virtual meetings. Take a team project description and practice a personal introduction. Ask whether the listener can distinguish the problem the whole group faced from the specific decision you made and how you measured its effect.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Learn from a Design Expo critique",
+        "The April 2026 Design Expo brought Enterprise and Senior Design projects before judges from industry, the community and Michigan Tech. Look through the participating teams for a project close to your interests. Ask its presenters which test results they used to defend a choice and what they would try next.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask about the first six weeks",
+        "At Enterprise Day, ask two groups how new members spend their first six weeks. Can you attend a meeting before applying? Find out who reviews your work, how many hours the team needs near a deadline and which Enterprise course your adviser recommends.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "171234": {
+    "name": "Montcalm Community College",
+    "route": "/colleges/michigan/montcalm-community-college/",
+    "description": "Compare Montcalm welding programs, check Michigan tuition aid and plan around lab travel, tutoring and outside certification requirements.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Is Montcalm’s Welding Job Training Program the only welding option?",
+    "answer": "No. Montcalm also lists a welding certificate and a welding associate degree. Compare the job-training schedule with the credit-bearing options before enrolling, especially if you want to continue toward a degree. Ask the college how any courses you take would apply.",
+    "sources": [
+      [
+        "Welding Job Training Program",
+        "https://www.montcalm.edu/programs/welding-job-training-program/"
+      ],
+      [
+        "Welding Technology Certificate and certification note",
+        "https://www.montcalm.edu/programs/welding-technology-certificate/"
+      ],
+      [
+        "Welding associate degree outcomes",
+        "https://www.montcalm.edu/programs/welding-associate-degree/"
+      ],
+      [
+        "Placement and enrollment steps",
+        "https://www.montcalm.edu/admission-aid/getting-started/"
+      ],
+      [
+        "Community College Guarantee qualifications",
+        "https://www.montcalm.edu/admission-aid/financial-aid-loans/community-college-guarantee/"
+      ],
+      [
+        "Greenville maps and campus addresses",
+        "https://www.montcalm.edu/homepage/visit/greenville-campus/"
+      ],
+      [
+        "Tutoring appointments and NetTutor",
+        "https://www.montcalm.edu/campus-life/student-services-resources/tutoring/"
+      ],
+      [
+        "Career Services résumé and interview materials",
+        "https://www.montcalm.edu/campus-life/student-services-resources/career-services/prepare-for-employment/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you want after your first welding job?",
+        "Montcalm’s job training program targets entry-level work. The Welding Technology Certificate includes lab study of how heat and stress affect materials, while the associate degree also points toward manufacturing careers and further study. If you might continue, have an adviser mark the requirements shared by your first choice and your eventual goal.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Use placement to choose a starting point",
+        "New students pursuing a program of study complete academic placement. Montcalm’s guided option includes a self-evaluation in reading, writing and math. The results help determine course selection without affecting admission. If reading measurements feels less familiar than working with materials, ask which math preparation fits alongside your first lab.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Would a lighter schedule affect aid?",
+        "Michigan’s Community College Guarantee covers in-district tuition and mandatory fees for eligible students. It requires at least 12 credits per semester, along with residency, graduation and enrollment timing rules. File the FAFSA and check your exact program with Student Services before counting on coverage. Get a separate estimate for equipment and supplies.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Check each campus on your schedule",
+        "Sidney is on College Drive and Greenville is on Yellow Jacket Drive. Confirm the location of every lab and classroom meeting before arranging transportation around a work shift. For a Greenville class, use the campus parking map and check math center hours to see whether you could combine trips.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Get a second look at a calculation",
+        "Currently enrolled students can schedule up to an hour of free individual tutoring per course each week, in person or through Teams. Bring a drawing and a calculation you found difficult. If a shift rules out a regular meeting, explore NetTutor through Canvas.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Separate the certificate from welder certification",
+        "Montcalm explicitly says it does not certify welders. Ask an employer which qualifications it expects and where applicants take any required tests. Use the Career Services résumé checklist to describe your lab experience precisely, listing any outside certifications separately once you have earned them.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "What does a finished assignment demonstrate?",
+        "Ask an instructor to show how students learn to judge the quality of a finished weld. What feedback would you get on an early sample? Compare how much supervised practice the job training and certificate schedules allow before you apply for a first position.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "173203": {
+    "name": "Central Lakes College-Brainerd",
+    "route": "/colleges/minnesota/central-lakes-college-brainerd/",
+    "description": "Compare the one-year and two-year heavy equipment options at Central Lakes College, including Staples lab visits, enrollment, housing and credential costs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Central Lakes students learn to operate heavy equipment?",
+    "answer": "Heavy equipment students train outdoors at the Staples campus. Both the one-year and two-year tracks use the college’s outdoor training lab, so start with Staples when arranging a program visit. The program page lays out the two study options for students comparing how long they can spend in training.",
+    "sources": [
+      [
+        "Heavy Equipment Operation and Maintenance training",
+        "https://www.clcmn.edu/heavy-equipment/"
+      ],
+      [
+        "Enrollment, placement and financial aid steps",
+        "https://www.clcmn.edu/enroll/"
+      ],
+      [
+        "Full-time aid budget and program tuition",
+        "https://www.clcmn.edu/financial-aid/financial-aid-cost-of-attendance/"
+      ],
+      [
+        "Area housing listings and lease guidance",
+        "https://www.clcmn.edu/student-life/area-housing-list/"
+      ],
+      [
+        "Staples and West Campus maps",
+        "https://www.clcmn.edu/staples-campus-maps/"
+      ],
+      [
+        "Student and family support services",
+        "https://www.clcmn.edu/supportive-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would another year of training add?",
+        "At Central Lakes College, both heavy equipment options use a 360-acre outdoor lab. Students learn maintenance alongside operation on machines ranging from skid steers to motor graders. Request a side-by-side list of projects for each track. How much additional time would the longer option give you on equipment common in your area?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose Staples during registration",
+        "Select your intended major on the free college application. Check your admissions email for placement instructions before registering. Central Lakes lists separate new student registration sessions by campus, so confirm the Staples session for your start term. Arrange for official transcripts to go directly to Admissions.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate more than base tuition",
+        "Central Lakes builds its standard full-time financial aid budget around nine months and at least 15 credits per term. Ask for the program tuition rate, required gear and testing expenses for each track. File the FAFSA and explore CLC Foundation scholarships before estimating what a second year would cost.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Check which entrance you need",
+        "The college publishes separate maps for the Staples campus and West Campus. Confirm your first lab meeting point before timing the drive from a prospective rental. Central Lakes posts landlord listings without inspecting the units. Verify lease dates, parking and winter access directly with the landlord.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "When outdoor labs affect family plans",
+        "Central Lakes lists support for pregnant and parenting students as well as Accessibility Services. If childcare depends on a fixed pickup time, take the training calendar to a support meeting. Ask how you’ll hear about schedule changes and whom to contact if you miss a lab.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Which qualifications matter to local crews?",
+        "The program lists a Class A commercial driver’s license, an OSHA ten-hour card and Minnesota aggregate production certification among its training outcomes. Ask a road contractor which qualifications new hires use immediately. Then check when each credential fits into your chosen track and what exams you’ll need.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow a project through the lab",
+        "Ask the coordinator to describe a recent project that required several machines. How did students rotate between jobs? Where did they record maintenance concerns, and how did instructors judge the finished work? Ask which parts of that project you could observe during a scheduled Staples visit.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "173258": {
+    "name": "Carleton College",
+    "route": "/colleges/minnesota/carleton-college/",
+    "description": "Explore computer science at Carleton College in Northfield, from CS 111 and placement to finding a project team, estimating aid and preparing for Comps.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I propose my own computer science Comps project at Carleton?",
+    "answer": "Carleton’s computer science FAQ describes how to pitch your own idea for the senior integrative exercise. Explain the goal, spell out any software or hardware you’ll need, and show why the scope fits Comps. Check the department’s current project process before you spend a term building it.",
+    "sources": [
+      [
+        "Computer science Comps questions and project proposals",
+        "https://cs.carleton.edu/cs_comps_archive/faq.php"
+      ],
+      [
+        "Computer science entry courses and placement",
+        "https://www.carleton.edu/computer-science/"
+      ],
+      [
+        "How Carleton evaluates applicants",
+        "https://www.carleton.edu/admissions/apply/steps/evaluate/"
+      ],
+      [
+        "Admission rounds and financial aid deadlines",
+        "https://www.carleton.edu/admissions/apply/"
+      ],
+      [
+        "Three financial aid estimators",
+        "https://www.carleton.edu/admissions/apply/afford/aid-estimators/"
+      ],
+      [
+        "Residential Life and Housing",
+        "https://www.carleton.edu/student-housing/"
+      ],
+      [
+        "Computer science groups, research and events",
+        "https://www.carleton.edu/computer-science/overview/get-involved/"
+      ],
+      [
+        "Career Center coaching",
+        "https://www.carleton.edu/career/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where should you start in computer science?",
+        "Carleton offers CS 111 every term, and beginners can enter without programming experience. The department recommends CS 201 or 202 with a four or five on AP Computer Science A. If you took Principles alone, start with CS 111. Students with substantial experience elsewhere can try the placement exam.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Give two readers a story they can follow",
+        "At least two committee members read each application. Carleton weighs academic achievement alongside personal strengths. A project description can show both. Explain what you hoped to learn, how a teammate changed your thinking and what you tried when the first version failed. Define technical terms a reader outside computing might miss.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How precise is your estimate?",
+        "The instant estimator uses family income and siblings in college. MyinTuition asks six questions. If the answer could change your decision to apply, use Carleton’s more detailed Net Price Calculator and discuss unusual family circumstances with Student Financial Aid. Check document deadlines for your chosen admission round.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where would your team meet?",
+        "Carleton students live together in residence halls and houses. During a Northfield visit, walk from a residential area to a computer science classroom and back after dinner. Ask where a group could work aloud on a difficult problem without interrupting people studying quietly or trying to sleep.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Meet people before declaring",
+        "Join the CS interest group for invitations to weekly Bits & Bytes gatherings. Some feature research talks while others leave time for games and conversation. Ask about ColorCode for professional support for students of color or Hack4Impact if you’d like to build software for a local nonprofit.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Turn a group effort into a work sample",
+        "The Carleton Sentinel circulates jobs, internships and department news. Pick an opening and bring it to a career coach with a short description of your team’s work. Practice separating decisions you made yourself from results the whole team produced. Which skill still needs a stronger example?",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "How do proposed projects become teams?",
+        "Ask faculty to explain a recent Comps assignment. Students rank projects and can request teammates, but faculty assemble the groups. What happens when several people want the same topic? Ask how a student with a promising idea narrowed it enough for a team to finish.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "173300": {
+    "name": "Concordia College at Moorhead",
+    "route": "/colleges/minnesota/concordia-college-at-moorhead/",
+    "description": "Explore nutrition and dietetics at Concordia in Moorhead. Compare the five-year option, scholarship rules, campus housing and access to the Cobber Food Pantry.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Concordia College students in Moorhead go for the Cobber Food Pantry?",
+    "answer": "Look for the Center for Holistic Health in Old Main. Concordia says students can use the pantry as often as they need and asks them to bring a student ID and fill out a confidential intake form. Check current hours before heading over.",
+    "sources": [
+      [
+        "Cobber Food Pantry location and intake",
+        "https://www.concordiacollege.edu/news/details/concordia-designated-a-hunger-free-campus/"
+      ],
+      [
+        "Pantry supplies and student workers",
+        "https://www.concordiacollege.edu/news/details/concordia-cobbers-tackle-food-insecurity-with-state-grant/"
+      ],
+      [
+        "Nutrition and dietetics programs and field experiences",
+        "https://www.concordiacollege.edu/academics/programs-of-study/nutrition-dietetics/"
+      ],
+      [
+        "Application options and transcript request",
+        "https://www.concordiacollege.edu/admission/apply/"
+      ],
+      [
+        "Fall 2027 Excellence Scholarship levels",
+        "https://www.concordiacollege.edu/tuition-aid/scholarships/"
+      ],
+      [
+        "Concordia Promise coverage and renewal",
+        "https://www.concordiacollege.edu/admission/the-concordia-promise/concordia-promise-faqs/"
+      ],
+      [
+        "Residency rules and roommate matching",
+        "https://www.concordiacollege.edu/student-life/residence-life/faq/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How far do you want to take nutrition?",
+        "Concordia offers an undergraduate food, nutrition and dietetics major and minor. The major prepares students to pursue a dietetic internship. An accelerated path combines the BA with a master’s in nutrition over five years. Ask when the course sequences diverge and whether you can explore another field before making that choice.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Check the scholarship table before your file is complete",
+        "Use Concordia’s own 2027 application or the Common Application and arrange for an official high school transcript. For fall 2027, Excellence Scholarships use whichever yields a higher award, GPA or test score. Resolve any missing information early because automatic levels won’t change after the comprehensive aid package arrives.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "Does tuition coverage extend into year five?",
+        "The Concordia Promise combines college scholarships with other gift aid to cover eligible students’ standard full-time tuition. It excludes housing, meals and fees. Renewal lasts at most four years, subject to eligibility. If you choose accelerated graduate study, request the fifth-year price and graduate aid options separately.",
+        [
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan around four semesters in residence",
+        "Concordia generally requires two years of campus housing. You can find your own roommate or let Residence Life use your questionnaire to match you. Include weekend routines and early class times in that conversation. On a tour, locate the closest kitchen and ask what food storage residents share.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "What can you pick up between classes?",
+        "The free Cobber Food Pantry in Old Main stocks snacks, shelf-stable foods and hygiene products. Student workers help keep it running. Check current opening times against your class schedule and ask the Center for Holistic Health about options if you have an unavoidable conflict.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Compare two jobs that involve school lunches",
+        "A school food service manager might oversee purchasing and staffing. A community nutrition educator might lead a family workshop. Concordia students can meet professionals at monthly Student Academy of Nutrition and Dietetics events. Ask what a typical week looks like in each role and which field experience would help you choose.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Who listens to student research?",
+        "The program gives students opportunities to present projects to community groups. Ask to see a recent example. Who chose the question, how did students explain the science and what changed after the audience responded? Find out when you could take part in a similar presentation.",
+        [
+          2
+        ]
+      ]
+    }
+  }
+}

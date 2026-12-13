@@ -1,0 +1,2736 @@
+{
+  "165033": {
+    "name": "Bristol Community College",
+    "route": "/colleges/massachusetts/bristol-community-college/",
+    "description": "Compare Bristol’s culinary and baking courses, check Massachusetts aid rules and plan a Fall River day around kitchen work, bus service and tutoring.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can I get breakfast or lunch between classes on Bristol’s Fall River campus?",
+    "answer": "For a cooked-to-order meal, go to the Café in the Commonwealth College Center, Building G. If your next class is near the Siegel Health Technologies Building, the Hawks Nest in Building C carries grab-and-go options. Check the semester hours before heading over, since the Hawks Nest closes during summer and intersession.",
+    "sources": [
+      [
+        "Fall River dining and scheduled pickup",
+        "https://www.bristolcc.edu/studentservices/resources/cafeteriaandfoodservices.html"
+      ],
+      [
+        "Baking and Pastry Arts concentration",
+        "https://bristolcc.edu/learnatbristol/degreescertificatesandclasses/culinaryandhospitality/bakingandpastryarts.html"
+      ],
+      [
+        "Culinary Arts courses and industry experience",
+        "https://bristolcc.edu/learnatbristol/degreescertificatesandclasses/culinaryandhospitality/culinaryarts.html"
+      ],
+      [
+        "Admitted student checklist",
+        "https://www.bristolcc.edu/getstartedatbristol/admittedstudentschecklist.html"
+      ],
+      [
+        "Library Learning Commons tutoring",
+        "https://www.bristolcc.edu/learnatbristol/academicresources/learningcommons/"
+      ],
+      [
+        "Internship preparation workshop",
+        "https://www.bristolcc.edu/learnatbristol/academicresources/experientialeducationcenter/internshipprogram.html"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://bristolcc.edu/getstartedatbristol/financesatbristol/studentaccounts/costs/"
+      ],
+      [
+        "Free Community College eligibility",
+        "https://bristolcc.edu/getstartedatbristol/earnyourdegreetuitionfree.html"
+      ],
+      [
+        "Campus parking and public transit",
+        "https://bristolcc.edu/locations/transportationparking.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which side of the kitchen interests you?",
+        "Bristol’s Culinary Arts associate degree includes restaurant cooking and dining room management. The Baking and Pastry Arts concentration offers more work with artisan breads, French pastries and chocolate. Compare a restaurant service shift with a bakery production morning. Which skills would you want to spend a semester practicing?",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Could your restaurant experience count?",
+        "Once admitted, send transcripts for placement review and any college coursework you want Bristol to evaluate for transfer. If you already work in a kitchen, ask about Credit for Prior Learning. Bring examples of tasks you perform independently and ask how you can demonstrate the skills a particular course covers.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Look beyond the tuition rate",
+        "For 2026–27, Massachusetts residents pay $24 per credit in tuition plus a $230 college fee per credit before other charges. Ask about instructional support fees for each kitchen course. Eligible culinary students seeking Free Community College funding need at least six credits per semester and an annual FAFSA or qualifying MASFA.",
+        [
+          6,
+          7
+        ]
+      ],
+      "daily": [
+        "Fit lunch between a bus and a lab",
+        "SRTA serves the Fall River campus on Elsbree Street. Check your return bus against the time you expect to finish cleanup. If you drive, parking is first come, first served. To save time between classes, order online and schedule a pickup at the Building G Café.",
+        [
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Find help with recipe math",
+        "If scaling a recipe from eight portions to 75 gives you trouble, check the Library Learning Commons schedule for math tutoring. Book through Navigate in myBristol. An online appointment can save a second trip to campus, and the Commons accepts email inquiries about topics missing from the schedule.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Prepare for an industry placement",
+        "Bristol’s culinary program includes experience with events and internships. The Experiential Education Center requires a virtual preparation workshop for its internship program, available live or recorded. Ask the coordinator which steps apply to your culinary placement and whether a site can offer experience with both preparation and service.",
+        [
+          2,
+          5
+        ]
+      ],
+      "visit": [
+        "What happens after the last order?",
+        "Ask a culinary instructor to describe a restaurant cooking class from setup through cleanup. Then ask a pastry student how much of a typical session goes to individual practice. Compare those answers with your work shifts and ask which courses you could take first if your schedule changes.",
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "165112": {
+    "name": "Bunker Hill Community College",
+    "route": "/colleges/massachusetts/bunker-hill-community-college/",
+    "description": "Compare Bunker Hill’s business degrees, price six credits, check the Chelsea shuttle and see when a current job could qualify for internship credit.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Who can a Bunker Hill student contact if food or housing costs are disrupting classes?",
+    "answer": "Single Stop connects students with basic-needs support. Its Charlestown contact for students experiencing food or housing insecurity is in Room N-113B. If getting to the office between classes is hard, email singlestop@bhcc.edu or text 781-355-9556 to start a conversation about the resources that fit your situation.",
+    "sources": [
+      [
+        "Single Stop contacts",
+        "https://www.bhcc.edu/singlestop/"
+      ],
+      [
+        "Business Administration degrees and certificates",
+        "https://bhcc.edu/business-administration/"
+      ],
+      [
+        "New student checklist",
+        "https://www.bhcc.edu/acceptedstudents/"
+      ],
+      [
+        "Free Community College eligibility",
+        "https://www.bhcc.edu/freecommunitycollege/"
+      ],
+      [
+        "Spring 2027 tuition and fees",
+        "https://www.bhcc.edu/tuition/"
+      ],
+      [
+        "Charlestown and Chelsea shuttle",
+        "https://bhcc.edu/shuttleschedule/"
+      ],
+      [
+        "Internship approval and hours",
+        "https://www.bhcc.edu/internships/forstudents/internshipsandlearnearnprogram/"
+      ],
+      [
+        "Internship questions for working students",
+        "https://www.bhcc.edu/internships/forstudents/faqs/"
+      ],
+      [
+        "Basic needs assistance",
+        "https://www.bhcc.edu/basicneeds/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose business courses with a destination in mind",
+        "Bunker Hill offers a Business Transfer option through its Associate in Arts degree. The Associate in Science choices include accounting, entrepreneurship, finance, management and sport management. If you want to work in accounting while pursuing a bachelor’s, compare both degrees against the receiving school’s business prerequisites before choosing.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Register for Start Now while credits are under review",
+        "Transfer students should send official college transcripts and register for Start Now promptly. Bunker Hill prioritizes evaluations for students who register and advises attending even if the review is pending. Check whether previous courses qualify you for English or math placement exemptions before trying to register for classes.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What changes at six credits?",
+        "Bunker Hill’s spring 2027 in-state table lists $1,734 for six credits, including Bulldog Books+. Six credits also meet the semester enrollment minimum for business students seeking Massachusetts Free Community College aid. File the 2026–27 FAFSA or applicable MASFA and ask which book costs remain after your award.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Leave enough time to change campuses",
+        "Your BHCC ID lets you ride the Charlestown and Chelsea shuttle free. The college advises leaving at least 30 minutes before class and avoiding consecutive classes at different locations. Use the live tracker on travel days and check the earlier final departures before picking Friday or Saturday sections.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "When a grocery bill threatens your class budget",
+        "Single Stop can help identify resources for needs ranging from groceries to utilities. Ask about the DISH Food Pantry and what to bring on your first visit. If a change in housing also affects your commute, ask about transportation assistance during the same conversation.",
+        [
+          0,
+          8
+        ]
+      ],
+      "career": [
+        "Could your employer host an internship?",
+        "Bunker Hill may approve a current workplace if the assignment develops additional skills and meets program requirements. Propose a distinct project to your supervisor, then get the site and position approved in advance. Plan for at least 150 hours during the semester along with the internship course.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Would a paid placement fit the degree?",
+        "Bring a work calendar to the internship team and ask about paid Learn and Earn openings. Which positions could fit between your current shifts? Ask an advisor to show where the internship course would count in the Business Transfer plan and whether your intended university would accept it.",
+        [
+          1,
+          7,
+          6
+        ]
+      ]
+    }
+  },
+  "165194": {
+    "name": "Cape Cod Community College",
+    "route": "/colleges/massachusetts/cape-cod-community-college/",
+    "description": "Plan a Cape Cod Community College aviation visit in Plymouth, compare the Airframe certificate with the associate degree and budget for tools and exams.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Cape Cod Community College aviation maintenance applicants go for the required information session?",
+    "answer": "The session takes place at the aviation training facility at Plymouth Municipal Airport. The college identifies Gate 6, Building S2, at 246 South Meadow Road in Plymouth. Register through admissions for an available session to tour the facility and ask the recruiter about start dates, the curriculum and the application.",
+    "sources": [
+      [
+        "Aviation Maintenance Technology information session",
+        "https://visit.capecod.edu/event/capecod.events.717209"
+      ],
+      [
+        "Aviation program fees and equipment",
+        "https://live-capecod.cleancatalog.io/aviation-maintenance-technology-amt-program-tuition-and-fees"
+      ],
+      [
+        "Aviation Maintenance Technology associate degree",
+        "https://live-capecod.cleancatalog.io/engineering-sciences-applied-technology/associate-in-applied-science/aviation-maintenance"
+      ],
+      [
+        "Airframe certificate",
+        "https://live-capecod.cleancatalog.io/engineering-sciences-applied-technology/certificate/airframe-certificate"
+      ],
+      [
+        "Massachusetts Free Community College funding",
+        "https://www.mass.gov/info-details/free-community-college"
+      ],
+      [
+        "General admissions visit and check-in",
+        "https://visit.capecod.edu/event/capecod.events.710622"
+      ],
+      [
+        "2026–27 academic catalog",
+        "https://live-capecod.cleancatalog.io/"
+      ],
+      [
+        "Academic support services",
+        "https://live-capecod.cleancatalog.io/academic-support-services"
+      ],
+      [
+        "Experiential learning internship and seminar",
+        "https://live-capecod.cleancatalog.io/experiential-learning"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Airframe certificate or associate degree?",
+        "Cape Cod Community College lists a 30-credit Airframe certificate and a 24-month Aviation Maintenance Technology associate degree. The degree combines aircraft maintenance training with general education, including composition and math. If you plan to start with the certificate, ask which modules would carry over and when you could enter the degree sequence.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "Book the aviation session specifically",
+        "Choose the AMT information session on the admissions calendar. The general tour covers college life, while the required aviation visit includes a facility walkthrough and enrollment guidance. Late arrivals must reschedule. If you previously attended a 4Cs aviation session, the college says you can apply without repeating it.",
+        [
+          0,
+          5
+        ]
+      ],
+      "cost": [
+        "When will you need to pay for tools?",
+        "The 2026–27 aviation fee schedule lists a $1,629.43 tool kit alongside the first module and separate charges for certification exams. Eligible Massachusetts students can seek Free Community College funding through the FAFSA or applicable MASFA. Ask Financial Aid which purchases qualify for a supplies allowance and when funds arrive.",
+        [
+          1,
+          4,
+          6
+        ]
+      ],
+      "daily": [
+        "Make two different travel plans",
+        "For aviation training, time the drive to Plymouth Municipal Airport all the way to Gate 6. The general admissions tour starts at the Nickerson Building. Ask where each section of your math and composition courses meets before putting either one on the same day as an airport class.",
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Keep a study group together between modules",
+        "The Math Learning Center supports small groups and individual homework questions. Invite classmates to bring a shared problem to a session. For a composition assignment, the Reading and Writing Resource Center offers drop-in help. Check which services you can reach from Plymouth before arranging an extra trip.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Allow time to find a work site",
+        "If you want experience beyond the airport classroom, ask whether EXP101 fits your study plan. The course pairs an internship with a seminar. Students secure their own placements with help from Career Services and Experiential Learning. The college suggests allowing eight to fifteen weeks to arrange a site.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Which milestones lead to an exam?",
+        "Take the fee schedule on the facility tour. Ask the recruiter to mark when students typically sit for each written, oral or practical exam. Compare that timeline with the Airframe certificate requirements and find out which costs would come later if you continued into powerplant training.",
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "165334": {
+    "name": "Clark University",
+    "route": "/colleges/massachusetts/clark-university/",
+    "description": "Check Clark’s 4+1 scholarship rules by application year, map community development courses and compare Worcester housing and internship options.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Clark’s accelerated master’s come with a fifth-year tuition scholarship?",
+    "answer": "Qualified Clark undergraduates can pursue the 4+1 pathway, and Clark lists fifth-year scholarships covering up to 100% of tuition. Check the eligibility rules for your program before budgeting for the additional year in Worcester.",
+    "sources": [
+      [
+        "Clark 4+1 pathways",
+        "https://www.clarku.edu/academics/accelerated-degrees/accelerated-masters/"
+      ],
+      [
+        "Eligibility, scholarship tiers and fees",
+        "https://www.clarku.edu/academics/accelerated-degrees/accelerated-masters/eligibility-requirements/"
+      ],
+      [
+        "Community Development and Planning sequence",
+        "https://www.clarku.edu/programs/accelerated-masters/community-development-and-planning-ba-ma/"
+      ],
+      [
+        "Undergraduate application process",
+        "https://www.clarku.edu/undergraduate-admissions/apply/process/"
+      ],
+      [
+        "Undergraduate costs and financial aid",
+        "https://www.clarku.edu/undergraduate-admissions/cost-and-financial-aid/"
+      ],
+      [
+        "Housing appeal policy",
+        "https://www.clarku.edu/housing/about/housing-appeals/"
+      ],
+      [
+        "Academic Internship Program",
+        "https://www.clarku.edu/career-center/internships/academic-internship-program/"
+      ],
+      [
+        "Writing Center appointments",
+        "https://www.clarku.edu/writing-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start community development planning before senior year",
+        "Several majors can lead into Clark’s accelerated Community Development and Planning master’s. The program expects four relevant courses before senior year, ideally one at the 100 level and three at the 200 level. Have the program advisor check your choices early enough to leave room for two approved graduate courses as a senior.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Two applications with different timelines",
+        "Apply for undergraduate admission free through the Common Application or Coalition Application with Scoir. The separate 4+1 application comes in junior year. Transfer applicants considering this route should check whether they can complete at least 24 academic units at Clark as full-time undergraduates by graduation.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Which scholarship rules will apply to you?",
+        "Clark lists $62,070 in undergraduate tuition for 2026–27. Eligible U.S. applicants can use FAFSA code 002139. For 4+1 applications starting spring 2029, the fifth-year tuition award depends on final undergraduate GPA, with 100% at 3.70 or higher. Earlier applicants should ask about the former standard. Budget separately for the graduate program fee.",
+        [
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Will you live in Worcester for five years?",
+        "Clark generally requires campus housing for the first four semesters. Students living within Worcester city limits can seek an exception through the housing appeal process. If you expect to commute later, price a fifth year of rent and food separately from any graduate tuition scholarship.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Give your application a first reader",
+        "At the Writing Center in Academic Commons, Suite 104, students can book a free individual conference on a graduate application. Try bringing two paragraphs about a Worcester neighborhood issue. Ask which gives a clearer picture of the research you have done and what you still want to learn.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Explore planning work as an undergraduate",
+        "Clark’s Academic Internship Program lets rising sophomores, juniors and seniors pursue credit at organizations including government offices and nonprofits. Find a placement and a full-time faculty sponsor. A housing agency could help you decide whether affordable housing development interests you enough for graduate study.",
+        [
+          6,
+          2
+        ]
+      ],
+      "visit": [
+        "How would you spend the graduate year?",
+        "Ask the program advisor for an example of a student’s ten graduate units. Which courses did the student finish as a senior? What did the required experiential unit involve, and how did the student balance that commitment with the final project and a job search?",
+        [
+          2
+        ]
+      ]
+    }
+  },
+  "165495": {
+    "name": "Conway School of Landscape Design",
+    "route": "/colleges/massachusetts/conway-school-of-landscape-design/",
+    "description": "Explore Conway’s three client projects, hand-drawn admissions map and Northampton housing options before committing to ten months of graduate design work.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Who do Conway School landscape design students create projects for?",
+    "answer": "Conway students work on projects for clients such as homeowners, nonprofits and communities. Faculty guide students as they develop designs for real sites. Review the school’s project examples to see the kinds of places and client needs you could encounter.",
+    "sources": [
+      [
+        "Project types and final products",
+        "https://csld.edu/projects/"
+      ],
+      [
+        "Conway graduate curriculum",
+        "https://csld.edu/academics/curriculum/"
+      ],
+      [
+        "Application components",
+        "https://csld.edu/admissions/apply/"
+      ],
+      [
+        "Tuition and financial aid",
+        "https://csld.edu/admissions/tuition-aid/"
+      ],
+      [
+        "Student life and Northampton housing",
+        "https://csld.edu/academics/student-life/"
+      ],
+      [
+        "Life after Conway",
+        "https://csld.edu/academics/after-conway/"
+      ],
+      [
+        "Graduate workload and studio format",
+        "https://csld.edu/academics/faq/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Three clients over ten months",
+        "Conway’s graduate program moves from an individual fall design to larger team projects in winter and spring. A small site such as a schoolyard might lead to a 20-page illustrated plan. Compare that work with a broader planning project to see how much time you want to spend working with groups.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "admission": [
+        "A map belongs in every application",
+        "Choose a place you know well enough to draw by hand. Conway requires a sketched map even if you skip the optional portfolio. Allow time for six essay responses, a résumé, transcripts and at least two academic or professional recommendations. Faculty review the completed application before the interview.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Can your budget accommodate full weekdays?",
+        "For 2026–27, Conway lists $44,998 in tuition without a need-based grant. The $750 nonrefundable deposit goes toward the first payment. Start the FAFSA alongside your admission application if seeking aid. Estimate lost earnings too, since Conway expects weekday attendance from nine to five plus work after hours.",
+        [
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Look for a rental along your route",
+        "Everyone lives off campus. Staff help incoming students find housing, and classmates sometimes share rentals. From a prospective apartment, try the trip to the Coach House by bike or bus. Conway lists a PVTA stop two-tenths of a mile away and rail trails within four-tenths of a mile.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where do students get a second opinion?",
+        "Shared meals in the school kitchen give classmates a chance to compare notes outside studio. Since Conway evaluates work without grades, ask a student how they recognize when a design needs another revision. Find out who can review a draft before the next client presentation.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Show an employer how you made a decision",
+        "Graduates leave with a portfolio covering landscape design and planning. For each team project, save a drawing you developed and a revision that responded to client concerns. Those two examples can help a prospective employer distinguish your contribution from the group’s finished work.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "Follow one recommendation back to the site",
+        "Ask to compare an early field observation with a final plan for a residential property or municipal park. What changed after the client saw the proposal? Ask how instructors helped the student explain a tradeoff between the client’s priorities and what the land could accommodate.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "165699": {
+    "name": "Endicott College",
+    "route": "/colleges/massachusetts/endicott-college/",
+    "description": "Map Endicott College’s internship calendar against transfer credits, Beverly Depot shuttle hours, distance housing and the start dates for co-ops.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How much time should I block out for an Endicott semester internship?",
+    "answer": "Endicott’s internship guide describes a typical placement as about 32 hours a week for 14 weeks. Co-ops can run longer. Check both the employer’s dates and the accompanying seminar schedule before agreeing to shifts at a second job.",
+    "sources": [
+      [
+        "Four-year internship guide and seminar schedule",
+        "https://www.endicott.edu/-/media/endicott/home/internships-and-careers/four-year-internship-program/incc_brc_edgebrochureupdate_f25.pdf#page=3"
+      ],
+      [
+        "Experiential learning by program",
+        "https://www.endicott.edu/academics/academic-opportunities/experiential-learning"
+      ],
+      [
+        "Transfer application checklist and credit limits",
+        "https://www.endicott.edu/admission/undergraduate-admission/how-to-apply/transfer-student-admission"
+      ],
+      [
+        "2026–27 tuition and housing schedule",
+        "https://www.endicott.edu/about/key-offices-departments/bursars-office/tuition-room-board-fees"
+      ],
+      [
+        "Federal and state grants",
+        "https://www.endicott.edu/admission/undergraduate-admission/tuition-financial-aid/federal-state-financial-aid"
+      ],
+      [
+        "Beverly Depot and weekend shuttles",
+        "https://www.endicott.edu/student-life/student-services/campus-transportation---shuttle-services"
+      ],
+      [
+        "Peer and professional tutors",
+        "https://www.endicott.edu/academics/academic-resources-support/division-of-academic-success/tutoring-and-writing-center/about-the-tutors"
+      ],
+      [
+        "Employer recruiting timelines",
+        "https://www.endicott.edu/internships-careers/information-for-employers/recruiting-timeline"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What replaces the usual internship sequence?",
+        "Endicott’s model starts with two short placements, one in each of the first two years, before a longer assignment. The early placements each require at least 120 hours. Some fields follow different schedules. Elementary education students do student teaching, while nursing students earn internship credit through clinical experiences.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Request records from two different offices",
+        "Transfer applicants need an academic reference and a separate recommendation form from the Dean of Students office. Students currently taking courses also submit a midsemester report. Ask how many placements remain after credit review. Education and nursing have their own transfer rules, so get a plan specific to your program.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Would you need a room away from Beverly?",
+        "Endicott lists annual undergraduate tuition of $43,264 for 2026–27. Its housing table includes a separate $7,493 semester rate for distance internships and study abroad. Ask when that charge applies and what happens to your campus room. File the FAFSA early and check whether grants carry over to the placement term.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Watch for the midday break at Beverly Depot",
+        "The Beverly Depot shuttle connects campus with commuter rail to Boston. As of December 2026, weekday service breaks between noon and 2 p.m. If you leave work after a morning shift, check which train will meet the next shuttle. Weekend outings to the North Shore malls follow a separate timetable.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Try both sides of peer tutoring",
+        "Endicott’s Tutoring & Writing Center has certified student tutors and professional tutors. Take a draft of a reflection paper to a writing tutor and ask where a reader might need a concrete example. Interested in tutoring classmates yourself? Request faculty recommendations the semester before you hope to start.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Start a summer search in the fall",
+        "Endicott encourages employers to post on GullsAtWork. Some recruit for summer positions in the fall, while others recruit during February and March. For a fall co-op, be ready to discuss a July start. Have a career counselor run a practice interview using a posting you’ve saved.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Compare two ways to spend a semester in Boston",
+        "Ask the Internship & Career Center about Semester in the City, which places students with organizations such as nonprofits and government agencies for 30 hours a week. How would its assignments and commute compare with a semester internship you find yourself? Which option fits the requirements of your major?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "165820": {
+    "name": "Fitchburg State University",
+    "route": "/colleges/massachusetts/fitchburg-state-university/",
+    "description": "Compare Fitchburg State’s Game Studio and internship capstones, explore MassTransfer limits for game design and estimate the cost of a day program.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do all Fitchburg State game design majors finish in Game Studio?",
+    "answer": "No. You can spend your full-time capstone semester on a Game Studio team or choose a Communication Media Internship. Both require a portfolio. Start collecting examples of your own contributions while you still have access to your team’s drafts and playtest notes.",
+    "sources": [
+      [
+        "Game capstone and portfolio requirements",
+        "https://www.fitchburgstate.edu/academics/academic-schools/school-arts-and-sciences/communications-media-department/game-design-bs/game-capstone"
+      ],
+      [
+        "Game Design BS and student projects",
+        "https://www.fitchburgstate.edu/academics/programs/game-design-bs"
+      ],
+      [
+        "MassTransfer benefits and competitive majors",
+        "https://www.fitchburgstate.edu/admissions-and-aid/transfer-admissions/masstransfer"
+      ],
+      [
+        "Undergraduate day fee breakdown",
+        "https://www.fitchburgstate.edu/resources/current-students/student-accounts/tuition-and-fees-undergraduate-day"
+      ],
+      [
+        "2026–27 tuition and fees by residency",
+        "https://www.fitchburgstate.edu/admissions-and-aid/our-commitment-affordability"
+      ],
+      [
+        "Parking and Wallace Civic Center shuttle",
+        "https://www.fitchburgstate.edu/campus-life/campus-services/parking-services"
+      ],
+      [
+        "Academic Coaching and Tutoring Center",
+        "https://www.fitchburgstate.edu/student-support/academic-support/academic-coaching-and-tutoring-center"
+      ],
+      [
+        "Communications Media internship hours",
+        "https://www.fitchburgstate.edu/academics/academic-schools/school-arts-and-sciences/communications-media-department/communications-media-internships"
+      ],
+      [
+        "Financial aid cost of attendance",
+        "https://www.fitchburgstate.edu/admissions-and-aid/financial-aid/financial-aid-cost-attendance"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you enjoy making the art and writing the logic?",
+        "Fitchburg State’s game design students learn visual art and programming alongside game mechanics. Play a student project through the department’s itch.io link. Pick a moment when a visual cue taught you a rule. Would you enjoy drawing that cue, coding its behavior and watching a new player test it?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check admission to the major separately",
+        "MassTransfer can guarantee entry to linked programs for eligible community college graduates. Fitchburg State specifically flags Game Design as competitive and says space isn’t guaranteed. Bring your associate degree plan to transfer admissions. Ask which art and programming requirements you can finish before arriving and what happens if the major is full.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Look beyond the tuition line",
+        "For 2026–27, annual in-state tuition for full-time day students is $970. With fees, the university quotes $11,886. Eligible MassTransfer graduates with at least a 3.0 GPA may qualify for a tuition waiver. Ask how much would remain in fees and how your FAFSA information affects additional aid.",
+        [
+          2,
+          3,
+          4,
+          8
+        ]
+      ],
+      "daily": [
+        "Choose a parking spot for a long studio day",
+        "Main and McKay campus lots require permits. Students can also park at the Wallace Civic Center without a permit and take the free shuttle or walk about 10 to 12 minutes to main campus. Try the walk with your laptop and check shuttle hours for evening playtests.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Find a place to untangle team deadlines",
+        "At Hammond 306, the Academic Coaching and Tutoring Center offers help with time management and concentration. Bring a production calendar and break the next milestone into work you can finish before teammates need it. For a chance to see other students’ work, look for the department’s annual Visions showcase.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Show what you contributed to a shared project",
+        "The capstone portfolio belongs on your own website alongside your résumé and contact information. Pair a playable example with a short account of one change you made. If you pursue the department’s 12-credit internship, plan for 30 to 40 hours a week and ask what work you may display afterward.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What changed after the first playtest?",
+        "Game Studio teams present their work at an end-of-semester review. Ask whether you can attend or see a finished project beside an early version. Also ask how a past game design student came to work on virtual reality training for nursing students. Who helped arrange that internship?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "165981": {
+    "name": "Greenfield Community College",
+    "route": "/colleges/massachusetts/greenfield-community-college/",
+    "description": "Plan for Greenfield Community College’s outdoor leadership certificate, from picking field electives and estimating trip costs to arranging time away for an expedition.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How much of Greenfield’s outdoor leadership certificate takes place outside?",
+    "answer": "Most activities involve fieldwork. The program covers pursuits ranging from mountain biking and paddling to rock climbing and winter mountaineering. You also practice leading a group and working with another leader. Ask which outings your chosen courses include before arranging your work schedule.",
+    "sources": [
+      [
+        "Outdoor Leadership certificate and technical standards",
+        "https://www.gcc.mass.edu/academics/programs/outdoor-leadership/"
+      ],
+      [
+        "Certificate requirements and electives",
+        "https://catalog.gcc.mass.edu/programs/OLP/curriculum-8ubRX"
+      ],
+      [
+        "Short outdoor skills and certification courses",
+        "https://train.gcc.mass.edu/programs/outdoor-education/"
+      ],
+      [
+        "New student enrollment checklist",
+        "https://www.gcc.mass.edu/admissions/new-students/"
+      ],
+      [
+        "OLP 250 expedition requirements",
+        "https://catalog.gcc.mass.edu/courses/OLP250/overview-aoYks"
+      ],
+      [
+        "Free Community College eligibility",
+        "https://www.gcc.mass.edu/admissions/free-college/"
+      ],
+      [
+        "Main campus maps and parking",
+        "https://www.gcc.mass.edu/maps/"
+      ],
+      [
+        "Peer writing appointments",
+        "https://www.gcc.mass.edu/tutoring/writing-assistance/"
+      ],
+      [
+        "Internships and eligibility",
+        "https://www.gcc.mass.edu/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a full field season or a single skill",
+        "Greenfield’s one-year Outdoor Leadership certificate takes 34 to 37 credits, including at least three electives totaling nine to twelve credits. If you want to renew one credential, check the short courses offered through Workforce Development first. For broader preparation, ask which certificate electives would let you lead in different seasons.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Check the requirements for overnight travel",
+        "Apply online, submit your official high school or equivalent record and return to the admission portal for your checklist. Individual courses have further requirements. For instance, the OLP 250 expedition requires participants to be at least 18 for overnight stays and submit a physician-signed clearance form.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "Leave room for travel and permits",
+        "For 2026–27, check eligibility for Massachusetts Free Community College. Applicants without a bachelor’s degree must meet state eligibility rules, submit the FAFSA or qualifying MASFA and generally take at least six credits per semester in an approved program. Budget separately for OLP 250 travel and permit costs, which students pay.",
+        [
+          5,
+          4
+        ]
+      ],
+      "daily": [
+        "Map more than your trip to College Drive",
+        "Start with the parking map for One College Drive, then ask where each field class meets. OLP 250 runs periodically and involves a five- to eight-day expedition. Find out whether you’ll leave from campus, how you’ll transport gear and when you can realistically return to a shift at work.",
+        [
+          6,
+          4
+        ]
+      ],
+      "support": [
+        "Make a trip plan another leader can follow",
+        "Peer Tutoring offers free writing support in the fourth-floor Core and online. Request an evening or weekend session in advance if you’re away during the day. Try bringing an outline for a group outing. Ask your reader where responsibilities get confusing or the sequence of activities becomes hard to follow.",
+        [
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Test your interest in guiding",
+        "GCC’s internship program opens to matriculated students in good standing after 12 completed credits, including six toward their major. Ask whether a placement with a local outdoor program could fit your certificate. Look for duties that include planning a trip and evaluating the group’s experience afterward.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask how the field standards apply",
+        "Read the program’s technical standards before meeting faculty. They cover tasks such as carrying more than 40 pounds unassisted and communicating with teammates in remote settings. Ask how instructors assess those skills, what reasonable accommodations are possible and whom to contact before your first excursion.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "166124": {
+    "name": "College of the Holy Cross",
+    "route": "/colleges/massachusetts/college-of-the-holy-cross/",
+    "description": "Explore Holy Cross in Worcester, from a first-year Montserrat seminar to the Washington Semester internship, research paper, costs and transit options.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How do Holy Cross students choose a Washington Semester paper topic?",
+    "answer": "Early in the term, you and a faculty sponsor choose a topic rooted in your internship duties. The paper should be useful to your host organization. Ask your supervisor which unanswered question comes up most often in the office and whether you could investigate it during the semester.",
+    "sources": [
+      [
+        "Washington Semester course catalog (PDF)",
+        "https://catalog.holycross.edu/courses/dcsp/dcsp.pdf#page=1"
+      ],
+      [
+        "Washington placements, seminars and research",
+        "https://www.holycross.edu/academics/experiential-learning/washington-semester-program"
+      ],
+      [
+        "Montserrat first-year experience",
+        "https://www.holycross.edu/academics/montserrat"
+      ],
+      [
+        "First-year application and fee waivers",
+        "https://www.holycross.edu/admissions-aid/how-to-apply"
+      ],
+      [
+        "2026–27 undergraduate charges",
+        "https://www.holycross.edu/admissions-aid/tuition-financial-aid/tuition-fees"
+      ],
+      [
+        "Aid application codes and requirements",
+        "https://www.holycross.edu/admissions-aid/tuition-financial-aid/financial-aid"
+      ],
+      [
+        "Worcester transportation options",
+        "https://www.holycross.edu/visit/area-transportation"
+      ],
+      [
+        "Writer’s Workshop and career advising",
+        "https://www.holycross.edu/academics/support-resources/advising-tutoring"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try policy questions in a small seminar",
+        "Holy Cross begins with Montserrat, a yearlong first-year seminar that connects academic work with residence hall life and activities. If Washington interests you, look for a theme you could explore from several disciplines. The later Washington program pairs a weekly public policy seminar with four days at a host organization.",
+        [
+          2,
+          1
+        ]
+      ],
+      "admission": [
+        "Would you need to compare aid offers?",
+        "Early Decision is binding at Holy Cross. Choose Regular Decision if comparing offers is important to your family. First-year applicants submit a transcript and recommendations from both a teacher and a school counselor. Check the fee waiver list, which includes Worcester public high school students and residents of designated Gateway Cities.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Include both financial aid forms",
+        "Holy Cross lists $91,740 for 2026–27 with tuition, standard housing, the resident meal plan and health service and activity fees. For need-based aid, use FAFSA code 002141 and CSS Profile code 3282. Check the tax document instructions for your application round. Ask what housing and meal costs would change in Washington.",
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "daily": [
+        "Find the connection from Union Station",
+        "Worcester’s Union Station offers commuter rail to Boston. For the campus leg, check the Worcester Regional Transit Authority’s Route 42 stops and service times. If you plan to share a ride back to the station, find the designated pickup lot beside Ciampi Wellness, diagonally across from Hogan.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Bring an unfinished argument to the Writer’s Workshop",
+        "You can work on brainstorming and outlining at the Writer’s Workshop. Bring a Montserrat reading and two possible interpretations. Ask a reader to point out where the evidence for each begins. Later, try the same exercise with a question that came up at your Washington placement.",
+        [
+          7,
+          2,
+          1
+        ]
+      ],
+      "career": [
+        "Compare the work behind two placements",
+        "Holy Cross lists both ABC News and the Smithsonian among recent internship hosts. For a student curious about public access to information, either could work. Ask Career Development to help you rehearse questions about supervision, research access and what you could produce in four days each week.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to see how a project ends",
+        "Washington students give a formal research presentation. Ask the program director for an example of a paper that helped its host agency. How did the student decide what could be shared in a presentation? Who advised them when the research question changed during the internship?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "166638": {
+    "name": "University of Massachusetts-Boston",
+    "route": "/colleges/massachusetts/university-of-massachusetts-boston/",
+    "description": "Compare UMass Boston environmental science tracks, transfer limits and fieldwork around Boston Harbor, then test the trip home from Columbia Point.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can a UMass Boston commuter check the last shuttle to the Red Line?",
+    "answer": "Use UMass Boston’s shuttle schedule for the Campus Center departure and arrival at JFK/UMass. The final loop is planned around the last expected trains, and MBTA service can change. Check the university schedule and the live train departure when you stay late at Columbia Point.",
+    "sources": [
+      [
+        "Campus Center shuttle timetable",
+        "https://www.umb.edu/transportation/shuttle-bus-information/"
+      ],
+      [
+        "Environmental Sciences BS tracks and research",
+        "https://www.umb.edu/academics/program-finder/environmental-sciences-bs/"
+      ],
+      [
+        "Transfer application documents",
+        "https://www.umb.edu/admissions/transfer-students/apply/"
+      ],
+      [
+        "Credit review and planning worksheets",
+        "https://www.umb.edu/admissions/transfer-students/transfer-credit/"
+      ],
+      [
+        "Financial aid budgets by living arrangement",
+        "https://www.umb.edu/financial-aid/apply-for-financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Undergraduate aid application and eligibility",
+        "https://www.umb.edu/financial-aid/undergraduate-financial-aid/"
+      ],
+      [
+        "Student locker rentals",
+        "https://www.umb.edu/campus-life/current-students/lockers/"
+      ],
+      [
+        "Campus Center services and events",
+        "https://www.umb.edu/campus-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which part of the harbor would you study?",
+        "A changing shoreline could lead you toward marine science if you want to investigate coastal habitats, or toward policy and management if you want to study decisions about development. UMass Boston also offers earth and hydrological sciences and a general track within the Environmental Sciences BS. Compare the three track courses each choice would add.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When does a passing grade count?",
+        "Send official transcripts from every college and use Transferology to look for matches. UMass Boston can award transfer credit for some pass/fail work, but the environmental sciences major excludes pass/fail courses. It also requires at least five environmental science courses at UMass Boston. Mark both constraints on your transfer worksheet.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the assumptions on your aid letter",
+        "Financial Aid distinguishes living with parents from renting off campus when estimating expenses. File the FAFSA for most undergraduate aid and check the residency, grade level and credits behind your offer. If a transfer evaluation changes your course load, ask for a revised estimate before deciding how many hours to work.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Read the shuttle schedule in both directions",
+        "For a late return from Columbia Point, find the Campus Center departure and the arrival at JFK/UMass. The last departure from the station goes the other way. UMass Boston plans the final trip around expected trains but cannot guarantee a connection. Check the live Red Line service before leaving an event.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can you leave a change of clothes?",
+        "After a morning outdoors, a locker might make staying for an evening event easier. Student Activities rents lockers in McCormack and Wheatley by semester, academic year or summer session. Bring your own lock. Walk from each building to the Campus Center lounges before choosing a location.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Turn observations into a work sample",
+        "The School for the Environment connects students with groups including the Urban Harbors Institute and Stone Living Lab. Ask which projects need help with field observations or data analysis. Practice explaining the same findings twice, once as a technical chart and once as a short briefing for waterfront residents.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "How far from campus does fieldwork take you?",
+        "Ask the department in McCormack Hall to compare a Boston Harbor outing with time at the Nantucket Field Station. Which opportunities fit a regular class day? Find out how students apply, who arranges transportation and what expenses you would cover before counting on either experience.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "166647": {
+    "name": "Massachusetts Bay Community College",
+    "route": "/colleges/massachusetts/massachusetts-bay-community-college/",
+    "description": "Plan for MassBay’s Toyota and Lexus program in Ashland, including placement, dealership hours, travel costs and the choice of degree or certificate.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does MassBay’s Toyota and Lexus technician training include electrified vehicles?",
+    "answer": "Yes. MassBay’s T-TEN program includes electrified vehicle training alongside hands-on diagnosis and repair of Toyota and Lexus models. The college lists both associate degree and certificate curricula. Compare those course sheets when choosing a track, then follow the T-TEN admissions instructions in addition to completing MassBay’s general application.",
+    "sources": [
+      [
+        "Toyota and Lexus T-TEN admissions and co-op",
+        "https://www.massbay.edu/academics/automotive/toyota-lexus"
+      ],
+      [
+        "Automotive faculty and program options",
+        "https://www.massbay.edu/academics/automotive/contact-and-resources"
+      ],
+      [
+        "MassBay attendance budget for 2026–27",
+        "https://www.massbay.edu/admissions/paying-for-college/cost-of-attendance"
+      ],
+      [
+        "Free Community College eligibility and applications",
+        "https://www.massbay.edu/free"
+      ],
+      [
+        "Ashland Automotive Technology Center directions",
+        "https://www.massbay.edu/about/our-campuses/ashland"
+      ],
+      [
+        "Academic Achievement Center tutoring and workshops",
+        "https://www.massbay.edu/academic-achievement-center"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much of your week belongs in the shop?",
+        "MassBay offers an associate degree and a certificate through Toyota and Lexus T-TEN. Both combine automotive instruction with work at an approved dealership. Lay the two curriculum sheets side by side and highlight the academic courses the degree adds. If you are unsure about specializing in one manufacturer, explore MassBay’s other automotive options before committing.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check your placement before approaching a dealer",
+        "Start with the general MassBay application. T-TEN requires placement into EN 98 and MA 98 or completion of the corresponding earlier courses, EN 90 and MA 95. A valid driver’s license is also required. Ask when a potential dealership may review your driving record or require drug testing.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What would a tuition award leave unpaid?",
+        "MassBay’s 2026–27 nine-month budget allows $1,674 for transportation at 12 credits per semester. Estimate your own mileage before relying on it. Free Community College has eligibility conditions including enrollment in an approved program and at least six credits per term for automotive students. Submit the FAFSA or, if ineligible for it, the MASFA. Ask about a supplies allowance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Put Ashland on your map",
+        "For automotive training, head to 250 Eliot Street in Ashland. Run the trip at the time your lab would start, then repeat the exercise for a prospective dealership. Find out where each academic class meets before agreeing to shifts that leave little time for travel.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Fit algebra help around a shift",
+        "MassBay’s Academic Achievement Center offers free tutoring, study groups and workshops. Ask about placement support before taking an assessment. Once enrolled, use TracCloud to arrange tutoring or open Brainfuse through OneLogin for online help after work. Take along a problem where converting a measurement changed your answer.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Plan for 640 hours of practice",
+        "T-TEN requires 640 supervised hours at a Toyota or Lexus dealership. At 20 hours per week that would take 32 weeks. Ask how the actual paid co-op blocks run, how supervisors record progress and what happens to outstanding hours if you need to change dealerships.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What would you learn on an electrified vehicle?",
+        "At a T-TEN information session, ask an instructor to describe a recent diagnostic assignment. Which tasks can students practice in Ashland, and which depend on the cars coming into a dealership? Ask how feedback from a supervisor shapes the next lab assignment.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "166656": {
+    "name": "MCPHS University",
+    "route": "/colleges/massachusetts/mcphs-university/",
+    "description": "Compare Boston PharmD entry routes at MCPHS, including the transfer application, changing tuition rates, financial aid status and final-year rotations.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How is the Boston MCPHS direct-entry PharmD split between preprofessional and professional study?",
+    "answer": "MCPHS describes a full-time, six-year track with a two-year preprofessional phase followed by four professional years. The Boston program lists both fall and spring starts. Ask admissions how previous courses might count if you’re planning to transfer into that sequence.",
+    "sources": [
+      [
+        "Direct-entry Boston PharmD and rotations",
+        "https://www.mcphs.edu/academics/programs/pharmacy-pharmd"
+      ],
+      [
+        "PharmD formats and campus comparison",
+        "https://www.mcphs.edu/academics/schools/pharmacy/pharmd-program-comparison"
+      ],
+      [
+        "Transfer application or PharmCAS",
+        "https://www.mcphs.edu/admission-and-aid/undergraduate-applicants/transfer-applicants"
+      ],
+      [
+        "Boston tuition and clinical fees for 2026–27",
+        "https://www.mcphs.edu/admission-and-aid/cost-and-aid/tuition-and-fees"
+      ],
+      [
+        "Financial aid standing by program year",
+        "https://www.mcphs.edu/admission-and-aid/cost-and-aid/financial-aid-eligibility-requirements"
+      ],
+      [
+        "Boston campus transit and shuttles",
+        "https://www.mcphs.edu/student-life/boston/living-in-boston/getting-around-boston"
+      ],
+      [
+        "Boston peer tutoring appointments",
+        "https://www.mcphs.edu/academics/academic-support-and-resources/center-for-academic-success-and-enrichment/boston/university-learning-network/peer-tutoring"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which years would you spend in Boston?",
+        "MCPHS offers a six-year direct-entry PharmD in Boston and a four-year Boston route for students entering the professional phase. Both involve full-time, in-person study. If you have already taken college science courses, compare the prerequisites you still need with the starting point for each route. The accelerated campus options are in Worcester and Manchester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the application by entry year",
+        "For a transfer into the first or second year of the Boston PharmD, use the MCPHS transfer application. Applicants who have finished the preprofessional requirements and want to enter year three use PharmCAS. Send your course history to an admission counselor if one missing lab could change which application you need.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "When do tuition and aid status change?",
+        "For 2026–27, Boston lists annual tuition of $43,110 for preprofessional study and $51,900 for the professional classroom years. Clinical rotations carry per-credit tuition and a separate fee. For financial aid, only the final two Boston PharmD years count as graduate study. Ask Student Financial Services to estimate aid at each transition.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Try the Longwood commute before signing a lease",
+        "Ride the Green Line E branch to Longwood Medical Area or walk from Ruggles on the Orange Line. Compare the discounted MBTA semester pass with the free Longwood Medical Area shuttles available to MCPHS students. Check your return trip again once you know where rotations will take place.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Make room for a small study group",
+        "Boston’s peer tutoring service offers individual and small-group appointments. Select the course when booking and bring a worked problem that you and a classmate solved differently. Asking a tutor to help identify the first point where your approaches diverge gives both of you a way to practice independently.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What can you learn in 36 weeks?",
+        "The final year includes 36 weeks of advanced pharmacy practice experiences. Pick two settings you would like to compare, such as a community pharmacy and a health system. Ask how much choice students have in assignments and how supervisors assess communication with patients and colleagues.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask to see two calendars",
+        "Request a sample week from the professional classroom years and another from the clinical year. When do students learn their site assignments? Ask a current student which travel costs changed and how much advance notice they had to adjust a part-time job.",
+        [
+          0,
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  "166674": {
+    "name": "Massachusetts College of Art and Design",
+    "route": "/colleges/massachusetts/massachusetts-college-of-art-and-design/",
+    "description": "Plan your first year at MassArt with portfolio guidance, studio supply fees, routes for carrying large projects and questions about choosing a major.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do I have to pick my MassArt major before first-year studio classes?",
+    "answer": "MassArt places first-year students in Studio Foundation before they select a sophomore major. You try different media and take projects from an initial idea through critique. That gives you a year of studio work to draw on when choosing a department.",
+    "sources": [
+      [
+        "First-year Studio Foundation curriculum",
+        "https://massart.edu/program/studio-foundation/first-year/"
+      ],
+      [
+        "First-time undergraduate portfolio instructions",
+        "https://massart.edu/admissions/first-time-undergraduates/preparing-your-portfolio/"
+      ],
+      [
+        "Studio and supply fee payments",
+        "https://massart.edu/costs-aid/enrolled-students/paying-studio-and-supply-fees/"
+      ],
+      [
+        "Financial aid applications and priority dates",
+        "https://massart.edu/costs-aid/how-financial-aid-works/"
+      ],
+      [
+        "MassArt entrances and public transit",
+        "https://massart.edu/at-massart/visit-us"
+      ],
+      [
+        "Academic Resource Center services",
+        "https://massart.edu/academics/academic-support/academic-resource-center/"
+      ],
+      [
+        "Career Development and Handshake",
+        "https://massart.edu/academics/career-development/for-students/"
+      ],
+      [
+        "Internship Incentive Award eligibility",
+        "https://massart.edu/academics/career-development/internship-awards/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try one idea in three studios",
+        "Imagine making a piece about a crowded train. In Visual Language you could explore how color and composition convey pressure. Form Study might turn the crowd into a sculpture, while Time invites experiments with movement and sequence. Use the first-year studio elective to test a medium you might want to keep working in.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What earns a place in the portfolio?",
+        "First-time undergraduate applicants submit 12 to 15 examples made within the last two years. MassArt welcomes both independent work and class assignments and requires no common theme. If two portraits show the same skill, try replacing one with a strong sketchbook study that reveals how you arrived at a difficult decision.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget by department",
+        "MassArt charges studio and supply fees separately from tuition and requires a separate payment for each department. Ask for the materials list for a typical Foundation project and the cost of making a second version after critique. File the FAFSA each year by the applicable priority deadline for priority aid consideration.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Picture the trip with a large model",
+        "The Green Line E train stops at Longwood Medical Area. From Ruggles, MassArt estimates an eleven-minute walk or a ride on the CT2 bus. Walk a route with a portfolio in mind. Visitors check in and out at the Design and Media Center or Kennedy Building. Ask where bulky work can stay overnight.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "What happens after critique?",
+        "If a class discussion gives you six possible revisions, bring your deadline and a list of tasks to success coaching at the Academic Resource Center. Its writing center can help with an artist statement. For an outside course, ask an academic adviser about the Colleges of the Fenway or ProArts.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Can an internship fit your studio schedule?",
+        "Career Development posts opportunities in Handshake and offers a three-elective-credit internship program. Compare weekly hours with studio access and critique dates. MassArt also offers need-based Internship Incentive Awards for qualifying placements. Check eligibility and timing before relying on an award to cover commuting expenses.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Look for the work between the drawings",
+        "Ask a Foundation student to show you a project before and after critique. Which suggestion did they reject, and why? Find out how much time they spent rebuilding the piece and whether that experience changed the department they chose for sophomore year.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "166683": {
+    "name": "Massachusetts Institute of Technology",
+    "route": "/colleges/massachusetts/massachusetts-institute-of-technology/",
+    "description": "Explore how first-year students find research at MIT, weigh UROP pay against credit and compare residence halls against the Cambridge campus budget.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can an MIT student earn UROP pay for the same research used for thesis credit?",
+    "answer": "MIT rules out UROP pay or UROP credit for thesis work during a term when you register for thesis credit. If a research project grows into your thesis, map out when that transition happens with your supervisor before submitting the term’s UROP application.",
+    "sources": [
+      [
+        "MIT admissions and major declaration",
+        "https://engineering.mit.edu/undergraduate/admissions"
+      ],
+      [
+        "Earth, Atmospheric and Planetary Sciences research openings",
+        "https://eaps.mit.edu/education/undergraduate-program/urop-program/"
+      ],
+      [
+        "MIT student budget and housing allowance",
+        "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/coa/"
+      ],
+      [
+        "Undergraduate housing eligibility",
+        "https://housing.mit.edu/index.php/housing-information/living-campus/housing-eligibility"
+      ],
+      [
+        "Undergraduate Advising Center tutoring",
+        "https://advising.mit.edu/tutoring/tutoring-program/"
+      ],
+      [
+        "UROP rules for pay, credit and thesis work",
+        "https://urop.mit.edu/guidelines/participation-considerations/pay-credit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a question about the planet",
+        "How would you tell a short spell of unusual weather from a lasting change in climate? The Department of Earth, Atmospheric and Planetary Sciences welcomes first-year students on many projects through the Undergraduate Research Opportunities Program, or UROP. Look for a group whose methods interest you and ask what a beginner could investigate.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "How early do you need to choose a department?",
+        "First-year admission covers the whole Institute. Most students declare a major in the spring of their first year. If you are torn between engineering and earth science, compare the introductory subjects and ask students in both departments which courses helped them take on their first research tasks.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why might the first housing bill change?",
+        "MIT’s 2026–27 budget totals $92,760 before aid. It uses $14,090 for housing, the cost of the most expensive double. MIT adjusts the initial semester charge in September for the actual room while keeping the aid amount steady. Use the housing rate for your assignment when planning cash needs.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Walk from a residence hall to the lab",
+        "MIT requires first-year students to live on campus and rarely grants exceptions. When comparing residences, time the trip to a likely research building and the return after an evening study session. Ask residents where people eat together and where you could find a quiet hour to write.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Try a problem set night",
+        "The Undergraduate Advising Center focuses tutoring on first-year General Institute Requirements. Weekly problem set nights give you a chance to meet classmates solving the same problems. For a persistent gap, book a one-on-one session and bring an example showing the step where you lost the thread.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Agree on pay or credit before starting",
+        "A UROP project can earn pay or credit in a given term. You cannot collect both for that same project that term. Discuss hours, funding and an attainable first deliverable with the supervisor. Revisit those terms if your work later becomes a thesis.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "How would a first conversation go?",
+        "The earth sciences education office welcomes drop-ins from students looking for a lab. Ask how students approach a faculty member whose group has no posted openings. Can someone show you how a first assignment grew into a question a student could pursue independently?",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "166692": {
+    "name": "Massachusetts Maritime Academy",
+    "route": "/colleges/massachusetts/massachusetts-maritime-academy/",
+    "description": "See where Sea Term fits into Facilities Engineering at Massachusetts Maritime, with first-year charges, cadet routines and three required co-ops.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do Massachusetts Maritime facilities engineering students go on a Sea Term in first year?",
+    "answer": "Yes. Massachusetts Maritime says Facilities Engineering students complete a Sea Term during their first year. If you are comparing majors at the Buzzards Bay academy, read the first-year admissions guidance for the Sea Term expectations specific to your program.",
+    "sources": [
+      [
+        "Facilities Engineering curriculum and qualifications",
+        "https://www.maritime.edu/undergraduate-programs/facilities-engineering"
+      ],
+      [
+        "First-year application and cadet questions",
+        "https://www.maritime.edu/undergraduate-admissions/apply/first-year"
+      ],
+      [
+        "Undergraduate charges by major for 2026–27",
+        "https://www.maritime.edu/financial-aid/undergraduate-aid/cost"
+      ],
+      [
+        "Student Financial Services and FAFSA",
+        "https://www.maritime.edu/Student-Financial-Services"
+      ],
+      [
+        "Tutoring in the ABS Information Commons",
+        "https://www.maritime.edu/academic-resources/tutoring"
+      ],
+      [
+        "Academy open houses and campus visits",
+        "https://www.maritime.edu/connect/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Why would a building engineer go to sea?",
+        "Massachusetts Maritime uses a ship’s working power plant to introduce Facilities Engineering students to systems they may later encounter in hospitals, factories and other large buildings. Compare that first-year Sea Term with Marine Engineering and Marine Transportation, where students go to sea in all four years. Which environment would you want to work in after graduation?",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does taking a gap year change the application?",
+        "Yes. The Academy directs applicants coming straight from high school to choose either the Common App or its own application. It puts gap-year applicants in the transfer category, even if college coursework was never part of the break. Check the requirements for that route before requesting recommendations.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Set aside the first-year extras",
+        "For 2026–27, the Facilities Engineering table lists $1,972 for orientation, $3,059 for the sea bag and $5,699 for experiential learning. Those three charges add up to $10,730. Complete the FAFSA and ask Student Financial Services which expenses fall due before aid arrives. Later years carry separate co-op charges.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What changes when you join the Regiment?",
+        "First-year cadets wear a uniform daily and spend time aboard ship during orientation. The Academy has no military service obligation. Ask a cadet in Buzzards Bay to describe a weekday in campus housing, from getting ready in the morning to finding time for meals, clubs and studying.",
+        [
+          1,
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Find help before the qualification exam",
+        "Facilities Engineering requires its own qualification exam. Ask your adviser which earlier courses build the skills it tests. Visit the Learning Resource Center on the third floor of the ABS Information Commons to see which engineering and math subjects have tutoring available during your study hours.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Try more than one kind of facility",
+        "The program requires at least three co-ops. At the semester career fair, ask employers how a hospital assignment might differ from one in manufacturing. Discuss elective choices with faculty early if you hope to qualify for a Massachusetts stationary engineer or municipal wastewater operator licensing exam.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Follow one system from ship to shore",
+        "At an open house, ask a cadet to name a system they observed on Sea Term and describe where they saw it again on co-op. What could they explain after the first trip, and what took another semester of engineering courses to understand?",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "166911": {
+    "name": "Montserrat College of Art",
+    "route": "/colleges/massachusetts/montserrat-college-of-art/",
+    "description": "Plan an illustration portfolio review at Montserrat College of Art in Beverly. Compare studio preparation, scholarship timing, apartment costs and internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I get feedback on my Montserrat art portfolio before submitting it?",
+    "answer": "Yes. Montserrat invites prospective students to contact admissions and schedule a portfolio review with a counselor. Since the portfolio is part of the application, bring work you’re considering for submission so the meeting can help you decide what to include.",
+    "sources": [
+      [
+        "Portfolio guidelines and preliminary reviews",
+        "https://www.montserrat.edu/admissions/apply/portfolio-development/"
+      ],
+      [
+        "Application options and scholarship timing",
+        "https://www.montserrat.edu/admissions/apply/"
+      ],
+      [
+        "Illustration concentration",
+        "https://www.montserrat.edu/academics/bfa-programs/illustration/"
+      ],
+      [
+        "2026–27 tuition, fees and housing",
+        "https://www.montserrat.edu/wp-content/uploads/2026/10/Cost-of-Attendance-2026-2027-October-2026-update.pdf#page=1"
+      ],
+      [
+        "Student Financial Services and scholarships",
+        "https://www.montserrat.edu/admissions/student-financial-services/"
+      ],
+      [
+        "Residence hall apartments in Beverly",
+        "https://www.montserrat.edu/life-at-montserrat/residence-halls/"
+      ],
+      [
+        "Academic Access Studio",
+        "https://www.montserrat.edu/academics/academic-advising-support/the-academic-access-studio/"
+      ],
+      [
+        "INT400 advanced internship description",
+        "https://cafe.montserrat.edu/cafeweb/CourseInfo?handler=showInfo&num=INT400&sec=1&sem=202701"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How would you draw the same scene for two audiences?",
+        "Try turning a sketch of Beverly into a newspaper illustration and then a setting for a game. Which details would you keep in each? Montserrat’s Illustration concentration pairs drawing, painting and sculpture with editorial work and the design of characters and imaginary worlds. Bring both versions to your review.",
+        [
+          2,
+          0
+        ]
+      ],
+      "admission": [
+        "Reserve two places for observation",
+        "Select 12 to 15 finished works from the past two years. At least two must come from looking directly at a subject. A drawing made from a photograph won’t meet that requirement. Photograph each piece in even light and include its dimensions, medium, title and the idea behind it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What changes if you choose a triple?",
+        "Montserrat lists 2026–27 full-time tuition of $42,595 and a $1,855 general fee. A triple costs $11,930 for the year, saving $2,145 over a double. Scholarship consideration is automatic, but rolling admission has priority dates for merit awards. Check those dates before spending another month polishing a piece.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Walk home with a portfolio",
+        "Residence halls are within walking distance of academic buildings in downtown Beverly. Most apartments house four to eight students and have kitchens. Walk the route carrying your usual supplies. Look for a place to buy groceries and ask residents how they divide kitchen and storage space.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Work through a studio access question",
+        "The Academic Access Studio coordinates disability accommodations across coursework and campus activities. Describe a particular barrier, such as working for long periods at a fixed-height table. Ask what documentation to provide and how to coordinate with an instructor before the first extended studio session.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Could a second internship change your direction?",
+        "After the required internship, INT400 offers credit for another placement. You might compare working with an established artist to working within an organization. The advanced course calls for at least 120 hours on site and a final presentation. Check prerequisites and permission with your advisor before approaching a host.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "See how a critique changes the image",
+        "Ask to see a student’s first thumbnail sketch beside the published or finished illustration. What did classmates misunderstand about the original idea? Ask which changes came from feedback about composition and which came from learning more about the intended reader.",
+        [
+          2
+        ]
+      ]
+    }
+  },
+  "166939": {
+    "name": "Mount Holyoke College",
+    "route": "/colleges/massachusetts/mount-holyoke-college/",
+    "description": "Explore environmental studies at Mount Holyoke in South Hadley, with Five College bus travel, admission and aid, Lynk funding and a Botanic Garden internship.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What needs to be in place before I can receive Mount Holyoke Lynk summer funding?",
+    "answer": "Secure a qualifying summer internship or research position and complete every part of the Lynk UAF application by its deadline. The college distinguishes domestic and international awards, so use the location of your placement when putting together a summer budget.",
+    "sources": [
+      [
+        "Lynk funding, eligibility and reflection requirements",
+        "https://www.mtholyoke.edu/academics/enhance-your-learning/career-focused-curriculum-lynk"
+      ],
+      [
+        "Environmental studies major and minor",
+        "https://www.mtholyoke.edu/academics/find-your-program/environmental-studies"
+      ],
+      [
+        "First-year admission and aid materials",
+        "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/application-process"
+      ],
+      [
+        "2026–27 undergraduate charges and expenses",
+        "https://www.mtholyoke.edu/admission/apply-undergraduate-first-year/affording-mount-holyoke/tuition-and-fees"
+      ],
+      [
+        "Financial aid and family contribution",
+        "https://www.mtholyoke.edu/admission/affording-mount-holyoke/financial-aid"
+      ],
+      [
+        "Five College registration and transportation",
+        "https://www.mtholyoke.edu/policies/registration-classes-through-five-college-interchange"
+      ],
+      [
+        "Speaking, Arguing, and Writing Center",
+        "https://www.mtholyoke.edu/academics/academic-support/speaking-arguing-and-writing-program/saw-center"
+      ],
+      [
+        "A student’s Botanic Garden internship",
+        "https://www.mtholyoke.edu/news/news-stories/botanic-garden-costa-rica"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a question about plants",
+        "Who decides what grows in a public garden, and how will those choices affect water use? Mount Holyoke’s environmental studies major draws on natural science, social science and the humanities. The department recommends a 100-level course in year one. That introduction counts toward either the major or the minor.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Give your recommenders different jobs",
+        "First-year applicants submit the Common Application or the Coalition Application through Scoir. Alongside a counselor recommendation, Mount Holyoke requests two letters, including one from a core academic teacher. A biology teacher could describe your field observations while another writer explains how you contribute to a group.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "When should you apply for aid?",
+        "The college pairs first-year aid deadlines with admission deadlines. Start the CSS Profile while preparing your application. For 2026–27, tuition, housing, food and the student activity fee total $93,046. Compare your aid offer with that figure, then add books, travel, personal expenses and any health insurance charge.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can a course on another campus fit?",
+        "Five College students can take free buses between campuses. Time the round trip from South Hadley before requesting a seat through Self-Service. Allow for a lab that runs late. First-semester first-years also need the first-year class dean’s permission to enroll through the interchange.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Practice a talk with a listener",
+        "Peer mentors at the Speaking, Arguing, and Writing Center in Dwight Hall work with speakers as well as writers. Bring a graph and try explaining it without reading the labels aloud. Ask the mentor what conclusion they heard before revealing the rest of your presentation.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Work backward from the summer",
+        "Eligible sophomores and juniors can seek Lynk support for unpaid or low-paid work. Employer wages and stipends reduce the standard award, and summer funding is generally available only once. Reserve space afterward for the required reflection course and a presentation at an approved event such as the LEAP Symposium.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What might you learn in the Botanic Garden?",
+        "In summer 2024, an environmental studies student used Lynk funding for a public horticulture internship on campus after finding the posting on Handshake. Ask garden staff how interns learn to identify plants, who supervises them and which seasonal tasks a visitor in December might miss.",
+        [
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "166957": {
+    "name": "Mount Wachusett Community College",
+    "route": "/colleges/massachusetts/mount-wachusett-community-college/",
+    "description": "Compare Mount Wachusett’s dental hygiene and assisting paths, check science prerequisites and equipment expenses, and plan for clinical work in Fitchburg.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I reach Mount Wachusett Community College’s public dental hygiene clinic by bus?",
+    "answer": "Yes. Take MART Route 6 to the Burbank stop in Fitchburg. The clinic is on the second floor at 36 Nichols Road and welcomes community members as well as students, including children. Insurance is optional. Call 978-630-9413 to ask the clinic about arranging care before making the trip.",
+    "sources": [
+      [
+        "Fitchburg dental clinic access and hours",
+        "https://mwcc.edu/academics/degree/dental-hygiene/become-a-patient/"
+      ],
+      [
+        "Dental hygiene degree and professional duties",
+        "https://mwcc.edu/academics/degree/dental-hygiene/"
+      ],
+      [
+        "Community Health Connections training site",
+        "https://mwcc.edu/academics/degree/dental-hygiene/facilities/"
+      ],
+      [
+        "Dental Hygiene selective admission requirements",
+        "https://mwcc.edu/admissions/apply/"
+      ],
+      [
+        "Dental hygiene equipment and semester estimates",
+        "https://mwcc.edu/academics/degree/dental-hygiene/expenses/"
+      ],
+      [
+        "Financial aid eligibility and repeat coursework",
+        "https://mwcc.edu/financial-aid/faqs-and-resources/"
+      ],
+      [
+        "Learning Success Center consultations",
+        "https://guides.mwcc.edu/lsc"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which role suits you in a dental office?",
+        "The Community Health Connections site in Fitchburg trains students in both hygiene and assisting. Mount Wachusett’s two-year dental hygiene degree emphasizes direct patient care, from taking dental histories to teaching preventive care. If you also enjoy coordinating office work and supporting a dentist during appointments, compare the assisting program.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Put dates beside your science grades",
+        "Dental Hygiene has a separate application. Attend the required selective health information session within a year of applying. Check both anatomy and physiology courses and microbiology for a C+ or better within ten years. Have admissions evaluate older or transferred coursework before the listed February 1 priority deadline.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "When is the instrument kit due?",
+        "The program’s estimate available in December 2026 places the first-year kit, including magnifying loupes, at about $2,765. Request a current quote and include the nine-credit summer term in your budget. Before repeating a science class, check with Financial Aid. The college limits coverage for courses you’ve already passed.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Time a clinic morning",
+        "Plan the trip to the Burbank stop in Fitchburg separately from any classes in Gardner. Check your student reporting time against the bus schedule. The clinic publishes patient hours that vary by semester, and a supervisor may need you there before the first patient arrives.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Bring a full week to a consultation",
+        "The Learning Success Center offers online and in-person help with science, time management and test preparation. Bring a calendar showing labs, travel and work. Ask a consultant to help you space out anatomy review across several days, especially if clinic days leave little uninterrupted study time.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Practice explaining what you see",
+        "Students work with licensed dentists and hygienists at a clinic that serves children and adults. Ask a supervisor how students learn to explain a finding to a parent and then to a colleague. How does the supervisor assess accuracy and the patient’s understanding during an appointment?",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Ask about the next patient",
+        "At the information session, ask who schedules appointments for students, what happens after a cancellation and how faculty track the variety of cases each student sees. Ask whether a separate tour of the Fitchburg training space is available outside patient care hours.",
+        [
+          3,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "167215": {
+    "name": "New England Law-Boston",
+    "route": "/colleges/massachusetts/new-england-law-boston/",
+    "description": "Compare New England Law Boston’s four-year JD schedules, tuition and scholarships, late commutes and the hours part-time students spend on clinical cases.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I choose daytime or evening part-time law classes at New England Law Boston?",
+    "answer": "The law school lists separate part-time day and evening JD programs. Use its degree comparison to see how each option would work with your schedule in Boston. Confirm the first-year timetable for the track you’re considering before making commitments at work.",
+    "sources": [
+      [
+        "JD schedules and required courses",
+        "https://www.nesl.edu/degree-programs"
+      ],
+      [
+        "JD application and transcript requirements",
+        "https://www.nesl.edu/information-requirements"
+      ],
+      [
+        "2026–27 tuition and additional fees",
+        "https://www.nesl.edu/admissions-and-aid/tuition-and-fees"
+      ],
+      [
+        "Merit scholarship review and disbursement",
+        "https://www.nesl.edu/admissions-and-aid/scholarship-and-aid-programs"
+      ],
+      [
+        "Campus visits, transit and parking",
+        "https://www.nesl.edu/visit-contact"
+      ],
+      [
+        "Student Services and counseling",
+        "https://www.nesl.edu/student-life/office-of-student-services"
+      ],
+      [
+        "The Lawyering Process and other clinics",
+        "https://www.nesl.edu/clinics-externships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What fits into a part-time first year?",
+        "Both the day and evening part-time JD paths run four years. The evening plan lists 10.5 credits each semester of year one. Torts takes up four fall credits, alongside courses including Contracts and Legal Research and Writing. Block out reading and drafting time around your shifts before choosing evening classes.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the program when you apply",
+        "First-year JD students start in the fall. Select your program on the application through the Law School Admission Council and send transcripts through its Credential Assembly Service. If you’ve been working for several years, the school suggests considering an employer for the required letter. Choose someone who has read your analytical work.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price all four years",
+        "In 2026–27 the day and evening programs charge $24,760 a semester for nine to twelve credits. Add a $120 technology fee each term and an $80 annual Student Bar Association fee. Admissions considers admitted students automatically for merit scholarships. Check your letter for renewal conditions before projecting savings across eight semesters.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the commute in both directions",
+        "Walk from Boylston on the Green Line or Tufts Medical Center on the Orange Line. After the first two years, evening classes can run until 10 p.m. If you take commuter rail, check the return train from Back Bay or South Station with time to spare after class.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Where can you get help after work?",
+        "Student Services connects students with Uwill telehealth and with Lawyers Concerned for Lawyers, which offers consultations and group counseling. Ask about appointments around your job and evening classes. The same office can direct questions about accessibility accommodations to the right contact before exams approach.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can you free up five hours for cases?",
+        "In The Lawyering Process, part-time students spend five hours a week on cases for three credits or eight for four credits. There’s also a two-hour weekly class. Ask a clinical supervisor which tasks can fit around employment and when clients typically need you available.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Compare two versions of the same week",
+        "Bring your actual work calendar to an information session. Ask for recent first-year timetables for both divisions, then locate an office hour, a student event and a study group you could attend in each. Which option leaves you time to get feedback on a draft before it’s due?",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "167358": {
+    "name": "Northeastern University",
+    "route": "/colleges/massachusetts/northeastern-university/",
+    "description": "Map a Boston computer science and music degree at Northeastern around co-op hours, transfer calculus, tutoring and the cost of a semester at work.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How many hours a week does Northeastern count as full-time undergraduate co-op?",
+    "answer": "The 2026 handbook defines full-time co-op as 32 to 40 hours a week and half-time as 16 to 31. Ask the employer for the daily schedule as well. Four long days and five shorter ones can have quite different commuting costs.",
+    "sources": [
+      [
+        "Undergraduate co-op handbook, February 2026",
+        "https://www.northeastern.edu/wp-content/uploads/Co-op-Undergrad-Student-Handbook-Feb2026.pdf#page=4"
+      ],
+      [
+        "Computer science and music technology in Boston",
+        "https://catalog.northeastern.edu/undergraduate/computer-information-science/computer-information-science-combined-majors/computer-science-concentration-music-composition-technology-bs/"
+      ],
+      [
+        "Transfer coursework, scholarships and housing",
+        "https://admissions.northeastern.edu/application-information/transfer-applicants/"
+      ],
+      [
+        "Student Financial Services on aid during co-op",
+        "https://studentfinance.northeastern.edu/applying-for-aid/undergraduate/next-steps/"
+      ],
+      [
+        "Housing options for co-op students",
+        "https://www.northeastern.edu/co-op-housing-101/"
+      ],
+      [
+        "Finding a peer tutor",
+        "https://northeasternpeertutoring.sites.northeastern.edu/find-a-peer-tutor/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Can you build software for musicians?",
+        "The Boston combined major in computer science and music with a concentration in music technology brings computing to digital audio. The 2026–27 catalog recommends a strong musical background. Bring an example of something you have recorded or programmed and ask what musical skills the first courses assume.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Where does calculus fit?",
+        "For transfer admission to Khoury College, Calculus I must be complete or in progress. Discrete Structures comes highly recommended for second- and third-year applicants. Look up your math courses in the transfer database, then ask which college evaluates your application for the combined major.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What pays the rent during co-op?",
+        "Northeastern charges no tuition for the co-op experience itself. Its university grant and merit scholarships apply in proportion to tuition charged. For a term spent entirely at work, build a housing and food budget without those funds. Ask Student Financial Services to recalculate if you change terms.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Compare a local job with a move",
+        "A student already living on campus can stay in the residence hall for a local co-op. Transfer students have no guarantee of university housing. Compare the lease end date with the last day of work and price any overlap before accepting a position outside Boston.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "Find help with a programming problem",
+        "Check whether your course appears on the supported list for free peer tutoring through Knack. You can request an individual session or work in a small group. Bring a short example of code and describe what you expected to hear when it ran.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Prepare a demonstration for interviews",
+        "The required co-op preparation course covers résumés and interviews. Practice describing a digital audio project to two audiences. Tell an engineer how you isolated a sound problem, then explain to a musician what changed in the recording. Ask your coordinator which examples suit the openings you find.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "How soon could you leave for work?",
+        "Ask an advisor to mark your first possible co-op on the degree plan. Transfers need at least one term of classes at Northeastern and must satisfy their major’s co-op rules. Which music course would you take on returning, and when will it run again?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "167534": {
+    "name": "Quinsigamond Community College",
+    "route": "/colleges/massachusetts/quinsigamond-community-college/",
+    "description": "Explore early childhood education at Quinsigamond Community College in Worcester, including transfer planning, preschool hours and aid for part-time study.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where is Quinsigamond’s preschool lab school, and who can attend?",
+    "answer": "The Children’s School on Worcester’s West Boylston Street campus serves children from two years and nine months through age five. Families can apply year-round. The school considers applications in date order as spaces open, so arrange backup care while you wait.",
+    "sources": [
+      [
+        "Children’s School enrollment, charges and daily schedule",
+        "https://www.qcc.edu/index.php/support/childcare"
+      ],
+      [
+        "Transfer planning and college visits",
+        "https://www.qcc.edu/support/academic-career-support/transfer-services"
+      ],
+      [
+        "QCC Free Community College eligibility",
+        "https://www.qcc.edu/qcc-for-free"
+      ],
+      [
+        "Writing and project tutoring",
+        "https://www.qcc.edu/support/academic-career-support/tutoring"
+      ],
+      [
+        "Career Services and Career Closet",
+        "https://www.qcc.edu/support/academic-career-support/career-services"
+      ],
+      [
+        "2026–27 catalog, Early Childhood Education Foundational Certificate",
+        "https://www.qcc.edu/sites/default/files/2026-04/2026-2027-catalog.pdf#page=168"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much training fits into a certificate?",
+        "The Early Childhood Education Foundational Certificate combines practical experience with courses that also form part of Massachusetts early childhood transfer pathways. Compare the certificate with the associate degree course by course. If you want to teach a particular age group, ask which additional credentials that job requires.",
+        [
+          5
+        ]
+      ],
+      "admission": [
+        "Which office should review your plan?",
+        "The 2026–27 certificate listing calls for a high school diploma or equivalent and flags prerequisites for some first-semester courses. Ask Admissions about credits you bring to QCC. For the next move, take your proposed schedule to Transfer Services before choosing electives for a bachelor’s degree.",
+        [
+          5,
+          1
+        ]
+      ],
+      "cost": [
+        "Keep preschool charges in the budget",
+        "Eligible early education students generally need at least six credits per semester for Free Community College and must file the FAFSA or, if ineligible, the MASFA annually. Check residency and prior degree rules. Budget separately for the preschool’s registration fee and tuition, including days when your child is absent.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Can you get back for pickup?",
+        "The lab school lists a typical weekday schedule of 7:45 a.m. to 4:30 p.m. Time the walk from your last classroom to the preschool. On days when you might teach at another site, add the trip back to West Boylston Street before deciding who will handle pickup.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Give a classroom observation some structure",
+        "Try outlining a paper in two parts. Record what a child did during play, then explain what the behavior might suggest about learning. Remove identifying details. QCC’s writing tutors can help organize the project in person on a drop-in basis or online by appointment.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Explain a teaching choice in an interview",
+        "Faculty supervise student teachers in the Children’s School classrooms. Ask how a teacher adapts one small-group activity for several ages, then practice explaining your own approach to a prospective employer. Career Services offers a free professional outfit through its Career Closet in Room 272A.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Who decides where you practice?",
+        "Ask faculty how students get assigned to the lab school and which experiences take place elsewhere. If a four-year college representative is visiting QCC, bring the certificate course list. Which classes count toward that college’s education major and which would come in as electives?",
+        [
+          0,
+          1,
+          5
+        ]
+      ]
+    }
+  },
+  "167631": {
+    "name": "Roxbury Community College",
+    "route": "/colleges/massachusetts/roxbury-community-college/",
+    "description": "Plan a broadcast media certificate at Roxbury Community College, from transfer credits and Orange Line access to editing projects and internship interviews.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can community groups use Roxbury’s Reggie Lewis Center for events besides track meets?",
+    "answer": "Yes. The center has meeting and conference space, a dance studio and fitness programming. Ask staff about the room layout and event calendar before choosing a date. A student crew hoping to cover an event should also ask who can authorize filming.",
+    "sources": [
+      [
+        "Reggie Lewis Track and Athletic Center facilities",
+        "https://www.rcc.mass.edu/reggie-lewis/"
+      ],
+      [
+        "Broadcast Media Technology certificate curriculum",
+        "https://www.rcc.mass.edu/catalog/current/programs/broadcast-media-technology-certificate.html"
+      ],
+      [
+        "Sending official transfer records to RCC",
+        "https://rcc.mass.edu/catalog/current/how-to-enroll-at-roxbury-community-college/transfer-students.html"
+      ],
+      [
+        "Applying for financial aid at RCC",
+        "https://www.rcc.mass.edu/afford/financial-assistance/financial-aid/how-to-apply.html"
+      ],
+      [
+        "Roxbury Crossing directions and campus facilities",
+        "https://www.rcc.mass.edu/explore/visit-rcc/directions-parking.html"
+      ],
+      [
+        "Learning Center subjects and appointments",
+        "https://rcc.mass.edu/current-students/academic-support/learning-center/index.html"
+      ],
+      [
+        "Career support, internships and mock interviews",
+        "https://rcc.mass.edu/succeed/career-development-internships.html"
+      ],
+      [
+        "2026–27 tuition and fees by credit load",
+        "https://www.rcc.mass.edu/afford/tuition-fees.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What will you direct yourself?",
+        "Roxbury’s 27-credit Broadcast Media Technology certificate takes you through producing and directing a short video. You also work on lighting, sound mixing and digital editing. If you want to move on to a degree, find out how many production courses would count before committing to the certificate.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Could prior credit free up a studio day?",
+        "RCC requires official transcripts sent directly from the institutions where you earned credit. Ask for a review of English composition and math in particular. Both appear alongside production classes in the suggested first term, so an equivalent course could give you more time for filming.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Price the two semesters separately",
+        "For 2026–27, RCC lists in-state tuition and standard fees of $4,303 for 15 credits and $3,454 for 12, the two loads in the certificate plan. Check health insurance charges separately. Use school code 011930 on the FAFSA and ask which awards cover this specific certificate.",
+        [
+          7,
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Walk the route with equipment in mind",
+        "Roxbury Crossing on the Orange Line puts you across Columbus Avenue from campus. Drivers can check the Cedar Street lot. Try the walk from each arrival point to your production classroom, then find out where you would pick up equipment and when you must return it.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Leave time to tackle the math",
+        "The program lists MAT 103 or higher. For help outside class, open Tutor Schedule in MyRCC and request a one-on-one math appointment at the Learning Center. A virtual session could spare you another commute on the day your group edits a short video.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Turn a group project into an interview story",
+        "Choose a clip where your own contribution is easy to explain. What did you change when two voices competed on the soundtrack? Book a mock interview through Career Services in Building 3, Room 127, and ask about internships that involve sound or postproduction.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Could you cover a campus event?",
+        "Bring a proposal for a one-minute story about a dance class or community gathering at the Reggie Lewis Center. Ask instructors what permissions a crew would need and whether students can reserve cameras outside class. How much editing time would be available afterward?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "167729": {
+    "name": "Salem State University",
+    "route": "/colleges/massachusetts/salem-state-university/",
+    "description": "Compare Salem State accounting concentrations, first-year learning communities, transfer credit and the costs of a summer business internship in Salem.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I take just one class from a Salem State learning community?",
+    "answer": "You need to register for every course in the group. Each community links at least two courses around a shared theme and has room for 20 first-year students. Places go in registration order, so check the meeting times for the entire group early.",
+    "sources": [
+      [
+        "First Year Experience learning communities",
+        "https://www.salemstate.edu/campus-life/student-services/first-year-experience/learning-communities"
+      ],
+      [
+        "Bertolon accounting and finance concentrations",
+        "https://www.salemstate.edu/academics/bertolon-school-business/accounting-and-finance"
+      ],
+      [
+        "Transfer applications and credit estimates",
+        "https://www.salemstate.edu/admissions-and-aid/undergraduate-admissions/transfer-applicants"
+      ],
+      [
+        "2026–27 undergraduate tuition, housing and meals",
+        "https://www.salemstate.edu/admissions-and-aid/tuition-and-fees"
+      ],
+      [
+        "Salem State undergraduate financial aid",
+        "https://www.salemstate.edu/finaid"
+      ],
+      [
+        "Viking Shuttle routes and schedules",
+        "https://ask.salemstate.edu/kb/campus-shuttle-bus-information"
+      ],
+      [
+        "Mary G. Walsh Writing Center services",
+        "https://www.salemstate.edu/academics/college-arts-and-sciences/english/mary-g-walsh-writing-center"
+      ],
+      [
+        "Bertolon internship credit, tuition and stipends",
+        "https://www.salemstate.edu/academics/bertolon-school-business/real-world-experience/bertolon-internships-getting-started"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather audit a company or value it?",
+        "At the Bertolon School of Business, the accounting concentration includes auditing, taxation and accounting information systems. Corporate finance and accounting brings in business valuation, risk and cash flow planning. Compare how each would teach you to read the same set of company financial statements.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Make a transfer estimate while classes are underway",
+        "Salem State recommends applying before you finish the semester at your current college. Its credit tools give an estimate ahead of individual transcript review. Bring a syllabus for any accounting class with an uncertain match and ask which business course you could enter next.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What would a tuition award leave unpaid?",
+        "Salem State’s 2026–27 in-state undergraduate estimate includes $13,089.60 in tuition and fees and another $16,183 for a double room and meals. Ask the Student Navigation Center about need-based coverage for Massachusetts day students. Compare your remaining housing bill with the annual cost of commuting.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check the afternoon connection",
+        "The free weekday Viking Shuttle circulates between campuses. The schedule lists roughly 20 minutes between buses, which can swallow a short break between classes. Check the live map on a visit and compare the separate student-run service for evening trips downtown or weekend grocery shopping.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Can another reader follow your numbers?",
+        "Take a short financial analysis to the Mary G. Walsh Writing Center for a peer tutoring session, either in person or remotely. Ask your reader to point to the sentence that explains why cash fell even as profits rose. Revise the explanation wherever they hesitate.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Plan for 120 hours on the job",
+        "Earning three Bertolon internship credits requires at least 120 hours of work. Most students start applying in junior year. Compare fitting those hours around a full-time semester with paying separate summer tuition. Students considering an unpaid internship for credit can apply for a stipend.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Bring a first-year schedule to Bertolon",
+        "Ask which learning communities would satisfy requirements on your business degree plan. If a linked class overlaps with another required course, when could you take that course again? Have an advisor trace whether the change would affect the timing of your concentration and internship applications.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "167783": {
+    "name": "Simmons University",
+    "route": "/colleges/massachusetts/simmons-university/",
+    "description": "Compare direct-entry nursing options at Simmons in Boston, check prerequisites and estimate the cost of a 59-credit MSN across four terms of clinical training.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What replaced Simmons’ accelerated BSN for people who already hold a degree?",
+    "answer": "Simmons now directs applicants with a non-nursing bachelor’s degree to its 16-month Direct Entry MSN for registered nursing. It prepares students for the NCLEX. The longer options that lead to a nurse practitioner certificate include additional study after RN licensure.",
+    "sources": [
+      [
+        "Simmons nursing pathways for career changers",
+        "https://www.simmons.edu/reach-your-goals-nursing-degree-simmons"
+      ],
+      [
+        "Direct Entry MSN for registered nursing, four-term curriculum",
+        "https://www.simmons.edu/academics/programs/nursing-direct-entry-master-science-nursing-rn"
+      ],
+      [
+        "Direct entry admissions and prerequisites",
+        "https://www.simmons.edu/admission-aid/application-process/graduate-applicants/nursing-direct-entry-graduate-programs"
+      ],
+      [
+        "Graduate nursing costs for 2026–27",
+        "https://www.simmons.edu/admission-aid/tuition-costs/tuition-and-fees-graduate-students/cost-attendance-graduate-students"
+      ],
+      [
+        "Graduate scholarship and federal loan applications",
+        "https://www.simmons.edu/admission-aid/financial-aid/applying-financial-aid"
+      ],
+      [
+        "Commuting to Simmons by bus and rail",
+        "https://www.simmons.edu/about-simmons/maps-and-directions/getting-around-boston/commuting-campus"
+      ],
+      [
+        "Writing Center support for graduate students",
+        "https://www.simmons.edu/directory/departments/writing-support"
+      ],
+      [
+        "Career Education Center practice interview guide",
+        "https://www.simmons.edu/sites/default/files/2022-04/CEC-Guidelines-for-Practice-Interviews.pdf#page=1"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much clinical work fits into four terms?",
+        "The 59-credit RN track starts with foundations and a clinical skills lab. By the third term the schedule includes pediatric, community and maternal health clinical courses. Compare those commitments with the three-year pathways if you are also considering family or psychiatric mental health nurse practitioner training.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Can you apply while finishing prerequisites?",
+        "Simmons will review applications with up to three prerequisites outstanding. You must finish them before the sequence starts. Submit through NursingCAS and ask admissions to check any repeated courses early. For fall 2027, Simmons lists January 15, 2027 for priority consideration and March 1 as the final deadline.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Why is the sample tuition figure so low?",
+        "The 2026–27 graduate budget shows $16,980 in tuition for six credits each in fall and spring. Direct entry costs $1,415 per credit that year. Request a four-term estimate that includes summer. Eligible applicants receive automatic merit consideration, while federal loan consideration requires the FAFSA.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Try the commute on two different days",
+        "For a campus day, test the connection between Ruggles and the bus stop outside Lefavour Hall on Avenue Louis Pasteur. For a clinical day, ask the Clinical Placement Office for a sample start time and location. Check whether the same transit options would get you there early enough.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Make time for a research draft",
+        "Research Methods and Informatics shares the fourth term with the clinical practicum. Graduate students can book tutoring at the Writing Center inside the Center for Student Success. Take in a draft and ask which claims still need a clearer link to the studies you cite.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "Explain the change of profession",
+        "Pick a first RN job posting and send it with your résumé before a practice interview. The Career Education Center’s guide suggests preparing for questions about why you chose the field. Rehearse one example from your previous career and another from supervised clinical work.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What does a zero-credit lab require?",
+        "The first term lists a clinical skills lab for zero credits. Ask to see a sample week with lab hours, preparation and simulation sessions marked. When do students receive their clinical assignments, and how far ahead could you commit to shifts at an outside job?",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "167987": {
+    "name": "University of Massachusetts-Dartmouth",
+    "route": "/colleges/massachusetts/university-of-massachusetts-dartmouth/",
+    "description": "Explore marine research at UMass Dartmouth, including MAR 499 placements, transfer transcripts, in-state costs and reaching the New Bedford seawater labs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which UMass Dartmouth marine science facility has a temperature-controlled seawater lab?",
+    "answer": "The SMAST West facility in New Bedford has the seawater lab. The university describes temperature-controlled rooms used for long-term experiments and to acclimate marine organisms. If your research interests depend on those facilities, ask your prospective advisor how their lab uses the site.",
+    "sources": [
+      [
+        "SMAST research facilities",
+        "https://www.umassd.edu/smast/about/facilities/"
+      ],
+      [
+        "Undergraduate research and MAR 499",
+        "https://www.umassd.edu/smast/academics/undergraduate-opportunities/"
+      ],
+      [
+        "Transfer application documents",
+        "https://www.umassd.edu/transfer/application-process/"
+      ],
+      [
+        "Undergraduate rates and the UMass Dartmouth Deal",
+        "https://www.umassd.edu/undergraduate/tuition/"
+      ],
+      [
+        "Corsair shuttle routes",
+        "https://www.umassd.edu/transportation/shuttle/"
+      ],
+      [
+        "STEM Learning Lab tutoring",
+        "https://www.umassd.edu/engineering/cis/resources/current-students/tutoring/"
+      ],
+      [
+        "Career Center appointments and internships",
+        "https://www.umassd.edu/career/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What can an undergraduate do at SMAST?",
+        "Science and engineering majors can pursue a two-credit spring or summer research internship through MAR 499 at the School for Marine Science and Technology. Projects last four to eight weeks. Compare a lab question about how organisms respond to changing water temperatures with a modeling project that uses ocean observations. Which skills would you bring to each?",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "When does a high school transcript matter?",
+        "UMass Dartmouth asks transfer applicants for official college transcripts. With fewer than 24 transferable credits you also need an official high school transcript. If you’re near that threshold, ask how your completed courses count. Bring lab syllabi to advising to see where a research internship would fit in your remaining terms.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How much would a room and meals add?",
+        "For 2026–27 Massachusetts residents pay $16,773 in undergraduate tuition and mandatory fees. With a double room and the Unlimited Plus dining plan, the figure rises to $35,195. The UMass Dartmouth Deal covers tuition and mandatory fees for qualifying high-need Massachusetts students. Price housing, food and travel separately when reviewing an offer.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How would you get to New Bedford?",
+        "As of December 2026 the university lists no Corsair shuttle service to SMAST East or West. Follow the bus schedules linked from the shuttle page and check both ends of a shift. Ask where to meet the team if fieldwork starts before the first bus arrives.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Where can you work through a difficult lab calculation?",
+        "The STEM Learning Lab offers free peer tutoring and group review sessions, with course coverage that includes biology and chemistry. Check your course number before visiting. Bring a dilution calculation you tried yourself and ask a tutor to help you trace where the units stopped making sense.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What would you put on a fieldwork résumé?",
+        "Read the internship duties all the way through to sample processing and equipment cleaning. Those tasks give you a chance to demonstrate consistency. Book a Career Center appointment through Handshake and practice describing how you kept labels, samples and observations matched across a long day outdoors.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Who would supervise your experiment?",
+        "Ask a prospective mentor how students develop a question together before registering for MAR 499. Would a project use West’s temperature-controlled rooms or the flexible experimental space at East? If the study runs past your placement, who would continue observations and share the results with you?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "168148": {
+    "name": "Tufts University",
+    "route": "/colleges/massachusetts/tufts-university/",
+    "description": "Compare Tufts first-semester Explorations and ExCollege courses, the combined studio art degree, cross-campus travel, need-based aid and internship grants.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can an incoming Tufts student take an Experimental College class in the first semester?",
+    "answer": "Yes. Tufts says first-semester students can take an Experimental College course. Start with the incoming-student page to see what is available, then compare those offerings with your other first-semester classes.",
+    "sources": [
+      [
+        "ExCollege options for incoming students",
+        "https://excollege.tufts.edu/students/prospective-and-incoming-students"
+      ],
+      [
+        "Peer teaching and independent study",
+        "https://excollege.tufts.edu/students/undergraduates"
+      ],
+      [
+        "Tufts application and program choices",
+        "https://admissions.tufts.edu/apply/applying-to-tufts/application-faq/"
+      ],
+      [
+        "Cost of attendance and need-based aid",
+        "https://admissions.tufts.edu/tuition-and-aid/tuition-and-aid/cost-and-aid/"
+      ],
+      [
+        "Medford and SMFA shuttle information",
+        "https://access.tufts.edu/shuttles-sharing-services"
+      ],
+      [
+        "StAAR writing and communication support",
+        "https://students.tufts.edu/staar-center/academic-support/writing-and-communication"
+      ],
+      [
+        "Career Center summer internship grants",
+        "https://careers.tufts.edu/channels/internship-funding/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you like your teacher to be your peer advisor?",
+        "In an Explorations course, older students teach a small class and help newcomers adjust to Tufts. You earn three credits toward graduation and connect with a faculty advisor. A different ExCollege course could put you in discussion with a practicing judge or urban planner. Consider which kind of conversation you want every week.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How early do you have to choose a field?",
+        "Tufts asks applicants to choose a school or degree program. Arts and Sciences students have until spring of sophomore year to declare a major. If studio practice is equally important to you, look at the five-year combined BFA and BA or BS. One Tufts application covers that two-degree choice.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much would a fifth year cost?",
+        "Tufts says it meets admitted students’ full demonstrated need. Its calculation includes books, personal expenses and transportation. Use a domestic first-year estimator if eligible, then ask how aid would work in year five of the combined degree. Separate grant money from work-study earnings and loans before comparing offers.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Can you make it to the studio after a seminar?",
+        "Use the SMFA shuttle schedule to test a trip from Medford/Somerville to the art school. Add time to gather materials and walk from the stop. If the first workable return trip would mean missing a discussion, try grouping studio courses on one day and seminars on another.",
+        [
+          4,
+          2
+        ]
+      ],
+      "support": [
+        "How would you turn a discussion into an essay?",
+        "Bring two opposing ideas from an ExCollege discussion to a StAAR writing consultation. Try explaining each aloud before drafting your argument. Ask which parts need evidence and which terms would puzzle someone outside the class. StAAR also offers conversation groups for students practicing spoken English.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "When should you look for a summer position?",
+        "The Career Center’s summer internship grants can help with unpaid work. Applicants need to secure the internship before the grant deadline. Ask a prospective supervisor when decisions come out and how much the position pays, then work out whether you could accept if funding falls through.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What could you teach another student?",
+        "Ask a student instructor how they turned a favorite subject into an Explorations syllabus. Compare the work of teaching first-years in fall with designing a spring course open to multiple class years. How did they try out an activity and find out whether classmates understood it?",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "168218": {
+    "name": "Wellesley College",
+    "route": "/colleges/massachusetts/wellesley-college/",
+    "description": "Plan a Wellesley College week with a class at MIT, from cross-registration and bus fares to transfer limits, residence hall support and funded internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What should I bring to ride the Wellesley–MIT Exchange Bus?",
+    "answer": "Bring a current Wellesley College ID. It covers the fare on the Exchange Bus. Check the schedule for the named service before leaving, since the Senate Bus has its own fare. Wellesley recommends reaching your stop five to ten minutes before the posted time.",
+    "sources": [
+      [
+        "Exchange and Senate bus schedules",
+        "https://www.wellesley.edu/about-us/offices-departments/transportation/shuttle-bus-schedule"
+      ],
+      [
+        "Cross-registration and exchange options",
+        "https://www.wellesley.edu/academics/study-abroad-and-exchange"
+      ],
+      [
+        "Registrar’s transfer credit limits",
+        "https://www.wellesley.edu/about-us/offices-departments/registrar/transfer-credit"
+      ],
+      [
+        "Resident costs and aid estimates",
+        "https://www.wellesley.edu/admission-aid/student-financial-services/tuition-cost"
+      ],
+      [
+        "Residence hall assignments and staff",
+        "https://www.wellesley.edu/life-at-wellesley/housing"
+      ],
+      [
+        "Academic peer tutors",
+        "https://www1.wellesley.edu/esp/entering/advising/support"
+      ],
+      [
+        "Wellesley-funded internships",
+        "https://careereducation.wellesley.edu/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "One engineering course or a longer commitment?",
+        "Wellesley students can cross-register at MIT, where options include engineering and architecture. Through the collaboration with Olin, you could also explore a certificate in engineering studies or a 4+1 dual degree. Ask an advisor to sketch where the first math and design courses would fall in each plan.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Would prior work leave room for study abroad?",
+        "Transfer students and Davis Scholars share a 16-unit ceiling across several kinds of credit, including previous college courses, eligible AP or IB work and study abroad through Wellesley. A semester abroad can count for four units. Request a credit review before counting on a full year away to finish your degree.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What would you pay beyond tuition?",
+        "For 2026–27 Wellesley lists resident tuition of $72,570, housing of $12,020 and meals of $11,186. Add the $360 student activity fee to your bill estimate. Use the college’s financial aid estimator, then compare your remaining costs with a second budget that includes books, personal expenses and trips home.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Which bus gets you home on Friday?",
+        "The weekday Exchange Bus and the weekend Senate Bus have different boarding rules. Check the last Friday Exchange departure before committing to an evening meeting in Cambridge. As of December 2026, the Senate Bus costs $3 each way and accepts a ticket, token or punch pass. Plan where to buy one beforehand.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Who could help after a tough problem set?",
+        "Wellesley uses your housing form to assign your first hall. Look for the Academic Peer Tutor there to find tutoring resources and ask your floor’s resident assistant about quiet places to meet. A weekly study group close to home could be especially useful on days you return late from Cambridge.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How do you apply for summer funding?",
+        "Wellesley-funded internships are competitive. Each opportunity has its own information sheet, and applications appear in Workday during designated cycles. Pick two projects, compare the materials each requests and bring a draft to a Career Education application session. Ask how the funding would cover housing near the work site.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Could you fit a class between two bus trips?",
+        "Ask a student who cross-registers to trace a real trip from their residence hall to an MIT classroom. Where do they wait between classes? What happens when a lab runs late? Check whether the next bus still gets you back for an afternoon course at Wellesley.",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "168227": {
+    "name": "Wentworth Institute of Technology",
+    "route": "/colleges/massachusetts/wentworth-institute-of-technology/",
+    "description": "Map a mechanical engineering transfer to Wentworth in Boston, including co-op eligibility, summer coursework, financial aid changes and MBTA routes.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How many co-op semesters does Wentworth require for an undergraduate degree?",
+    "answer": "Wentworth’s catalog requires two semesters of cooperative education. Check eligibility when mapping out your schedule. The institute reviews the minimum GPA at the end of the term immediately before the co-op, so registration alone does not settle eligibility.",
+    "sources": [
+      [
+        "Undergraduate co-op requirements",
+        "https://catalog.wit.edu/academic-policies-procedures/ug/alternative-classroom-study-options/"
+      ],
+      [
+        "2026–27 mechanical engineering course sequence",
+        "https://catalog.wit.edu/engineering/mechanical-engineering/mechanical-engineering-bs/mechanical-engineering-bs.pdf#page=2"
+      ],
+      [
+        "Transfer credit policies",
+        "https://wit.edu/academics/registrar/transfer"
+      ],
+      [
+        "Tuition and co-op billing",
+        "https://wit.edu/admissions/student-services/billing/tuition-and-costs"
+      ],
+      [
+        "Boston campus transit map",
+        "https://wit.edu/about/map"
+      ],
+      [
+        "Success Studio tutoring FAQs",
+        "https://wit.edu/student-life/success-studio/faq"
+      ],
+      [
+        "Co-ops + Careers job search resources",
+        "https://coopsandcareers.wit.edu/resources/job-search-job-boards/"
+      ],
+      [
+        "Financial aid during co-op",
+        "https://wit.edu/admissions/financial-aid/eligibility"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where does summer fit into mechanical engineering?",
+        "Look across all three terms of the third year in Wentworth’s 2026–27 mechanical engineering plan. Fall includes fluid mechanics and machine design, spring is a co-op term and summer brings students back for materials science. Ask how that pattern affects housing if you take a position outside Boston.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Can previous work experience shorten the sequence?",
+        "Wentworth begins evaluating transfer courses when it receives your official transcript. It excludes prior internships and co-ops from transfer credit. Transfer students also need at least one semester at Wentworth before becoming eligible for co-op. Have an advisor mark the first possible work term after checking your engineering prerequisites.",
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Which expenses continue on co-op?",
+        "Wentworth charges no tuition for the co-op semester. Health insurance charges still apply unless you qualify for and complete a waiver. Wentworth scholarship and grant funds pause during co-op, while federal grants such as Pell can be spread across full-time terms including co-op. Ask for a term-by-term breakdown before signing a lease.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Which train would you use in a work term?",
+        "Campus is a short walk from Ruggles on the Orange Line and Museum of Fine Arts on the Green Line’s E branch. Test both routes from a prospective apartment. Then run the same trip at a workday start time with a potential employer’s address as your destination.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "When should you arrange tutoring?",
+        "Success Studio offers weekday tutoring through summer as well as fall and spring. Subject coverage depends on who’s available. Check for help in your specific course early, especially if you’re returning from a work term. Bring a diagram and show the tutor exactly where you got stuck translating forces into equations.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What else can you do after searching WITworks?",
+        "The Co-ops + Careers team lists specialty job boards and recommends networking. Pick a machine design employer and look for an alumnus who can explain what students actually produce there. Ask whether you could follow one part from a drawing through testing or spend the term on one manufacturing step.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What could move your first co-op date?",
+        "Take the mechanical engineering plan to a department visit. Ask how staff check COOP2500, MECH2250 and MECH2500 against transfer work and when your cumulative GPA must reach 2.0. If you need another course before starting, which term offers it and how would that affect later placements?",
+        [
+          1,
+          0,
+          2
+        ]
+      ]
+    }
+  }
+}

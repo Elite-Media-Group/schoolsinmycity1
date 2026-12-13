@@ -498,7 +498,17 @@ def main():
                            f'<p>Sources checked {esc(profile["checked"])}</p>'
                            '<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
                            '<a class="btn alt" href="/rori.html">Ask Rori</a></div></div>')
-            output = insert_college_section(output, section, after_lede=not profile or original_guide)
+            # Keep the short note's attribution alongside an identical guide answer.
+            # A distinct note or a hand-authored page retains its own section.
+            if (profile and not original_guide and not original.exists()
+                    and (profile["question"], profile["answer"]) == (note["heading"], note["text"])):
+                lead = f'<div id="advisor-read"><h2>{esc(note["heading"])}</h2><p>{esc(note["text"])}</p>'
+                if output.count(lead) != 1:
+                    raise ValueError(f'Expected a single guide introduction for {r["unitid"]}')
+                citation = link(note["source_url"], note["source_label"])
+                output = output.replace(lead, lead + f'<p class="guide-links">{citation}</p>', 1)
+            else:
+                output = insert_college_section(output, section, after_lede=not profile or original_guide)
         elif not profile and not r.get("status_review"):
             questions = visit_questions(r)
             if questions:
