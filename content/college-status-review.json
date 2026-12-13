@@ -812,5 +812,13 @@
       "https://www.cca.edu/admissions/undergraduate/",
       "https://www.cca.edu/about/vanderbilt-agreement/"
     ]
+  },
+  "161208": {
+    "name": "The Landing School",
+    "status": "closure_announced",
+    "reason": "An October 30, 2026 notice confirms the announced closure of The Landing School as a postsecondary institution. The proposed secondary career and technical program at the site would be separate, with no transfer of college programs or accreditation. The directory address is retained for reference.",
+    "source_urls": [
+      "https://www.landingschool.edu/"
+    ]
   }
 }

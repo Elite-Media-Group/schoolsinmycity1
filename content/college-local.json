@@ -2311,7 +2311,7 @@
   },
   "154688": {
     "heading": "Can I take a dog or bicycle onto the Baker Wetlands trails?",
-    "text": "Baker allows hikers and cyclists on designated trails between sunrise and sunset. Keep dogs leashed, stay on the trail and carry out waste. The Discovery Center has a trash receptacle at its front door. Motorized and battery-powered vehicles are excluded under the posted trail rules, so check the rules before bringing equipment.",
+    "text": "Hikers and cyclists can use designated trails from sunrise to sunset. Keep dogs leashed and carry out waste. The boardwalk has a narrower rule that excludes both bicycles and dogs. Baker makes an exception to its restriction on motorized vehicles for motorized chairs used by visitors with mobility needs.",
     "source_label": "Baker University Wetlands and Discovery Center",
     "source_url": "https://www.bakeru.edu/visit-baker/wetlands-discovery-center"
   },
@@ -2319,7 +2319,7 @@
     "heading": "Can an elementary teacher borrow classroom objects from Bethel's Kauffman Museum?",
     "text": "Yes. Kauffman Museum lends demonstration objects and offers teaching kits for checkout at no charge. Contact its education curator about a kit or a K–6 visit. For a lesson on Kansas habitats, the museum's North Newton site can also pair its bird and animal specimens with a look at the reconstructed prairie.",
     "source_label": "Bethel College Kauffman Museum education programs",
-    "source_url": "https://kauffman.bethelks.edu/Education.html"
+    "source_url": "https://kauffmanmuseum.org/education/"
   },
   "154800": {
     "heading": "Does Butler Community College offer dealership experience to its auto tech students?",
@@ -2436,10 +2436,10 @@
     "source_url": "https://www.eku.edu/jsms/aviation/"
   },
   "156790": {
-    "heading": "What credential options does Hazard’s Kentucky School of Bluegrass and Traditional Music list?",
-    "text": "The school lists a Bluegrass and Traditional Music specialization in the Professional Studio Artist associate degree, plus certificate options. Compare their course lists before deciding whether you want a shorter credential or the broader degree. The program description covers performance and production as well as business and marketing for working artists.",
-    "source_label": "Hazard Community and Technical College bluegrass music program offerings",
-    "source_url": "https://ksbtm.hazard.kctcs.edu/Program_Offerings.aspx"
+    "heading": "Can a new student still enroll in Hazard’s Professional Studio Artist program?",
+    "text": "Hazard closed the degree, diploma and certificates to new students in summer 2026. Continuing students can finish their credentials. If you found an older bluegrass music pathway online, ask admissions which courses are open to newcomers and whether they count toward an active credential before building a schedule around them.",
+    "source_label": "Hazard Community and Technical College program status",
+    "source_url": "https://hazard.kctcs.edu/education-training/program-finder/professional-studio-artist.aspx"
   },
   "157058": {
     "heading": "How can a class arrange a visit to Kentucky State’s research farm in Frankfort?",
@@ -2461,7 +2461,7 @@
   },
   "157304": {
     "heading": "Can a newcomer to surgical technology start with Madisonville’s online first assistant program?",
-    "text": "The program expects applicants to hold a qualifying surgical credential or demonstrate the skills of someone who has finished entry-level surgical technology training. Madisonville lists both an applied associate degree and a certificate in first assisting. Check the admissions criteria before choosing between those options.",
+    "text": "No. Applicants need at least one year of operating room experience as well as a qualifying surgical credential or evidence of entry-level surgical technology skills. If you are new to the operating room, ask about the Surgical Technology program before choosing between the first assistant certificate and the associate degree.",
     "source_label": "Madisonville Community College Surgical First Assistant program",
     "source_url": "https://madisonville.kctcs.edu/education-training/program-finder/surgical-first-assistant-program.aspx/"
   },
@@ -2533,7 +2533,7 @@
   },
   "157951": {
     "heading": "How can a WKU geology student get field experience during the degree?",
-    "text": "Western Kentucky lists two starting points: faculty-mentored field research and field courses such as Introduction to Field Techniques. WKU lists that course as required for the Geology track and a possible elective for the Environmental Earth Science track. Check which option counts toward your track before you plan a summer field course.",
+    "text": "Students can ask a faculty member about joining a field project or compare courses that teach different kinds of observation. In Structural Geology, students measure the orientation of rock layers. Applied Karst Hydrogeology focuses on landscapes and aquifers. Bring your degree plan to advising to check which field credits fit your concentration.",
     "source_label": "Western Kentucky University geology field experiences",
     "source_url": "https://www.wku.edu/geology/get_involved/field/field_experiences.php"
   },
@@ -2545,9 +2545,9 @@
   },
   "158477": {
     "heading": "Does Centenary charge separately for its first-year Paris trip?",
-    "text": "Centenary includes August immersive-term coursework and program travel in its overall cost of attendance for participants. New first-year students entering in the fall may choose a Paris course. Bring a passport and leave room in your own budget for personal purchases in France.",
-    "source_label": "Centenary College of Louisiana, Centenary in Paris",
-    "source_url": "https://www.centenary.edu/academics/study-abroad/centenary-in-paris-2/"
+    "text": "Centenary includes one immersion in its published 2027–28 tuition. Check which August course fits your plan and which expenses you will pay yourself. Before booking any separate travel, confirm the group itinerary and the passport information the college needs.",
+    "source_label": "2027–28 undergraduate costs and immersion policy",
+    "source_url": "https://www.centenary.edu/admission/tuition-aid/costs/"
   },
   "158662": {
     "heading": "Where should I go for Delgado’s maritime fire school in New Orleans?",
@@ -2563,15 +2563,15 @@
   },
   "158884": {
     "heading": "What will I learn before working on an aerospace assembly line at Nunez?",
-    "text": "The aerospace manufacturing technical diploma covers reading prints, working with fluid systems and electrical assemblies, and using hoist and crane equipment. Safety and quality control also appear in the course sequence. Compare these courses with the duties in a technician job description to see which skills the diploma addresses.",
-    "source_label": "Nunez Community College aerospace manufacturing technical diploma",
-    "source_url": "https://catalog.nunez.edu/programs/aerospace-manufacturing-technology/aerospace-manufacturing-technology-technical-diploma/"
+    "text": "At Nunez, compare the certificate, technical diploma and applied associate degree before choosing a starting point. Electrical and mechanical skills are central to the shorter award. Ask to see how students assemble parts and check their work against a specification, then match those skills to the technician jobs you are considering.",
+    "source_label": "Aerospace credentials and student outcomes",
+    "source_url": "https://www.nunez.edu/academics/aerospace-manufacturing-technology"
   },
   "159009": {
     "heading": "Where can I explore radio and television production at Grambling State?",
     "text": "Grambling’s mass communication department lists two campus outlets to ask about if you want to work in broadcast media. KGRM at 91.5 FM is the student radio station, and the GSU Television Center is the television facility. Ask the department which current classes or student roles match the type of production you want to try.",
-    "source_label": "Grambling State University Department of Mass Communication",
-    "source_url": "https://www.gram.edu/academics/majors/pro-grad-studies/mass-comm/Mass%20Communication%20Academic%20One-Pager-%2010.24.23.pdf#page=1"
+    "source_label": "Campus media and Television Center",
+    "source_url": "https://www.gram.edu/student-life/media/"
   },
   "159382": {
     "heading": "Where do LSU Alexandria’s professional aviation students go for flight lessons?",
@@ -2605,9 +2605,9 @@
   },
   "159656": {
     "heading": "Can I use concert promotion work in a Loyola New Orleans music industry portfolio?",
-    "text": "Yes. Loyola suggests event posters, programs, photographs or press materials alongside options such as recordings and a creative résumé. It prescribes no single format. Be ready to discuss what you did, your goals and your reasons for choosing Loyola in the faculty interview.",
-    "source_label": "Loyola University New Orleans Music Industry Studies portfolio requirements",
-    "source_url": "https://www.loyno.edu/music-industry-studies"
+    "text": "Yes, if you are applying to the Music Business BS. Its optional portfolio can show how you marketed an event or supported an artist. Describe your own decisions and results. The Music Industry Studies BM has different requirements. Applicants must audition on their primary instrument and interview.",
+    "source_label": "Music Business BS and Music Industry Studies BM admissions",
+    "source_url": "https://loyno.edu/admissions/how-apply/college-music-media-applicants/music-industry"
   },
   "159717": {
     "heading": "Where can McNeese agriculture students get experience with livestock and crops?",
@@ -2716,12 +2716,6 @@
     "text": "For culinary arts, head to Averill Hall. Kennebec Valley Community College's Alfond Campus map places the demonstration kitchen there along with student services and the food cupboard. For electrical lineworker training, look for Nutter Field House. The field house holds the program's lab and classroom, while the nearby Sugar Shack is the maple syrup production center.",
     "source_label": "Kennebec Valley Community College Alfond Campus map",
     "source_url": "https://www.kvcc.me.edu/wp-content/uploads/2026/10/KVCC-2026-2027-CourseCatalog-v14.pdf#page=232"
-  },
-  "161208": {
-    "heading": "What would I build in the Landing School’s Wooden Boatbuilding program?",
-    "text": "You work on wood and wood-composite craft. The school uses the build itself to teach both traditional construction and modern methods. If your main interest is working with fiberglass or carbon fiber, compare the school’s separate composite program before choosing a shop.",
-    "source_label": "The Landing School of Boatbuilding and Design | The Landing School of Boatbuilding and Design",
-    "source_url": "https://www.landingschool.edu/the-landing-school"
   },
   "161217": {
     "heading": "Where can I study for a professional undergraduate architecture degree in Maine?",
@@ -2965,7 +2959,7 @@
   },
   "163338": {
     "heading": "Does admission to UMES give me a place in its PGA Golf Management program?",
-    "text": "First gain admission to the university, then petition separately for the competitive golf management program. UMES asks for verification of a USGA handicap of 12 or less and a playing ability form completed by a PGA professional or high school golf coach. Gather the golf records before submitting the petition.",
+    "text": "Start with university admission, then petition for the golf management program. UMES lists a USGA handicap of 12 or less, a form signed by a PGA professional or high school coach, and the PGA Playing Ability Test. Check the petition date and ask when to submit your passing result so you can plan for a testing slot.",
     "source_label": "University of Maryland Eastern Shore PGA admission criteria",
     "source_url": "https://www.umes.edu/pga/admission-criteria/"
   },
@@ -2973,7 +2967,7 @@
     "heading": "Which Montgomery College campus should I visit for automotive or construction training?",
     "text": "The Homer S. Gudelsky Institute for Technical Education is at the Rockville campus. It brings automotive, building and construction, and workforce technology instruction into the same technical education facility. Look up the Gudelsky Institute when arranging a visit focused on those trades.",
     "source_label": "Montgomery College Gudelsky Institute for Technical Education",
-    "source_url": "https://www2.montgomerycollege.edu/academics/departments/gudelsky-institute-technical-education/"
+    "source_url": "https://www.montgomerycollege.edu/academics/departments/gudelsky-institute-technical-education/"
   },
   "163453": {
     "heading": "Which Morgan State architecture degree has professional architecture accreditation?",

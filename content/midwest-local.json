@@ -1690,5 +1690,11 @@
     "text": "Ask the school to check your email address in each child’s PowerSchool record. Franklin Community Schools uses an invitation to activate Stopfinder for bus schedules. If your link expired or never arrived, request a new one from transportation@franklinschools.org. The district also directs transportation questions to that inbox.",
     "source_label": "Franklin Community Schools transportation and Stopfinder",
     "source_url": "https://franklinschools.org/departments"
+  },
+  "iowa/ackley": {
+    "heading": "Which AGWSR registration link should my family use in Ackley?",
+    "text": "Start on the district’s Infinite Campus page. AGWSR has separate instructions for new and existing families, alongside the everyday parent and student sign-ins. If one child already attends and another is starting school, check with the office before opening a second household account. A student using the district Google login is following a different set of steps from a parent registering a child.",
+    "source_label": "AGWSR registration guides and portal access",
+    "source_url": "https://www.agwsr.org/page/infinite-campus/"
   }
 }
