@@ -1,3 +1,15 @@
+## 1,166 full college guides · December 13, 2026 · early checkpoint
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [verified parent build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49122127283) · [4-guide Georgia early batch](scripts/editions/college-profiles-local/2026-12-13-georgia-early-upgrades-2.json)
+
+- Added four full guides by upgrading verified short-answer-only records: Clayton State University 139311; Columbia Theological Seminary 139348; Mercer University 140447; and Morehouse College 140553. No first full profiles, new short notes, city answers or K–12 answers were counted.
+- The full-profile tracker advances from 1,162 to 1,166 of 3,947 institutions. After these upgrades, 2,689 eligible records still require full guides: 851 short-answer-only campuses and 1,838 without either format; 92 separate status reviews remain. Individualized college editorial remains 2,018 because these campuses already had sourced short answers. Cities remain 1,766 with 33,470 open. Schools remain 1,670 with 121,707 open and 19 status reviews.
+- These four guides contain seven differentiated topics per campus, 1,671 section-body words and 30 distinct current official institutional sources. They passed exact identity, route, citation-index, source-coverage, minimum-depth and duplicate-section validation against the fresh 3,947-campus inventory.
+- Parent SHA 392a609 passed nationwide run 49122127283, School Commons run 49122127318 and Netlify preview. Coverage artifact 16680041262 reconciled 1,162 full guides. Hosted audit 16679299500 inspected 321,448 pages, all reachable, with 4,564 indexable pages, 4,564 sitemap destinations and zero automated findings. These are draft-branch results, not proof of production deployment, search indexing, ranking or live third-party playback.
+- The continuation queue starts with 139940, 139959, 140243, 140252, 140331, 140340 and the remaining assigned Georgia, Hawaii, Idaho and Illinois campuses. Retain verification holds 196307, 172644, 218858, 490975, 189413, 197045, 199494, 417327, 192110, 447847, 161864 and 127389, and recheck 236692, 223816 and 229160 after blocked or broken primary pages.
+- Generated: 4. Locally validated and rendered at checkpoint construction: 4. Committed to the editorial draft: pending this checkpoint. Merged: 0. Production-deployed: 0. Confirmed indexed: unknown. Keep PR 3 in draft and do not merge or publish automatically.
+
+
 ## 1,162 full college guides · December 13, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [early checkpoint eb535d0](https://github.com/elitemediagroup1/schoolsinmycity1/commit/eb535d0eef75e21a547e394794884444d4780c3f) · [33-guide continuation](scripts/editions/college-profiles-local/2026-12-13-georgia-continuation-upgrades.json)
