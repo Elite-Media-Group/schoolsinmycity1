@@ -113,3 +113,11 @@ PR #2 merged into PR #1 at 0de568a. All 25 new answers included. Mobile controls
 1. Read the head of editorial/nationwide-schools and check the matching Netlify preview, mobile and directory workflows. Inspect the last crawl summary and its examples. Use the latest successful nationwide-editorial-coverage artifact or [16571081707](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/48878622097/artifacts/16571081707) as fallback, excluding already committed IDs. Rebuild with bash scripts/build_netlify.sh.
 2. Continue remaining-cities.jsonl, remaining-k12-schools.jsonl and remaining-colleges.jsonl at the first unmatched entry in each. Skip status holds. Verify primary sources and reconcile by stable IDs. Projected remaining 161,310 overall pending the combined run.
 3. Check /states/, /school-commons/, /colleges/new-york/, /k12 and /college in preview, plus robots, canonicals and representative sitemap destinations. Verify mobile, actual load performance and accessibility. Recheck all after publication and update this checkpoint.
+
+## College layout release candidate · December 13, 2026
+
+Based on production 218ab268289295d44069c5f97803f4528493ed96. This isolated change uses the campus banner, facts, visit card and Blueprint and Rori actions from draft #3. It contains no editorial registry, routing, indexing, School Commons or deployment configuration changes.
+
+The production and candidate renderers both processed all 3,947 institutions from NCES HD2024. Of those pages, 3,664 gained the layout and retained 1,255 existing short answers. All 191 custom pages and 92 status exceptions matched production byte for byte, including 24 additional holds awaiting separate status updates in #3. The national inventory and 50 state directories also matched. Bel-Rea, Aurora nursing, Southeastern, Syracuse and Buffalo passed local browser checks at widths of 320, 375, 390, 428, 768 and 1,280 pixels.
+
+No new guides or short answers count toward coverage. Use the release PR for build, merge and deployment evidence. Search indexing remains unverified. Continue the editorial queue in the separate draft.
