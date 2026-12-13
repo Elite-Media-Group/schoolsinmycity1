@@ -98,7 +98,7 @@
         ]
       ]
     },
-    "template_sha256": "d8965d60e9b03f9a91db552d9042b686761f79631804f72f2a33551c16f50591"
+    "template_sha256": "6b3f86f1d5f1a61cc73bfe6fa2d22cebac6ee8d46cf8c7a2be11a15e6be26672"
   },
   "385619": {
     "name": "Everglades University",
@@ -204,7 +204,7 @@
         ]
       ]
     },
-    "template_sha256": "1868bacbc0f9c7733e9067c87e235e5af5080b36630f2b6cebb950b46822f372"
+    "template_sha256": "ef4b502ccb314f5b11095b8963e33cbc2f1ffa1a2102c2d09591194f9dc1af8a"
   },
   "428170": {
     "name": "Southeastern College-West Palm Beach",
@@ -404,7 +404,7 @@
         ]
       ]
     },
-    "template_sha256": "9b3cbb895cc07db85956c7857efd50fab39cf23e9a4588dd3f36a7d93bad3ea4"
+    "template_sha256": "abbecfdb9c9eb539170f6fd3015a8ac9a662598a54400c496014ad6b90415b2d"
   },
   "189501": {
     "name": "Brooklyn Law School",
@@ -605,7 +605,7 @@
         ]
       ]
     },
-    "template_sha256": "4fa051a1f49e6009af9025b13ef4699e72a116ed666846e2426facadd7aa9f10"
+    "template_sha256": "f4210c91f659fd3a49e36c75840af00e3c4e76b7c8bbf874fd8c73d9d8e443b4"
   },
   "190099": {
     "name": "Colgate University",
@@ -705,7 +705,7 @@
         ]
       ]
     },
-    "template_sha256": "7d94838526e0afe4414d71d3dd05cea677667a31490adb47306586420ae98722"
+    "template_sha256": "4ffa48f0fddbcab935f73452ee34421a7526feb232ef7b8d95ec16bc03629393"
   },
   "190372": {
     "name": "The Cooper Union for the Advancement of Science and Art",
@@ -803,7 +803,7 @@
         ]
       ]
     },
-    "template_sha256": "4d091701413753f6fa332e6d39470fffab4f5164041f7aa15267758ee6dacf2c"
+    "template_sha256": "3268cd773ada2d3dc34e5eeb5737f38c77a5d00dc82b32a174621e5cf40ba57e"
   },
   "190503": {
     "name": "Culinary Institute of America",
@@ -1002,7 +1002,7 @@
         ]
       ]
     },
-    "template_sha256": "86c9d3a59691f638c786bdcb628d5d0cf8433f11b43864b0e22a8f43c2ad3a00"
+    "template_sha256": "8b0d9e21f58920f8de9e148abc713eca0a48fe611450c6186925488e71f828a3"
   },
   "191126": {
     "name": "Fashion Institute of Technology",
@@ -1101,7 +1101,7 @@
         ]
       ]
     },
-    "template_sha256": "36747caa275120c32f8b92a43259d51a30d15b1b435a82364e0893085a35afb4"
+    "template_sha256": "8913781615b73fcb56c8bfb26453fa49c8badd53b9170edadb0ab1f769027e56"
   },
   "191533": {
     "name": "Hartwick College",
@@ -1200,7 +1200,7 @@
         ]
       ]
     },
-    "template_sha256": "cb23ad9ea0daaf660781a0fb1bb485d1749dd5605779e7497c2c0112ef17b7e4"
+    "template_sha256": "1f0506cb884bd4b1c4380a86b65704395e14cc7c0ed54f5caa28c91f050cb794"
   },
   "191630": {
     "name": "Hobart William Smith Colleges",
@@ -1298,7 +1298,7 @@
         ]
       ]
     },
-    "template_sha256": "e3c933d43a57cb3b8c894592d6e708a9522d8f7641a6983f29c0fb4433ab23c0"
+    "template_sha256": "f8b435d32fd929b76f98fce3dc58222b6d0071aab5e77a710ce99a12a8294814"
   },
   "191931": {
     "name": "Iona University",
@@ -1397,7 +1397,7 @@
         ]
       ]
     },
-    "template_sha256": "7c4169c0454de0209e93da5a0ffad4668b8fbdeb1388db786c0faf97f8c8c37b"
+    "template_sha256": "5f1127b02d8cd060716d00a87cb4b0e73cb0ecd7974f9d3b4009421bffb38219"
   },
   "192192": {
     "name": "Keuka College",
@@ -1498,7 +1498,7 @@
         ]
       ]
     },
-    "template_sha256": "01fb2b682bfc88f3e54cc8689d45a30955409901228a5242eceec3c0f0edaaa0"
+    "template_sha256": "889a96b4bd529c68a3ba08e48c69cfdcb170a82660c44fc496258d88ba122dc8"
   },
   "192819": {
     "name": "Marist University",
@@ -1607,7 +1607,7 @@
         ]
       ]
     },
-    "template_sha256": "2c06fa5684db39a44814fc54e43cb282d162ceae45a52121500f4a7aed011820"
+    "template_sha256": "1915a648fb0cc9f4217a97966856fc11a59b9feb5ba6af6769163773bff9b7a8"
   },
   "194392": {
     "name": "Paul Smiths College of Arts and Science",
@@ -1715,7 +1715,7 @@
         ]
       ]
     },
-    "template_sha256": "3e5487e281b738f5bb53793595d82aeb9bcb869ac1f363769265246fbbffc7f7"
+    "template_sha256": "d94d9202db6d43a9bbf3ec1757a25cd0669c3ea8781433f9af79ed058c4ae0e6"
   },
   "196246": {
     "name": "State University of New York at Plattsburgh",
@@ -1821,7 +1821,7 @@
         ]
       ]
     },
-    "template_sha256": "4844eac5d5b874d5f6d3a201d0ce1e4a5c16564f4ea121eabfd097a9ad3b4e68"
+    "template_sha256": "1af3712c4fb1c449030b84f9ce25b5abe016848d05216ec69c5b21ace47bc0b5"
   },
   "183789": {
     "name": "Berkeley College-Woodland Park",
@@ -1923,7 +1923,7 @@
         ]
       ]
     },
-    "template_sha256": "c0e01f178753b27739c5eb360123255893f07bd81a8fa269cec4690a854bff21"
+    "template_sha256": "342a9298de321e4dd085cf9966a2901f13a051bf8aa53d2d9d1c92e96034db05"
   },
   "183822": {
     "name": "Bloomfield College of Montclair State University",
@@ -2025,7 +2025,7 @@
         ]
       ]
     },
-    "template_sha256": "bdaf355cda1d9c619985db0f0368f511c9cee981831610274012ec8f52ac1f3e"
+    "template_sha256": "8fe6a2dd4ad2f4b29693f6e94b214ff863a0fdf36715ecf6f62d870cdff1d326"
   },
   "197133": {
     "name": "Vassar College",
@@ -2129,7 +2129,7 @@
         ]
       ]
     },
-    "template_sha256": "7ab7583e191cb610c98b53a197ce4cd0e64cf1ddb410bc2ad0d152140d4adf4c"
+    "template_sha256": "0980105533e3bde4d32b794d588806f195cd426c8d386bd958a323439c7ec6c7"
   },
   "197197": {
     "name": "Wagner College",
@@ -2230,6 +2230,6 @@
         ]
       ]
     },
-    "template_sha256": "b3f8ac34185850dc993a9c77b15d2d67c4b73642dd1f28785817575bed8aa928"
+    "template_sha256": "c091efa68c8818a4500c25019664370079bc3c31798d7b6e72b1e3881caddebe"
   }
 }
