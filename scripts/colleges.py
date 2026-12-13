@@ -186,7 +186,7 @@ LAYOUT_HOLDS = {
     "486488", "487393", "487409", "487418", "487445", "487454",
 }
 
-def render_profile(r, distinguish=False):
+def render_profile(r, distinguish=False, *, question=None):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
@@ -237,7 +237,11 @@ def render_profile(r, distinguish=False):
     tags = [r["setting"], r["size"] + " students" if r["size"] else ""]
     if distinguish:
         tags.append("IPEDS " + r["unitid"])
-    teaser = ('<span class="pill">Rori’s visit tip</span>'
+    if question:
+        teaser = (f'<span class="pill">Campus question</span><p>{esc(question)}</p>'
+                  '<a href="#campus-answer">Read the answer ↓</a>')
+    else:
+        teaser = ('<span class="pill">Rori’s visit tip</span>'
                   f'<p>Ask for a first-term schedule in your major. Could you get to the earliest class in {esc(city)} '
                   'and still make it home after the last one?</p>')
     chips = "".join(f"<span>{esc(tag)}</span>" for tag in tags if tag)
@@ -411,7 +415,10 @@ def main():
             output = insert_college_section(output, note)
         else:
             peers = cities[(r["stateCode"],r["city"].casefold())]
-            output = render_profile(r, any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold() for peer in peers))
+            namesake = any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold()
+                           for peer in peers)
+            question = editorial.get(r["unitid"], {}).get("heading")
+            output = render_profile(r, namesake, question=question)
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()
@@ -420,7 +427,8 @@ def main():
             source = urlsplit(note["source_url"])
             if source.scheme != "https" or not source.hostname or source.username or source.password:
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
-            section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
+            anchor = ' id="campus-answer"' if '<main class="campus-profile">' in output else ""
+            section = (f'<section class="wrap"{anchor}><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
             output = insert_college_section(output, section, after_lede=True)
         elif not r.get("status_review"):
