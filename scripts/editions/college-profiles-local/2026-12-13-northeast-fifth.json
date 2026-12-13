@@ -1,0 +1,2324 @@
+{
+  "174066": {
+    "name": "University of Minnesota-Twin Cities",
+    "route": "/colleges/minnesota/university-of-minnesota-twin-cities/",
+    "description": "Explore apparel design at the University of Minnesota Twin Cities, compare transfer requirements and budgets, and test the free bus between campuses.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How can University of Minnesota students travel between Minneapolis and St. Paul campuses?",
+    "answer": "Route 121, the free Campus Connector, serves the West Bank, East Bank and St. Paul. Use the route map to locate the nearest stops and check GopherTrip for the return journey, especially if you plan to stay late for a project.",
+    "sources": [
+      [
+        "Campus Connector map and schedules",
+        "https://bus.umn.edu/121"
+      ],
+      [
+        "Apparel Design BS options",
+        "https://cape.umn.edu/majors/apparel-design"
+      ],
+      [
+        "College of Design transfer information",
+        "https://admissions.tc.umn.edu/transfer-admission-information-college"
+      ],
+      [
+        "Twin Cities undergraduate budget for 2026–27",
+        "https://admissions.tc.umn.edu/cost-aid/cost-aid-scholarships/cost-attendance"
+      ],
+      [
+        "Costs and financial aid estimates",
+        "https://admissions.tc.umn.edu/hs-counselor-guidebook/costs-and-financial-aid"
+      ],
+      [
+        "Writing Center locations and consultations",
+        "https://cla.umn.edu/center-for-writing/about/hours-locations"
+      ],
+      [
+        "Career Services internship criteria",
+        "https://career.umn.edu/internships-and-co-ops"
+      ],
+      [
+        "General transfer admission requirements",
+        "https://admissions.tc.umn.edu/admissions/transfer-admission/transfer-admission-requirements"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you design a look or refine the fit?",
+        "The College of Design offers fashion design, technical design and a combined option within the apparel design BS. Think about a jacket you wear often. Would you spend a semester developing its silhouette, working out how to manufacture it consistently or learning to do both?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check transfer credits against the design sequence",
+        "Twin Cities generally expects applicants to have completed or be completing at least 26 semester credits when they apply. The College of Design has its own prerequisites. Compare your courses with those requirements and ask which studio class you could join in the term you intend to enter.",
+        [
+          7,
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for more than tuition",
+        "The university’s 2026–27 estimate allows $1,000 for books and supplies across two semesters. Ask which materials students buy for apparel projects and whether you would spend more. Compare your aid offer against the appropriate housing column, since the commuter and residence hall allowances differ substantially.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Take the bus with a project in mind",
+        "Use the Campus Connector map to plan a trip between two classes on different campuses. Allow time to reach each building as well as time aboard the bus. If you expect to carry garment bags or bulky samples, ask where students can store unfinished work overnight.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Test your design explanation",
+        "A portfolio caption needs to tell a reader something the photograph cannot. Try explaining why you changed a seam after a fitting. The Writing Center’s fall 2026 schedule includes consultations at Walter Library and on Zoom, so you can seek feedback without making another trip across campus.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Look for a supervisor who teaches",
+        "University Career Services asks students to look for internships that extend classroom learning. For a technical design opening, ask who reviews samples and what feedback interns receive. For a fashion design role, ask how much time goes into developing concepts and presenting them to others.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Can you compare three versions of a project?",
+        "Ask an advisor to show how the same wearable product might develop under each apparel option. Which classes overlap, and when do the schedules diverge? Bring a campus map and mark the buildings where you would move between lectures, studio time and group meetings.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "174075": {
+    "name": "University of Minnesota-Crookston",
+    "route": "/colleges/minnesota/university-of-minnesota-crookston/",
+    "description": "Visit the University of Minnesota Crookston to explore equine science, compare airport routes, check on-campus costs and see where first-year students live.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which airports should families compare when visiting the University of Minnesota Crookston?",
+    "answer": "Grand Forks International lies about 35 miles west of campus and Thief River Falls Regional about 35 miles northeast. Fargo’s Hector International is roughly 70 miles away. Price ground transportation for each itinerary and check how early you would need to leave after a tour.",
+    "sources": [
+      [
+        "Crookston airport distances and lodging",
+        "https://crk.umn.edu/transportation-and-lodging"
+      ],
+      [
+        "Equine science major and minor",
+        "https://crk.umn.edu/academics/equine-science"
+      ],
+      [
+        "Transfer applications and records",
+        "https://crk.umn.edu/admissions/transfer-students"
+      ],
+      [
+        "On-campus cost of attendance for 2026–27",
+        "https://crk.umn.edu/financial-aid-and-scholarships/cost-attendance"
+      ],
+      [
+        "Achievement and specialty scholarships",
+        "https://crk.umn.edu/financial-aid-and-scholarships/scholarships-and-grants"
+      ],
+      [
+        "First-year suites in Heritage Hall",
+        "https://crk.umn.edu/residential-life/campus-housing-options/heritage-hall"
+      ],
+      [
+        "Writing Center live consultations",
+        "https://crk.umn.edu/writing-center/appointments"
+      ],
+      [
+        "Career Services and internship fair",
+        "https://crk.umn.edu/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much business belongs in a horse program?",
+        "Crookston offers equine science as an on-campus major and minor. Daily horse care, riding and training sit alongside business management in the major. Ask what a student preparing to operate a stable would study beyond the minor and how beginners build experience alongside practiced riders.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Ask about transfer credit before applying",
+        "Crookston offers prospective transfers a chance to explore credit equivalencies before they apply. Request official transcripts from every college where you attempted credit. With fewer than 12 transfer credits you also need a high school transcript. Flag prior animal science courses for a department review.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Choose the on-campus cost column",
+        "Equine science students should use the campus budget. Crookston lists $14,364 in 2026–27 tuition and fees for full-time campus students, resident or nonresident. Start the FAFSA while awaiting admission. Check your admission decision for Achievement Scholarship eligibility and apply separately for specialty scholarships.",
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from Heritage Hall to your first activity",
+        "First-year students in Heritage Hall share two-bedroom suites with a bathroom and furnished living and study space. Ask where equine classes meet and try the route from the hall. Check where you can keep boots and riding gear and how close the laundry facilities are.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Write for the person running the stable",
+        "Try outlining a proposal for a change in a stable’s weekly schedule. Does the reader understand what it would cost and who would do the work? Book a live Writing Center appointment up to two weeks ahead for feedback in person or online.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Compare work with horses and work with clients",
+        "Before the job and internship fair, ask Career Services which employers offer roles involving both animal care and customer contact. Prepare questions about daily responsibilities and supervision. An aspiring riding instructor might want to know when interns begin observing lessons and helping more experienced staff.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "How does experience change the first semester?",
+        "Ask faculty to describe the first practical assignment for someone who has never ridden and for someone who already shows horses. Which skills do they assess at entry? Check whether a visit to the equine facilities can fit between the campus tour and your airport departure.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "174428": {
+    "name": "Normandale Community College",
+    "route": "/colleges/minnesota/normandale-community-college/",
+    "description": "Explore biology at Normandale in Bloomington, from a Japanese Garden visit to course placement, transfer planning, Metro Transit passes and internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where should visitors park for Normandale’s Japanese Garden?",
+    "answer": "Use Lot 3 by the Partnership Center off Collegeview Road and follow the signs down the sidewalk. Normandale lists both garden admission and parking as free. The garden normally closes for winter, so check seasonal access before a Bloomington visit.",
+    "sources": [
+      [
+        "Japanese Garden visitor guide",
+        "https://www.normandale.edu/_files/documents/japanese-garden/Japanese%20Garden%20FAQ%202025.pdf#page=1"
+      ],
+      [
+        "Biology AS and courses",
+        "https://www.normandale.edu/academics/degrees-certificates/biology/index.html"
+      ],
+      [
+        "Course placement process",
+        "https://services.normandale.edu/TDClient/2339/StudentPortal/KB/PrintArticle?ID=105483"
+      ],
+      [
+        "2026–27 tuition and fee schedule",
+        "https://www.normandale.edu/_files/documents/business-office/Tuition_Rates_FY2027.pdf#page=1"
+      ],
+      [
+        "Student transit passes",
+        "https://www.normandale.edu/current-students/tutoring-and-support/basicneeds.html"
+      ],
+      [
+        "Writing Center services",
+        "https://www.normandale.edu/current-students/tutoring-and-support/academic-support-centers/writing-center-2.html"
+      ],
+      [
+        "Job and internship listings",
+        "https://www.normandale.edu/current-students/advising-counseling-and-career-center/career-and-major-exploration/find-jobs.html"
+      ],
+      [
+        "Financial aid applications",
+        "https://www.normandale.edu/admissions/paying-for-college/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Could an afternoon in the garden lead to a biology degree?",
+        "If you like identifying plants on a walk, compare Minnesota Natural History and Field Biology with Principles of Biology 1. Ask which class best suits a general interest in local habitats and which starts the sequence you need for the Biology Transfer Pathway AS.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "What comes before registration?",
+        "Normandale uses several measures to determine course placement. New degree students should follow the survey link in their acceptance email. PSEO students follow a different process based on high school transcripts. Once you have your placement, check whether you can begin the math and science courses your intended transfer university expects.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How much would one additional course cost?",
+        "For 2026–27 Normandale lists standard Minnesota resident tuition and fees of $243.60 per credit. A three-credit class at that rate adds $730.80 before materials. Compare the course rate with your aid offer. A student service coach can help determine whether the FAFSA or Minnesota Dream Act application fits your situation.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Can you reach campus without a car?",
+        "Enrolled students can pick up a free unlimited Metro Transit bus and light rail pass at the Kopp Student Center information desk. Check the trip home after a late lab and compare it with the midday schedule. On a garden visit, allow time to walk from Lot 3.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How would you get feedback on a lab report?",
+        "The Writing Center holds live consultations. Take a table of observations and a draft results section and ask the reader where the two diverge. For written comments when you cannot attend a live session, Normandale points students to the Tutor.com essay drop-off option through D2L.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can an internship fit the transfer plan?",
+        "BIOL 2096 is Normandale’s Internship in Biology course. Look through Handshake postings and bring a description to the department before accepting a position. Ask who approves the duties, how you would document the experience and whether your intended bachelor’s program would count the credit toward biology.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What changes with the seasons?",
+        "The Japanese Garden closes in winter. During an open season, ask what happens to the koi as temperatures drop. Then ask a biology instructor how students could study seasonal changes in a local ecosystem when they cannot observe the same site year-round.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "174844": {
+    "name": "St Olaf College",
+    "route": "/colleges/minnesota/st-olaf-college/",
+    "description": "Map the Public Affairs Conversation across a first year at St. Olaf in Northfield, with early application choices, housing, writing help and internship funding.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a first-year St. Olaf student apply to the Public Affairs Conversation before declaring a major?",
+    "answer": "Yes. St. Olaf invites incoming first-year students to apply regardless of their planned major. If you’re still weighing fields, use the program overview to see how to fit the conversation into your first-year course plans.",
+    "sources": [
+      [
+        "Public Affairs Conversation eligibility",
+        "https://wp.stolaf.edu/pacon/"
+      ],
+      [
+        "First-year Conversation schedules",
+        "https://wp.stolaf.edu/newstudents/conversations/"
+      ],
+      [
+        "Admissions questions and early options",
+        "https://wp.stolaf.edu/admissions/apply/faqs/"
+      ],
+      [
+        "Financial aid and comprehensive fee",
+        "https://wp.stolaf.edu/financialaid/faq/"
+      ],
+      [
+        "New student housing and hall staff",
+        "https://wp.stolaf.edu/residencelife/new-student-housing/"
+      ],
+      [
+        "Writing Desk peer consultations",
+        "https://wp.stolaf.edu/academic-support/writing-help/resources-for-faculty-and-staff-writing-center/"
+      ],
+      [
+        "Piper Center internship funding",
+        "https://wp.stolaf.edu/pipercenter/funding-resources/summerfunding/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you study between the two debates courses?",
+        "The first-year Public Affairs Conversation pairs Foundational Debates in fall with Contemporary Controversies in spring. January Term has no required Conversation class. Try choosing a course that gives you another way to investigate a public question, such as studying the history of a place in the news.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "How much flexibility do you need in the spring?",
+        "St. Olaf’s Early Decision option carries a commitment to attend if admitted. Early Action lets you apply early while keeping other applications open. If you need time to compare costs, consider that distinction. Track the Public Affairs Conversation application separately from your application to the college.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What does the comprehensive fee include?",
+        "For 2026–27 St. Olaf lists a comprehensive fee of $81,200 for tuition, a room other than a single and a meal plan. Add books and travel to Northfield. If you’re considering a semester away, check program approval before assuming institutional scholarships and need-based aid will travel with you.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Could a discussion continue in your residence hall?",
+        "Student Hall Coordinators advise hall councils and help first-year residents settle in. Ask where students can gather for a conversation after dinner and what it takes to propose an event. A small discussion of a local decision could bring together students who approach the question from different majors.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Can someone help before you finish an essay?",
+        "Writing Desk peer tutors work with students at any stage of a paper. Try bringing two competing explanations for the same policy outcome. Ask a reader to identify the strongest evidence for each one before you decide which claim you can defend in the space available.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How long should a summer placement last?",
+        "The Piper Center’s funding guidance for unpaid or underpaid summer internships generally calls for eight weeks and 240 hours. Shorter experiences may qualify for less support. Ask a potential host for a written schedule and estimate local travel costs before applying for funds.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "How do students handle disagreement?",
+        "Ask a participant for an example of a fall debate that changed how they approached a spring controversy. How did classmates check a claim they disagreed with? Ask which reading they returned to and how the instructor made room for quieter voices in the discussion.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "174899": {
+    "name": "The College of Saint Scholastica",
+    "route": "/colleges/minnesota/the-college-of-saint-scholastica/",
+    "description": "Plan a St. Scholastica physical therapy visit in Duluth, including BlueStone labs, PTCAS coursework, graduate tuition and three clinical internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where is St. Scholastica’s Health Science Center in Duluth?",
+    "answer": "It’s at 940 Woodland Avenue in the Bluestone area, about a mile from St. Scholastica’s main campus. The college lists occupational therapy, physical therapy and PA Medicine there. Check the Woodland Avenue address when planning a visit or your class commute.",
+    "sources": [
+      [
+        "BlueStone Health Science Center and clinic",
+        "https://www.css.edu/locations/health-science-center-at-bluestone/"
+      ],
+      [
+        "Doctor of Physical Therapy program",
+        "https://www.css.edu/academics/programs/doctorate/doctor-of-physical-therapy-dpt/"
+      ],
+      [
+        "Program application portals",
+        "https://www.css.edu/apply/"
+      ],
+      [
+        "Doctoral tuition and fees",
+        "https://www.css.edu/admissions-and-aid/tuition-and-fees/"
+      ],
+      [
+        "Main campus directions and parking",
+        "https://www.css.edu/locations/duluth-main-campus/"
+      ],
+      [
+        "Academic and writing support",
+        "https://www.css.edu/academics/academic-resources/academic-support/"
+      ],
+      [
+        "Graduate scholarships and discount exclusions",
+        "https://www.css.edu/admissions-and-aid/financial-aid/scholarships-and-grants/graduate-student-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would three years of physical therapy training look like?",
+        "St. Scholastica’s full-time daytime Doctor of Physical Therapy program spans 109 credits over 33 months. Students start with science and clinical skills, then focus on clinical reasoning in year two. Ask how a first-year lab exercise changes when you return to the same problem with more experience.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Do you need observation hours to apply?",
+        "The program recommends 50 hours of observation but does not require them. Apply through PTCAS and report every college course attempted, including earlier attempts at classes you repeated. Check science prerequisites against the seven-year window and review the current PTCAS listing before signing up to retake anything.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a doctoral budget?",
+        "The 2026–27 DPT rate is $991 per credit. Physical therapy students also pay a $168 student health services fee each semester and need medical insurance. Ask financial aid staff which graduate awards apply specifically to DPT students. Some of the college’s published graduate discounts exclude this program.",
+        [
+          1,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Which address should you give a driver?",
+        "Use the Woodland Avenue address for a BlueStone lab visit and separate directions for a main campus appointment. Visitors to the Duluth main campus need a parking permit. Ask about parking at the Health Science Center independently and allow time to move between sites before a scheduled tour.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Can you get help writing from BlueStone?",
+        "The Writing Center offers free consultations online as well as on the main campus. Try an online meeting between daytime classes to work on a capstone outline. Ask where your argument needs more evidence and which terms a reader from a different health profession might interpret differently.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How much variety do internships offer?",
+        "Year three includes three 12-week clinical internships. The program calls for differences in setting or experience across placements. Ask how students rank interests, when they learn each location and who helps them arrange temporary housing if a placement takes them away from Duluth.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What happens in the student-run clinic?",
+        "At the maurices Community Clinic, St. Scholastica physical and occupational therapy students work alongside physical therapist assistant students from Lake Superior College under faculty supervision. Ask a student how the group divides responsibilities and how they receive feedback after working together.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175227": {
+    "name": "Dunwoody College of Technology",
+    "route": "/colleges/minnesota/dunwoody-college-of-technology/",
+    "description": "Compare Dunwoody’s architecture credentials, check third-year transfer credit and budget for Minneapolis studio work, parking and career fairs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I enter the third year of Dunwoody architecture with technical credits from another college?",
+    "answer": "Dunwoody describes a third-year transfer path for students with at least 45 technical credits from an architecture or related degree program. The five-year sequence is split into a two-year applied associate degree and three more years for the professional bachelor’s degree. Ask the program to review your credits before planning the transfer.",
+    "sources": [
+      [
+        "Architecture degree structure and transfer",
+        "https://dunwoody.edu/design/architecture/"
+      ],
+      [
+        "2026–27 program pricing",
+        "https://www.dunwoody.edu/pdfs/DunwoodyCollege-2026-27-TuitionPricingSummary.pdf#page=1"
+      ],
+      [
+        "Tuition and aid tools",
+        "https://dunwoody.edu/admission-aid/tuition-aid/"
+      ],
+      [
+        "Campus directions and parking",
+        "https://dunwoody.edu/about/campus/map-directions/"
+      ],
+      [
+        "Tutoring and guided study",
+        "https://dunwoody.edu/campus-life/campus-services/student-success/tutoring-workshops/"
+      ],
+      [
+        "Dunwoody career fairs",
+        "https://dunwoody.edu/campus-life/campus-services/career-services/career-fair/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What should you be able to build after two years?",
+        "Dunwoody awards an applied associate degree before the professional architecture sequence. Students work in fabrication labs and participate in design-build projects. Ask to see work from both stages, then decide whether you want the technical credential first or already have comparable experience from another program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count technical courses separately",
+        "For third-year entry, compare your architecture or related program with Dunwoody’s 45-technical-credit threshold. Separate studio, drafting and building courses from general education on your transcript. Bring descriptions of courses with broad titles and ask which count toward entry and which remaining requirements might change your start date.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Read both architecture rows",
+        "Dunwoody’s 2026–27 pricing sheet shows $28,270 in first-year architecture tuition and $32,586 for year three, with fees and supplies separate. Start with the row matching your entry point. Run the net price calculator and ask how merit or need-based awards would change when moving between credentials.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Practice the walk with a model in mind",
+        "Parking is free on campus. Visitors can use the guest lot near the front entrance and must register their vehicle with Security. Students need a displayed permit and park outside the guest lot. Walk that route to the studio and look for an entrance convenient for carrying large projects.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Get help while a drawing is still in progress",
+        "Peer tutors hold hours at the Success Center and sometimes in program labs. Ask which sessions cover the software you use in studio. Bring an unfinished file and identify the step that stalled you. For help from home, reserve a Microsoft Teams appointment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Go to a career fair before the bachelor’s phase",
+        "Dunwoody opens both annual college-wide career fairs to all students and alumni. Bring a drawing and a photograph of the object you fabricated from it. Ask firms which drafting tasks they assign to early interns and how they schedule shifts around required studio meetings.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Where does the digital model meet the shop?",
+        "Bachelor of Architecture students receive a touchscreen laptop with Autodesk and Adobe software for use while enrolled. Ask for a demonstration of how students move a project from screen to fabrication lab. Who checks the file, and when can students return to revise a prototype?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175272": {
+    "name": "Winona State University",
+    "route": "/colleges/minnesota/winona-state-university/",
+    "description": "Get Winona State’s laptop instructions, check eWarrior fees and plan a Creative Digital Media visit around Phelps Hall studios and internship options.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "When do new Winona State students get instructions for the eWarrior laptop program?",
+    "answer": "New and transfer students get eWarrior information and laptop pickup instructions at group registration. If you skip group registration, contact Winona State’s Technical Support Center for instructions. Check the campus devices page for the support location that serves your campus.",
+    "sources": [
+      [
+        "Campus devices and laptop pickup",
+        "https://www.winona.edu/student-life/support/tech-support/campus-devices/"
+      ],
+      [
+        "Creative Digital Media major",
+        "https://www.winona.edu/academics/programs/creative-digital-media/"
+      ],
+      [
+        "First-year admission steps",
+        "https://www.winona.edu/admissions/apply/first-year/"
+      ],
+      [
+        "Undergraduate tuition and laptop charges",
+        "https://www.winona.edu/financial-aid/cost/undergraduate-tuition/"
+      ],
+      [
+        "Housing application rules",
+        "https://www.winona.edu/student-life/housing-dining/apply/"
+      ],
+      [
+        "Residence Life student employment",
+        "https://www.winona.edu/student-life/housing-dining/next-steps/student-jobs-housing/"
+      ],
+      [
+        "WSU financial aid",
+        "https://www.winona.edu/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Film, animation or interactive work?",
+        "Winona State’s Creative Digital Media major combines short films and sound editing with websites, animation and interactive games. Most classes meet in Phelps Hall. Compare an assignment from the multimedia studio with one from the interactive media lab to see which kind of production you want to pursue further.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Test scores can still help with placement",
+        "First-year applicants need to submit official high school transcripts or GED documentation and pay the application fee. Winona State does not require ACT or SAT scores for admission. If you already have scores, check how they could affect course placement or scholarship consideration before leaving them out.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Add the laptop charge to tuition",
+        "For 2026–27, Winona State lists $4,766.03 in standard Minnesota resident tuition for 12 to 18 credits per term and $485 for eWarrior, with campus fees additional. File the FAFSA for federal and state aid. Look for WSU Foundation scholarships specifically available to Creative Digital Media students.",
+        [
+          3,
+          6,
+          1
+        ]
+      ],
+      "daily": [
+        "Time the trip from housing to Phelps",
+        "Compare room rates and walk from each prospective residence hall to Phelps Hall. Consider how you’d carry a camera and lighting kit on a winter morning. If you plan to reduce your schedule for an internship, remember that hall residents need at least six credits each semester.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Know who can help before a deadline",
+        "Save the Technical Support Center contact information for your campus when you collect your laptop. Ask how to report a device problem during a project. If you want a campus job helping fellow residents, Housing and Residence Life lists desk assistant and resident assistant positions.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Block out 120 hours for an internship",
+        "Creative Digital Media majors can complete a 120-hour internship. Previous students have worked in video production and digital marketing, including placements with the La Crosse Loggers and Drift Cycle. Ask what samples each employer wanted and whether you can keep finished work for a portfolio.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "How much gear do you need to own?",
+        "Phelps Hall has cameras, recording equipment and drawing tablets. Ask to see how a student checks out equipment and transfers work onto an eWarrior laptop. Which tools can you take off campus, and how long can you keep them if a shoot takes several days?",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "175430": {
+    "name": "Blue Mountain Christian University",
+    "route": "/colleges/mississippi/blue-mountain-christian-university/",
+    "description": "Compare teaching paths at Blue Mountain Christian University, find tutoring and degree audits, and check housing exemptions and financial aid paperwork.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can a Blue Mountain Christian student find academic support?",
+    "answer": "The Teaching and Learning Center offers free tutoring in specific subjects and academic coaching. For help choosing courses, start with the faculty advisor assigned to you when you enroll in a degree program. Student Success can also help you request a degree audit.",
+    "sources": [
+      [
+        "Academic advising and learning support",
+        "https://www.bmc.edu/academic-support-services"
+      ],
+      [
+        "Undergraduate programs by subject",
+        "https://www.bmc.edu/academic-programs"
+      ],
+      [
+        "Preliminary admission requirements",
+        "https://www.bmc.edu/admissions-requirements"
+      ],
+      [
+        "2026–27 attendance estimates",
+        "https://www.bmc.edu/cost-of-attendance"
+      ],
+      [
+        "Financial aid verification forms",
+        "https://www.bmc.edu/financial-aid-forms"
+      ],
+      [
+        "Residence rules and exemption requests",
+        "https://www.bmc.edu/student-housing"
+      ],
+      [
+        "Student Success and Career Services",
+        "https://www.bmc.edu/student-success-career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which age group would you like to teach?",
+        "Blue Mountain Christian lists elementary education options for kindergarten through third or sixth grade. Secondary choices include biology, English and mathematics for grades seven through twelve. Pick a topic you enjoy explaining and sketch a lesson for two age groups. Ask an advisor how the preparation differs between programs.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Finish the steps after preliminary admission",
+        "If you are still taking high school or college classes, the university may offer preliminary admission pending a final transcript once other materials arrive. Complete your courses in good standing and arrange for a final record showing earned credits. A high school transcript must also include your graduation date.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate the bill from the attendance budget",
+        "For 2026–27, Blue Mountain Christian estimates $20,880 in fall and spring tuition for a full-time undergraduate. Its campus budget also includes $5,240 for housing and $5,800 for food. After filing the FAFSA, check for verification requests. Print and sign requested university forms by hand before submitting them.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Get a housing decision before planning to commute",
+        "The university’s 2026 housing rule covers freshmen and sophomores who were under 21 on June 30, 2026. Those students generally live on campus. Submit the housing exemption form to Student Life if you want to live elsewhere, and wait for approval before committing to a lease.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Match the help to the problem",
+        "The Teaching and Learning Center provides free tutoring and academic coaching. Bring a difficult assignment for subject help or a calendar of overlapping deadlines for coaching. For a question about graduation requirements, Student Success can help you request a degree audit and connect with your faculty advisor.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Practice explaining your experience",
+        "Career Services helps students explore majors, write résumés and prepare for interviews from the early college years. Register with College Central Network to explore openings. If you’ve helped younger students with reading or math, ask how to describe what you taught and how you tracked progress.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What if you change grade levels?",
+        "Ask an advisor to compare the first year of elementary education with secondary English. Which courses would still apply if you switched after two semesters? Then visit Student Success and ask how to read a degree audit for remaining requirements and courses that count only as electives.",
+        [
+          1,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "175652": {
+    "name": "East Mississippi Community College",
+    "route": "/colleges/mississippi/east-mississippi-community-college/",
+    "description": "Find East Mississippi’s culinary labs in Columbus, compare the Lion Hills certificate and degree, and plan transcripts, housing, travel and aid.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do East Mississippi culinary students take their kitchen labs?",
+    "answer": "Chef instructors lead labs at the Lion Hills Center, 2331 Military Road in Columbus. Students study American, international and classical cooking along with baking and pastry. Use the Columbus address when planning a kitchen visit, even if you’ve been corresponding with admissions in Mayhew.",
+    "sources": [
+      [
+        "Lion Hills culinary programs and location",
+        "https://lionhills.eastms.edu/education-programs/culinary-arts/"
+      ],
+      [
+        "EMCC admissions checklist by location",
+        "https://www.eastms.edu/future-students/admissions/admissions-checklist"
+      ],
+      [
+        "Tuition and fee schedules",
+        "https://www.eastms.edu/future-students/financial-aid/tuition-fees"
+      ],
+      [
+        "Financial aid and scholarship applications",
+        "https://www.eastms.edu/future-students/financial-aid/apply-for-financial-aid"
+      ],
+      [
+        "Scooba housing availability",
+        "https://www.eastms.edu/campus-life/student-housing/"
+      ],
+      [
+        "Student Success Centers and Brainfuse",
+        "https://www.eastms.edu/current-students"
+      ],
+      [
+        "Math and writing tutoring locations",
+        "https://www.eastms.edu/current-students/tutoring-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "One year of food preparation or two years of culinary arts?",
+        "Lion Hills offers a one-year Food Preparation certificate and a two-year culinary degree. Both paths can lead to eligibility for ServSafe Sanitation certification. Ask the advisor to mark which second-year courses would build on your first year and how much additional time you would spend in the kitchen.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Send records to the correct campus",
+        "EMCC directs Lion Hills applicants to the admissions office in Mayhew. Keep hand-delivered transcripts sealed. Transfer students seeking financial aid should send records from every college attended. Contact the culinary advisor separately for program dates and criteria so your college application and kitchen enrollment stay on the same schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Add the costs of working in a kitchen",
+        "Start with the 2026–27 tuition and fee schedule. Ask Lion Hills for an itemized list of tools, uniforms and certification expenses before comparing the two programs. Beyond the FAFSA, EMCC lists separate scholarship and tuition assistance applications. Check whether your district and graduation date qualify you for its Tuition Guarantee.",
+        [
+          2,
+          3,
+          1,
+          0
+        ]
+      ],
+      "daily": [
+        "Housing and kitchen labs are in different places",
+        "EMCC offers campus housing only in Scooba. Before applying for a room, map the trip to Military Road in Columbus at the time your first lab begins. Compare fuel and travel time with renting closer to Lion Hills, including days when you might stay late for cleanup.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you get help with recipe math?",
+        "Free tutoring is available at the Golden Triangle and Scooba Student Success Centers. Golden Triangle’s Student Union has math and writing help in neighboring rooms. If a separate trip would be difficult, try Brainfuse online. Bring a recipe you’ve scaled to a larger group and check the arithmetic together.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Find out what certification involves",
+        "Ask the chef instructor how students prepare for ServSafe and when they can take the assessment. Both program descriptions mention eligibility. Ask which costs students cover, how results are documented and what other evidence of sanitation practices an employer might request during a kitchen interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Watch how a station changes hands",
+        "Request a lab visit through Lion Hills. During a baking or pastry class, look for how students share equipment and divide preparation work. Ask when each student gets to run a station independently and how instructors assess timing alongside the quality of the finished dish.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175829": {
+    "name": "Itawamba Community College",
+    "route": "/colleges/mississippi/itawamba-community-college/",
+    "description": "Plan Itawamba’s physical therapist assistant observation hours, check the separate application steps and compare Fulton housing with travel for clinical training.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can all eight Itawamba PTA observation hours come from one care setting?",
+    "answer": "No. Observe direct patient care with a licensed physical therapist or physical therapist assistant for at least four hours in each of two different settings. Complete the observations within two years of applying and have the supervising clinician sign the college’s verification form.",
+    "sources": [
+      [
+        "Physical Therapist Assistant admissions packet and verification form",
+        "https://www.iccms.edu/Portals/0/Docs/Programs/hs/PTA-Admissions.pdf#page=6"
+      ],
+      [
+        "College admission status and myTribe",
+        "https://www.iccms.edu/AdmissionsFAQs"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.iccms.edu/CollegeCost"
+      ],
+      [
+        "Federal aid and living expenses",
+        "https://www.iccms.edu/FinancialAidPrograms"
+      ],
+      [
+        "Fulton housing assignments",
+        "https://www.iccms.edu/Housing?portalid=0"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://www.iccms.edu/SSC"
+      ],
+      [
+        "Career planning services",
+        "https://www.iccms.edu/CareerServices"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from the science prerequisites",
+        "The PTA application includes both Anatomy and Physiology I and II with labs. The selection process uses a point system before interviews. Ask an advisor to show you how your completed grades affect the ranking and how to document a plan for courses you still need to finish.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Allow time for two applications",
+        "New students need college acceptance before they can submit a health science application. Itawamba recommends applying to the college at least ten business days before submitting the program application. Check your status in myTribe, arrange two program references and monitor your ICC student email for selection results.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Price a lighter semester first",
+        "In 2026–27 Mississippi residents taking fewer than 12 hours pay $150 per semester hour. Six hours would cost $900 in tuition before fees. File the FAFSA and ask financial aid to compare that schedule with full-time enrollment. Include books and transportation to observation sites when calculating your own expenses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Compare Fulton housing with your training locations",
+        "Itawamba assigns Fulton residence hall spaces according to application date. Before you reserve a room, check where each prerequisite lab and later program class will meet. A residence hall gives you easy access to campus activities, but your two observation settings may require separate trips.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find tutoring on the campus you use",
+        "For help scheduling tutoring, stop by the Technical Education Building in Fulton or the Student Support Center in Tupelo. Check for anatomy and physiology appointments that fit around lab. Bring a list of terms you can identify in a diagram but struggle to explain in your own words.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Compare two working environments",
+        "The observation form allows settings ranging from schools to inpatient rehabilitation. Use the contrast to explore what kind of workplace appeals to you. Career Services can help you connect coursework to employment goals. Ask how to describe what you observed in an interview without disclosing patient information.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring a sample observation plan",
+        "Show the program office your proposed pair of settings. Would they count as distinct under the current rules? Ask where each supervisor signs, how to turn in the forms and what the committee expects applicants to understand about an assistant’s role before the interview.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175856": {
+    "name": "Jackson State University",
+    "route": "/colleges/mississippi/jackson-state-university/",
+    "description": "Research Margaret Walker at Jackson State University, compare history degrees and plan archive access, commuter parking, aid and internships in Jackson.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can I read Margaret Walker’s own words alongside other African American voices?",
+    "answer": "Start with the Margaret Walker Center’s Digital Archives Project for journals, correspondence and other papers. Then browse the center’s oral histories, manuscripts and Africana books to locate other perspectives. Contact the archivist before traveling to consult material you haven’t found online.",
+    "sources": [
+      [
+        "Margaret Walker Center collections and access",
+        "https://www.jsums.edu/margaretwalkercenter/collections/"
+      ],
+      [
+        "Digital Archives Project",
+        "https://www.jsums.edu/margaretwalkercenter/collections/digital-archives-project/"
+      ],
+      [
+        "History degree and minor options",
+        "https://www.jsums.edu/history/undergraduate-program/"
+      ],
+      [
+        "Freshman application instructions",
+        "https://www.jsums.edu/admissions/freshman/"
+      ],
+      [
+        "Financial aid checklist and resources",
+        "https://www.jsums.edu/financialaid/"
+      ],
+      [
+        "Costs included in the student budget",
+        "https://www.jsums.edu/financialaid/commonly-used-terms/"
+      ],
+      [
+        "Commuter parking lots",
+        "https://www.jsums.edu/studentlife/commuter-programs/safety/"
+      ],
+      [
+        "Richard Wright Center tutorial sessions",
+        "https://www.jsums.edu/wrightcenter/individual-tutorial-sessions/"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://www.jsums.edu/careers/handshake/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do you want to research history or teach it?",
+        "Jackson State offers its history BA online and in person, with an emphasis on historical and cultural research. The BS combines history and education for prospective teachers. If another subject will be your major, ask whether a Public History or African Diaspora History minor would leave room for archival work.",
+        [
+          2,
+          0
+        ]
+      ],
+      "admission": [
+        "Route scores and transcripts to admissions",
+        "The freshman checklist calls for an online application and an official transcript from your high school. It also asks for official test scores. Jackson State lists ACT code 2204 and SAT code 1341. Allow at least seven to ten business days for review once the university has all required documents.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Match the aid budget to your course load",
+        "Jackson State’s financial aid glossary describes a tuition estimate based on 12 credits per term. If you expect to take more, ask for a comparison using your planned schedule. Complete the FAFSA and check your aid checklist. Separate grants from loans and potential earnings before estimating what you’ll owe.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Find a commuter lot before your archive appointment",
+        "Jackson State lists commuter parking at Short and Lynch streets and along Walter Payton Drive, among other locations. Ask which decal you need and time the trip from a permitted lot to the Rod Paige Reading Room. Allow extra time to check in before requesting materials.",
+        [
+          6,
+          0
+        ]
+      ],
+      "support": [
+        "Take one piece of evidence to a tutor",
+        "The Richard Wright Center helps students organize arguments, build visual aids and work with citation styles including Chicago. Bring a journal entry and an interview excerpt to a session. Ask where your draft needs more context for a reader to understand why the two accounts differ.",
+        [
+          7,
+          1,
+          0
+        ]
+      ],
+      "career": [
+        "Look for work that uses archival skills",
+        "The Career Services Center’s Handshake system includes internships, employer profiles and on-campus interview opportunities. Try searching for museum education, records management or communications positions. Pick one listing and describe how you located, checked and explained a primary source for someone unfamiliar with the collection.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "What can you request in the reading room?",
+        "Visitors seeking collection access must complete the researcher application and review Rod Paige Reading Room procedures. Send the archivist a short list of materials ahead of time. Which items require an in-person visit? Ask what you may photograph or reproduce for a class presentation.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "175883": {
+    "name": "Jones County Junior College",
+    "route": "/colleges/mississippi/jones-county-junior-college/",
+    "description": "Explore Jones College forestry training in Ellisville, compare certificate and degree options, estimate living costs and find math help for outdoor labs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study applied forestry at Jones College without committing to an associate degree?",
+    "answer": "Yes. Jones offers a technical certificate and an Associate in Applied Science in Forestry Technology. Both routes draw on classroom math and science and outdoor labs. Use the forestry interest form to ask which field assignments you would complete on each route.",
+    "sources": [
+      [
+        "Forestry Technology credentials and enrollment",
+        "https://jcjc.edu/programs/forestry/index.php"
+      ],
+      [
+        "2026–27 cost of attendance by living arrangement",
+        "https://www.jcjc.edu/financialaid/docs/2026_2027_COA.pdf#page=1"
+      ],
+      [
+        "FAFSA and Mississippi grant instructions",
+        "https://www.jcjc.edu/financialaid/"
+      ],
+      [
+        "Residence halls and housing application",
+        "https://www.jcjc.edu/housing/"
+      ],
+      [
+        "Terrell Tisdale Library and tutoring",
+        "https://jcjc.edu/library/"
+      ],
+      [
+        "Math tutoring lab",
+        "https://www.jcjc.edu/programs/math/index.php"
+      ],
+      [
+        "Career Services job listings",
+        "https://www.jcjc.edu/jobs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the work behind the two credentials",
+        "Jones prepares forestry technicians through a combination of scientific study, calculations and field techniques. Ask the instructor for both course sequences and highlight the classes with outdoor labs. If you might return for the degree, find out which certificate courses carry over and whether any require a particular semester.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep the interest form and application separate",
+        "The forestry page gives you a way to contact the program and a separate link to apply for admission. Jones accepts online or mailed applications. Send the admissions office your official final high school record, GED scores or prior college transcripts as applicable. The program checklist also lists ACT or SAT scores.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Compare living at home with living in Ellisville",
+        "Jones’s 2026–27 full-time Mississippi resident budgets estimate annual food and housing at $4,990 on campus and $5,166 off campus with parents. Replace the estimates with your household costs. File the FAFSA using 002411, check email for missing documents and review the separate Mississippi Tuition Assistance Grant application.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "How early do field days begin?",
+        "Jones reserves residence halls for full-time students and lists a $50 nonrefundable housing application fee. Before applying, ask where forestry students assemble for outdoor labs and whether they leave together. A room near class may save less travel time if your group meets directly at a field site.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Use a field notebook in the math lab",
+        "Jones offers free math tutoring and peer tutoring in Ellisville through its academic support services. Bring a page of measurements and a calculation that gave an unexpected result. Ask the tutor to check your choice of units and show where you can estimate a reasonable answer before recalculating.",
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Read a technician listing with your instructor",
+        "Career Services publishes openings submitted by employers. Look for a forestry technician role and mark which duties require outdoor experience and which require accurate records. Ask your instructor what a graduate could show a hiring manager to demonstrate both skills, such as a field report with calculations.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Start in the Earl L. Lewis Life Science Building",
+        "The program lists its forestry instructor in Room 219. Arrange a meeting there and ask to see an example of a completed lab. Where did students gather the observations? What happened when two teams recorded different measurements? Ask what equipment you would need for your first trip.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "175935": {
+    "name": "Meridian Community College",
+    "route": "/colleges/mississippi/meridian-community-college/",
+    "description": "Fit Meridian Community College guitar rehearsals around another major, explore performance scholarships and compare campus housing with commuting.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I perform in Meridian’s Guitar Ensemble while majoring in another subject?",
+    "answer": "Yes. You can join after passing Classical Guitar I or with the instructor’s permission. Be ready to read standard notation in first position. The ensemble performs at the spring student guitar recital as well as at festivals and campus and community events.",
+    "sources": [
+      [
+        "Guitar Ensemble entry, repertoire and performances",
+        "https://meridiancc.edu/fine_arts/music_department/guitar_ensemble/index.html"
+      ],
+      [
+        "Music Department performing groups",
+        "https://meridiancc.edu/fine_arts/music_department/index.html"
+      ],
+      [
+        "First-time freshman requirements",
+        "https://meridiancc.edu/become_an_eagle/admissions/first_time_freshmen.html"
+      ],
+      [
+        "2026–27 full-time cost estimates",
+        "https://meridiancc.edu/become_an_eagle/financial_aid/coa.html"
+      ],
+      [
+        "Lauderdale County Tuition Guarantee",
+        "https://meridiancc.edu/become_an_eagle/financial_aid/scholarships/tuitionguarantee.html"
+      ],
+      [
+        "Housing payment and financial aid",
+        "https://meridiancc.edu/student_life/housing/index.html"
+      ],
+      [
+        "Todd Hall Student Success Center",
+        "https://meridiancc.edu/student_life/student_success_center/index.html"
+      ],
+      [
+        "Career and Testing Center job board",
+        "https://meridiancc.edu/workforce/employer/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which kind of group would you enjoy rehearsing with?",
+        "The Guitar Ensemble plays music spanning the Renaissance to the present. Music majors whose primary instrument is guitar must enroll. If you’re looking for experience playing Motown, funk or classic rock, ask about Rock Band too. Find out which group would give you more practice reading unfamiliar parts.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Separate college entry from ensemble readiness",
+        "First-time freshmen submit an admission application and an official final high school transcript or equivalency. Meridian accepts sealed documents delivered in person. Test scores can matter for placement or individual programs, though general admission doesn’t require them. Contact the guitar instructor directly if you want permission to bypass Classical Guitar I.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How would a music scholarship affect other aid?",
+        "Meridian estimates $5,162 for full-time tuition and fees in its 2026–27 budget. Guitar Ensemble participants can pursue instrumental performance scholarships. Eligible Lauderdale County graduates seeking the Tuition Guarantee must apply for FAFSA and Mississippi Tuition Assistance Grant consideration and start with at least 15 credits. Ask how the awards interact.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Keep two afternoons clear",
+        "As of December 2026, Meridian lists Guitar Ensemble at 2 p.m. on Mondays and Wednesdays. Confirm the next term’s schedule and allow time to collect your instrument. If you choose campus housing, check how aid applies before move-in because housing charges must be paid in full by then.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Use Todd Hall before rehearsal",
+        "The L.O. Todd/Billy C. Beal Student Success Center occupies the top floor of Todd Hall. Students use Eaglenet credentials to access its databases. Try researching a composer for a recital introduction there. If you also need tutoring, check the separate hours for the Tutoring Center.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Give employers an example of teamwork",
+        "A community performance can show how you plan around deadlines, coordinate with other musicians and adapt to a new venue. Take a draft résumé to the Career and Testing Center. Ask how to describe one specific contribution and use the local job board to find roles requiring those skills.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "Listen for the part you would play",
+        "Watch the ensemble’s 2026 performance at The MAX before visiting. Choose a passage where one player supports another’s melody. Ask the instructor how parts are assigned, what a first rehearsal involves and where students can practice together ahead of the spring recital.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "176017": {
+    "name": "University of Mississippi",
+    "route": "/colleges/mississippi/university-of-mississippi/",
+    "description": "Plan an Oxford visit around history at Ole Miss, from Rowan Oak and museum internships to freshman housing, scholarship searches and writing help.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a family explore Rowan Oak in Oxford without paying to tour the house?",
+    "answer": "Yes. The University of Mississippi lists free access to the Rowan Oak grounds, Bailey Woods Trail and the university museum. Going inside the house requires separate admission, and the house accommodates only 40 people at a time. That gives families a walking option even when an interior visit is full.",
+    "sources": [
+      [
+        "University Museum and Rowan Oak visitor information",
+        "https://olemiss.edu/museum/visit/"
+      ],
+      [
+        "History BA and accelerated master’s option",
+        "https://olemiss.edu/programs/libarts/bachelor-arts-history/"
+      ],
+      [
+        "2026–27 freshman admission catalog",
+        "https://catalog.olemiss.edu/2027/fall/admission.pdf#page=1"
+      ],
+      [
+        "Oxford tuition calculator and fees",
+        "https://olemiss.edu/admissions/cost-of-attendance/tuition-calculator/"
+      ],
+      [
+        "Financial Aid scholarship opportunities",
+        "https://olemiss.edu/finaid/types-of-aid/scholarships/"
+      ],
+      [
+        "First-year housing applications",
+        "https://olemiss.edu/housing/application-information/"
+      ],
+      [
+        "Oxford Writing Center consultations",
+        "https://olemiss.edu/writingcenter/"
+      ],
+      [
+        "History internships at museums and historic sites",
+        "https://olemiss.edu/history/undergraduateprogram/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What can one house tell you about a place?",
+        "Walk the grounds at Rowan Oak and choose a question the landscape raises about life in Oxford. What records could help answer it? The History BA combines American and world history with research and writing. Students interested in deeper study can explore an accelerated route to both the bachelor’s and master’s degrees in five years.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the courses still in progress",
+        "The 2026–27 freshman admission catalog explains how the high school transcript documents the College Preparatory Curriculum. Mark courses you are finishing this year and arrange a final transcript after graduation if your review relies on work in progress. Check the testing instructions before relying on scores printed on a school report.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Budget a semester in Oxford",
+        "Run your intended credits through the tuition calculator and review the Oxford activity fee. Special charges tied to individual classes sit outside that estimate. The university requires admission for scholarship consideration. Look at Financial Aid’s general awards and ask the history department separately about scholarships tied to the major.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "When do previous credits affect housing?",
+        "Ole Miss bases its first-year housing rule on credits completed after high school. Incoming first-year students below 30 such credits should use the housing portal or resolve an exemption or appeal. Ask housing to confirm your status before paying a nonrefundable application fee or making other arrangements in Oxford.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Bring one source to a writing appointment",
+        "The Oxford Writing Center offers free peer consultations at any stage of a paper. Bring a photograph or document and the paragraph where you interpret it. Ask a reader to underline which claims the evidence supports and where a second source would make the argument stronger.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Try explaining history to a visitor",
+        "The history department highlights internships at museums and historic sites where students can learn archival and research skills. Ask whether an intern can help catalog an object and then draft a short label for visitors. Those assignments test different ways of describing the same evidence.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Compare the trail and the exhibits",
+        "Walk Bailey Woods Trail and spend time in the university museum. Which questions could you answer from the objects on display, and which would require a visit inside Rowan Oak? Ask how an undergraduate might investigate a detail missing from the public interpretation.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "176035": {
+    "name": "Mississippi University for Women",
+    "route": "/colleges/mississippi/mississippi-university-for-women/",
+    "description": "Explore culinary management at The W in Columbus, including lab classes, department scholarships, housing and how to choose a restaurant internship.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which culinary path at The W covers the business of running a restaurant?",
+    "answer": "The Culinary Arts BS with a Culinary Management minor adds accounting, marketing and law to the culinary degree. The institute also describes an internship in the student’s area of interest. If owning a restaurant is your goal, ask about placements that would expose you to managing a kitchen as well as cooking in one.",
+    "sources": [
+      [
+        "Culinary Arts BS with Culinary Management minor",
+        "https://www.muw.edu/culinary/majors/culinaryarts/culinarymanagement/"
+      ],
+      [
+        "Freshman preparation and transcripts",
+        "https://www.muw.edu/admissions/freshman/requirements/"
+      ],
+      [
+        "Undergraduate tuition and additional expenses",
+        "https://www.muw.edu/admissions/affordable/"
+      ],
+      [
+        "Residence halls at The W",
+        "https://www.muw.edu/housing/"
+      ],
+      [
+        "Columbus campus building addresses",
+        "https://www.muw.edu/physical-addresses/"
+      ],
+      [
+        "Student Success Center peer mentors",
+        "https://www.muw.edu/ssc/academics/"
+      ],
+      [
+        "Writing Center in Painter Hall",
+        "https://www.muw.edu/writing/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Can a favorite dish support a business?",
+        "A dish that works for four friends may be expensive to serve every night. The W pairs courses in menu and recipe development, food science and dining room service with a Culinary Management minor covering accounting, marketing and law. Ask how students compare ingredient costs, staff time and customer demand when revising a menu.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Review the science behind the kitchen work",
+        "First-year applicants should compare their transcript with the College Preparatory Curriculum. The W may review seven semesters provisionally when remaining courses are underway and needs a complete record for final admission. The culinary BS lists eight hours of laboratory science, so ask which previous college courses could cover that requirement.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What does tuition leave out?",
+        "The W’s published full-time undergraduate range covers 12 through 19 credit hours. Books, supplies and lab fees require separate estimates. Request a list of kitchen purchases and ask which items last through all three food preparation labs. Incoming culinary majors can pursue departmental scholarships alongside university academic awards.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the walk to an early lab",
+        "The Culinary Arts Institute is at 304 15th Street South in Columbus. If you are considering Kincannon Hall, which houses first-year students, walk from there to the institute. Check when you can enter the building and where you would store supplies before heading to another class.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Get feedback on a restaurant proposal",
+        "Peer mentors hold hours in the library and on Zoom for supported subjects. Ask whether a mentor covers your accounting class. Then take the written part of a restaurant proposal to the Writing Center in Painter Hall, Room 106. Can a reader explain your concept and intended customer?",
+        [
+          5,
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Choose an internship by responsibility",
+        "CA 350 gives students experience in their chosen area of interest. For a future restaurant owner, ask a prospective host whether you could observe ordering, scheduling or the handoff between dining room and kitchen. Find out which decisions an intern can make and who reviews the results.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare two versions of a menu",
+        "Ask to see an early and final version of a student menu. Which changes came from tasting the dishes and which came from working through costs? Ask how students decide between an extra specialty course and a broader management experience when planning electives.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "176053": {
+    "name": "Mississippi College",
+    "route": "/colleges/mississippi/mississippi-college/",
+    "description": "Plan an education degree at Mississippi Christian University, formerly Mississippi College, with transfer credit, classroom placements and accessibility support.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can a Mississippi College student find accessibility support under the university’s new name?",
+    "answer": "Mississippi College became Mississippi Christian University on June 1, 2026. Its Office of Student Accessibility Services publishes documentation guidelines and a campus access map. Ask the office how to submit a request and communicate approved accommodations to instructors. The university confirms that existing records bearing the former name remain valid.",
+    "sources": [
+      [
+        "University name change and existing records",
+        "https://www.mc.edu/introducing-mississippi-christian-university"
+      ],
+      [
+        "Student Accessibility Services and documentation",
+        "https://www.mc.edu/offices/accessibility-services/"
+      ],
+      [
+        "BS in Education pathways and fieldwork",
+        "https://www.mc.edu/academics/departments/education/undergraduate/bachelor-science-education"
+      ],
+      [
+        "Transfer credit and scholarship rules",
+        "https://www.mc.edu/admissions/undergraduate/transfers/faq"
+      ],
+      [
+        "Student Teaching Handbook and program admission",
+        "https://www.mc.edu/academics/departments/education/download_file/view/351c9cbe-9001-4eae-906a-2059b6fbf63a/287#page=4"
+      ],
+      [
+        "Cost of attendance and housing budgets",
+        "https://www.mc.edu/disclosure/financial-aid-and-cost-attendance"
+      ],
+      [
+        "Clinton residence hall options",
+        "https://www.mc.edu/offices/residence-life/residence-halls"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which age group do you want to teach?",
+        "MC’s education degree offers preparation for elementary teaching in grades K–6, secondary teaching in grades 7–12 and specialized subjects across K–12. Picture teaching the same idea to different age groups. Ask which classroom observations could help you test that choice and how the program’s Christian approach shapes lesson planning.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "What if you already took Introduction to Education?",
+        "MC considers comparable transfer courses with grades of C or higher and accepts up to 65 community college hours. The Teacher Education Program has its own application. If you completed the equivalent of EDU 300 at another four-year institution, the handbook directs you to the licensure coordinator during your first semester.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "Count transferable hours before comparing offers",
+        "MC uses at least 12 transferable academic hours for transfer scholarship classification. Applicants below that threshold should ask about first-year awards. Add travel to partner schools to your transportation estimate, and remember that MC includes a meal plan in the stated cost of living on campus.",
+        [
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Walk the route from your hall",
+        "Clinton residence halls provide shared cooking facilities and laundry facilities. On a tour, ask how busy those spaces get when students return from school placements. Compare travel times to nearby and more distant partner districts for a morning arrival before pupils come in.",
+        [
+          6,
+          2
+        ]
+      ],
+      "support": [
+        "Plan access for campus and fieldwork",
+        "Student Accessibility Services publishes documentation guidelines and an accessible parking and entrance map. Use the map to plan your route between classes. Ask how approved arrangements carry over to observations or student teaching in a partner school, who coordinates with the host teacher and when to begin.",
+        [
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "Follow a lesson from observation to practice",
+        "Teacher candidates observe experienced educators, plan and lead lessons and complete student teaching. Ask how placements differ across rural and urban schools. Start a record of feedback on your lesson plans and keep a revised example that shows how you adjusted instruction for different learners.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Ask to see the admission calendar",
+        "Have an adviser mark EDU 300, the teacher preparation application and any courses that require admission on a degree plan. If older documents use the Mississippi College name, confirm which current forms to use. Ask when candidates first know which district they will travel to.",
+        [
+          4,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "176071": {
+    "name": "Mississippi Gulf Coast Community College",
+    "route": "/colleges/mississippi/mississippi-gulf-coast-community-college/",
+    "description": "Explore how an Ingalls apprenticeship may count toward a Mississippi Gulf Coast degree, from Pascagoula training to student services in Gautier.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a shipbuilding apprenticeship in Pascagoula count toward an MGCCC degree?",
+    "answer": "Completion of an approved apprenticeship in one of the academy’s 15 craft areas may earn 30 semester hours toward an applied science associate degree. The Haley Reeves Barbour Maritime Training Academy is outside the main Ingalls Shipbuilding gate on Jerry Saint Pe’ Highway. Ask the academy how your specific craft applies.",
+    "sources": [
+      [
+        "Haley Reeves Barbour Maritime Training Academy",
+        "https://mgccc.edu/campus/haley-reeves-barbour-maritime-training-academy/"
+      ],
+      [
+        "Transfer admission and previous transcripts",
+        "https://mgccc.edu/start-here/apply-now/transfer-students/"
+      ],
+      [
+        "Net price calculator assumptions",
+        "https://mgccc.edu/paying-for-college/financial-aid/net-price-calculator/"
+      ],
+      [
+        "Financial aid applications and academic progress",
+        "https://mgccc.edu/paying-for-college/financial-aid/"
+      ],
+      [
+        "Career and technical course fees",
+        "https://mgccc.edu/paying-for-college/tuition/fees/"
+      ],
+      [
+        "Jackson County Campus in Gautier",
+        "https://mgccc.edu/campus/jackson-county-campus/"
+      ],
+      [
+        "Learning Labs and subject support",
+        "https://mgccc.edu/learning-resources/learning-lab/"
+      ],
+      [
+        "Career Coach tools for students",
+        "https://mgccc.edu/programs/career-exploration/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would remain after the apprenticeship?",
+        "At the maritime academy in Pascagoula, completing an approved apprenticeship in one of 15 crafts may bring 30 semester hours toward an Associate of Applied Science degree. Ask for a degree plan showing where those hours would appear. Highlight any remaining general education or technical classes before estimating your graduation date.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep college records and craft records separate",
+        "If you attended another college, MGCCC directs transfer applicants to apply, submit all earlier transcripts and visit a campus Enrollment Services Center to finish enrollment. Ask the academy separately who verifies apprenticeship completion. Find out how the college handles overlap if a previous course covers material in your craft training.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Will the calculator fit a working schedule?",
+        "MGCCC’s net price calculator assumes a first-time student attending full time. For a lighter schedule around shifts, ask for the actual cost of your remaining classes. Career and technical fees vary by program and are nonrefundable. File the FAFSA and ask how the planned hours would affect your aid.",
+        [
+          2,
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Check whether your day ends in Pascagoula or Gautier",
+        "The academy stands at 1000 Jerry Saint Pe’ Highway near the main Ingalls gate. Jackson County Campus is in Gautier along U.S. 90, about five miles west of Pascagoula. Check the location of each course before promising you can attend a class soon after a shift ends.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where can you get help with a report?",
+        "MGCCC Learning Labs offer individual and small-group help with writing, science and math on a first-come basis. Check Jackson County’s lab hours and leave time to wait. Bring a practice report without employer information and ask whether a reader can follow the sequence of events.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Describe your experience for another employer",
+        "Use MGCCC’s Career Coach assessment to explore related occupations and build a résumé. Choose one example of learning a new responsibility and one of coordinating with a crew. Ask a coach which terms someone outside the shipyard would need you to explain.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Ask to trace a completed apprenticeship",
+        "At the academy, ask where apprentices can use the computer labs and library between commitments. Then request a sample credit evaluation for your craft. When do the hours appear on the transcript, and which remaining courses have to be taken in sequence?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "176080": {
+    "name": "Mississippi State University",
+    "route": "/colleges/mississippi/mississippi-state-university/",
+    "description": "Plan a Mississippi State co-op from Starkville. Check eligibility, work hours, scholarship holds, housing arrangements and what to do with an offer letter.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Who needs to hear about an accepted internship or co-op at Mississippi State?",
+    "answer": "Upload the offer letter in Connections under the option to report and manage a co-op or internship. After the Career Center approves the paperwork, its confirmation email spells out registration, housing and scholarship steps. Keep that checklist with the employer’s start date so nothing on campus waits until the first workday.",
+    "sources": [
+      [
+        "Reporting offers and work term assignments",
+        "https://www.career.msstate.edu/accepting-an-offer/"
+      ],
+      [
+        "Co-op and internship eligibility",
+        "https://www.career.msstate.edu/channels/co-op-program/"
+      ],
+      [
+        "Freshman admissions materials",
+        "https://www.admissions.msstate.edu/apply/admission-process/freshman-admissions"
+      ],
+      [
+        "2026–27 tuition and housing estimates",
+        "https://www.admissions.msstate.edu/tuition"
+      ],
+      [
+        "Student financial aid budgets",
+        "https://www.sfa.msstate.edu/cost"
+      ],
+      [
+        "First-year residence rules",
+        "https://www.housing.msstate.edu/current-residents/faqs"
+      ],
+      [
+        "Mathematics Tutoring Lab courses",
+        "https://www.math.msstate.edu/tutoring-lab"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much of the week can you give an employer?",
+        "Mississippi State opens co-ops to all majors. Fall and spring co-ops require at least 16 weeks at 32 to 40 hours a week. If you need time for a course offered only once a year, compare the part-time internship option, typically 15 to 20 hours weekly.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When can you start working?",
+        "Freshman applicants submit a high school transcript through grade eleven and their senior schedule. Once enrolled, students entering as freshmen must complete two MSU semesters before starting a co-op. Transfers need one MSU semester. Both groups need a 2.5 GPA. Mark your earliest eligible term before interviewing.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What happens to a scholarship during work?",
+        "For 2026–27, MSU lists tuition and fees of $11,095 in state and $30,086 out of state. Build a separate work-term budget using your placement address. Ask Financial Aid how a scholarship hold affects your next bill and when you must request reinstatement after returning to classes.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan for a second address",
+        "First-time freshmen generally live in campus residence halls. Before signing a later lease in Starkville, check when your employer expects you on site. Ask Housing how to handle a semester away and when you would need to request a room for your return.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Keep quantitative skills current",
+        "The Mathematics Tutoring Lab supports subjects from business calculus through differential equations. Graduate teaching assistants also help with Mathematica. Before a work term interrupts a sequence, bring a problem that combines several skills and ask which ideas you’ll need to review before the next class.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Use the midterm evaluation",
+        "MSU asks students to set learning objectives, check in midway and complete a final self-evaluation. Pick a skill you can demonstrate twice. For example, ask a supervisor to critique an early project update and then compare it with one you deliver near the end.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take a sample offer to McCain Hall",
+        "Ask the co-op office in 335 McCain Hall to compare an employer’s proposed dates with the work semester. Would a shorter placement fit an internship instead? Bring the next year’s course sequence so you can flag potential scheduling conflicts for your academic advisor.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "176169": {
+    "name": "Northeast Mississippi Community College",
+    "route": "/colleges/mississippi/northeast-mississippi-community-college/",
+    "description": "Compare Northeast Mississippi’s business transfer and technology routes in Booneville. Check tuition by course load, housing, success coaching and net price.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How can a Northeast Mississippi student estimate net price?",
+    "answer": "Use the community college’s official net price calculator for an early estimate, save the inputs and compare the result with its financial-aid information. Ask which books, program supplies or travel costs need separate planning.",
+    "sources": [
+      [
+        "Who should use the net price calculator",
+        "https://www.nemcc.edu/financial-aid/net-price/index.html"
+      ],
+      [
+        "Business transfer and technical pathways",
+        "https://nemcc.edu/admissions/pathways/business/index.html"
+      ],
+      [
+        "New applicant checklist and transcripts",
+        "https://www.nemcc.edu/admissions/apply/new-admit-students/index.html"
+      ],
+      [
+        "Tuition by residency and credit load",
+        "https://www.nemcc.edu/business-office/tuition-and-fees/"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.nemcc.edu/financial-aid/index.html"
+      ],
+      [
+        "Residence halls and vehicle registration",
+        "https://nemcc.edu/housing/index.html"
+      ],
+      [
+        "Success coaching and pathway changes",
+        "https://nemcc.edu/success-center/success-coaching/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which business route fits your goal?",
+        "Northeast’s Business pathway covers the first two years of Mississippi university majors including accounting and banking and finance. Business Management Technology emphasizes practical management, entrepreneurship and technology. Compare the first two semesters side by side. Which classes would carry into the specific bachelor’s degree you might want later?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Watch for two emails",
+        "New applicants receive a checklist from Enrollment before the separate acceptance message. Check the first email for residency documents and arrange for your high school transcript showing graduation or equivalent documentation. Use an email address you’ll still be able to open after your high school account expires.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much does summer change the estimate?",
+        "For 2026–27, Northeast lists $1,915 in Mississippi resident tuition for a regular semester of 12 to 21 hours. Summer uses part-time rates. The calculator targets first-time, full-time students, so price any summer classes separately. Submit the FAFSA to start applying for grants, work-study and loans.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from the hall to the library",
+        "Northeast puts classrooms, the Student Union and Eula Dees Library within a short walk of the residence halls. Test that route during the gap you expect between classes. If you plan to commute to Booneville instead, check the parking decal process and compare travel expenses with a room quote.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What if you change direction?",
+        "Success coaches help students make academic plans and connect to resources. If your interests shift from entrepreneurship to accounting, take your completed courses and two proposed schedules to a meeting. Ask which change must happen before enrollment opens and which decision can wait until you’ve taken another class.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Compare two kinds of office work",
+        "Administrative Office Technology includes business communication and integrated computer applications. Business Management Technology adds a focus on management information and human resources. Ask instructors for an example of a document or spreadsheet graduates prepare in each role. Which assignment would you enjoy improving after a supervisor reviews it?",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Bring a university course list",
+        "Choose one destination and ask an advisor to match the first four semesters of its business degree to the Booneville offerings. Mark any courses with a prerequisite and ask how a change in your work hours would affect the sequence and your tuition category.",
+        [
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "176178": {
+    "name": "Northwest Mississippi Community College",
+    "route": "/colleges/mississippi/northwest-mississippi-community-college/",
+    "description": "Plan for surgical technology at Northwest Mississippi’s Oxford center. Check fall 2027 prerequisites, the ACT requirement, tuition and local library services.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What can I handle locally at Northwest Mississippi’s Oxford center?",
+    "answer": "At the Lafayette-Yalobusha Technical Center on Belk Drive, students can use the library and bookstore and get help from admissions, counseling and financial aid. Oxford also hosts practical nursing and surgical technology. Check the schedule for your own program because the center offers both daytime and evening classes.",
+    "sources": [
+      [
+        "Lafayette-Yalobusha Technical Center services",
+        "https://www.northwestms.edu/about/campuses/lafayette-yalobusha-oxford"
+      ],
+      [
+        "Fall 2027 Surgical Technology pathway",
+        "https://www.northwestms.edu/programs/healthsciences/surgical-technology/"
+      ],
+      [
+        "First-time freshman admission",
+        "https://www.northwestms.edu/admissions/freshman-first-time-student-admissions"
+      ],
+      [
+        "Semester tuition and Business Office locations",
+        "https://www.northwestms.edu/financial-aid/tuition-and-fees"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.northwestms.edu/financial-aid"
+      ],
+      [
+        "Oxford library services and laptop policy",
+        "https://www.northwestms.edu/l/current-students/library/lafayette-yalobusha-learning-resource-center"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which classes belong before clinical training?",
+        "Northwest’s Surgical Technology associate degree combines laboratory instruction with clinical education. Earn at least a C in Anatomy and Physiology I with lab, English Composition I and either College Algebra or Quantitative Reasoning. Completing additional general education classes early can free up time once clinical work begins.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When does an ACT score matter?",
+        "Northwest generally admits first-time freshmen without test scores. Surgical Technology has a separate competitive process and lists a minimum ACT composite of 16 for fall 2027. The Oxford and DeSoto applications are scheduled to open in May 2027. Arrange for all college transcripts to reach Admissions and Records beforehand.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare 14 credits with 15",
+        "The tuition table available in December 2026 lists $180 per credit for one through 14 hours but $1,800 for 15 through 21 in fall or spring. Ask the Oxford Business Office for both totals with fees. File the FAFSA using code 002427 and confirm how your course load affects aid.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can an evening schedule last through graduation?",
+        "The Oxford center at 1310 Belk Drive offers daytime and evening classes. Before promising your employer a fixed schedule, ask which surgical labs require daytime attendance and where students report for clinical assignments. Compare travel to those sites with your usual trip to Belk Drive.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Borrow a laptop without losing a draft",
+        "The Oxford library lends laptops for campus use in order of arrival. You can’t reserve one. Save your work to the U-Drive or a flash drive before restarting or shutting down because local files disappear. Librarians also offer help during registration and clearance.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What does teamwork look like in the operating room?",
+        "Surgical technologists prepare rooms and work closely with surgeons, anesthesia professionals and nurses. Ask instructors how students learn to anticipate what a team needs and communicate clearly under pressure. Request an example of feedback a student might receive after an early lab exercise.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Bring two course plans to Oxford",
+        "Ask a counselor to compare a schedule focused on prerequisites with one that includes more degree requirements. Which courses affect application scoring? Check the projected start of clinical education against your birthday because students must be at least 18 before clinical training begins.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "176239": {
+    "name": "Pearl River Community College",
+    "route": "/colleges/mississippi/pearl-river-community-college/",
+    "description": "Plan a fall start in Pearl River’s Poplarville film program. Compare credentials, transcript requirements, production roles and costs for residents and commuters.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can a Pearl River student learn to budget a film as well as edit one?",
+    "answer": "The Film and Video Technology program starts in fall at the Poplarville campus. Students practice planning a feature-length production, working in different positions on set and editing a short film. Pearl River lists career and technical certificates alongside the applied science associate degree.",
+    "sources": [
+      [
+        "Film and Video Technology credentials and production work",
+        "https://prcc.edu/film-and-video-technology/"
+      ],
+      [
+        "First-time freshman records and deadlines",
+        "https://prcc.edu/future-wildcats/first-time-freshman/"
+      ],
+      [
+        "2026–27 cost estimates and RiverGuide billing",
+        "https://prcc.edu/future-wildcats/admissions/tuition-and-fees/"
+      ],
+      [
+        "Financial aid and Foundation scholarships",
+        "https://prcc.edu/financial-aid/"
+      ],
+      [
+        "Poplarville meal plans",
+        "https://prcc.edu/river-life/student-dining/"
+      ],
+      [
+        "Wildcat Hub student assistance",
+        "https://prcc.edu/the-wildcat-hub-at-prcc-will-offer-one-stop-assistance/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which film credential fits your reel?",
+        "Pearl River offers a career certificate, technical certificate and applied science associate degree in Film and Video Technology. Pick a goal such as editing documentaries. Ask which option gives you enough time to try sound, camera and editing roles and leave with a finished sequence you can show a potential employer.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Did you take college classes in high school?",
+        "Film starts in fall. Pearl River opens applications the previous September. Arrange for a final high school transcript showing graduation. The college already has records for dual enrollment completed through Pearl River, but you’ll need official transcripts from other colleges to add their courses to your record.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a production budget?",
+        "Pearl River’s 2026–27 estimates include $3,700 in tuition and $250 in fees. Ask the department what students spend beyond that on storage drives, supplies and travel. File the FAFSA and look for the Foundation scholarship application under Applications & Surveys on the RiverGuide Student Dashboard.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How will you eat between shoots?",
+        "Poplarville dorm residents have a seven-day meal plan included in room and board. Commuters can buy a plan through the Business Office. Compare cafeteria hours with a typical production day and ask whether crews usually stay near campus or travel to other locations for assignments.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you untangle a billing question?",
+        "Start with the Wildcat Hub if you’re unsure which office can explain a charge. Pull up My Finances in RiverGuide first. If an expected scholarship hasn’t appeared, ask Financial Aid about posting dates and whether there’s a missing document you can provide before classes begin.",
+        [
+          5,
+          1,
+          2,
+          3
+        ]
+      ],
+      "career": [
+        "Look beyond the director’s chair",
+        "The program lists roles ranging from location scout to sound mixer and editor. Try describing how a noisy location could affect each job. Ask faculty how students rotate responsibilities and whether you could keep a location report alongside the finished scene as evidence of your contribution.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What changed between the plan and the cut?",
+        "Ask an instructor to walk through a recent class project from schedule to screening. What did the crew have to simplify to stay within budget? How did the editor deal with missing footage? See whether students get time to revise after a first screening.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "176318": {
+    "name": "Rust College",
+    "route": "/colleges/mississippi/rust-college/",
+    "description": "Explore broadcast and print journalism at Rust College in Holly Springs. Plan for admission records, housing, aid, advising and a first reporting portfolio.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which records should a first-time Rust College applicant request?",
+    "answer": "Ask your high school for an official transcript and request official college records from every institution where you attempted dual enrollment classes. Rust also requires a final school transcript showing your graduation date. Use the admissions checklist for your applicant category to identify the remaining materials.",
+    "sources": [
+      [
+        "First-time applicant records and requirements",
+        "https://rustcollege.edu/admissions/"
+      ],
+      [
+        "Mass communication programs",
+        "https://rustcollege.edu/academics/"
+      ],
+      [
+        "Undergraduate aid budgets for 2026–27",
+        "https://rustcollege.edu/wp-content/uploads/2026/04/2026-2027-UG-Standard-Nine-Month-Cost-of-Attendance-Budget-for-Determining-Financial-Aid.pdf#page=1"
+      ],
+      [
+        "Financial Aid Office and scholarship support",
+        "https://rustcollege.edu/financial-aid/"
+      ],
+      [
+        "Residence Life and campus services",
+        "https://rustcollege.edu/current-students/"
+      ],
+      [
+        "First-year advising and Academic Enrichment Program",
+        "https://rustcollege.edu/student-success-and-persistence-program/"
+      ],
+      [
+        "Career Services Center",
+        "https://rustcollege.edu/career-services-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Tell one story two ways",
+        "Rust College lists broadcast journalism and print journalism under mass communication. Try reporting a Holly Springs event in a short audio piece and a written article. Which facts needed a voice or a sound to make sense? Take both versions to a faculty conversation about choosing a concentration.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which transcripts belong in the file?",
+        "Rust reviews applications as supporting materials arrive. First-time applicants can send official high school work through junior year, followed by a final transcript showing graduation. Request a college transcript for any attempted dual enrollment classes. Leave time to complete the college’s medical report with a licensed physician.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "How much does commuting save?",
+        "Rust’s 2026–27 full-time financial aid budget estimates $26,056 for nine months on campus and $22,786 for students living at home. Transportation rises from $2,115 to $3,168 in the home budget. Replace those estimates with your actual travel costs and ask Financial Aid about FAFSA support and talent scholarships.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where could you record an interview?",
+        "Residence Life lists several halls, including Emma Elzy Living/Learning Residence Hall. Ask which buildings house new students and how to request a room. Walk from a prospective hall to your classes and look for a quiet space where you could record someone with their permission.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Plan for a change of advisors",
+        "First-year students work with Student Success and Persistence advisors. After the first year and selection of a major, a faculty advisor takes over. Bring a list of completed courses and a sample assignment to that meeting. Ask how to balance reporting deadlines with other writing courses.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Prepare a pitch for an internship",
+        "Career Services helps students find internships and refine résumés and cover letters. Bring an opening from a newsroom and a short story you reported. Ask a counselor which part of your application best shows that you can check facts, meet a deadline and accept editing.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Use the enrichment calendar",
+        "Students register for a half credit of Academic Enrichment each semester during their first two years. Ask to see the current list of lectures, exhibitions and performances. Which events could you cover for practice, and how would you arrange an interview without missing the attendance check?",
+        [
+          5
+        ]
+      ]
+    }
+  },
+  "176354": {
+    "name": "Southwest Mississippi Community College",
+    "route": "/colleges/mississippi/southwest-mississippi-community-college/",
+    "description": "Compare management and information systems transfer programs at Southwest Mississippi Community College, including records, full-time charges and housing.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where should Southwest Mississippi applicants ask about admission records?",
+    "answer": "The Office of Admissions checks application documents, maintains records for credit students and determines residency. Tell staff which term and program you plan to enter. They can help distinguish a missing admission document from a request for a copy of your college transcript.",
+    "sources": [
+      [
+        "Office of Admissions and registrar duties",
+        "https://www.smcc.edu/admissionsregistrar/"
+      ],
+      [
+        "Pre-Management AA requirements",
+        "https://www.smcc.edu/program/pre-management/"
+      ],
+      [
+        "Pre-Business and Management Information Systems AA",
+        "https://www.smcc.edu/program/pre-business-computer-management-information-systems/"
+      ],
+      [
+        "2026–27 tuition and fee examples",
+        "https://www.smcc.edu/wp-content/uploads/Tuition-and-Fees-2026-27-including-Policy.pdf#page=1"
+      ],
+      [
+        "Financial Aid Office application guide",
+        "https://smcc.edu/wp-content/uploads/Financial-Aid-Policies-and-Procedures.pdf#page=16"
+      ],
+      [
+        "2026–27 housing instructions",
+        "https://www.smcc.edu/news/housing-applications-2026-2027/"
+      ],
+      [
+        "Library-Learning Resources Center",
+        "https://www.smcc.edu/library/"
+      ],
+      [
+        "Workforce jobs and internships archive",
+        "https://workforce.smcc.edu/jobs-internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two similar business degrees",
+        "Southwest’s pre-management and information systems programs both lay out the first two years of a bachelor’s degree at participating Mississippi institutions. Each Associate of Arts lists six hours of accounting, six of business and six of electives. Start with the electives when checking how your choices differ.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Match your documents to the program",
+        "Both business pathways list a standard or regular high school diploma or qualifying high school equivalency scores. Ask Admissions which records are already on file. If you have studied elsewhere, find out which classes still need review before you register for accounting or math.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Where does the out-of-state difference come from?",
+        "For 2026–27 the college illustrates a 12-to-19-hour semester at $2,460 including course materials and standard fees. Its out-of-state example adds $1,350. Check your residence classification with Admissions and file the FAFSA each year for consideration for federal aid. Budget housing separately.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "Choose the right housing term",
+        "The 2026–27 housing directions point students to Access SW and a separate application with a $150 fee. Verify the session before submitting preferences, particularly if you plan to start during summer. Walk from a prospective room to the library and back between scheduled classes.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Prepare for Public Speaking",
+        "Both programs list SPT 1113. For a presentation about a local employer, try the journals and newspapers at the Library-Learning Resources Center. Look for two accounts of the same business decision and practice explaining to classmates why the authors interpreted it differently.",
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "career": [
+        "What skills appear in local openings?",
+        "Browse Southwest’s workforce jobs and internships archive for examples of entry-level duties. Compare postings that involve supervising a team with those that involve tracking business information. Check dates with employers before applying and bring a list of recurring software skills to an advising meeting.",
+        [
+          7,
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Which university would accept the electives?",
+        "Take one destination university’s degree plan to campus and ask for a side-by-side review of the two associate programs. Which math courses will count there? If you switch from management to information systems after a year, which electives would still advance the bachelor’s degree?",
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "176372": {
+    "name": "University of Southern Mississippi",
+    "route": "/colleges/mississippi/university-of-southern-mississippi/",
+    "description": "Compare biology in Hattiesburg with marine biology at Gulf Park, check Southern Miss transfer courses and plan a visit to the coast or a campus lab.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a teacher tailor a Southern Miss field trip to a coastal topic?",
+    "answer": "Yes. Coastal Explorer lets teachers select three of eight modules for a three-hour visit to the Marine Education Center on Davis Bayou in Ocean Springs. The site includes laboratories, trails and floating classrooms. Coastal reptiles are one possible focus.",
+    "sources": [
+      [
+        "Coastal Explorer field trip choices",
+        "https://www.usm.edu/marine-education-center/coastal-explorer.php"
+      ],
+      [
+        "Marine Biology BS at Gulf Park",
+        "https://www.usm.edu/undergraduate-programs/marine-biology.php"
+      ],
+      [
+        "Transfer records and Mississippi articulation tool",
+        "https://www.usm.edu/undergraduate-admissions/applicants.php"
+      ],
+      [
+        "2026–27 financial aid budgets",
+        "https://www.usm.edu/financial-aid/cost-of-attendance-current-year.php"
+      ],
+      [
+        "Financial aid steps and deadlines",
+        "https://www.usm.edu/financial-aid/"
+      ],
+      [
+        "Housing and Residence Life",
+        "https://www.usm.edu/housing-residence-life/index.php"
+      ],
+      [
+        "University Writing Center appointments",
+        "https://www.usm.edu/writing-center/home.php"
+      ],
+      [
+        "Biological sciences programs and student research",
+        "https://www.usm.edu/undergraduate-programs/biological-sciences.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which campus teaches your kind of biology?",
+        "Southern Miss offers biological sciences options in Hattiesburg and at Gulf Park. The university lists the marine biology BS specifically at Gulf Park. Compare a broad program covering genetics, physiology and ecology with a degree emphasizing ocean ecosystems and the effects of human activity on them.",
+        [
+          7,
+          1
+        ]
+      ],
+      "admission": [
+        "Test a community college science sequence",
+        "Use the Mississippi Articulation and Transfer Tool to compare courses against your preferred major. Look at chemistry and physics in particular, since both programs draw on those sciences. Transfer applicants must send official transcripts from every institution attended after high school to the Office of Admissions.",
+        [
+          2,
+          7,
+          1
+        ]
+      ],
+      "cost": [
+        "Put the right living arrangement on your estimate",
+        "Southern Miss uses different budgets to calculate aid for full-time students. Its 2026–27 on-campus undergraduate example lists $10,794 in tuition for Mississippi residents before other expenses. Check financial aid deadlines and ask about biology scholarships tied to an emphasis, hometown or year of study.",
+        [
+          3,
+          4,
+          7
+        ]
+      ],
+      "daily": [
+        "Plan separate visits to the coast",
+        "A Hattiesburg residence hall tour will tell you little about the trip to a Gulf Park lab. Confirm the campus for each scheduled class before arranging housing. For a school group booking Coastal Explorer, plan a separate journey to the education center in Ocean Springs.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Ask a reader to interpret your results",
+        "For a field report, try giving a tutor your graph and draft conclusion together. Can the reader see how you got from one to the other? The University Writing Center offers individual sessions in Cook Library, Room 112, and streaming appointments through its scheduling system.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Compare faculty research with an internship",
+        "Biological sciences research opportunities extend to students outside Honors. Marine biology faculty study topics from oyster populations to life around shipwrecks. Ask what students do in a faculty project and compare that work with the responsibilities of an intern at a regional agency.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Could you follow one coastal question inland?",
+        "Ask a Hattiesburg advisor which ecology classes could help you investigate how changes upstream affect a bayou. Then ask a Gulf Park faculty member how a marine biology student would approach the same problem. Where would each student gather data and meet a supervisor?",
+        [
+          7,
+          1,
+          0
+        ]
+      ]
+    }
+  }
+}

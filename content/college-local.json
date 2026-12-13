@@ -3150,10 +3150,10 @@
     "source_url": "https://www.uml.edu/engineering/civil-environmental/co-op/"
   },
   "166629": {
-    "heading": "If I miss Five College preregistration at UMass Amherst, can I still request a course?",
-    "text": "Yes. The Five College Interchange office lists a second registration period during add/drop. UMass undergraduates should follow their own campus’s interchange dates when requesting courses at Amherst, Hampshire, Mount Holyoke or Smith. Start with the registration tab on the UMass Amherst interchange page.",
-    "source_label": "UMass Amherst Five College Interchange",
-    "source_url": "https://www.umass.edu/studentsuccess/fivecollegeinterchange"
+    "heading": "Which file should I send when requesting a Five College class through UMass Amherst?",
+    "text": "Save the Course Registration Receipt from SPIRE as a PDF. A screenshot will not do. For a spring 2027 add/drop request, forward the instructor’s full approval email with the receipt to the interchange office. The published window runs from the first day of classes through February 8.",
+    "source_label": "UMass Amherst Five College registration instructions",
+    "source_url": "https://www.umass.edu/studentsuccess/five-college-interchange-registration"
   },
   "166638": {
     "heading": "Where can a UMass Boston commuter check the last shuttle to the Red Line?",
@@ -3315,19 +3315,19 @@
     "heading": "Which parking permit should a Westfield State commuter buy?",
     "text": "Choose a Commuter Lots permit. Westfield State limits commuting students to that permit, so check the university’s parking map before your first class and plan your walk from the lot to your building.",
     "source_label": "Westfield State University parking information",
-    "source_url": "https://www.com.westfield.ma.edu/offices/department-university-police/university-parking-information"
+    "source_url": "https://www.westfield.ma.edu/offices/department-university-police/university-parking-information"
   },
   "168281": {
     "heading": "Can a summer project count toward Wheaton College’s Sophomore Experience in Massachusetts?",
     "text": "Yes. Wheaton says qualifying internships, research and sustained volunteer work can count, including work in the summers before and after sophomore year. Check how your project fits the requirement and review Wheaton Edge funding if you’re planning a summer placement.",
     "source_label": "Wheaton College Massachusetts Sophomore Experience",
-    "source_url": "https://wheatoncollege.edu/academics/the-wheaton-curriculum/sophomore-experience/"
+    "source_url": "https://www.wheatoncollege.edu/academics/the-wheaton-curriculum/sophomore-experience/"
   },
   "168342": {
     "heading": "What does a Williams tutorial meeting look like for the student who isn’t presenting?",
     "text": "You and your tutorial partner meet with the instructor. While one student presents that week’s work, the other offers a critique. Preparation can mean reading a partner’s essay closely enough to challenge an argument or working through the reasoning behind a problem set.",
-    "source_label": "Williams College tutorial handbook",
-    "source_url": "https://catalog.williams.edu/pdf/wms_catalog_2526.pdf#page=24"
+    "source_label": "Williams tutorial format and sample courses",
+    "source_url": "https://www.williams.edu/academics/undergraduate-study/tutorials/"
   },
   "168421": {
     "heading": "Will my WPI Interactive Qualifying Project have to be in my major?",
@@ -3390,10 +3390,10 @@
     "source_url": "https://www.glenoaks.edu/programs-training/academic-programs/agriculture/agricultural-equipment-technology-certificate.php"
   },
   "169983": {
-    "heading": "How long are the work and class blocks in Kettering’s co-op schedule?",
-    "text": "Kettering’s catalog lays out 11-week academic terms alternating with 12-week work terms at an approved employer. Use those blocks when planning a lease or commute in Flint, especially if your employer is based away from campus.",
-    "source_label": "Kettering University co-op catalog",
-    "source_url": "https://catalog.kettering.edu/undergrad/cooperative-experiential-education/cooperative-experiential-education.pdf#page=1"
+    "heading": "How long are classes and co-op rotations at Kettering?",
+    "text": "Plan on roughly three months at a time. Kettering’s catalog describes 11 weeks of classes alternating with 12 weeks of work. Its co-op overview describes 11-week work rotations. Confirm start and end dates with your employer and co-op coach before signing a lease.",
+    "source_label": "Co-op and Career Design catalog",
+    "source_url": "https://catalog.kettering.edu/undergrad/cooperative-experiential-education/"
   },
   "169992": {
     "heading": "Do Gogebic ski area management students train at Mt. Zion before their resort internship?",
@@ -3439,8 +3439,8 @@
   },
   "173045": {
     "heading": "What does Augsburg need for a StepUP application?",
-    "text": "Students seeking a place in StepUP apply to Augsburg and complete a separate recovery program application. For StepUP, ask two people who know your recovery history to write recommendations. Include your latest discharge summary if it applies to you. If getting to Minneapolis for the program interview is difficult, ask to meet by phone or video.",
-    "source_label": "Augsburg University StepUP application instructions",
+    "text": "If you plan to attend Augsburg, apply to the university and StepUP in parallel. StepUP asks for two recommendations from people familiar with your recovery program, including the recommended continuing care plan, and your latest treatment or aftercare discharge summary if applicable. Ask about a phone or online interview if needed. Students at other colleges may also participate.",
+    "source_label": "StepUP application and interview instructions",
     "source_url": "https://www.augsburg.edu/college-recovery-program/admission-requirements/how-to-apply/"
   },
   "173203": {
@@ -3530,8 +3530,8 @@
   "174251": {
     "heading": "What records should a descendant gather for the Morris American Indian tuition waiver?",
     "text": "The Morris application asks direct descendants for evidence linking them to a tribally verified enrolled member and evidence of that person’s enrollment. The form gives enrolled members a separate way to document their own membership. Review the form’s definitions for federally recognized tribes, Alaska Native villages and Canadian First Nations before choosing which documents to submit.",
-    "source_label": "University of Minnesota Morris American Indian tuition waiver application",
-    "source_url": "https://onestop.morris.umn.edu/sites/onestop.morris.umn.edu/files/forms/American%20Indian%20Tuition%20Waiver%20Application.pdf#page=2"
+    "source_label": "American Indian tuition waiver eligibility and application",
+    "source_url": "https://morris.umn.edu/costs-aid/financial-aid/grants-waivers/american-indian-tuition-waiver"
   },
   "174428": {
     "heading": "Where should visitors park for Normandale’s Japanese Garden?",
@@ -3541,9 +3541,9 @@
   },
   "174844": {
     "heading": "Can a first-year St. Olaf student apply to the Public Affairs Conversation before declaring a major?",
-    "text": "Yes. St. Olaf invites incoming first-year students to apply regardless of their planned major. If you’re still weighing fields, use the program’s application page to see how to fit the conversation into your first-year course plans.",
-    "source_label": "St. Olaf Public Affairs Conversation application",
-    "source_url": "https://wp.stolaf.edu/pacon/program-application/"
+    "text": "Yes. St. Olaf invites incoming first-year students to apply regardless of their planned major. If you’re still weighing fields, use the program overview to see how to fit the conversation into your first-year course plans.",
+    "source_label": "Public Affairs Conversation eligibility",
+    "source_url": "https://wp.stolaf.edu/pacon/"
   },
   "174899": {
     "heading": "Where is St. Scholastica’s Health Science Center in Duluth?",
@@ -3565,7 +3565,7 @@
   },
   "175272": {
     "heading": "When do new Winona State students get instructions for the eWarrior laptop program?",
-    "text": "Winona State says new and transfer students receive eWarrior information when they attend orientation. Watch for those instructions when you plan your first semester so you know how to get the laptop and which campus support location applies.",
+    "text": "New and transfer students get eWarrior information and laptop pickup instructions at group registration. If you skip group registration, contact Winona State’s Technical Support Center for instructions. Check the campus devices page for the support location that serves your campus.",
     "source_label": "Winona State campus devices",
     "source_url": "https://www.winona.edu/student-life/support/tech-support/campus-devices/"
   },
@@ -3583,9 +3583,9 @@
   },
   "175430": {
     "heading": "Where can a Blue Mountain Christian student find academic support?",
-    "text": "Begin with the university’s Academic Support Services page and identify the service that fits the current barrier. Contact the listed office early, then ask what preparation or appointment steps will make the first meeting useful.",
-    "source_label": "Blue Mountain Christian University academic support services",
-    "source_url": "https://bmc.edu/academic-support-services"
+    "text": "The Teaching and Learning Center offers free tutoring in specific subjects and academic coaching. For help choosing courses, start with the faculty advisor assigned to you when you enroll in a degree program. Student Success can also help you request a degree audit.",
+    "source_label": "Academic advising and learning support",
+    "source_url": "https://www.bmc.edu/academic-support-services"
   },
   "175519": {
     "heading": "How do I find the right application packet for a Coahoma health program?",
@@ -3614,8 +3614,8 @@
   "175652": {
     "heading": "Where do East Mississippi culinary students take their kitchen labs?",
     "text": "Chef instructors teach the hands-on labs at the Lion Hills Center in Columbus. The program covers baking and pastry as well as American, international and classical cooking. Students looking for a shorter route can review the one-year food preparation certificate sequence.",
-    "source_label": "East Mississippi Community College Lion Hills culinary arts",
-    "source_url": "https://w.eastms.edu/locations/lion-hills/education-programs/culinary-arts.html"
+    "source_label": "Lion Hills culinary programs and location",
+    "source_url": "https://lionhills.eastms.edu/education-programs/culinary-arts/"
   },
   "175786": {
     "heading": "Can the public buy meat from Hinds’ instructional program in Raymond?",
@@ -3684,10 +3684,10 @@
     "source_url": "https://www.mvsu.edu/prospective-students/admissions"
   },
   "176053": {
-    "heading": "Where does a Mississippi College student request disability support?",
-    "text": "Start with Mississippi College’s Student Disabilities page within its counseling office. Review the published process, gather current documentation and ask how approved accommodations are communicated before relying on an instructor-level arrangement.",
-    "source_label": "Mississippi College student disabilities",
-    "source_url": "https://www.mc.edu/offices/counseling/student-disabilities"
+    "heading": "How do I request classroom accommodations at Mississippi Christian University?",
+    "text": "Start with Accessibility Services. Use the registration link for an initial accommodation request. If you already have approvals, look for the separate accommodation letter request and confirm how your instructors will receive the letters for this term.",
+    "source_label": "Mississippi Christian University Accessibility Services",
+    "source_url": "https://www.mc.edu/offices/accessibility-services/"
   },
   "176071": {
     "heading": "Can a shipbuilding apprenticeship in Pascagoula count toward an MGCCC degree?",
@@ -3704,8 +3704,8 @@
   "176169": {
     "heading": "How can a Northeast Mississippi student estimate net price?",
     "text": "Use the community college’s official net price calculator for an early estimate, save the inputs and compare the result with its financial-aid information. Ask which books, program supplies or travel costs need separate planning.",
-    "source_label": "Northeast Mississippi Community College net price calculator",
-    "source_url": "https://www.nemcc.edu/about/student-consumer-info/netprice/index.html"
+    "source_label": "Who should use the net price calculator",
+    "source_url": "https://www.nemcc.edu/financial-aid/net-price/index.html"
   },
   "176178": {
     "heading": "What can I handle locally at Northwest Mississippi’s Oxford center?",
@@ -3720,15 +3720,15 @@
     "source_url": "https://prcc.edu/film-and-video-technology/"
   },
   "176318": {
-    "heading": "Where should a prospective Rust College student begin?",
-    "text": "Start on Rust College’s official admissions page and review the current application path before sending records. Confirm your applicant type and entry term so transcripts, references or other materials reach the correct review.",
-    "source_label": "Rust College admissions",
-    "source_url": "https://www.rustcollege.edu/prospective-students/apply-to-rust/admissions/"
+    "heading": "Which records should a first-time Rust College applicant request?",
+    "text": "Ask your high school for an official transcript and request official college records from every institution where you attempted dual enrollment classes. Rust also requires a final school transcript showing your graduation date. Use the admissions checklist for your applicant category to identify the remaining materials.",
+    "source_label": "First-time applicant records and requirements",
+    "source_url": "https://rustcollege.edu/admissions/"
   },
   "176336": {
-    "heading": "How does a Southeastern Baptist student request disability accommodations?",
-    "text": "Use the college’s official disability-accommodations page and contact the responsible office before classes become difficult. Prepare documentation that explains the current functional barrier, then ask how approved supports are activated each term.",
-    "source_label": "Southeastern Baptist College disability accommodations",
+    "heading": "How should I start a conversation about disability accommodations at Southeastern Baptist College?",
+    "text": "Review the college’s accessibility policy, then ask Accessibility Services how to request an accommodation. Describe the barrier you face in a particular class or campus space. Ask what documentation the college needs and how instructors will learn about approved changes.",
+    "source_label": "Southeastern’s policy on disability access",
     "source_url": "https://southeasternbaptist.edu/disability-accommodations-wordpress-elementor/#disability"
   },
   "176354": {

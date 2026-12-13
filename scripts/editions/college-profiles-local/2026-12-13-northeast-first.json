@@ -1,0 +1,967 @@
+{
+  "164988": {
+    "name": "Boston University",
+    "route": "/colleges/massachusetts/boston-university/",
+    "description": "Map Boston University’s Kilachand seminars, shared housing and Keystone Project onto your major, then compare aid and summer internship funding.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "When should a BU Kilachand student start thinking about the Keystone Project?",
+    "answer": "Start exploring it in your first year. Kilachand encourages early planning, and students finish the project by the end of senior year. It can take the form of research, a creative work or an invention. Read the project guide before narrowing your idea to one format.",
+    "sources": [
+      [
+        "Keystone Project planning and funding",
+        "https://www.bu.edu/khc/for-current-students/keystone-project/"
+      ],
+      [
+        "Kilachand curriculum",
+        "https://www.bu.edu/khc/academics-community/curriculum/"
+      ],
+      [
+        "Applying to Kilachand",
+        "https://www.bu.edu/khc/admissions/"
+      ],
+      [
+        "Kilachand housing, advising and BU Hub credit",
+        "https://www.bu.edu/khc/about/faqs/"
+      ],
+      [
+        "Undergraduate cost of attendance",
+        "https://www.bu.edu/finaid/undergraduate-students/undergraduate/"
+      ],
+      [
+        "BU Promise and aid applications",
+        "https://www.bu.edu/admissions/tuition-aid/financial-aid/"
+      ],
+      [
+        "Kilachand Internship Program",
+        "https://www.bu.edu/khc/for-current-students/kilachand-internship-program/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where will honors courses fit?",
+        "Kilachand students earn their degrees through another BU school or college. Honors courses generally count toward the BU Hub, the university’s general education program, and rarely cover major requirements. Put a seminar in each first-year term and add the writing studios before seeing how much space remains for electives.",
+        [
+          1,
+          3
+        ]
+      ],
+      "admission": [
+        "Two decisions on one application",
+        "Choose the school that offers your intended degree on BU’s Common Application or QuestBridge application. Complete the additional essay for Kilachand consideration. BU reviews the honors application only after admission to your chosen school, so consider whether you would still want that degree program without Kilachand.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Build a residential budget",
+        "For 2026–27 BU estimates $98,419 for a resident on its standard undergraduate budget, including $20,740 for housing and food. First-time, first-year U.S. citizens and permanent residents should submit both the FAFSA and CSS Profile by their deadlines for the BU Promise. Separate work-study earnings from grants when estimating the first payment.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "How far is your first class from Kilachand Hall?",
+        "First-year honors students share dedicated floors in Kilachand Hall. Walk from there to the building where your major holds introductory classes. In later years, students who want to keep living with honors classmates can also look into Kilachand House, a brownstone on Bay State Road.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Try out an idea in a small group",
+        "Kilachand limits first-year seminars and Writing Studios to 15 students apiece. Use a one-on-one writing tutorial to work through a paper inspired by a cultural event. If the topic takes you outside your intended major, ask a Kilachand advisor which courses could help you explore it.",
+        [
+          1,
+          3
+        ]
+      ],
+      "career": [
+        "Find a summer partner before seeking funding",
+        "The selective Kilachand Internship Program supports summer work with organizations pursuing goals such as environmental justice. Students can apply after their first year. Discuss duties with a potential supervisor early enough to get a letter of support and explain how your work would contribute to the organization’s goals.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What did a senior need to get started?",
+        "Watch a past Keystone Symposium presentation before meeting a student ambassador. Ask how the student found a faculty advisor and which upper-level classes proved useful. If your own idea needs equipment or materials, ask when students on your proposed project pathway submit budget requests to Kilachand.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "165015": {
+    "name": "Brandeis University",
+    "route": "/colleges/massachusetts/brandeis-university/",
+    "description": "Compare Brandeis community engagement courses with the Scholars Program, plan a Waltham commute and check housing rules, aid forms and internship funding.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I apply to be a Community Engaged Scholar at Brandeis if I haven’t picked a major?",
+    "answer": "Yes. Brandeis opens the Community Engaged Scholars Program to students in any major. On the undergraduate application, indicate that you’d like to be considered for a Scholars Program and select Community Engaged Scholars. The program brings students together around community service, civic engagement and research connected to community needs.",
+    "sources": [
+      [
+        "Community Engaged Scholars requirements",
+        "https://www.brandeis.edu/admissions/academics/scholars/community-engaged.html"
+      ],
+      [
+        "COMPACT course examples",
+        "https://www.brandeis.edu/compact/resources/curricular.html"
+      ],
+      [
+        "First-year application materials",
+        "https://www.brandeis.edu/admissions/apply/application-process/first-year.html"
+      ],
+      [
+        "Undergraduate tuition and living expenses",
+        "https://www.brandeis.edu/student-financial-services/tuition-calculator/"
+      ],
+      [
+        "Applying for Brandeis financial aid",
+        "https://www.brandeis.edu/student-financial-services/financial-aid/apply/index.html"
+      ],
+      [
+        "First-year housing and exemptions",
+        "https://www.brandeis.edu/dcl/housing-on-campus/new-first-year/index.html"
+      ],
+      [
+        "Brandeis Undergraduate Guided Study",
+        "https://www.brandeis.edu/academic-services/peer-support/bugs/index.html"
+      ],
+      [
+        "World of Work fellowships",
+        "https://www.brandeis.edu/hiatt/experience/wow/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "One course or a longer commitment?",
+        "Try community engagement through a class such as Our Local Waterways or Community Engagement Through Music. For sustained work with a cohort, Community Engaged Scholars complete an introductory course, two electives, 150 hours of service or related engagement and a capstone. Completion earns a notation on the transcript.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Who can speak to your work?",
+        "First-year applicants using the Common or Coalition Application should arrange recommendations from a school official and a core academic teacher. Brandeis considers both academic achievement and service when selecting Scholars. Use the activities section to describe what a community partner asked you to do and how your responsibilities grew.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Price a first-year double",
+        "Brandeis lists 2026–27 full-time tuition at $73,080. Add $11,560 for a first-year double and $8,700 for the listed residential meal plan before fees and supplies. Indicate your intent to seek aid on the admission application. U.S. citizens and permanent residents seeking institutional need-based aid should complete both the FAFSA and Faye.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you commute from home?",
+        "Starting in fall 2027, Brandeis expects entering first-year students to live on campus for two full academic years. To commute, request an exemption in MyHousing before the first-year housing application deadline. Test the trip between home, campus and a possible service site in Waltham before making that choice.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Work through a difficult concept with a peer",
+        "Brandeis Undergraduate Guided Study offers individual and small-group tutoring, with in-person and Zoom options. If your volunteer shift ends just before a session, ask about meeting online. Bring a practice problem that illustrates where you get stuck so your tutor can explain the underlying concept.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can you afford an unpaid internship?",
+        "Scholars can complete the capstone through an internship or a course. For an unpaid placement, check the competitive World of Work fellowships. The 2026–27 academic-year opportunities focus on selected arts, humanities and culture internships. Check your particular position and term before counting on that income.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "How does a Waltham partner shape the project?",
+        "Ask a Scholar to describe one change a local organization requested during a project. Then ask how students record hours and keep a commitment going through exams. Bring a course from COMPACT’s list and find out whether it would count as one of the two Scholars electives.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "165024": {
+    "name": "Bridgewater State University",
+    "route": "/colleges/massachusetts/bridgewater-state-university/",
+    "description": "Compare Bridgewater State’s flight training and aviation management options, budget for flight fees and test the trip to New Bedford Regional Airport.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do Bridgewater State flight students need transportation to New Bedford?",
+    "answer": "Yes. Bridgewater State requires flight students to arrange their own transportation to the Aviation Training Center at New Bedford Regional Airport. The university puts the drive at about half an hour from the main campus. Leave room for that trip when planning campus classes and flight training on the same day.",
+    "sources": [
+      [
+        "Flight fees, travel and equipment",
+        "https://www.bridgew.edu/department/aviation-science/flight-training"
+      ],
+      [
+        "Aviation Science concentrations and certificates",
+        "https://www.bridgew.edu/department/aviation-science"
+      ],
+      [
+        "Financial aid and net price tools",
+        "https://www.bridgew.edu/cost-aid"
+      ],
+      [
+        "Aviation internships and co-ops",
+        "https://www.bridgew.edu/department/aviation-science/beyond-the-classroom"
+      ],
+      [
+        "First-year application checklist",
+        "https://www.bridgew.edu/admissions/undergraduate/first-year-applicants"
+      ],
+      [
+        "Aviation degrees and student groups",
+        "https://www.bridgew.edu/academics/majors-minors-undergraduate/aviation-science"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather fly or run airport operations?",
+        "Aviation management emphasizes the business of air transportation. Flight training pairs coursework with time in aircraft and prepares students for work including flight instruction. Bridgewater allows students to pursue both concentrations. Ask how that combination would affect graduation timing, especially if dispatch certification also interests you.",
+        [
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "Separate the application from the first lesson",
+        "First-year applicants can use Bridgewater’s online form or the Common Application and have a counselor send official high school transcripts. The university treats essays and recommendations as optional. Flight students also need an FAA medical certificate before their first lesson. Ask the department when to begin that process.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "What could raise your flight bill?",
+        "Bridgewater estimates training fees separately from regular tuition and fees. The figures reflect average training time, so additional hours could change your budget. Bring the flight course estimates and the required equipment list to Financial Aid. Ask how much of the first semester’s expense grants or waivers could cover.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Test the drive in both directions",
+        "A round trip from Bridgewater to the Aviation Training Center could take about an hour of driving alone. Even if you live on campus, plan how you’ll reach New Bedford Regional Airport. Time the return trip to an afternoon lecture and leave space for parking and walking to class.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Meet students from both concentrations",
+        "The Aviation Flight Team and Women in Aviation chapter welcome involvement from management and flight students. Ask members how meeting times fit around off-campus lessons. If the trip regularly conflicts with an activity you care about, bring that calendar to a faculty member when planning your schedule.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "A semester away or three alternating terms?",
+        "Aviation internships usually take one semester, while co-ops span three alternating semesters. Previous participants have worked with Cape Air and the Massachusetts Port Authority. Ask which assignments involved airport operations and how returning students kept up with courses offered only during particular terms.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "What happens when weather disrupts the week?",
+        "Ask whether your visit can include the simulator lab in New Bedford. Bridgewater uses the devices to recreate weather and air traffic conditions. Have an instructor walk you through a recent disrupted week. Which lessons moved to the lab, and how did students reschedule time in aircraft?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "165529": {
+    "name": "Curry College",
+    "route": "/colleges/massachusetts/curry-college/",
+    "description": "Compare Curry College’s exploratory health options, PAL fees and scholarships, Mattapan shuttle times and internship requirements in Milton.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does applying to Curry College also put me in consideration for PAL?",
+    "answer": "No. First-year students who want to join the Program for Advancement of Learning apply to both Curry and PAL. Send diagnostic testing directly to the PAL Learning Center, along with an IEP, 504 plan or equivalent if available. The supplementary questionnaire is optional and space is limited.",
+    "sources": [
+      [
+        "PAL application materials and fees",
+        "https://www.curry.edu/academics/program-for-advancement-of-learning/pal-admission/apply---pal"
+      ],
+      [
+        "Exploratory Health Professions Program",
+        "https://www.curry.edu/academics/undergraduate-degrees-and-programs/school-of-nursing-and-health-sciences/exploratory-health-professions-program"
+      ],
+      [
+        "Transfer admission and credit evaluation",
+        "https://www.curry.edu/admission-and-aid/undergraduate-admission/apply/transfer-student-admission"
+      ],
+      [
+        "PAL admission and financial aid",
+        "https://www.curry.edu/academics/program-for-advancement-of-learning/pal-admission"
+      ],
+      [
+        "PAL scholarships for current students",
+        "https://www.curry.edu/academics/program-for-advancement-of-learning/pal-admission/pal-scholarships"
+      ],
+      [
+        "Campus and Mattapan shuttles",
+        "https://www.curry.edu/about-us/our-campus/shuttle-services-and-schedules"
+      ],
+      [
+        "First-year advising timeline",
+        "https://www.curry.edu/academics/academic-student-resources/academic-advising"
+      ],
+      [
+        "Internships for academic credit",
+        "https://www.curry.edu/academics/academic-student-resources/career-and-experiential-learning/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How far does the first year take you toward nursing?",
+        "Students selected for Exploratory Health Professions take both semesters of anatomy and physiology plus Chemical Concepts. They can choose a major at the end of the year. Nursing depends on space and science prerequisites. Consider whether you would also be happy studying public health and wellness or biology if nursing fills up.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check where prior coursework counts",
+        "Curry’s transfer Fast App pairs an admission offer with a tentative credit evaluation and a merit scholarship award. If you’ve already taken a lab science, bring the syllabus to a transfer counselor. Ask which requirement the course satisfies and whether a department still needs to review the lab.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget separately for PAL",
+        "For 2026–27 Curry lists a fee of $8,980 for PAL 1190 and 1200 in addition to tuition. Ask which course you would take and when the fee is due. Current full-time PAL students can apply for program scholarships. Build your first-year budget using only assistance confirmed in your offer.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Check the last ride back to Mattapan",
+        "The C runs in both directions around Curry’s Milton campus on weekdays. Getting back to the MBTA takes a different shuttle. In December 2026 Curry lists the last departure from campus for Mattapan at 6:30 p.m. Check the current timetable before signing up for an evening club or lab.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Save time for health workshops",
+        "Curry offers a chance to meet an advisor about your first schedule before summer orientation. Ask where the exploratory program’s workshops fit among your science classes and PAL meetings. If you want to meet students further along in a major, ask your advisor which extracurricular groups they join.",
+        [
+          6,
+          1,
+          3
+        ]
+      ],
+      "career": [
+        "Get a site reviewed before accepting",
+        "Curry lists 30 credits and a cumulative GPA of at least 2.50 among its academic internship prerequisites. Show your faculty internship supervisor a description of the work you’d do at a health organization. They can assess whether the site qualifies and explain the assignments your department expects.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Bring two possible second-year schedules",
+        "Visit the Learning Commons and Science and Research Center. Ask an advisor to show you how your second fall would look in biology and in public health. Which lab would you need next in each case? Where would you have room for an elective or a regular PAL appointment?",
+        [
+          1,
+          6,
+          3
+        ]
+      ]
+    }
+  },
+  "165574": {
+    "name": "Dean College",
+    "route": "/colleges/massachusetts/dean-college/",
+    "description": "Plan a Dean College dance audition in Franklin, compare BA and BFA schedules, and weigh commuter expenses, tutoring and internships in the arts.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Will Dean College judge my dance audition differently if I choose the BA?",
+    "answer": "The Palladino School of Dance uses the same standard across its degree plans. Expect about four hours for a live audition, with ballet, modern and jazz in a class setting. Tap is optional. You don’t need to prepare a solo.",
+    "sources": [
+      [
+        "Palladino dance audition format",
+        "https://admission.dean.edu/portal/audition_dance"
+      ],
+      [
+        "Admission and audition sequence",
+        "https://www.dean.edu/admissions/apply-now/first-time-college-students/application-process/auditions-for-dance-and-theatre/"
+      ],
+      [
+        "Dance BA and BFA comparison",
+        "https://www.dean.edu/news-events/dean-college-blog/story/dance-degrees-ba-versus-bfa/"
+      ],
+      [
+        "BFA tracks in dance",
+        "https://www.dean.edu/academics/majors-degrees/dance-bfa/"
+      ],
+      [
+        "2026–27 resident and commuter expenses",
+        "https://www.dean.edu/cost-aid/tuition-aid/additional-fees-to-consider/"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.dean.edu/cost-aid/applying-for-financial-aid/"
+      ],
+      [
+        "Franklin transportation options",
+        "https://www.dean.edu/student-life/student-transportation/"
+      ],
+      [
+        "Morton Family Learning Center tutoring",
+        "https://www.dean.edu/support-success/student-services-resources/learning-support-services/tutoring-services/"
+      ],
+      [
+        "Internship requirements and past placements",
+        "https://www.dean.edu/support-success/career-planning-internships/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you do with more electives?",
+        "The BA leaves more room to combine dance with business or education. That flexibility could help if you hope to open a studio. The BFA devotes more classes to technique or choreography. BFA applicants choose between performance and choreography before auditioning, so talk with faculty about both tracks early.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "Finish the application before audition day",
+        "Complete Dean’s admission application before you audition. Bring a full-length photograph of yourself alone in a dance pose and a one-page résumé covering your goals, schooling and last four years of training. Include studios and instructors. Admissions reviews the faculty evaluation with your academic record, so expect the decision later.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What would you actually pay to commute?",
+        "Dean’s 2026–27 budgets put tuition at $49,444 for both groups. The resident budget adds $13,440 for standard housing and $7,968 for unlimited dining. The commuter budget includes a $3,000 living allowance as an estimated expense. Substitute your own costs and use FAFSA code 002144 to request aid consideration.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Try the trip after rehearsal",
+        "The Franklin/Dean College commuter rail stop connects to Boston’s South Station. Walk from the studio to the platform and compare evening departures with a typical rehearsal release time. For errands with friends, Dean lists free GATRA GO UNITED rides to local shopping and entertainment, with three passengers per trip at most.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Keep up with the business side of dance",
+        "If you pair dance with business, the Morton Family Learning Center offers free peer tutoring in subjects including economics. Students can book a session, drop in or use online tutoring. Before a concert week, try working through a problem set with a tutor while your afternoons are still open.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "Where could an internship take you?",
+        "Bachelor’s students take a one-credit preparation course before at least one three-credit internship. Dean lists Boston Ballet and Beth Walsh Dance Centre among past placements. Ask what interns actually did at each site and whether the work was paid. An administrative role might suit a future studio owner especially well.",
+        [
+          8
+        ]
+      ],
+      "visit": [
+        "Ask to see a production week",
+        "Bring a sample week from each degree to a conversation with a dancer. Where do extra rehearsals fit? Ask a choreography student who recruits performers and arranges rehearsal space. Then ask a BA student which non-dance class has been hardest to fit around studio commitments.",
+        [
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "165671": {
+    "name": "Emmanuel College",
+    "route": "/colleges/massachusetts/emmanuel-college/",
+    "description": "Explore biology at Emmanuel College in Boston, including Fenway cross-registration, transfer credit, commuting costs and how to get internship credit.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How soon can I take a course at another Colleges of the Fenway campus?",
+    "answer": "Emmanuel students can cross-register starting in their second semester, with a limit of two courses per term. Registration usually opens the week after Emmanuel’s priority registration. Keep a backup course in your schedule until you know you have a seat.",
+    "sources": [
+      [
+        "Colleges of the Fenway cross-registration",
+        "https://www.emmanuel.edu/academics/academic-support/registrar/resources/transfer-credit/colleges-fenway-cross-registration"
+      ],
+      [
+        "Biology major and minor",
+        "https://www.emmanuel.edu/academics/academic-study/schools/school-science-health/undergraduate-programs/biology/biology"
+      ],
+      [
+        "Transferology and official course evaluations",
+        "https://www.emmanuel.edu/academics/academic-support/registrar/resources/transfer-credit/which-courses-will-transfer"
+      ],
+      [
+        "Undergraduate tuition and expenses",
+        "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-tuition-aid/tuition-fees"
+      ],
+      [
+        "Financial aid and billing calendar",
+        "https://www.emmanuel.edu/admissions-aid/undergraduate/undergraduate-tuition-aid/important-dates-deadlines"
+      ],
+      [
+        "Parking rules and MBTA access",
+        "https://www.emmanuel.edu/about/where-we-are/offices-resources/parking"
+      ],
+      [
+        "Commuter lounge and student association",
+        "https://careercenter.emmanuel.edu/commuter-students/"
+      ],
+      [
+        "Academic Resource Center math and science help",
+        "https://www.emmanuel.edu/academics/academic-support/academic-resources/academic-resource-center/academic-assistance/peer-tutoring-study-groups/math-science-assistance"
+      ],
+      [
+        "Internship credit and HireSaints approval",
+        "https://careercenter.emmanuel.edu/resources/earning-credit-for-your-internship/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much biology will fit alongside another major?",
+        "Emmanuel offers biology as both a major and a minor. Biology majors begin research through a first-year course and can pursue further work with faculty. If you want a different major, ask whether the minor would get you into the research courses you want and which prerequisites would take priority over a Fenway elective.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Distinguish two ways to earn credit in the Fenway",
+        "A class you took at a partner college before joining Emmanuel goes through transfer review. A class taken through cross-registration counts toward your Emmanuel GPA. Check earlier classes in Transferology. Missing entries mean the courses haven’t been evaluated yet. Emmanuel provides official evaluations after acceptance.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Build a Boston budget for both living arrangements",
+        "For 2026–27 Emmanuel lists $52,000 in tuition and $19,864 for a standard double with meals. Commuters still pay the activity and wellness fees. Price housing, meals and transit together if you’ll live off campus. Check the FAFSA priority date for your entry year and compare the two budgets after grants.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the trip across campuses",
+        "Emmanuel recommends transit because parking is limited. Start at the Green Line’s Fenway stop, walk to your first Emmanuel classroom and then continue to a potential class at Simmons or MassArt. Try that second walk within the passing time on your schedule, especially if you have a lab immediately afterward.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Turn a long break into a study session",
+        "The Commuter Student Association can help you find events between classes. Locate the Commuter Lounge and ask about lockers for days when you’re carrying lab supplies. The Academic Resource Center lists individual math and science appointments and tutor-led study groups. See which option meets during your longest break.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Work backward from the course add deadline",
+        "Emmanuel’s biology program names Boston Children’s Hospital among possible internship sites. To earn credit, enroll in your department’s internship course. Secure the position and submit the HireSaints form by the term’s course add deadline. Your internship instructor reviews the placement, so discuss duties with them before committing.",
+        [
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "What if the host campus posts grades late?",
+        "Bring a potential cross-registered course to the registrar and ask how it would satisfy your major. Emmanuel cautions that a host college’s grading calendar can complicate graduation in the final term. Ask an advisor which earlier semester would leave time to make another choice if the class fills.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "166513": {
+    "name": "University of Massachusetts-Lowell",
+    "route": "/colleges/massachusetts/university-of-massachusetts-lowell/",
+    "description": "Explore civil engineering at UMass Lowell with a look at co-op timing, transfer records, commuter costs and the trip between North and South campuses.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Whom should a UMass Lowell civil engineering student contact about co-op?",
+    "answer": "Start with the College of Engineering’s assistant director for co-op listed on the Civil and Environmental Engineering site. The department also points to the campus Professional Co-op Program. Reach out before setting your semester plan so you can ask how a placement fits with required civil engineering courses.",
+    "sources": [
+      [
+        "Civil and environmental engineering co-op tracks",
+        "https://www.uml.edu/engineering/civil-environmental/co-op/"
+      ],
+      [
+        "Civil engineering degree and senior project",
+        "https://www.uml.edu/engineering/civil-environmental/programs-of-study/undergrad/civil-engineering-major.aspx"
+      ],
+      [
+        "Transfer application and transcript rules",
+        "https://www.uml.edu/admissions/transfers/transfer-application-package.aspx"
+      ],
+      [
+        "Undergraduate aid budgets for 2026–27",
+        "https://www.uml.edu/thesolutioncenter/financial-aid/apply/undergrad-coa-odd-year.aspx"
+      ],
+      [
+        "Daytime shuttle routes",
+        "https://www.uml.edu/student-services/transportation-services/day-shuttle/"
+      ],
+      [
+        "Peer tutoring schedules and requests",
+        "https://www.uml.edu/class/Tutoring/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you change at a busy intersection?",
+        "Imagine a crossing where rainwater collects and pedestrians have trouble getting across. Would you rather redesign the traffic flow or investigate drainage and the soil underneath? Lowell’s civil engineering degree covers transportation, geotechnical, structural and environmental work. The senior project brings those interests to a problem facing a community.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Account for every college transcript",
+        "If all your college classes took place during high school, apply as a first-year student and send official college transcripts after admission for credit review. Transfer applicants need each college registrar to send its own record, even when a later transcript shows the earlier credits. Flag any math courses that could affect your starting point.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the months away from class",
+        "Lowell’s 2026–27 financial aid budget for full-time Massachusetts undergraduates estimates $23,520 for commuters and $29,720 for students living off campus. Housing and food account for the difference. Before signing a lease, ask the aid office how a six-month placement would affect your award and whether you would need to budget for two locations.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the trip from the train",
+        "LRTA Route 20 links the Lowell Train Station at Kennedy Center with North Campus. If your next class meets on South Campus, test the Blue Line shuttle as well. The usual daytime interval of 10 to 15 minutes tells you how often buses leave. Allow extra time to ride and walk.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a study partner between classes",
+        "Check the live CLASS tutoring schedule for a drop-in session before your ride home. Peer tutors have already succeeded in the subjects they teach. Bring your attempt at a calculation and point out where the units stopped making sense. Use the request form if your course is missing.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which half of the year can you work?",
+        "Civil and environmental engineering students can apply for co-op as sophomores. The department describes two full-time tracks, July through December after sophomore year or January through June after the first junior semester. Put both on your degree plan and check when you can take the next required lab.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a community project",
+        "Ask a senior to show you an early drawing and the final design from a capstone. What did community feedback change? Find out which decisions students made themselves and whether experience from a co-op helped them explain a technical compromise to a resident.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "166629": {
+    "name": "University of Massachusetts-Amherst",
+    "route": "/colleges/massachusetts/university-of-massachusetts-amherst/",
+    "description": "Build an interdisciplinary plan at UMass Amherst, from the BDIC proposal class to Five College registration, bus travel and internship credit.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "If I miss Five College preregistration at UMass Amherst, can I still request a course?",
+    "answer": "Yes. Follow the UMass Amherst interchange dates for add/drop. Request the class in SPIRE, save the registration receipt as a PDF and get instructor permission. Send the receipt and approval to the Five College Interchange office, then check SPIRE for your enrollment status.",
+    "sources": [
+      [
+        "Five College course registration instructions",
+        "https://www.umass.edu/studentsuccess/five-college-interchange-registration"
+      ],
+      [
+        "Interchange dates and registration periods",
+        "https://www.umass.edu/studentsuccess/fivecollegeinterchange"
+      ],
+      [
+        "Applying for an individual concentration",
+        "https://www.umass.edu/bdic/apply"
+      ],
+      [
+        "Transfer review and selective majors",
+        "https://www.umass.edu/admissions/transfer-admissions-requirements"
+      ],
+      [
+        "Financial Aid’s undergraduate cost estimates",
+        "https://www.umass.edu/financialaid/undergraduate-costs"
+      ],
+      [
+        "Interchange travel and enrollment questions",
+        "https://www.umass.edu/studentsuccess/five-college-interchange-faq"
+      ],
+      [
+        "Course tutoring at the Learning Resource Center",
+        "https://www.umass.edu/lrc/course-based-tutoring"
+      ],
+      [
+        "Internship timing and credit requirements",
+        "https://www.umass.edu/careers/jobs-internships/field-experiences/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "When would you design your own concentration?",
+        "Suppose you want to combine geography, storytelling and public health to explain how people reach clinics. Try building that schedule within an existing major first. The Bachelor’s Degree with Individual Concentration program, or BDIC, asks whether a current major could meet your goals before considering your proposed combination.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Allow time for a second application",
+        "Transfer admissions typically looks for at least a 2.7 GPA and considers preparation for the intended major. Check selective requirements for your entry program. BDIC comes later. After at least one semester at Amherst, you can pursue admission through a two-credit proposal class. Ask how your prior courses would fit the proposal.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What does the housing estimate cover?",
+        "For 2026–27, Financial Aid uses the same nine-month estimate of $39,896 for full-time in-state undergraduates living on campus or independently off campus. Use actual rent and grocery costs for your comparison. Add any months beyond the academic year and check health coverage separately before subtracting your grant and scholarship offers.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "Try the bus ride between classes",
+        "Five College buses carry students between campuses free of charge. Test a round trip to the building where a class interests you. If a seminar runs past the bus departure, could you catch the next one and still make your lab in Amherst? Keep a local course in reserve.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Build a study group across subjects",
+        "The Learning Resource Center offers both drop-in and scheduled tutoring for covered courses, online and in person. You can bring a friend to a session. If statistics is the unfamiliar part of your project, check the exact course number and invite a classmate to work through the same data set.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Connect the internship to a question",
+        "Ask a community organization if you could turn travel surveys into a map and get feedback from its staff. For internship credit, UMass normally expects 45 earned credits and a 2.0 overall GPA. Arrange credit for the term you work and ask about pay separately.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Show an adviser a tentative timetable",
+        "Bring a proposed concentration and a course from another campus. Who would approve its place in your plan? Ask how much room to leave in SPIRE while the request is pending and what would happen if the host instructor declined permission during add/drop.",
+        [
+          0,
+          1,
+          2,
+          5
+        ]
+      ]
+    }
+  },
+  "166708": {
+    "name": "University of Massachusetts Chan Medical School",
+    "route": "/colleges/massachusetts/university-of-massachusetts-chan-medical-school/",
+    "description": "Explore UMass Chan’s PURCH medical track, including Baystate interviews, Worcester and Springfield housing, first-year costs and specialty advising.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where does UMass Chan’s PURCH medical track connect students with Baystate Health?",
+    "answer": "Plan for clinical training in Springfield. Students in UMass Chan’s Population-based Urban and Rural Community Health track complete their core clerkships at Baystate Medical Center. They also travel to the regional campus during the earlier Discovery phase, so factor trips between Worcester and Springfield into a housing decision.",
+    "sources": [
+      [
+        "PURCH curriculum and regional housing",
+        "https://www.umassmed.edu/PURCH"
+      ],
+      [
+        "Regional track applications and interviews",
+        "https://www.umassmed.edu/som/admissions/apply/how-to-apply-to-purch/"
+      ],
+      [
+        "Medical school cost of attendance for 2026–27",
+        "https://www.umassmed.edu/awp/finances/som/total-cost-of-education/"
+      ],
+      [
+        "Financial aid forms and office hours",
+        "https://www.umassmed.edu/education/financial-aid/"
+      ],
+      [
+        "Learning Communities and faculty mentors",
+        "https://www.umassmed.edu/awp/student-life/som/learning-communities/"
+      ],
+      [
+        "Careers in Medicine course series",
+        "https://www.umassmed.edu/studentaffairs/advising/careers-in-medicine-at-TH-Chan-School-of-Medicine/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What can a food pantry teach a medical student?",
+        "A patient might know which foods to buy but have no way to reach a store that sells them. In PURCH, local residents teach alongside medical faculty. Experiences such as visiting a pantry bring questions about transportation and food access into the standard MD curriculum.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When do you choose Springfield?",
+        "Indicate your interest in PURCH on the secondary application. The school considers track applicants for both PURCH and the traditional MD program. If invited to interview, plan for two formats. You’ll schedule a one-on-one interview and a separate virtual series of short interviews for PURCH.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build a budget for travel between campuses",
+        "For fall 2026 entrants, the school estimates first-year attendance at $86,984 for Massachusetts residents and $118,856 for nonresidents. Both budgets include $3,924 for transportation and $208 for parking. Compare your actual route with those allowances. Ask Financial Aid during digital office hours how to document higher expenses for an adjustment request.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "When would you move?",
+        "Discovery requires at least weekly travel to the regional campus. Exploration begins in mid-March of year two, and PURCH students arrange their own clerkship housing. Compare a short second-year lease in Worcester with moving to Springfield in August and traveling back for required Worcester sessions until March.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Meet Brightwood House",
+        "Brightwood House connects Baystate students with classmates, peer mentors and faculty. Ask an older student how often the group gets together once clerkships begin. A faculty mentor can also help you weigh academic priorities if a community project overlaps with a demanding stretch of coursework.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Take a specialty question to class",
+        "The required Careers in Medicine series covers specialty choice, fourth-year planning and the residency Match. Bring a specific experience from Springfield to a discussion with a residency director. If you enjoyed following a patient across several visits, which electives would let you explore that kind of continuity?",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Ask for two calendars",
+        "Request a sample Discovery month showing every required Springfield trip, then a week from a core clerkship. Which visits involve community faculty outside the hospital? Mark the earliest arrival at each location and try that trip from the neighborhood where you expect to live.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "166823": {
+    "name": "Massasoit Community College",
+    "route": "/colleges/massachusetts/massasoit-community-college/",
+    "description": "Plan a veterinary technology degree at Massasoit’s Canton campus, from selective admission and fall fees to the Brockton shuttle and off-campus labs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I travel between Massasoit’s Brockton and Canton campuses for specialized classes?",
+    "answer": "A shuttle connects the two campuses. Canton, at 900 Randolph Street, houses programs including veterinary technology, diesel technology and architectural and building technology. Before arranging your commute, select the right term and filter by Canton in the college’s course search to see which sections actually meet there.",
+    "sources": [
+      [
+        "Programs and course search in Canton",
+        "https://massasoit.edu/about/locations-contact/canton-campus.html"
+      ],
+      [
+        "Veterinary Technology associate degree",
+        "https://massasoit.edu/academics/academic-programs/science-technology-engineering-math/veterinary-technology.html"
+      ],
+      [
+        "Veterinary course hours and prerequisites",
+        "https://massasoit.edu/catalog/current/courses/vtsc.html"
+      ],
+      [
+        "Veterinary Technology selection rubric",
+        "https://massasoit.edu/academics/academic-programs/health-sciences/program-rubric-vet-tech.html"
+      ],
+      [
+        "Tuition and program charges for 2026–27",
+        "https://massasoit.edu/get-started/paying-for-college/costs-payments/tuition-fees.html"
+      ],
+      [
+        "FAFSA and MASFA procedures",
+        "https://massasoit.edu/get-started/paying-for-college/applying-for-financial-aid/application-procedures.html"
+      ],
+      [
+        "Inter-campus shuttle timetable",
+        "https://massasoit.edu/student-success/shuttle.html"
+      ],
+      [
+        "Academic Resource Center tutoring",
+        "https://massasoit.edu/student-success/academic-resource-center/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How long is a four-credit course?",
+        "Massasoit’s two-year Veterinary Technology program in Canton leads to an associate degree in applied science. To see how it fits around work, count hours in the room. Veterinary Microbiology carries four credits but meets for two hours of lecture and four hours of lab each week.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Start fresh if you reapply",
+        "The September 2026 selection rubric requires at least 20 of 50 points for consideration. Recommendations and the personal statement together account for up to 25 points. Both must be new for your application year. Give professional references time to provide the handwritten signatures Massasoit requires.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Set aside room in the fall budget",
+        "For 2026–27, Massachusetts residents pay $233 per credit in tuition and the general college fee. Veterinary Technology adds a $1,000 annual charge in the fall. File the FAFSA or, if eligible, the MASFA for free community college consideration. Ask whether your award covers the program charge.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Where does the shuttle leave you?",
+        "In Brockton, board outside the Student Center near the BAT stop. In Canton, find the academic wing entrance before heading to class. Check the return schedule against your lab’s end time. Summer and break service runs on a different timetable, so a familiar connection may disappear.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Can you use a gap between buses?",
+        "Canton’s Academic Resource Center occupies Room 126 on the first floor. Check science tutoring availability there or online. If several classmates struggle with an anatomy unit, ask about a small-group session where each person can practice explaining a different body system.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "Which tasks would you enjoy doing every day?",
+        "The degree prepares students for the Veterinary Technician National Exam. Compare the work of documenting a physical exam with preparing a surgical suite or monitoring an animal’s recovery. Ask instructors how students get feedback on both record keeping and practical skills before graduation.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Look beyond the Canton labs",
+        "Large Animal Medicine and Management takes its labs off campus. Ask where the current group meets, whether transportation is available and how early you need to arrive. Map that trip separately from the Brockton shuttle before agreeing to a regular shift after class.",
+        [
+          2,
+          6
+        ]
+      ]
+    }
+  }
+}

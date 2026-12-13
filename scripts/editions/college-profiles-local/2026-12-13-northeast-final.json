@@ -1,0 +1,875 @@
+{
+  "175616": {
+    "name": "Delta State University",
+    "route": "/colleges/mississippi/delta-state-university/",
+    "description": "Compare Delta State aviation majors, separate flight charges from tuition and plan for airport lessons, campus housing and instructor training in Cleveland.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Delta State students deposit money for aircraft and instructor time?",
+    "answer": "Open a dedicated flight account with Student Business Services on campus. After you deposit funds, the flight coordinator receives notice. Direct questions about the balance or withdrawing unused money to Student Business Services because staff at the airport cannot access these accounts.",
+    "sources": [
+      [
+        "Commercial Aviation flight account FAQ",
+        "https://www.deltastate.edu/PDFFiles/Commercial%20Aviation/cavfaq.pdf#page=1"
+      ],
+      [
+        "Flight Operations degree and scholarships",
+        "https://www.deltastate.edu/academics/undergraduate-programs/bca-flight-operations/"
+      ],
+      [
+        "Undergraduate applications",
+        "https://www.deltastate.edu/admissions/apply/"
+      ],
+      [
+        "Residence requirements",
+        "https://www.deltastate.edu/campus-life/student-housing/code-policies/"
+      ],
+      [
+        "Mississippi state grants",
+        "https://www.deltastate.edu/financial-aid/state-aid/"
+      ],
+      [
+        "Aviation Management pathways",
+        "https://www.deltastate.edu/academics/undergraduate-programs/bca-aviation-management/"
+      ],
+      [
+        "Destination Graduation academic support",
+        "https://www.deltastate.edu/student-success-center/destination-graduation/"
+      ],
+      [
+        "Current undergraduate catalog",
+        "https://www.deltastate.edu/academics/catalog/"
+      ],
+      [
+        "2026–27 academic calendar",
+        "https://www.deltastate.edu/academics/wp-content/uploads/sites/36/2025/10/2026-2027-Academic-Calendar.pdf#page=1"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do you want to fly or manage operations?",
+        "Delta State offers Bachelor of Commercial Aviation majors in Flight Operations and Aviation Management. Flight Operations combines ground courses and time in aircraft. If you already have career and technical education credits, ask the department to compare the applied science route in Aviation Management with the commercial aviation degree.",
+        [
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "Get ready for lessons before classes begin",
+        "Delta State offers a free undergraduate application. Prospective flight students also need a second-class medical certificate from an aviation medical examiner before training. The department expects flying to start within the first few weeks. For spring 2027, work backward from the January 14 start of classes.",
+        [
+          2,
+          0,
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "Which charges can scholarships cover?",
+        "Aircraft and instructor costs are separate from tuition. Bring the flight projections from the current undergraduate catalog to Financial Aid and ask which expenses commercial aviation scholarships can cover. Mississippi residents should also check state grants. Ask when funds will be available for the first deposit into your flight account.",
+        [
+          0,
+          1,
+          7,
+          4
+        ]
+      ],
+      "daily": [
+        "Allow more time than the flight itself",
+        "Instructors look for two-hour openings in students’ schedules to accommodate lessons and preparation. Time the trip between your campus classes and the airport separately. Full-time students under 21 with fewer than 60 earned hours generally face a campus residency requirement, so check your housing status before choosing a starting point.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Keep ground coursework on track",
+        "Delta State’s Destination Graduation initiative supports tutoring and supplemental instruction. If a flight schedule changes during a difficult unit, ask the Student Success Center which sessions cover your course. For questions about adjusting to residence hall life, each building has a director who lives there.",
+        [
+          6,
+          3
+        ]
+      ],
+      "career": [
+        "Could your first job involve teaching?",
+        "Flight Operations training includes instructor certification, and some graduates teach at universities. Ask a current instructor how they learned to explain a concept to a beginner and evaluate progress. Compare that responsibility with the work of graduates flying for corporate departments or airlines.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What does a week of bad weather cost?",
+        "Ask the flight coordinator to walk through a week when several lessons shifted to ground instruction. Delta State charges for aircraft use only when the plane flies. Which instructor charges still apply, how are postponed lessons rescheduled and when should students check their account balance?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "175980": {
+    "name": "Millsaps College",
+    "route": "/colleges/mississippi/millsaps-college/",
+    "description": "Explore Millsaps College field study in the Yucatán, compare anthropology options and budget for a year in Jackson and travel to the reserve.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study both ecology and archaeology at a Millsaps field site?",
+    "answer": "Yes. Kaxil Kiuic, the Millsaps Biocultural Reserve in Mexico’s Yucatán Peninsula, includes 4,500 acres of dry tropical forest and the ancient Maya center of Kiuic. Ask which upcoming courses use the reserve and whether you could return later for a faculty research project.",
+    "sources": [
+      [
+        "Study abroad programs and returning students",
+        "https://millsaps.edu/academics/the-millsaps-experience/study-abroad/"
+      ],
+      [
+        "Kaxil Kiuic field courses and research",
+        "https://millsaps.edu/academics/the-millsaps-experience/study-abroad/millsaps-yucatan-reserve/"
+      ],
+      [
+        "Sociology and anthropology degree options",
+        "https://millsaps.edu/majorsminors/sociology-anthropology/"
+      ],
+      [
+        "Undergraduate application and records",
+        "https://millsaps.edu/apply-to-millsaps/prospective-students/"
+      ],
+      [
+        "2027–28 tuition, fees and room rates",
+        "https://millsaps.edu/admissions/cost-value/"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://millsaps.edu/apply-to-millsaps/financial-aid-scholarships/"
+      ],
+      [
+        "Living and dining on campus",
+        "https://millsaps.edu/campus-life/living-on-campus/"
+      ],
+      [
+        "Writing Center and CASE consultations",
+        "https://millsaps.edu/academics/student-success-services/the-centers-for-writing-academic-excellence/"
+      ],
+      [
+        "Center for Career Education",
+        "https://millsaps.edu/academics/student-success-services/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start in anthropology or build a field project around ecology?",
+        "Millsaps offers an anthropology concentration in both the BA and BS in sociology and anthropology. The department also supports self-directed study. Bring a question about how people have used the forest around Kiuic to an advisor. Which degree would leave room for the ecology courses you’d need to investigate it?",
+        [
+          2,
+          1
+        ]
+      ],
+      "admission": [
+        "Decide which records to send",
+        "Millsaps lets applicants choose whether to include ACT or SAT scores. If you submit them, they can come from the testing agency or appear on your official high school transcript. Every undergraduate applicant needs that transcript before a decision. Transfer applicants also need records from each previous college.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Separate Jackson charges from field expenses",
+        "For 2027–28 Millsaps lists full-time tuition of $44,730 and a comprehensive fee of $3,140. Start with those annual amounts, then add housing and meals. Complete the FAFSA and ask which aid applies abroad. Request a separate estimate for flights, local travel and lodging before committing to a field course.",
+        [
+          4,
+          5,
+          0
+        ]
+      ],
+      "daily": [
+        "Compare rooms before choosing a meal plan",
+        "Millsaps lists Bacot and Ezelle at $8,110 for the 2027–28 year, compared with $10,280 for Goodman. Ask which halls are available to your class. Walk from an available hall to the library and check which of the three campus dining options fits your evening activities.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Bring field notes to two different consultations",
+        "The Center for Academic Success and Excellence offers individual and small-group subject help. Ask whether a peer consultant covers your course. Once you have a draft, take it to the Writing Center in John Stone Hall. Can a reader tell which observations support your interpretation?",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Explain a research decision in an interview",
+        "The Center for Career Education helps with interviews, internships and graduate school applications. After a field course, practice explaining one decision you made about interpreting evidence. Ask an advisor how much technical detail to keep for a research assistant interview and what to shorten for a general audience.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Who helps decide what happens at the reserve?",
+        "The reserve works with local communities on cultural and ecological questions. Ask a professor about a project that changed after conversations with residents. What role did undergraduates play, and how were findings shared locally? Find out what preparation would let you contribute on a return trip.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "176336": {
+    "name": "Southeastern Baptist College",
+    "route": "/colleges/mississippi/southeastern-baptist-college/",
+    "description": "Explore supply chain management at Southeastern Baptist College in Laurel. Plan for transcript requirements, tuition, residence fees and classroom access.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How should I start a conversation about disability accommodations at Southeastern Baptist College?",
+    "answer": "Review the college’s accessibility policy, then ask Accessibility Services how to request an accommodation. Describe the barrier you face in a particular class or campus space. Ask what documentation the college needs and how instructors will learn about approved changes.",
+    "sources": [
+      [
+        "Southeastern’s policy on disability access",
+        "https://southeasternbaptist.edu/disability-accommodations-wordpress-elementor/#disability"
+      ],
+      [
+        "Business education options",
+        "https://southeasternbaptist.edu/business-education-page-wordpress-elementor/"
+      ],
+      [
+        "Global supply chain coursework and careers",
+        "https://southeasternbaptist.edu/student-life/"
+      ],
+      [
+        "Admissions steps and testing options",
+        "https://southeasternbaptist.edu/student-life/admissions/"
+      ],
+      [
+        "2026–27 tuition and housing price sheet",
+        "https://southeasternbaptist.edu/wp-content/uploads/2026/07/TuitionPricing-2627.pdf#page=1"
+      ],
+      [
+        "Financial Aid Office appointments",
+        "https://southeasternbaptist.edu/ways-to-pay/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Who decides what to order?",
+        "Southeastern Baptist College lists both Business Administration and Global Supply Chain Management. The latter covers procurement, operations, logistics and international trade. Think about a store that runs out of a popular product every Friday. Would you rather investigate supplier delays, delivery timing or the broader finances of the business?",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Check the seal before sending records",
+        "High school graduates should request an official transcript showing graduation date, GPA, signature and school seal. Southeastern lists ACT scores and accepts the Classic Learning Test as a replacement for admission and scholarship review. Mississippi GED or HiSET completers can order records through DiplomaSender.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "How much is one more class?",
+        "For 2026–27, tuition runs $475 a credit up to 15 credits and $7,125 per semester for 15 or more. Budget separately for technology, student services and textbooks. Book a financial aid meeting and ask for your remaining balance after grants and scholarships before deciding how much to borrow.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Compare the Hilbun options",
+        "The 2026–27 price sheet lists room and board at $3,075 for Hilbun Hall and $3,775 for its apartments. Include the $200 nonrefundable housing processing fee each semester. If travel home over breaks is difficult, ask the Dean of Student Affairs about advance approval and nightly charges for staying.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Discuss a specific classroom task",
+        "Southeastern addresses access to buildings and instruction while retaining essential course requirements. For a logistics presentation, describe the part that presents a barrier, such as following a projected chart during discussion. Ask how to arrange accessible materials and when to follow up with each professor.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Compare purchasing with distribution",
+        "The college identifies procurement specialist and inventory and distribution manager as possible career directions. Find a job posting for each and mark the decisions employees make. Ask faculty where students practice comparing supplier proposals, explaining delays or presenting an inventory recommendation to someone outside the department.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Follow a shipment through the curriculum",
+        "Ask a business instructor to show how students investigate a late delivery. Which class examines the purchasing agreement? Where would students study the international route or the receiving operation? Compare the assignments with those in general business administration before deciding how early to specialize.",
+        [
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "176406": {
+    "name": "Tougaloo College",
+    "route": "/colleges/mississippi/tougaloo-college/",
+    "description": "Explore teacher preparation at Tougaloo College, including civil rights archives, education advising, residence halls and the field hours before student teaching.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where could Tougaloo host a civil rights lecture followed by smaller seminars?",
+    "answer": "The Bennie G. Thompson Academic and Civil Rights Research Center has a 120-seat lecture hall, seminar rooms and gallery space. Its teaching spaces support hybrid meetings. Ask which rooms are available together if the audience will divide into groups.",
+    "sources": [
+      [
+        "Bennie G. Thompson Center teaching spaces",
+        "https://www.tougaloo.edu/bennie-g-thompson-academic-and-civil-rights-research-center"
+      ],
+      [
+        "School of Education advising and fieldwork",
+        "https://www.tougaloo.edu/academics/divisions/education/advising"
+      ],
+      [
+        "Admission records and transcript delivery",
+        "https://www.tougaloo.edu/admissions/admission-requirements"
+      ],
+      [
+        "2026–27 tuition and cost estimates",
+        "https://www.tougaloo.edu/bursar/tuition-and-cost"
+      ],
+      [
+        "Student Financial Aid and FAFSA",
+        "https://www.tougaloo.edu/admissions/office-student-financial-aid"
+      ],
+      [
+        "Residential Life hall options",
+        "https://www.tougaloo.edu/student-life/residential-life"
+      ],
+      [
+        "L. Zenobia Coleman Library",
+        "https://www.tougaloo.edu/library"
+      ],
+      [
+        "Tougaloo archives and civil rights collections",
+        "https://www.tougaloo.edu/archives-special-collections"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Could a local archive shape a lesson?",
+        "Tougaloo’s archives preserve personal papers and college records and serve researchers studying the Mississippi civil rights movement. If you are considering teaching, ask an education advisor how to build a lesson around two accounts of one event. What would students need to know before comparing them?",
+        [
+          7,
+          1
+        ]
+      ],
+      "admission": [
+        "Plan for two stages of review",
+        "Have your high school send its transcript through a service listed by Tougaloo. Copies sent to personal email addresses count as unofficial. Once you declare an education major, meet an advisor right away to check dual enrollment credit and the separate requirements for entry into teacher preparation.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What will appear on the bill?",
+        "Tougaloo’s 2026–27 budget includes estimates for transportation and books alongside billed items such as tuition and campus housing. File the FAFSA and ask Financial Aid how to document any required equipment or childcare costs for consideration in your budget. Include travel to field placements in your estimate.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Compare a class day with a school visit",
+        "Residential Life describes A.A. Branch Hall as close to academic buildings. Ask which halls are available to you, then walk to the Coleman Library and Thompson Center. On placement days, where would you meet a ride and how early would you have to leave campus?",
+        [
+          5,
+          6,
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Find context for a primary source",
+        "Start with the Coleman Library’s print and electronic resources to establish a timeline. Then ask Archives staff which personal papers could help fill in missing perspectives. Check how to request material and whether you may reproduce excerpts for a classroom discussion.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Account for 120 hours before student teaching",
+        "Education students need 120 hours of field experience before clinical experience. Advising covers background checks, professional responsibilities and student teaching. At the required meetings each semester, check your recorded hours and choose a skill you want to practice during the next school visit.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "How would you lead a seminar?",
+        "Ask to see the Thompson Center lecture hall and a smaller seminar room. Could you display a document for the full audience and then arrange small groups to discuss it? Ask education faculty how they assess students’ ability to guide a discussion about local history.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "176451": {
+    "name": "Wesley Biblical Seminary",
+    "route": "/colleges/mississippi/wesley-biblical-seminary/",
+    "description": "Compare Wesley Biblical Seminary’s four MDiv options, tuition by credit, scholarship timing, ministry openings and a chance to observe a class by Zoom.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can Wesley Biblical Seminary applicants compare tuition across programs?",
+    "answer": "The seminary’s Pricing and Aid page separates undergraduate, master’s and doctoral rates and links to a detailed fee list. Start with your degree level and proposed semester credits. Ask for a revised estimate if you receive advanced standing.",
+    "sources": [
+      [
+        "Wesley tuition rates and fees",
+        "https://wbs.edu/admissions/tuition/"
+      ],
+      [
+        "Master of Divinity options",
+        "https://wbs.edu/programs/master-of-divinity/"
+      ],
+      [
+        "Admission and advanced standing",
+        "https://wbs.edu/admissions/policies/"
+      ],
+      [
+        "Master’s scholarships",
+        "https://wbs.edu/pricing-and-aid/scholarships/"
+      ],
+      [
+        "Seminary library databases",
+        "https://wbs.edu/programs/library/"
+      ],
+      [
+        "Ministry employment listings",
+        "https://wbs.edu/employment/"
+      ],
+      [
+        "Program directory and class visits",
+        "https://wbs.edu/programs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which MDiv fits your plans?",
+        "General Ministry and Chaplaincy each require 79 credits. Biblical Languages takes 85 and Honors Research takes 88. Compare what those extra courses would let you do with a passage of Scripture. Would you prefer to develop a language skill or pursue a sustained research question?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Request a review of earlier study",
+        "Master’s applicants need an accredited bachelor’s degree and evidence of graduate writing ability and Christian commitment. The admissions committee reviews undergraduate GPAs below 2.5 individually. If you have relevant coursework, complete the application and request an advanced standing evaluation before counting on fewer credits.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price a manageable semester",
+        "At the December 2026 master’s rate of $550 per credit, six credits cost $3,300 in tuition before fees. Compare that amount with what your household or congregation could contribute. The seminary asks students to use the standard scholarship application only after acceptance.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Try a class around ministry commitments",
+        "Wesley lets visitors select a class and receive a Zoom link. Choose a time you could realistically protect every week. Ask whether your required sections meet in the same format and when you would need to travel to campus for classes or other activities.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Test the library with a real question",
+        "The library offers electronic journals and books alongside research support. Bring a topic from a recent sermon and ask how to locate two scholarly interpretations. Before studying from home, check how to sign in remotely and where to request help when a citation leads nowhere.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare a church role with camp leadership",
+        "Wesley publishes positions submitted by churches and ministry organizations. December 2026 listings included an associate pastor and a camp executive director. Compare the leadership responsibilities in those descriptions and ask which MDiv courses would help you prepare for the work you find most compelling.",
+        [
+          5,
+          1
+        ]
+      ],
+      "visit": [
+        "What changes between the two shorter tracks?",
+        "Ask to compare a General Ministry assignment with a Chaplaincy assignment from the same stage of study. How does faculty feedback differ? Since both degrees require 79 credits, find out which courses they share and when switching would add time to your plan.",
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "176479": {
+    "name": "William Carey University",
+    "route": "/colleges/mississippi/william-carey-university/",
+    "description": "Explore William Carey’s elementary education degree in Hattiesburg or at Tradition, including clinical coursework, housing exceptions, scholarships and tuition.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How should I start a William Carey University application?",
+    "answer": "Choose freshman, transfer, graduate or international admission on William Carey’s admissions page. Check your intended campus and entry term before requesting transcripts. Students who earned college credit in high school should pay particular attention to the separate college transcript instructions.",
+    "sources": [
+      [
+        "William Carey admissions routes",
+        "https://www.wmcarey.edu/admissions"
+      ],
+      [
+        "Elementary education coursework and endorsements",
+        "https://www.wmcarey.edu/program/elementary-education"
+      ],
+      [
+        "Undergraduate transcript requirements",
+        "https://www.wmcarey.edu/admissions/undergraduate/admission-requirements"
+      ],
+      [
+        "2026–27 tuition schedule",
+        "https://www.wmcarey.edu/office/business/tuition"
+      ],
+      [
+        "Academic scholarships and renewal",
+        "https://www.wmcarey.edu/Office/financial-aid/institutional-aid"
+      ],
+      [
+        "Residence Life policies and tours",
+        "https://www.wmcarey.edu/office/residence-life/"
+      ],
+      [
+        "Hattiesburg and Tradition library hours",
+        "https://libguides.wmcarey.edu/hours"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where would you study elementary education?",
+        "William Carey offers in-person elementary education at Hattiesburg and Tradition as well as virtual and hybrid formats. Every route includes field experience. Compare the 21-hour interdisciplinary concentration with your teaching interests and ask which electives could support an endorsement in reading, mathematics or another subject.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Keep the two transcripts separate",
+        "For freshman admission, have your high school send a final official transcript after graduation. If you completed college classes, order the final transcript from that institution as well. Ask an education advisor which credits fit the 44-hour liberal arts core before repeating a course.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What does a 15-credit term cost?",
+        "At the 2026–27 standard undergraduate rate of $510 per credit, 15 credits come to $7,650 before fees. William Carey reviews academic records for academic scholarships without a separate application. These awards target first bachelor’s degrees and require full-time enrollment and the specified cumulative GPA for renewal.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Would living at home qualify?",
+        "Full-time students generally live on campus. Exceptions include living with parents within 50 miles of William Carey or turning 21 during the term. Confirm your eligibility and compare the trip to campus with the journey to potential school placements. Admissions can arrange a residence hall tour.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Find a regular planning hour",
+        "The libraries at Hattiesburg and Tradition publish separate schedules. Check the closing time on the day you return from a school visit and arrange to meet classmates while the library is open. Bring a lesson draft and ask a partner which instructions a child might find confusing.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Look beyond the first classroom visit",
+        "The degree includes 33 hours of specialty and clinical courses and 12 hours of professional education. Completion alone does not confer teacher licensure. Ask when candidates begin teaching lessons under supervision and what further steps apply to the state and grade level where you hope to work.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Can a hybrid schedule fit school hours?",
+        "Bring your weekly work calendar to an education meeting. Which activities must happen during the elementary school day? Find out who arranges placements and how soon you learn their locations. Ask to compare the same term in a campus section and a hybrid section.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "177117": {
+    "name": "Cottey College",
+    "route": "/colleges/missouri/cottey-college/",
+    "description": "Compare Cottey College’s spring break trip with the semester abroad in international relations, including eligibility for transfers, suite life and research.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which expenses does Cottey’s International Experience cover?",
+    "answer": "For eligible students, Cottey pays airfare, lodging and program fees for the trip during the first week of spring break. There is no extra tuition for it. Students should budget for meals, insurance and personal expenses and check the enrollment and sophomore-standing requirements before making plans around that week.",
+    "sources": [
+      [
+        "International Experience eligibility and expenses",
+        "https://cottey.edu/international-experience/"
+      ],
+      [
+        "International relations major",
+        "https://cottey.edu/programs/international-relations/"
+      ],
+      [
+        "Transfer credit decisions",
+        "https://cottey.edu/transfer-applicants/"
+      ],
+      [
+        "Estimated cost of attendance",
+        "https://cottey.edu/financial-aid/estimated-cost/"
+      ],
+      [
+        "Student suites",
+        "https://cottey.edu/student-life/"
+      ],
+      [
+        "Learning Center tutoring",
+        "https://cottey.edu/kolderie-center/learning-center/"
+      ],
+      [
+        "Career Catalyst Internship Grants",
+        "https://cottey.edu/serenbetz-institute/grant-opportunities/career-catalyst-internship-grants/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Is one week abroad enough for the major?",
+        "Cottey’s international relations major calls for at least a semester abroad taking courses for credit. The spring break International Experience is separate. Ask where a semester overseas would fit around data analysis and the final research capstone. A week away might help you decide what you want to investigate for longer.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "When could a transfer student travel?",
+        "Ask which credits will count toward your degree and which will become electives. For the International Experience, you need sophomore standing by the start of the preceding fall and two full-time Cottey semesters completed by its end. You must also enroll full time that fall and the spring of travel.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How much should you set aside beyond the bill?",
+        "Cottey’s 2026–27 on-campus aid budget includes $28,400 tuition, $2,688 required fees and $12,400 for room and meals. The full $51,910 estimate also counts books, transportation and personal costs. Ask financial aid staff for a separate semester-abroad estimate before assuming the spring break travel arrangements apply.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "What is it like sharing a kitchen with returning students?",
+        "Cottey suites house ten to fifteen students, mixing newcomers with returning residents. Single and double bedrooms open into a shared living arrangement with a kitchen and lounge. Ask a resident how the group shares fridge space, plans meals and sets quiet hours when exam schedules overlap.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where would you take a first draft of a policy paper?",
+        "The Learning Center houses peer tutoring and writing help across disciplines. Reserve time to work independently on a chart, then show a writing tutor the paragraph explaining it. Can a reader see which finding supports your policy recommendation and which question still needs evidence?",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What evidence of your internship would you keep?",
+        "The Career Catalyst Internship Grant favors seniors and exceptional juniors. Its expectations include weekly reflections, a timesheet and a poster draft during the final week. Ask a potential supervisor what material you could share publicly and how to summarize the impact of your work.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "How would a negotiation become a research question?",
+        "Cottey offers students the chance to represent the college at Model United Nations in St. Louis. Ask a participant which disagreement stayed with them afterward. How could a student use statistical analysis and faculty mentoring to investigate a similar question in the capstone?",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "177135": {
+    "name": "Crowder College",
+    "route": "/colleges/missouri/crowder-college/",
+    "description": "Visit Crowder College in Neosho for agriculture, compare transfer plans and district tuition rates, and see what meals come with each housing option.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How do I ask Crowder College for a tour at the right campus?",
+    "answer": "Email Tours@Crowder.edu with Campus Visit in the subject line. Give your name, phone number and the campus you want to see. Specify the Joplin Advanced Training and Workforce Center if that’s the facility you’re interested in. The tour team also handles requests for Neosho, Cassville and other Crowder locations.",
+    "sources": [
+      [
+        "Tour requests by campus",
+        "https://www.crowder.edu/schedule-a-tour/"
+      ],
+      [
+        "Agriculture facilities and degrees",
+        "https://www.crowder.edu/program/agriculture/"
+      ],
+      [
+        "Records and transfer evaluation",
+        "https://www.crowder.edu/services/records/"
+      ],
+      [
+        "Tuition and district residency",
+        "https://www.crowder.edu/financial-aid/tuition-residency/"
+      ],
+      [
+        "Campus housing and meal plans",
+        "https://www.crowder.edu/services/student-life/housing/"
+      ],
+      [
+        "Tutoring and Brainfuse",
+        "https://www.crowder.edu/services/testing-tutoring/tutoring/"
+      ],
+      [
+        "Student jobs and employment",
+        "https://www.crowder.edu/employment/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather explore agriculture broadly or specialize early?",
+        "Crowder designed its General Agriculture associate degree for transfer into a bachelor’s program. The Anna and John Williams Agricultural Science Center also houses veterinary technology. Compare a first semester aimed at a four-year agronomy program with one focused on animal care. Ask which introductory classes would serve both interests.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Who checks previous courses?",
+        "Crowder’s Records office evaluates incoming transfer transcripts. If you have already taken biology, ask whether the lecture and lab meet your intended program’s requirements. Then send a proposed General Agriculture schedule to the university where you hope to finish. Find out which credits would apply directly toward your major.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Does living in Missouri get you the district rate?",
+        "Check your home school district. For fall 2026 through summer 2027, tuition is $110 per credit in district and $188 outside the district. The difference reaches $936 for 12 credits before fees. Ask about the James Ag Scholarship and confirm your residency classification before estimating what you owe.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Would you use an unlimited meal plan?",
+        "Compare a Brown Complex room with a Roughrider Village apartment. Crowder lists a Brown double with an all-access meal plan, while apartment residents can decide whether to buy a plan. Price groceries for a week when you expect to be in the greenhouse or lab most days.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Where can you get help after a long lab?",
+        "Crowder students can reach Brainfuse through Canvas for live chat or written feedback through an asynchronous writing lab. After a greenhouse observation, draft a paragraph describing what changed. Ask a reader which measurements would make your comparison clearer before you write the rest of the report.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Which local jobs could help you pick a direction?",
+        "Agriculture graduates have pursued conservation, teaching and banking. Follow Crowder’s Student Jobs link for opportunities outside the college. Compare a position dealing with customers at an agricultural supplier with one involving plant care. Which would give you experience that’s hard to get through coursework?",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What should you request on a Neosho tour?",
+        "Ask whether the visit can include the greenhouse and Large Animal Laboratory. Which classes meet in each space? Have a student describe a typical assignment and how often they return outside scheduled class hours to complete observations or work with classmates.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "177746": {
+    "name": "Kansas City Art Institute",
+    "route": "/colleges/missouri/kansas-city-art-institute/",
+    "description": "Explore KCAI’s Foundation studios, Central Shop orientation, transfer portfolio, Kansas City housing and internships in fabrication, galleries and design.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "When can a Kansas City Art Institute student start using the Central Shop?",
+    "answer": "Students need to complete the shop safety orientation before using the Central Shop, KCAI’s shared woodworking facility. Orientations take place at the beginning of the semester. Foundation students have an organized orientation project, so check that schedule before counting on the shop for materials work on a first assignment.",
+    "sources": [
+      [
+        "Central Shop and Media Center access",
+        "https://kcai.edu/student-life/campus-amenities/"
+      ],
+      [
+        "First Year Foundation studios",
+        "https://www.kcai.edu/academics/majors_minors/first-year-foundation/"
+      ],
+      [
+        "Transfer admission and portfolio",
+        "https://www.kcai.edu/admissions-aid/transfer-student/"
+      ],
+      [
+        "Annual attendance budgets and aid calculator",
+        "https://kcai.edu/admissions-aid/cost-of-attendance/"
+      ],
+      [
+        "Housing and studio apartments",
+        "https://www.kcai.edu/student-life/housing-dining/housing/"
+      ],
+      [
+        "Professional Practice Center internships",
+        "https://kcai.edu/professional-practice-center/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much of your week goes to studio work?",
+        "Kansas City Art Institute describes 16 weekly hours in the Foundation studio plus two in campus creative facilities. First-year students also visit studios and hear presentations from the different majors. Bring an idea you’ve only drawn on paper and consider which materials you’d like to try before choosing a department.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Which images belong in a transfer portfolio?",
+        "KCAI asks transfers for 10 to 15 images of recent work that demonstrate ideas and technique. Pair a wide view of an object with a detail if both reveal something important. Ask how previous studio credits would fit around the minimum four full-time semesters transfers must complete at KCAI.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Would the supplies estimate cover your projects?",
+        "In 2026–27 KCAI lists $45,000 in annual tuition for 12 to 18 credits per semester. Its on-campus budget estimates $1,000 for books and supplies. Price a small model and a full-scale version before assuming the allowance fits your plans. Use the net price calculator to estimate costs after aid.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Where would you keep a project overnight?",
+        "Foundation students have personal storage lockers in the studio. Ask where larger pieces can stay between classes. Barbara Marshall Residence Hall primarily houses first-years. Upper-division students can also consider furnished studio apartments with kitchenettes on Main Street, about a five-minute walk from campus.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Who can help you document finished work?",
+        "The Media Center generally lends photographic and audiovisual equipment for 24 hours and offers individual instruction by appointment. Ask for help planning how to light a textured surface. Afterward, meet classmates in the Sherman Family Student Union to compare which shots best communicate scale.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Would you prefer to make work or install it?",
+        "KCAI lists internship settings from fabrication businesses to museums and galleries. Ask the Professional Practice Center how a supervisor evaluates an intern at each site. Look for a placement where you could follow a piece from early production decisions through presentation to an audience.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What happens after Central Shop orientation?",
+        "Ask a Foundation student to retrace a project from the first sketch through the shop and back to the studio. What had to change when the drawing became a physical object? Find out how they scheduled time to revise it before critique.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}

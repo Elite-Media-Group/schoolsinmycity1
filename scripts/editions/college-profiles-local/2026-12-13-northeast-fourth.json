@@ -1,0 +1,1845 @@
+{
+  "168421": {
+    "name": "Worcester Polytechnic Institute",
+    "route": "/colleges/massachusetts/worcester-polytechnic-institute/",
+    "description": "Compare WPI’s two qualifying projects, Global Scholarship rules, Worcester housing requirements, transfer credit reviews and project examples for a career fair.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Will my WPI Interactive Qualifying Project have to be in my major?",
+    "answer": "The Interactive Qualifying Project is a general education requirement. At WPI, the team investigates a real-world problem and considers the people affected by the decisions it makes. Expect to do research, write about the work and resolve problems with teammates and the project advisor.",
+    "sources": [
+      [
+        "IQP learning outcomes",
+        "https://www.wpi.edu/project-based-learning/interactive-qualifying-project/outcomes"
+      ],
+      [
+        "On-campus project choices",
+        "https://www.wpi.edu/student-experience/resources/on-campus-projects"
+      ],
+      [
+        "First-year and transfer credit FAQs",
+        "https://www.wpi.edu/student-experience/first-year-experience/faqs"
+      ],
+      [
+        "Bursar tuition and project charges",
+        "https://www.wpi.edu/offices/bursar/tuition"
+      ],
+      [
+        "Housing residency requirements",
+        "https://www.wpi.edu/student-experience/housing-dining/living-on-campus/current-students/housing-residency-requirements"
+      ],
+      [
+        "Academic Resources Center tutoring",
+        "https://www.wpi.edu/student-experience/resources/academic-resources-center"
+      ],
+      [
+        "Fall 2026 career fair",
+        "https://www.wpi.edu/news/calendar/events/wpi-2026-person-fall-career-fair"
+      ],
+      [
+        "Global Scholarship eligibility",
+        "https://www.wpi.edu/admissions/tuition-aid/types-of-aid/scholarships-grants/global"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which question belongs in which project?",
+        "Imagine a town wants to make its buses easier to use. An Interactive Qualifying Project team could interview riders and examine whose needs the schedule overlooks. For the Major Qualifying Project, which calls for technical work in your own field, you might design and test a routing algorithm.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Who can review a course you already took?",
+        "WPI’s Undergraduate Admissions office coordinates incoming college credit evaluations. Send questions about pending work to transfer@wpi.edu. If you took calculus in high school, distinguish a course on a college transcript from an AP or IB exam. Check WPI’s exam credit lists before planning your next math course.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What does a term away cost?",
+        "WPI lists annual full-time undergraduate tuition of $63,936 for 2026–27. Tuition continues during a global project, with a separate fee that varies by site. For students entering from fall 2026, the one-time Global Scholarship of up to $5,000 depends on financial need and eligible charges. Compare two sites after aid.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Do you need a room in Worcester?",
+        "Starting with the class of 2030, fall first-year entrants generally live in WPI housing for two years. First-years on campus also need a residential meal plan. Transfers can choose whether to live on campus. If commuting, try a trip at the time your project group expects to meet.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where could a team member catch up on math?",
+        "The Academic Resources Center offers MASH group drop-ins and individual tutoring for selected introductory STEM courses. Take an example from class to a group session. If you still need practice, book a TutorTrac appointment and work through the step you will need to explain at your next meeting.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which project would you discuss with a recruiter?",
+        "WPI’s fall 2026 career fair included students seeking internships and co-ops. Prepare two short accounts of your work for a future fair. One could explain how community input changed the team’s decision. The other could show how you tested a technical idea with an industry partner.",
+        [
+          6,
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "How do campus teams find a problem to solve?",
+        "Ask to see a proposed on-campus project and a finished report. Who chose the question? How did the advisor help when teammates interpreted the evidence differently? Look for a recommendation the group revised after hearing from people who would use the result.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "169424": {
+    "name": "Cranbrook Academy of Art",
+    "route": "/colleges/michigan/cranbrook-academy-of-art/",
+    "description": "Plan a Cranbrook MFA portfolio, compare dorm and studio expenses and ask how critique, advising and professional workshops shape each semester.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does studio feedback work at Cranbrook Academy of Art without a conventional class schedule?",
+    "answer": "Cranbrook's studio requirements include group critiques and individual meetings with the Artist-in-Residence. Students generally develop their own projects and prepare for annual reviews with faculty from other departments. The academy assigns 15 credits to the major each semester as a single pass-or-no-credit award, so regular studio work and participation matter across the full term.",
+    "sources": [
+      [
+        "Studio credit and elective policies",
+        "https://cranbrookart.edu/about/policies-statements/"
+      ],
+      [
+        "Graduate studio admissions",
+        "https://cranbrookart.edu/admissions/"
+      ],
+      [
+        "SlideRoom portfolio instructions",
+        "https://cranbrookart.edu/admissions/how-to-apply/"
+      ],
+      [
+        "2026–27 tuition by class",
+        "https://cranbrookart.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Dorms and studio kitchens",
+        "https://cranbrookart.edu/student-life/dorms-dining/"
+      ],
+      [
+        "Student counseling services",
+        "https://cranbrookart.edu/student-life/student-services/"
+      ],
+      [
+        "Professional Practices workshops",
+        "https://cranbrookart.edu/educational-experience/professional-practices/"
+      ],
+      [
+        "Scholarships and fellowships",
+        "https://cranbrookart.edu/admissions/financial-aid/scholarships-fellowships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much time belongs to the studio?",
+        "Cranbrook’s full-time MFA centers on independent studio work. The Academy allocates 12 of each semester’s 15 major credits to studio practice. You can also pursue a one-credit elective in another discipline. Ask both departments how you would participate in critiques if their schedules overlap.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose up to 20 recent works",
+        "Cranbrook asks SlideRoom applicants for each piece’s title, date, materials and dimensions. Sequence your work so a reviewer can follow an idea through several experiments. If your bachelor’s degree is outside the arts, explain your relevant experience clearly. The Academy considers those MFA applications individually.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Read the column for your graduating class",
+        "For 2026–27, the Academy lists $51,250 in tuition and $1,960 in fees for the Class of 2028, with health insurance listed separately. Cranbrook considers all admitted students for aid. Check for additional fellowship submissions and estimate the cost of producing a semester’s work before accepting an offer.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Where will you eat during a long studio day?",
+        "Each program has its own kitchen, and two dining halls are within walking or biking distance of the studios. If you’re considering the dorms, check the shared desk space and community bathrooms. Ask residents how they get groceries and what supplies they keep in the studio kitchen.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find support between critiques",
+        "Cranbrook provides six counseling visits per academic year at no charge through a contracted therapist. Ask Student Services how to schedule around studio commitments. For a less formal way to get to know peers, ask current students when people tend to gather for lunch in the department kitchen.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Prepare a residency proposal at school",
+        "Professional Practices workshops cover applying for grants and residencies, finding work and learning new equipment. Take a current project and draft a short proposal around it. Ask visiting practitioners how they would document work that depends on a particular room, sequence or audience interaction.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "How does feedback travel across departments?",
+        "Ask a student to describe a piece that changed between a studio critique and the annual review by outside faculty. How did the student decide which suggestions to follow? Find out how that exchange informed the final exhibition and the accompanying Master’s Statement.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "169442": {
+    "name": "College for Creative Studies",
+    "route": "/colleges/michigan/college-for-creative-studies/",
+    "description": "Build a College for Creative Studies animation portfolio, explore Detroit studio spaces and check housing, tuition and BFA internship eligibility.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What drawings should an animation applicant include for the College for Creative Studies?",
+    "answer": "For Animation, CCS asks for five to twelve visual works, including at least five drawings. Use that major's requirements when editing your selection, since some other CCS programs make a portfolio optional. The guidelines favor strong original work and link to both a portfolio review and the submission process.",
+    "sources": [
+      [
+        "Portfolio guidelines by major",
+        "https://www.ccsdetroit.edu/admissions/choose-your-path/undergraduate/portfolio-guidelines/"
+      ],
+      [
+        "Animation tracks and studio tour",
+        "https://www.ccsdetroit.edu/academics/programs/animation/"
+      ],
+      [
+        "Undergraduate application timeline",
+        "https://www.ccsdetroit.edu/admissions/choose-your-path/undergraduate/general-timeline/"
+      ],
+      [
+        "Undergraduate tuition and fees",
+        "https://www.ccsdetroit.edu/financial-aid/undergraduate-financial-aid/tuition-fees/"
+      ],
+      [
+        "Taubman Center housing",
+        "https://www.ccsdetroit.edu/life-at-ccs/housing/"
+      ],
+      [
+        "Center for Tutoring and Writing",
+        "https://www.ccsdetroit.edu/life-at-ccs/ccs-resources/center-for-tutoring-and-writing/"
+      ],
+      [
+        "Internships for academic credit",
+        "https://www.ccsdetroit.edu/careers-experiential-learning/launch-your-career/jobs-internship-resources/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How soon do you want to specialize?",
+        "CCS lets Animation students focus their studies through industry tracks. Compare student work from two different portfolios and identify what interests you most, from the first sketch to the final movement. Ask which early assignments let you experiment before deciding where to concentrate your studio time.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Choose drawings that do different jobs",
+        "First-year and transfer students can use the Common App or the CCS application. Animation accepts drawings from observation, imagination or both. Try pairing a closely observed gesture with an invented scene. Once you meet the drawing requirement, other pieces can come from photography, film or even sculpture.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Separate scholarships from borrowing",
+        "CCS lists undergraduate tuition at $55,950 for 2026–27. U.S. applicants can send FAFSA results using code 006771. Subtract grants and scholarships from your own offer first, then add housing and ask the Animation department for current equipment costs. Track loans separately so you can see the amount you would repay.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Where will you work when roommates sleep?",
+        "CCS places most first-year residents in the Taubman Center. The furnished loft rooms accommodate three or four people and have a private bathroom. Walk from a room to the shared workspaces and dining area. Ask residents where they spread out drawings or record audio without disturbing roommates.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Get a second look at a technical problem",
+        "The Center for Tutoring and Writing offers peer help in digital and traditional creative skills as well as liberal arts. Bring an early sketch and a later digital version to a session. Ask the tutor to help you identify where the pose lost its sense of movement.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Research studios before junior year",
+        "Qualified BFA students can pursue internship credit as juniors or seniors. Start comparing internship descriptions earlier and note which employers ask for a reel, finished illustrations or evidence of collaboration. Ask the internship team when it needs to approve a placement for credit in your intended semester.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What does the studio look like during production?",
+        "Use the virtual Animation tour to pick a space to see in Detroit. Ask a student how the class uses the light boxes for traditional drawing and where students work afterward. If you bring sample artwork, arrange a portfolio review and ask which pieces communicate motion most clearly.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "169983": {
+    "name": "Kettering University",
+    "route": "/colleges/michigan/kettering-university/",
+    "description": "Plan for alternating study and work at Kettering University, compare engineering degrees and budget for Thompson Hall and travel from Flint.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How long are classes and co-op rotations at Kettering?",
+    "answer": "Plan on roughly three months at a time. Kettering’s catalog describes 11 weeks of classes alternating with 12 weeks of work. Its co-op overview describes 11-week work rotations. Confirm start and end dates with your employer and co-op coach before signing a lease.",
+    "sources": [
+      [
+        "Co-op and Career Design catalog",
+        "https://catalog.kettering.edu/undergrad/cooperative-experiential-education/"
+      ],
+      [
+        "Co-op rotation and employment overview",
+        "https://www.kettering.edu/co-op-experience/kettering-co-op-vs-internships"
+      ],
+      [
+        "Engineering BS core and concentrations",
+        "https://www.kettering.edu/academics-research/programs/engineering-bachelor"
+      ],
+      [
+        "Mechanical Engineering BS",
+        "https://www.kettering.edu/academics-research/programs/mechanical-engineering-bachelor"
+      ],
+      [
+        "Transfer admission questions",
+        "https://www.kettering.edu/transfer-faqs"
+      ],
+      [
+        "Undergraduate costs by entering class",
+        "https://www.kettering.edu/admissions-aid/financial-aid-affordability/cost-attendance/undergraduate-cost-attendance"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.kettering.edu/admissions-aid/financial-aid-affordability/financial-aid/financial-aid-process/applying-for-aid"
+      ],
+      [
+        "Thompson Hall and Learning Commons",
+        "https://www.kettering.edu/life-at-kettering/housing-dining"
+      ],
+      [
+        "Student Success Center and Learning Lounge",
+        "https://www.kettering.edu/life-at-kettering/health-wellness/student-success-center"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How soon do you want to specialize?",
+        "The Engineering BS spans computer, electrical, industrial and mechanical engineering during the first two years before students concentrate. Mechanical Engineering focuses on systems in motion, with courses covering thermodynamics and fluid mechanics. Ask which route would let you bring a problem from your first work term into a later design class.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "Use graduation to sort out transfer status",
+        "Kettering considers students who earned college credit after high school graduation transfer applicants. Dual enrollment and early college students apply as first-year students and send official transcripts for credit review. You can transfer without a completed associate degree. Ask how your accepted classes change the sequence of study and work.",
+        [
+          4,
+          0
+        ]
+      ],
+      "cost": [
+        "When would the first paycheck arrive?",
+        "For students entering in 2026–27 Kettering lists tuition at $26,335 per academic term. File the FAFSA and compare your aid offer with the cost of two study terms. Co-op positions are paid, but ask when wages begin and how much moving closer to the employer would cost up front.",
+        [
+          5,
+          6,
+          1
+        ]
+      ],
+      "daily": [
+        "Plan the move out of Flint as well",
+        "Thompson Hall has private bedrooms, common lounges and a shared kitchen near the Learning Commons. Before packing, find out what you can leave behind during a work rotation. If the employer is outside commuting range, ask returning students how they found short leases and moved between locations.",
+        [
+          7,
+          1
+        ]
+      ],
+      "support": [
+        "Use the Learning Lounge early",
+        "Student Success Center advisors help build your initial schedule. After the first term, most students turn to their department for advising. The center’s Learning Lounge offers individual support with MATLAB, Java and Python. Take in a practice problem before your first project deadline and explain where your solution breaks down.",
+        [
+          8
+        ]
+      ],
+      "career": [
+        "Ask what changes on a return rotation",
+        "Many Kettering co-ops involve multiple terms with an employer. Have your coach help you prepare for the employment fair with two questions in mind. Who would review your first project? What responsibilities have other students taken on when they came back for a second term?",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Trace one student’s year",
+        "Ask a student to mark classroom dates, travel days and workplace reporting dates on a calendar. When did they meet an advisor to choose the next term’s courses? Ask how they completed their work reflection and how their supervisor’s feedback shaped the next assignment.",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "169992": {
+    "name": "Gogebic Community College",
+    "route": "/colleges/michigan/gogebic-community-college/",
+    "description": "Explore Gogebic’s ski area management degree, on-campus training at Mt. Zion, Ironwood housing costs and the five-month resort placement.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Will I train at Mt. Zion before starting Gogebic’s resort internship?",
+    "answer": "Yes. Students use the college’s ski hill as a training lab during their first year and the first eight weeks of their second. The capstone is a five-month resort placement. You’ll need a valid driver’s license to complete the program.",
+    "sources": [
+      [
+        "Ski Area Management sequence",
+        "https://gogebic.edu/programs/ski_area_mngt.html"
+      ],
+      [
+        "Transfer admission and placement",
+        "https://www.gogebic.edu/admissions/transfer-students.html"
+      ],
+      [
+        "2026–27 tuition, extra hours and housing",
+        "https://www.gogebic.edu/admissions/payingforcollege/tuition.html"
+      ],
+      [
+        "Financial aid and FAFSA code",
+        "https://www.gogebic.edu/admissions/fa/"
+      ],
+      [
+        "Campus Suites and recreation",
+        "https://gogebic.edu/studentlife/campushousing.html"
+      ],
+      [
+        "ACES tutoring and Brainfuse",
+        "https://www.gogebic.edu/studentlife/studentsupport/aces.html"
+      ],
+      [
+        "Career Services interview preparation",
+        "https://www.gogebic.edu/studentlife/studentsupport/careerservices.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much of the year happens on the hill?",
+        "The Ski Area Management program pairs technical and academic courses with experience at a working ski area. Mt. Zion is on the Ironwood campus and welcomes the public. Ask instructors which skills you practice before opening day and what responsibilities change once paying guests arrive.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Will prior courses change your first season?",
+        "Transfer students submit high school records or GED scores. Gogebic requests college transcripts if you want transfer credit or were on academic warning. Ask your advisor whether you need placement testing and how any accepted courses affect the prerequisites you must finish before leaving for the resort.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the Wisconsin reciprocity map",
+        "Gogebic’s 2026–27 tuition is $155 per credit for county residents and $221 for other Michigan residents and eligible Wisconsin neighbors. Add the $18 per-credit student services and access fee. Extra contact hours can also cost money, so request a section-by-section estimate for labs. Use FAFSA code 002264.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What happens to your room during co-op?",
+        "Campus Suites puts you near Mt. Zion and the Lindquist Center’s courts and weight room. In 2026–27 a double costs $2,000 per semester and a single costs $2,500. Ask the housing manager how a five-month placement affects your contract before budgeting for another room near a resort.",
+        [
+          4,
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Get feedback away from Ironwood",
+        "Check the ACES peer tutor schedule at the start of each semester. For help after a shift, students can access free Brainfuse tutoring through Moodle. Try submitting a draft for written comments before you leave campus so you know how to retrieve feedback while you’re away.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Interview the resort, too",
+        "Career Services offers résumé and interview help. Rehearse an example from Mt. Zion that shows how you handled a busy period with a team. Then prepare questions for potential resort supervisors about the departments you might rotate through, the feedback you’ll receive and where interns typically live.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare a quiet morning with a busy afternoon",
+        "Arrange a visit to Mt. Zion and ask whether you can see how students prepare for public hours. Which parts of the day involve direct guest contact? Ask a returning sophomore which campus assignment proved most useful at a larger resort and what surprised them on arrival.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "170082": {
+    "name": "Grand Valley State University",
+    "route": "/colleges/michigan/grand-valley-state-university/",
+    "description": "Plan a Grand Valley State nursing visit between Allendale and Grand Rapids, compare tuition with aid and test your Laker Line commute.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do I need a ticket to take the Laker Line from Allendale to Grand Rapids?",
+    "answer": "Current Grand Valley students ride free with a valid GVSU ID. Keep the card accessible during the trip because a fare officer can request it on board. Visitors should check The Rapid’s ticket information before joining students on the route.",
+    "sources": [
+      [
+        "Laker Line fares and rider guidance",
+        "https://www.gvsu.edu/bus/frequently-asked-questions-tips-for-riders-4.htm"
+      ],
+      [
+        "Traditional nursing BSN and clinical experience",
+        "https://www.gvsu.edu/academics/nursing-bsn.htm"
+      ],
+      [
+        "2026–27 university admissions catalog",
+        "https://www.gvsu.edu/catalog/navigation/admissions.htm"
+      ],
+      [
+        "Tuition rates by earned credits",
+        "https://www.gvsu.edu/financialaid/tuition-fees-26-27-268.htm"
+      ],
+      [
+        "Fall 2027 Grand Valley Pledge eligibility",
+        "https://www.gvsu.edu/go/grand-valley-pledge-32"
+      ],
+      [
+        "Peer tutoring and reading appointments",
+        "https://cms5.gvsu.edu/tutoring"
+      ],
+      [
+        "CareerLab locations and access",
+        "https://www.gvsu.edu/careers/appointments-and-careerlab-281"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where does a nursing student spend the week?",
+        "Grand Valley lists the traditional nursing bachelor’s program in both Allendale and Grand Rapids. Five semesters of clinical rotations include experiences in areas such as pediatrics and community health. Ask Kirkhof College of Nursing for a typical week showing classroom time, practice sessions and clinical shifts at separate locations.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check two sets of admission criteria",
+        "Grand Valley generally makes ACT and SAT scores optional for admission, though its catalog calls for scores for top scholarships. Nursing has separate academic requirements and competitive entry. Ask Kirkhof which admission process applies to you and bring any transfer work for review against prerequisites and course repeat limits.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How many credits fit the semester rate?",
+        "In 2026–27 lower-division Michigan residents pay $8,260 for 12 to 15 credits per semester. Extra credits cost $692 each. For fall 2027, incoming full-time Michigan first-year students should check Grand Valley Pledge eligibility. File the FAFSA by March 1 and review the separate $70,000 limits on family income and assets.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Ride to the classroom door",
+        "Take the Laker Line from Allendale and time the walk from your Grand Rapids stop to the Cook-DeVos Center for Health Sciences. Check the return schedule too. Ask about travel to clinical sites individually, especially if you’ll need to report before the first bus reaches the city.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Reserve a break for textbook reading",
+        "Peer tutoring includes 50-minute individual appointments for course content and separate appointments to work on reading skills. If dense chapters take up your evenings, bring one to a reading appointment. Kirkhof’s student services team can help you plan courses around clinical commitments and locate other resources.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Translate a rotation into a résumé entry",
+        "CareerLab offers drop-in advice during fall and winter at 200 Student Services on the Valley Campus and virtually. Bring a draft description of your work in one care setting. Ask how to show your role on a team while keeping patient details private.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Compare two Grand Rapids learning spaces",
+        "Ask which activities take place at Cook-DeVos and which use the Daniel and Pamella DeVos Center for Interprofessional Health. Where do nursing students meet peers from other fields? Find out whether you could observe a practice session and how students get feedback before starting clinical rotations.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "172699": {
+    "name": "Western Michigan University",
+    "route": "/colleges/michigan/western-michigan-university/",
+    "description": "Plan for Western Michigan’s Aviation Flight Science major, including fall admission, flight slots, extra training costs and the Battle Creek shuttle.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a first-year Western Michigan applicant start Aviation Flight Science in spring?",
+    "answer": "Plan for fall entry. Western Michigan lists Aviation Flight Science as a competitive program and publishes an early-action deadline for first-year applicants. Check the competitive admissions page for your cycle and make sure all required materials arrive by the flight science deadline.",
+    "sources": [
+      [
+        "Competitive program deadlines",
+        "https://wmich.edu/apply/competitive"
+      ],
+      [
+        "Aviation Flight Science BS curriculum",
+        "https://wmich.edu/aviation/academics/aviation-flight-science"
+      ],
+      [
+        "Changing majors into Flight Science",
+        "https://wmich.edu/aviation/academics/aviation-flight-science/fmc"
+      ],
+      [
+        "College of Aviation flight fee schedules",
+        "https://wmich.edu/aviation/formsfees"
+      ],
+      [
+        "Aviation costs, scholarships and flight slots",
+        "https://wmich.edu/aviation/future/frequently-asked-questions"
+      ],
+      [
+        "Aviation shuttle service",
+        "https://wmich.edu/busing"
+      ],
+      [
+        "Aviation student groups",
+        "https://wmich.edu/aviation/student-resources/rso"
+      ],
+      [
+        "Industry partnerships and career advising",
+        "https://wmich.edu/aviation/jobs"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "When would you actually start flying?",
+        "Western Michigan’s Aviation Flight Science degree combines pilot training with subjects such as airline operations and global navigation. Admission to the major is one decision. The college also allocates flight slots using GPA and credits completed. Ask what a first-year schedule looks like while you wait for a slot.",
+        [
+          1,
+          4
+        ]
+      ],
+      "admission": [
+        "Keep two application dates straight",
+        "For fall entry, WMU lists December 1 for first-year Early Action and January 15 for incoming transfers to Aviation Flight Science. Check your cycle and allow time for transcripts and the fee or waiver to arrive. If you choose another major, make sure you would enjoy completing it. Internal transfers into Flight Science are competitive.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What is already in the flight estimate?",
+        "Use the 2026–27 flight fee sheet alongside the university bill. WMU includes items such as a headset, written exams and check rides in its estimates. Actual charges depend on usage. Ask for a higher-hours scenario and check the college’s internal scholarship postings in December.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the trip between two cities",
+        "Residence halls and courses such as chemistry and physics are in Kalamazoo. The aviation shuttle links the main campus with Battle Creek, a journey the college estimates at about 40 minutes. Leave room for the walk to the bus and the wait for the next departure on both ends.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Meet students across aviation majors",
+        "The college lists both the Air Line Pilots Association ACE Club and the American Association of Airport Executives among its student organizations. Attend a meeting in each area. Ask how members coordinate events around flying, where students study between classes and which conferences accept first-year participants.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Compare pathways before applying",
+        "WMU lists airline partnerships including Delta Propel and United Aviate. Ask a career adviser to help you compare application stages and ongoing expectations. For an interview practice session, bring an example of a decision you made on a team and explain how others influenced the outcome.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Bring a sample week to Battle Creek",
+        "Ask a student to mark a typical flight block on your timetable. What changes when a session moves? Identify which campus you would be on for the next class and check whether a later bus could get you back in time.",
+        [
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "173045": {
+    "name": "Augsburg University",
+    "route": "/colleges/minnesota/augsburg-university/",
+    "description": "Plan first-year classes and StepUP housing at Augsburg in Minneapolis, with application details, undergraduate aid, transit and internship resources.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What does Augsburg need for a StepUP application?",
+    "answer": "If you plan to attend Augsburg, apply to the university and StepUP in parallel. StepUP asks for two recommendations from people familiar with your recovery program, including the recommended continuing care plan, and your latest treatment or aftercare discharge summary if applicable. Ask about a phone or online interview if needed. Students at other colleges may also participate.",
+    "sources": [
+      [
+        "StepUP application and interview instructions",
+        "https://www.augsburg.edu/college-recovery-program/admission-requirements/how-to-apply/"
+      ],
+      [
+        "First-year course requests and math placement",
+        "https://www.augsburg.edu/advising/new-students/first-year-students/"
+      ],
+      [
+        "First-year admission review",
+        "https://www.augsburg.edu/firstyear/inquire-and-apply/test-optional/"
+      ],
+      [
+        "Day undergraduate tuition and fees",
+        "https://www.augsburg.edu/studentfinancial/tuition/undergraduate-day/"
+      ],
+      [
+        "Undergraduate financial aid steps",
+        "https://www.augsburg.edu/studentfinancial/financial-aid/undergraduate-day-financial-aid/"
+      ],
+      [
+        "Auggie Pass eligibility and routes",
+        "https://sites.augsburg.edu/transportation/auggie-pass/"
+      ],
+      [
+        "StepUP housing at Oren Gateway Center",
+        "https://www.augsburg.edu/college-recovery-program/sober-living/"
+      ],
+      [
+        "Writing Center services",
+        "https://sites.augsburg.edu/writingcenter/"
+      ],
+      [
+        "Strommen Center internship and career resources",
+        "https://careers.augsburg.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How does your first schedule take shape?",
+        "Augsburg advisers use the Course Request Form in the admissions portal to register first-year students before orientation. Include interests outside your expected major. If you are considering business or a science field, resolve math placement early because some courses require college algebra proficiency. Ask whether previous college math qualifies for a waiver.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Keep the two applications separate",
+        "Augsburg’s first-year review considers coursework, writing and community involvement. If you also want StepUP, begin both applications together. Ask your StepUP references to address the recommended continuing care plan in their letters. Contact program staff to schedule the interview and confirm how to submit supporting documents.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What does a full course load cost?",
+        "For 2026–27, Augsburg lists $47,600 in annual tuition and $899 in standard fees for day undergraduates taking 12 to 19 credits per term. Add a quote for your particular room and meals. File the FAFSA for grant and loan consideration and ask how taking fewer credits would change your award.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Test a route from campus to work",
+        "First-year and transfer undergraduates receive the Auggie Pass at orientation. It covers METRO light rail and a range of bus routes. Try your trip to an evening shift or an off-campus appointment, including the return. Tap the pass each time you board, even when transferring.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "What is private at Oren Gateway?",
+        "StepUP residents have single bedrooms and share kitchens, living spaces and bathrooms. Eligible students receive a housing invitation after program acceptance. Ask to see the common spaces and review the substance-free agreement together with anyone who expects to visit so everyone understands the guest rules.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Start an internship search with one posting",
+        "Browse Handshake through the Strommen Center and choose a listing with a workable commute. Book a career appointment to discuss preparation and internship registration. The Writing Center’s peer tutors also review résumés and application materials, including early drafts where you are deciding which experiences to highlight.",
+        [
+          8,
+          7,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask how an ordinary week works",
+        "On a tour of Oren Gateway, ask where people gather, study and cook together. How do residents fit program commitments around classes and work? Bring a sample schedule and identify any conflicts you would want to discuss with an adviser before the term starts.",
+        [
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  "173461": {
+    "name": "Lake Superior College",
+    "route": "/colleges/minnesota/lake-superior-college/",
+    "description": "Compare Lake Superior College’s 88-credit aviation maintenance diploma with the 103-credit AAS, and plan a Duluth visit to Hangar 103 on Airport Road.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Lake Superior College aviation maintenance students train in Duluth?",
+    "answer": "Diploma students learn at the college’s Center for Advanced Aviation. Alongside working with hand tools, they practice reading aircraft records and manufacturers’ instructions and recording the maintenance they perform. That combination matters if you’re considering airframe and powerplant mechanic training and want to know how much documentation comes with the shop work.",
+    "sources": [
+      [
+        "Aviation Maintenance Technology diploma",
+        "https://www.lsc.edu/degrees/aviation-maintenance-technology-diploma/"
+      ],
+      [
+        "Aviation Maintenance Technology AAS",
+        "https://www.lsc.edu/degrees/aviation-maintenance-technology-aas/"
+      ],
+      [
+        "Applications for new and transfer students",
+        "https://www.lsc.edu/become-a-student/apply-new-transfer-returning-student/"
+      ],
+      [
+        "Net price estimates and tuition payment plans",
+        "https://www.lsc.edu/current-students/student-payment-office/tuition/"
+      ],
+      [
+        "FAFSA timeline and North Star Promise",
+        "https://www.lsc.edu/financial-aid/fafsa/"
+      ],
+      [
+        "Aviation open house and hangar location",
+        "https://www.lsc.edu/become-a-student/campus-tours/aviation-open-house-campus-event/"
+      ],
+      [
+        "Tutoring and Learning Center",
+        "https://www.lsc.edu/current-students/learning-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What do the extra 15 credits buy?",
+        "Lake Superior College says its 88-credit Aviation Maintenance Technology diploma transfers directly into the 103-credit associate of applied science degree. Ask for both course plans. Circle the extra credits and find out when you could take them if you wanted to start working soon after earning the diploma.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How early can you apply?",
+        "New and transfer students can file the free college application up to a year before their start term. Save the StarID you create for later steps. Check with aviation staff about space in the first maintenance courses before committing to a move. Ask when prior college credits will appear on your plan.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Budget for the full sequence",
+        "The net price calculator uses costs from an earlier year. Request a current aviation estimate including tools and testing charges. Students seeking the Minnesota North Star Promise for 2027–28 should note the college’s February 1, 2027 FAFSA deadline. Allow extra processing time if you’re counting on aid for initial purchases.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Navigate to the hangar",
+        "The Center for Advanced Aviation is in Hangar 103 at 4960 Airport Road in Duluth. Check the location of every class on your schedule. If another course meets on the main campus, time the trip between buildings with parking and a winter weather delay in mind.",
+        [
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Get a second reader for technical writing",
+        "The Tutoring and Learning Center offers free online and in-person help. Math and science tutors accept drop-ins, while writing appointments are recommended. Take a practice maintenance record to a writing tutor. Could a reader tell exactly which work you completed and which questions remain for an instructor?",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Compare two workplaces",
+        "The program prepares students for maintenance work in commercial and general aviation. Ask instructors how a technician’s responsibilities differ between a large operation and a small shop. Find out how graduates document their training for employers and which certification exams they schedule separately after coursework.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Bring a question about records",
+        "At the aviation open house, ask to see an example training assignment alongside a completed maintenance record. Which details does an instructor check before signing off? If the event date conflicts with work, the college offers the option of arranging another tour.",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "173647": {
+    "name": "Gustavus Adolphus College",
+    "route": "/colleges/minnesota/gustavus-adolphus-college/",
+    "description": "Connect a Nobel Conference talk to biology at Gustavus in Saint Peter. Explore summer research, first-year admission, tuition, residence life and writing help.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a class watch Gustavus’s Nobel Conference after the event?",
+    "answer": "Yes. Gustavus streams the lectures and panel discussions from Christ Chapel and archives them. A teacher can choose a recording that fits the class schedule or follow a session live. Classes attending in person can use the main-floor seating. The chapel has no elevator to the balcony, and seats are general admission.",
+    "sources": [
+      [
+        "Nobel Conference program and visitor information",
+        "https://gustavus.edu/about/nobel-conference"
+      ],
+      [
+        "Biology major and student employment",
+        "https://gustavus.edu/academics/majors-minors/biology"
+      ],
+      [
+        "First-year application choices",
+        "https://gustavus.edu/admission-aid/apply/first-year-students"
+      ],
+      [
+        "2026–27 tuition and housing charges",
+        "https://gustavus.edu/admission-aid/financial-aid/costs-and-value"
+      ],
+      [
+        "Financial aid application and scholarships",
+        "https://gustavus.edu/admission-aid/financial-aid/applying-for-financial-aid"
+      ],
+      [
+        "Residential life and break housing",
+        "https://gustavus.edu/student-experience/where-youll-live"
+      ],
+      [
+        "Writing Center appointments",
+        "https://gustavus.edu/about/administrative-offices/writing-center"
+      ],
+      [
+        "Biology clubs and summer research",
+        "https://gustavus.edu/academics/departments/biology/opportunities-biology"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a river question into biology",
+        "Start with a Nobel Conference discussion about the Mississippi River. What evidence would tell you whether a change in the river affected nearby plants? Gustavus biology students study living systems at scales ranging from molecules to ecosystems. Ask where you could learn to analyze observations and communicate what the numbers mean.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Would an essay add something?",
+        "First-year applicants can use the Gustavus Application or Common App. The college requires a transcript and lets you decide whether to include test scores, recommendations and an essay. If an environmental project sparked your interest in biology, describe a question you still have after finishing it.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How many credits fit the tuition rate?",
+        "For 2026–27, Gustavus lists annual tuition of $59,624. The full-time rate covers 12 to 19 semester credits. Add housing, meals and fees before subtracting scholarships. File the FAFSA each year for need-based aid and check what you must do to keep your admission scholarship.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where will you live during summer research?",
+        "Gustavus requires full-time students to live on campus. Summer and winter break housing involve a separate request when halls close. Before accepting a summer project, compare lab dates with move-out and move-in days, and ask what housing and dining will cost during any gap.",
+        [
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Does your evidence support your conclusion?",
+        "Bring a draft and a figure to a peer tutor in Anderson Hall’s Writing Center. Ask the tutor to read just the figure and caption before looking at your conclusion. If your schedules clash, the center also works with students online and through Google Docs.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Pick a role in a summer project",
+        "A biology student can assist with faculty research or develop an independent question with a mentor. Consider which arrangement gives you the practice you need most. If you already know how to gather observations, ask whether you could help interpret results or prepare a presentation.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Find a conversation beyond the lecture",
+        "Ask members of the Gustavus Botanical Society about a recent conservation or gardening activity. Then visit Christ Chapel, where the Nobel Conference holds its lectures. Which campus group would be a good place to keep discussing a speaker’s ideas after the conference ends?",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "173665": {
+    "name": "Hamline University",
+    "route": "/colleges/minnesota/hamline-university/",
+    "description": "Explore Hamline’s creative writing BFA in St. Paul, from transfer reviews and writing scholarships to summer projects with faculty and publishing internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a Hamline arts student lead a creative project with a professor over the summer?",
+    "answer": "Yes. Hamline’s summer collaborative research program welcomes every major and specifically includes creative work such as writing an original play. The student directs the project with faculty guidance. Bring a potential mentor a question and a realistic goal for the summer.",
+    "sources": [
+      [
+        "Summer collaborative undergraduate research",
+        "https://www.hamline.edu/academics/undergraduate/research/summer"
+      ],
+      [
+        "Creative writing BFA and past internships",
+        "https://www.hamline.edu/academics/undergraduate/creative-writing-bfa"
+      ],
+      [
+        "Transfer application and transcript review",
+        "https://www.hamline.edu/admission-aid/admission/apply/transfer"
+      ],
+      [
+        "2027–28 undergraduate tuition and fees",
+        "https://www.hamline.edu/about/offices-services/student-accounts/undergraduate-tuition"
+      ],
+      [
+        "Writing Scholarship criteria",
+        "https://www.hamline.edu/admission-aid/financial-aid/grants-scholarships/first-year/talent/writing"
+      ],
+      [
+        "Hamline hall amenities and communities",
+        "https://www.hamline.edu/life-at-hamline/housing-dining/residence-halls"
+      ],
+      [
+        "Writing and Communication Center appointments",
+        "https://www.hamline.edu/career-preparation/casa/writing-communications-center"
+      ],
+      [
+        "Internship planning and registration",
+        "https://www.hamline.edu/career-preparation/career-development-center/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which form fits your story?",
+        "The creative writing BFA includes poetry, fiction and creative nonfiction along with digital storytelling. Try telling the same family story as a personal essay and a spoken word piece. Ask how students experiment across genres before deciding which form to develop into a larger project.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Give earlier workshops a closer look",
+        "Hamline offers a free unofficial transfer transcript review. Use it to identify writing courses that may count toward the BFA and bring syllabi for workshops with broad titles. For admission, arrange official transcripts from each college and include your high school record if you have fewer than 24 college credits.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Apply for the writing award after admission",
+        "Hamline lists full-time tuition of $54,534 for 2027–28 before fees and living expenses. Once admitted, students in any major can apply for a Writing Scholarship of up to $3,000, renewable for three years. Choose a sample and explain your interest in the craft through an artist’s statement.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where can you read a draft aloud?",
+        "Hamline’s residence halls have study and social lounges, quiet hours and organized floor activities. Tour both kinds of lounge and consider where you could rehearse a reading with friends. Ask which special-interest communities are available for the year you would move in.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Choose the right length for feedback",
+        "The Writing and Communication Center offers 30- and 60-minute appointments. Register separately for WCOnline. A shorter conversation could focus on an opening scene, while a longer one might let you trace where a narrator’s voice changes across several sections of an essay.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Compare publishing with oral history",
+        "Past BFA students have interned at Graywolf Press and in the Minnesota Historical Society’s oral history office. Ask what a typical week involved at each. Start the registration conversation before beginning work, since Hamline cannot register an internship after you have completed it.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Can a workshop spark a summer proposal?",
+        "Ask a professor how a scene drafted in a fiction workshop might grow into a summer playwriting project. What would make the proposal feasible? Find out how often mentors read new pages and whether students can share a finished script with an audience.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "173735": {
+    "name": "Minnesota North College",
+    "route": "/colleges/minnesota/minnesota-north-college/",
+    "description": "Plan a Forestry and Wildlife AAS at Minnesota North’s Vermilion campus in Ely, with field classes, transfer review, housing costs and a summer internship.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Minnesota North campus offers the Forestry and Wildlife emphasis in Natural Resource Technology?",
+    "answer": "Choose Vermilion in Ely. The 2026 program planner places the Forestry and Wildlife AAS there. Minnesota North has several campuses, so use Vermilion when comparing housing, checking scholarship options and arranging a department visit.",
+    "sources": [
+      [
+        "Vermilion Forestry and Wildlife AAS planner, 2026 entry",
+        "https://minnesotanorth.edu/wp-content/uploads/2026/03/Natural-Resource-Technology-Forestry-Wildlife-AAS-2026.pdf"
+      ],
+      [
+        "Natural resources planners by campus",
+        "https://minnesotanorth.edu/programs/natural-resources/program-details/"
+      ],
+      [
+        "Transfer credit review at Minnesota North",
+        "https://minnesotanorth.edu/admissions/types-of-students/transfer-students/"
+      ],
+      [
+        "Tuition, fees and differential rates",
+        "https://minnesotanorth.edu/admissions/tuition-costs/"
+      ],
+      [
+        "Home campus scholarship applications",
+        "https://minnesotanorth.edu/admissions/scholarships/"
+      ],
+      [
+        "Vermilion housing in Ely",
+        "https://minnesotanorth.edu/campuses/vermilion/housing/"
+      ],
+      [
+        "Tutoring and Writing Center",
+        "https://minnesotanorth.edu/student-services/tutoring-writing-center/"
+      ],
+      [
+        "Career Services and Minnesota Career Information System",
+        "https://minnesotanorth.edu/student-services/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What follows Forest Field Skills?",
+        "In the 2026 entry plan, Forest Field Skills leads into both General Forestry and Principles of Wildlife Management in spring. The same semester introduces geographic information systems. Ask how a student might map a stand of trees and then use that map to investigate habitat.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Will earlier science count toward field classes?",
+        "Minnesota North reviews official transcripts and course information to award transfer credit. Bring descriptions of your biology and natural science labs and ask specifically about BIOL 1255 and NSCI 1265. Both appear among the prerequisites for General Forestry and Natural Resource Careers at Vermilion.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Estimate a semester, then check individual rates",
+        "The 2026–27 standard in-person estimate is $221.61 per credit with listed fees. Some courses carry different tuition, and personal property charges are separate. Request a price for your exact lab schedule and check scholarship listings through the campus where you are seeking the degree.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Compare shared kitchens in Ely",
+        "For 2026–27, a double in Vermilion Hall or the College Apartments costs $2,500 per semester. Timber Ridge lists $2,700 for double occupancy in townhomes where eight to ten residents share a kitchen. Ask where you could store outdoor clothing and prepare food before early departures.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Get a second reader for field notes",
+        "Peer tutors work on every Minnesota North campus. Bring a short report to the Tutoring and Writing Center and ask whether a reader can tell what you actually observed, what you measured and which parts are interpretation. Include your map so the reader can check locations.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Work back from the summer internship",
+        "The summer 2027 plan puts a one-credit Forestry and Wildlife Management Internship after Natural Resource Careers and lists a 2.0 GPA prerequisite. Use the Minnesota Career Information System with Career Services to compare technician duties. Ask faculty when employers start accepting applications for summer crews.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What if your summer plans change?",
+        "Ask a Vermilion advisor to trace the internship forward to Forest Products, then on to Forest Measurements. If you need to work close to home in summer, which placements could qualify? Find out when a delayed internship could be completed without postponing those later courses.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "173902": {
+    "name": "Macalester College",
+    "route": "/colleges/minnesota/macalester-college/",
+    "description": "Plan a geography degree at Macalester in St. Paul, including transfer records, financial aid and paid work with a local community organization.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does off-campus work-study work at Macalester?",
+    "answer": "Macalester pays the full wage for a student working with a community partner, typically seven to ten hours a week. Participants also attend monthly workshops and a retreat. Sophomores, juniors and seniors with a student employment award can participate.",
+    "sources": [
+      [
+        "Off Campus Student Employment rules and workshops",
+        "https://www.macalester.edu/community-engagement/civicleadershipprograms/ocse/"
+      ],
+      [
+        "Geography major planning sheet",
+        "https://www.macalester.edu/geography/wp-content/uploads/sites/557/2024/10/Geography-Major-Plan-at-Macalester-updated-FA-24.pdf#page=1"
+      ],
+      [
+        "Transfer application documents",
+        "https://www.macalester.edu/admissions/us-admissions/transfer/"
+      ],
+      [
+        "2026–27 tuition and required materials",
+        "https://www.macalester.edu/student-accounts/tuition-and-fees-2/"
+      ],
+      [
+        "Financial Aid Office filing instructions",
+        "https://www.macalester.edu/financial-aid/"
+      ],
+      [
+        "Residence halls by class year",
+        "https://www.macalester.edu/residential-life/residencehalls-2-2/"
+      ],
+      [
+        "Writing Center and SciQ tutoring",
+        "https://www.macalester.edu/academic-success/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could a neighborhood map tell you?",
+        "Geography at Macalester combines geographic information systems with statistical research methods. Consider a question about access to a community center. A map could show which blocks lie closest, while a survey might reveal who actually gets there. Compare introductory courses with local and global perspectives.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Trace the records for every school",
+        "Transfer applicants need official transcripts for all college coursework sent by the schools or an official transcript service. Macalester also requests a final secondary transcript going back to ninth grade. Check coverage if you moved between schools, then ask about credit for previous statistics courses.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Which materials are already covered?",
+        "Macalester’s 2026–27 tuition of $74,394 includes required course materials. Add fees, housing and food to your estimate. U.S. applicants seeking aid should submit the CSS Profile, FAFSA and tax documents by the filing date for their admission round. Keep anticipated work earnings separate from grant aid.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the trip to a community partner",
+        "Bigelow and Dupre both house first-year students. Starting from a residence hall, estimate the round trip to an organization you might eventually work with. Decide whether two longer shifts would leave more room for geography labs than several short visits during the week.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Get feedback on both halves of a report",
+        "The SciQ Center offers drop-in group help for many statistics courses. Check whether yours is covered. Then bring the explanation of a neighborhood survey to the Writing Center for individual feedback. Can someone unfamiliar with the data tell which households the survey missed?",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Apply in spring for the following year",
+        "Off Campus Student Employment asks for a résumé with the spring application. Include a mapping project and explain what someone could decide using it. Ask a prospective partner what information would help its staff and who would review the work before it was shared.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Can a class project have a local audience?",
+        "Ask geography faculty for an example of a student map used by a community organization. Which methods course would prepare you to make one? At the employment office, ask how students schedule monthly training and the retreat alongside their partner’s regular working hours.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "173920": {
+    "name": "Minnesota State University-Mankato",
+    "route": "/colleges/minnesota/minnesota-state-university-mankato/",
+    "description": "Plan aviation study at Minnesota State University, Mankato, from transfer thresholds and flight lab registration to housing, study rooms and internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can one student collect a Memorial Library study room key for the group?",
+    "answer": "Plan to arrive together. The library normally requires at least two group members to check out a key. You can reserve up to seven days ahead, but the booking expires 15 minutes after the start time if you have not claimed it.",
+    "sources": [
+      [
+        "Memorial Library group room policies",
+        "https://library.mnsu.edu/spaces-technology/group-study-rooms/"
+      ],
+      [
+        "Aviation BS course descriptions",
+        "https://www.mnsu.edu/academic-catalog/undergraduate/aviation-bs-aeronautics/"
+      ],
+      [
+        "Transfer admission criteria",
+        "https://www.mnsu.edu/become-a-student/transfer-to-msu/transfer-requirements/"
+      ],
+      [
+        "2026–27 undergraduate cost estimates",
+        "https://www.mnsu.edu/paying-for-college/cost-of-attendance/undergraduate-student-cost-of-attendance/"
+      ],
+      [
+        "Scholarship Finder and university awards",
+        "https://mankato.mnsu.edu/university-life/campus-services/campushub/financial-aid/scholarships/"
+      ],
+      [
+        "Mankato residence communities",
+        "https://mankato.mnsu.edu/university-life/housing/residential-life/communities/"
+      ],
+      [
+        "Writing Center appointments",
+        "https://mankato.mnsu.edu/academics/academic-support/student-support-centers/center-for-academic-success/writing/"
+      ],
+      [
+        "Finding internships through MavJobs",
+        "https://cob.mnsu.edu/internships/find-an-internship/"
+      ],
+      [
+        "Aviation advising and lab registration",
+        "https://ed.mnsu.edu/academic-programs/aviation/aviation-forms/frequently-asked-questions/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Is your interest in flying or managing operations?",
+        "Mankato’s aviation curriculum covers both professional flight and management. Look at AVIA 334, Aviation Management, for an example of the financial and business decisions students study. Compare that work with a semester built around flight labs before choosing the direction of your degree.",
+        [
+          1,
+          8
+        ]
+      ],
+      "admission": [
+        "Count college credits earned after high school",
+        "For university transfer admission, Mankato treats students with at least 24 qualifying credits differently from those with fewer. The automatic admission criteria for that group include a 2.0 cumulative GPA and 67% course completion. Leave out high school dual enrollment when checking the threshold and ask separately about aviation entry.",
+        [
+          2,
+          8
+        ]
+      ],
+      "cost": [
+        "Build a budget beyond university tuition",
+        "The 2026–27 estimate for Minnesota residents lists $10,860 in tuition and fees for fall and spring combined. Request a separate breakdown of flight expenses for your intended courses before relying on that figure. Search Scholarship Finder for awards and check which costs each can cover.",
+        [
+          3,
+          4,
+          8
+        ]
+      ],
+      "daily": [
+        "Measure the trip from Crawford",
+        "Crawford Residence Community sits beside the University Dining Center and Lot 14. Try the walk from your room to breakfast and onward to Memorial Library. For a day with a flight lab, ask where students meet and how much travel time to allow before the session.",
+        [
+          5,
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Use a library meeting to revise a report",
+        "A study room key covers three hours and cannot be renewed. Leave time to return it and walk to the first-floor Writing Center near the elevators. A group member who needs individual feedback later can also upload a draft or schedule a Zoom appointment.",
+        [
+          0,
+          6
+        ]
+      ],
+      "career": [
+        "Find the business side of aviation",
+        "Search MavJobs for internships in operations and compare their duties with the financial techniques taught in Aviation Management. Pick a posting that requires a clear written recommendation. Ask your instructor which classroom project might demonstrate that you can explain a budget decision to a supervisor.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "When can you register for a lab?",
+        "Students entering orientation as aviation majors receive a faculty advisor. Ask to see the three-step Permission to Register process for flight labs and how to record courses in Grad Planner. What would happen to later semesters if your preferred lab time were unavailable?",
+        [
+          8
+        ]
+      ]
+    }
+  },
+  "174127": {
+    "name": "Minneapolis College of Art and Design",
+    "route": "/colleges/minnesota/minneapolis-college-of-art-and-design/",
+    "description": "Compare Creative Entrepreneurship with studio majors at MCAD in Minneapolis, then plan a portfolio, apartment budget, critique session and internship search.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do all undergraduate MCAD applicants need to submit an art portfolio?",
+    "answer": "No. MCAD’s application checklist marks the portfolio optional for Bachelor of Science applicants. Use the checklist for the degree you’re pursuing and check whether you count as a first-year or transfer applicant before you prepare your materials.",
+    "sources": [
+      [
+        "Application checklist and portfolio rules",
+        "https://www.mcad.edu/admissions-aid/undergraduate-admissions-and-aid/application-checklist"
+      ],
+      [
+        "MCAD bachelor’s programs",
+        "https://www.mcad.edu/academics/undergraduate"
+      ],
+      [
+        "Tuition, apartments and supplies",
+        "https://www.mcad.edu/admissions-aid/undergraduate-admissions-and-aid/cost"
+      ],
+      [
+        "Peer tutoring and Career Development",
+        "https://www.mcad.edu/index.php/student-life/support-services"
+      ],
+      [
+        "Application and scholarship dates",
+        "https://www.mcad.edu/admissions-aid/undergraduate-admissions-and-aid/dates-deadlines"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which part of a creative project interests you most?",
+        "Suppose a neighborhood group wants a new publication. Do you want to draw its illustrations, design the pages or figure out how to bring the whole project to readers? MCAD offers Illustration and Graphic Design as BFA majors. Its Creative Entrepreneurship BS puts students to work on client and community projects.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Did you enroll in college after high school?",
+        "MCAD treats post-high-school college enrollment as the dividing line for transfer applicants, regardless of credits earned. A current high school student with college coursework can apply as a first-year student and still request credit review. Gather descriptions of studio projects so staff can compare your previous courses with MCAD requirements.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What should you reserve for supplies?",
+        "For 2026–27 MCAD lists annual tuition of $48,090 at 12 to 18 credits per semester. Books, course fees and supplies add an estimated $1,500. Use the net price calculator for your applicant type and check Early Action scholarship eligibility. Ask what printing a full edition might cost in a typical class.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "What comes with an apartment?",
+        "MCAD’s 2026–27 apartment rates run from $9,500 to $13,750 per student for the academic year. Internet and laundry are included. Add the required $3,000 resident meal card and allow for a one-time housing deposit of $350. Compare off-campus apartments over the same months, including any summer rent you’d owe.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "How do you practice for a critique?",
+        "Studio peer tutors can rehearse a critique with you. Bring two layouts and ask which element catches their eye first. If you know what to change but need help making the edit, MCAD also offers peer tutoring in Adobe Creative Cloud and other software used in class.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Could you pitch the same project two ways?",
+        "Use Career Development’s Handshake listings to find one illustration internship and one role working with clients. Ask a career advisor to review two cover letters about the same publication. One might describe your visual choices while the other explains how you handled feedback and deadlines.",
+        [
+          3,
+          1
+        ]
+      ],
+      "visit": [
+        "What belongs beside a finished piece?",
+        "Ask an admissions counselor to look at a finished illustration alongside a sketch. Which change between versions helps explain how you arrived at the final idea? MCAD limits sketches to showing the development of completed pieces included in the portfolio.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "174233": {
+    "name": "University of Minnesota-Duluth",
+    "route": "/colleges/minnesota/university-of-minnesota-duluth/",
+    "description": "Try outdoor recreation in Duluth and compare the UMD major and minor, rental equipment, transfer choices, aid estimates and bike connections on DTA buses.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I try camping around Duluth before buying all the equipment?",
+    "answer": "The University of Minnesota Duluth’s outdoor program rents camping gear, including Duluth packs. Reserve by phone or visit room 154 in the Sports & Health Center. The full rental amount is due when reserving. Tell the staff what kind of trip you are planning if you are unsure which items you need.",
+    "sources": [
+      [
+        "Equipment Rental Center reservations",
+        "https://umdrsop.d.umn.edu/rental-center"
+      ],
+      [
+        "Outdoor Learning and Recreation program",
+        "https://cehsp.d.umn.edu/departments-centers/centers/center-environmental-education/undergraduate-degrees/olr"
+      ],
+      [
+        "Transfer admissions requirements",
+        "https://admissions.d.umn.edu/apply/transfer-students/transfer-studentsrequirements"
+      ],
+      [
+        "Costs, aid and estimates",
+        "https://admissions.d.umn.edu/costs-and-aid"
+      ],
+      [
+        "DTA U Pass and bike racks",
+        "https://tps.d.umn.edu/sustainable-transportation/bus/duluth-transit-authority-dta"
+      ],
+      [
+        "Tutoring Center for students",
+        "https://academicsuccess.d.umn.edu/tutoring-center/students"
+      ],
+      [
+        "Career resources and Handshake",
+        "https://career.d.umn.edu/students/internship-job-search/internship-job-search-listings"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do you like leading a trip as much as taking one?",
+        "Duluth offers a Bachelor of Applied Science in Outdoor Learning and Recreation as well as a minor. The major combines ecology and environmental interpretation with group leadership and teaching outside formal classrooms. Try explaining a familiar trail to a newcomer. Does helping someone else see it differently appeal to you?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Can you transfer while deciding on a major?",
+        "UMD accepts applications from undeclared transfers, though it encourages students with more than 60 college credits to declare a major. Ask for two possible schedules, one centered on outdoor learning and one adding the minor to another degree. See how much previous coursework fits each plan.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Which expenses belong in your estimate?",
+        "UMD’s domestic cost example assumes on-campus living. Use its net price calculator to estimate aid for full-time study, then work through transportation, supplies and personal expenses with the financial aid educator. Ask the department which field experiences require your own gear before setting aside money for rentals.",
+        [
+          3,
+          1,
+          0
+        ]
+      ],
+      "daily": [
+        "What if you only want to bike downhill?",
+        "Duluth Transit Authority buses carry bikes on front racks at no extra charge. Undergraduates registered for six or more credits can ride using an activated U Card. Those taking fewer credits can buy a pass. Test a return ride up the hill from a place you’d like to explore.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How would you prepare for an ecology exam?",
+        "UMD’s Tutoring Center encourages students to work with peers early. Check whether your course has a tutor. Bring an example from outside, such as two different plants growing along the same trail, and practice connecting your observations to the concepts in a lecture.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Do you prefer guiding or park management?",
+        "Search Handshake for a volunteer role with a nature program and an internship in park operations. Compare time spent with visitors against time spent planning activities. Ask a program advisor which local partners let students practice teaching and then get feedback from someone who watched them lead.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "Could you try a weekend outing first?",
+        "Stop at the rental center and ask what a tent, cook kit and Duluth pack would cost together. When could you pick everything up around classes? Ask staff to clarify the cancellation terms and whether your return time fits the center’s hours.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "174251": {
+    "name": "University of Minnesota-Morris",
+    "route": "/colleges/minnesota/university-of-minnesota-morris/",
+    "description": "Plan a Native American and Indigenous Studies degree at UMN Morris, including language courses, quarter credit conversion, tuition waivers and peer mentoring.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What records should a descendant gather for the Morris American Indian tuition waiver?",
+    "answer": "The Morris application asks direct descendants for evidence linking them to a tribally verified enrolled member and evidence of that person’s enrollment. The form gives enrolled members a separate way to document their own membership. Review the form’s definitions for federally recognized tribes, Alaska Native villages and Canadian First Nations before choosing which documents to submit.",
+    "sources": [
+      [
+        "American Indian tuition waiver eligibility and application",
+        "https://morris.umn.edu/costs-aid/financial-aid/grants-waivers/american-indian-tuition-waiver"
+      ],
+      [
+        "Native American and Indigenous Studies planning guide",
+        "https://morris.umn.edu/academics/academic-support/student-success-center/academic-advising/advising-toolkit/majorminor-planning-tips/academic-planning-native-american-and-indigenous-studies-major"
+      ],
+      [
+        "Transferring credit to Morris",
+        "https://morris.umn.edu/admissions/apply/apply-transfer-student/transferring-credit"
+      ],
+      [
+        "One Stop tuition rates",
+        "https://onestop.morris.umn.edu/finances/costs/tuition"
+      ],
+      [
+        "Residential Life contacts",
+        "https://morris.umn.edu/directory/residential-life"
+      ],
+      [
+        "Native American Student Success services",
+        "https://morris.umn.edu/campus-community/native-american-student-life/native-american-student-success-program"
+      ],
+      [
+        "Career Services job and internship tools",
+        "https://morris.umn.edu/academics/academic-support/student-success-center/career-services/find-jobs-and-internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which course would you put on the calendar first?",
+        "Morris recommends Introduction to Native American and Indigenous Studies in the first year when possible. The major also calls for eight Indigenous language credits that satisfy the general education language requirement. Check which language runs in your entry year and when you could take the next course in sequence.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "How do quarter credits translate at Morris?",
+        "Multiply quarter credits by two-thirds to estimate semester credits. For example, 15 quarter credits become 10 semester credits. Ask an advisor to check how a previous language or history course fits your degree. Bring a syllabus showing what you studied, especially if your transcript uses a broad survey title.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "What happens at 13 credits?",
+        "Morris lists 2026–27 resident tuition of $550.50 per credit up to $7,156.50 per semester. Additional credits beyond 13 carry no extra tuition charge. If applying for the American Indian tuition waiver, bring a sample bill to One Stop and identify fees, food and housing costs left to cover after aid.",
+        [
+          3,
+          0,
+          5
+        ]
+      ],
+      "daily": [
+        "Where can you compare housing options?",
+        "Residential Life lists its office in room 74 of Clayton A. Gay Hall. Stop there for current housing and food rates. Ask which halls have space for your entering class and walk from an available building to an early class, a meal and an evening study spot.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who could introduce you to campus?",
+        "Native American Student Success welcomes all Morris students. The program connects students with upper-level mentors, professional academic coaching and Peer Assisted Learning. Ask a mentor about fitting language practice into a busy week and a coach how to contact a professor about research that interests you.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What should you ask a potential internship supervisor?",
+        "Search Handshake for roles with museums or community organizations. Compare who sets the project goals and who reviews work before it reaches the public. Native American Student Success can also help you find research opportunities if you want to spend more time exploring a particular question.",
+        [
+          6,
+          5
+        ]
+      ],
+      "visit": [
+        "Can one elective open a second line of study?",
+        "Ask a major advisor how American Indian Song and Dance, an interdisciplinary elective, could complement language study. What other courses would help you put the material in historical context? Check whether those courses run during the semesters you expect to be on campus.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "174914": {
+    "name": "University of St Thomas",
+    "route": "/colleges/minnesota/university-of-st-thomas/",
+    "description": "Compare engineering co-ops and internships at St. Thomas, then plan for the Senior Design Clinic, math support and two years of campus housing.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How long do St. Thomas engineering students spend on their senior design project?",
+    "answer": "Two semesters. St. Thomas engineering teams work on a problem with an industry, nonprofit or community partner during senior year. The clinic ends with a design show, where teams can share their work with guests and industry visitors.",
+    "sources": [
+      [
+        "Senior Design Clinic and show",
+        "https://engineering.stthomas.edu/ug-experience/activities-opportunities/senior-design-clinic/"
+      ],
+      [
+        "Undergraduate engineering experience",
+        "https://engineering.stthomas.edu/ug-experience/index.html"
+      ],
+      [
+        "First-year application instructions",
+        "https://www.stthomas.edu/admissions/undergraduate/first-year/application-process/"
+      ],
+      [
+        "Undergraduate cost estimate",
+        "https://www.stthomas.edu/costs/undergraduate/"
+      ],
+      [
+        "Net price calculator",
+        "https://stthomas.edu/financial-aid/undergraduate/net-price-calculator/index.html"
+      ],
+      [
+        "First-year housing",
+        "https://www.stthomas.edu/residence-life/housing-first-year-students/index.html"
+      ],
+      [
+        "Mathematics Resource Center",
+        "https://cas.stthomas.edu/departments/areas-of-study/mathematics/mathematics-resource-center/"
+      ],
+      [
+        "Engineering co-ops and internships",
+        "https://engineering.stthomas.edu/ug-experience/activities-opportunities/internship-program/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a problem that interests you",
+        "St. Thomas engineering students can pursue research with faculty before the Senior Design Clinic. If renewable power interests you, look into the Center for Microgrid Research. Ask how electrical and computer engineering students would approach the same project and what an undergraduate could contribute in a first research role.",
+        [
+          1,
+          7
+        ]
+      ],
+      "admission": [
+        "Send grades along with the application",
+        "First-year applicants can apply free through the Common App or the university’s own application. St. Thomas needs the complete high school record to date before reviewing the file and accepts an unofficial copy for that step. Check that every math and science course appears before uploading it.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Estimate the cost before counting internship earnings",
+        "The university’s 2026–27 undergraduate estimate includes $56,856 in full-time tuition and $1,742 in standard required fees. Add housing, meals and supplies. Run the net price calculator before applying, then compare the estimate with your actual aid offer after filing the FAFSA. Keep prospective summer wages separate.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan for team meetings after lectures",
+        "St. Thomas generally requires students to live on campus during their first and second years. Walk from a prospective residence hall to the engineering facilities and the math tutoring center. Ask students where they meet to work on group projects and when they can access those spaces.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Bring a placement question to the MaRC",
+        "The Mathematics Resource Center in O’Shaughnessy Science Center, Room 235, handles placement questions and provides free drop-in peer tutoring for MATH 005 through 200. Before registering, ask how your placement affects the first engineering courses you hope to take. Later, bring an incomplete calculation to a tutor.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Can you spend a semester working full time?",
+        "Engineering co-ops involve paid full-time work in fall or spring while students stay registered through a special section. Internships offer paid summer or part-time semester work. Map both options against required courses and ask how each would affect the start of the two-semester design clinic.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What changed after the partner saw the design?",
+        "At the Senior Design Show, ask a team which request from its sponsor forced the biggest revision. Find out how students divided work across disciplines and what evidence convinced the partner that the design met its needs. Ask which earlier course helped them explain the result.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "176008": {
+    "name": "Mississippi Delta Community College",
+    "route": "/colleges/mississippi/mississippi-delta-community-college/",
+    "description": "Explore Mississippi Delta’s Precision Agriculture Technology options, entrance scores, field sessions, housing in Moorhead and preparation for farm work.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does Mississippi Delta use mapping technology in agriculture training?",
+    "answer": "The Precision Agriculture Technology program pairs field experience with GPS, geographic information systems and remote sensing. It connects those tools to crop problems such as weeds and insect pressure. Students interested in varying treatment across a field can ask about the program’s variable-rate technology work.",
+    "sources": [
+      [
+        "Precision Agriculture Technology requirements",
+        "https://recruiting.msdelta.edu/programs/career-technical/ag/precision-agriculture.php"
+      ],
+      [
+        "Financial aid eligibility and FAFSA",
+        "https://advising.msdelta.edu/paying-for-college/financial-aid/index.php"
+      ],
+      [
+        "Tuition and fees by term",
+        "https://recruiting.msdelta.edu/paying-for-college/business-services/tuition-and-costs.php"
+      ],
+      [
+        "Housing applications and room assignments",
+        "https://recruiting.msdelta.edu/student-life/housing/index.php"
+      ],
+      [
+        "Student Success Center of Learning",
+        "https://recruiting.msdelta.edu/student-success/index.php"
+      ],
+      [
+        "Office of Career Services",
+        "https://advising.msdelta.edu/student-life/career-services.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How would you explain a patchy crop?",
+        "Imagine looking at an image of a field with uneven growth. Which areas would you inspect before drawing conclusions about weeds or disease? Mississippi Delta combines field experience with mapping and remote sensing. Compare the Advanced Technical Certificate and Associate of Applied Science course sheets for the amount of time each leaves for further study.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What if you never took the ACT?",
+        "Precision Agriculture Technology lists a composite ACT score of 14 or higher. Applicants without ACT scores can use the listed ninth-grade threshold on the TABE. Returning and transfer students also need a cumulative 2.0 GPA. Ask the instructor which assessment to arrange and whether an exception applies to your circumstances.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Check every course on the aid plan",
+        "Mississippi Delta bases aid applications on the FAFSA and requires eligible coursework to apply toward a certificate or degree. Before adding an elective, check it against the particular agriculture credential you declared. Use the tuition schedule for your term and ask about separate field travel or equipment expenses.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Secure a place to stay before counting on it",
+        "After admission, use your MDCC D-number to apply for campus housing. The college lists a nonrefundable $100 application charge for fall and spring together. An application does not secure a room. Compare a backup commute to Moorhead with the starting time and meeting point for field sessions.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Turn a map into a study session",
+        "The Student Success Center of Learning provides free tutoring, computers, printing and a collection of textbooks. Take a map you are struggling to interpret and practice explaining the legend to another student. Ask where you can access the specific software needed to finish your work outside class.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Show an employer how you reached a conclusion",
+        "Ask Career Services to help you identify employers who use field mapping. Prepare a sample with permission from your instructor. Pair the map with a short note separating what you saw on the ground from what you inferred from the image and what you would investigate next.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What follows the field visit?",
+        "Ask an instructor to walk through an assignment from the first GPS observation to the finished map. Which parts do students complete individually? Ask how students compare their interpretation with the field evidence and how much lab time they get to revise their work.",
+        [
+          0
+        ]
+      ]
+    }
+  }
+}

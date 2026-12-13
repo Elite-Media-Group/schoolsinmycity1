@@ -1,0 +1,101 @@
+{
+  "176965": {
+    "name": "University of Central Missouri",
+    "route": "/colleges/missouri/university-of-central-missouri/",
+    "description": "Plan a University of Central Missouri aviation visit around Warrensburg classes, Skyhaven Airport, flight expenses, tutoring and career preparation.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do University of Central Missouri aviation students train?",
+    "answer": "Max B. Swisher Skyhaven Airport serves as UCM’s aviation training facility three miles northwest of Warrensburg. Allow time for the separate airport stop on a campus visit.",
+    "sources": [
+      [
+        "Swisher Skyhaven Airport",
+        "https://www.ucmo.edu/offices/skyhaven-airport/"
+      ],
+      [
+        "Professional Pilot BS",
+        "https://www.ucmo.edu/academics/programs/majors/hcbps/aviation/professional-pilot-bs/"
+      ],
+      [
+        "Individual admission review",
+        "https://www.ucmo.edu/future-students/admissions/requirements/index.php"
+      ],
+      [
+        "Undergraduate cost estimates",
+        "https://mycentral-verify.ucmo.edu/future-students/tuition-and-costs/"
+      ],
+      [
+        "UCM Scholarship Finder",
+        "https://www.ucmo.edu/future-students/financing-your-education/scholarships/index.php"
+      ],
+      [
+        "University housing",
+        "https://www.ucmo.edu/future-students/university-housing-and-dining-services/housing-services/index.php"
+      ],
+      [
+        "Learning Commons tutoring",
+        "https://www.ucmo.edu/offices/learning-commons/index.php"
+      ],
+      [
+        "Career and Life Design Center",
+        "https://www.ucmo.edu/offices/career-and-life-design-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Who wants to teach flying?",
+        "UCM’s Professional Pilot BS prepares future pilots and flight instructors. Ask a faculty member to compare the preparation for those roles. Which parts of a lesson require a student to explain a decision to someone else?",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Prepare for individual review",
+        "University admission considers high school grades alongside factors such as test scores, personal statements and academic recommendations. Ask which materials best demonstrate your preparation and whether the aviation program has additional steps before you can enter training.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Request an aviation estimate",
+        "UCM’s standard annual undergraduate estimate assumes 30 credits. Ask for a separate list of aviation expenses and check which are included in that estimate. Use Scholarship Finder to compare awards for incoming students with opportunities available after enrollment. Ask the department to price two versions of a semester, one in which you finish within the scheduled hours and another in which you need additional sessions. Compare the difference with the amount you could cover after aid.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the airport trip",
+        "Choose a residence hall on the housing list and trace the journey from its entrance to Skyhaven. The airport is three miles northwest of Warrensburg. Ask students how they get there when a training session starts early. Time the trip from the residence hall you would actually choose. Include the walk back to your next lecture. If you plan to share a ride, ask what happens when two students have different return times.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Study between commitments",
+        "The Learning Commons on the first floor of JCK Library offers space for independent work and tutoring. Use Penji to look for a session that fits between campus classes and the trip to the airport.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Practice explaining a judgment call",
+        "Find a position in Handshake and identify one interview question about communicating clearly. The Career and Life Design Center offers interview coaching. Practice explaining a classroom decision to someone without a background in aviation.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "What could change your schedule?",
+        "Ask at Skyhaven how students learn about schedule changes and when they can make up a missed session. Then compare an instructor’s sample week with the class schedule you discussed on the main campus tour. Bring the calendar to an adviser and mark any weeks where a rescheduled session would overlap an exam or a job shift.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  }
+}
