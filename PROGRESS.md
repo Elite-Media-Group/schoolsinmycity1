@@ -1,3 +1,11 @@
+## College layout release and draft handoff · December 13, 2026
+
+[Release #4](https://github.com/elitemediagroup1/schoolsinmycity1/pull/4) merged into main at [9ba5197](https://github.com/elitemediagroup1/schoolsinmycity1/commit/9ba51971c659c2ede4b7c1b828d98b6687016cfd). Only the shared college presentation, scoped stylesheet and release notes changed. The [nationwide release check](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49115992629) passed at 2ced0e5. Coverage 16676813519, package 16677570712 and audit 16677288059 confirmed 3,664 updated layouts, 1,255 existing answers linked from those layouts, 191 preserved custom pages and 92 exceptions. The crawl reached 321,448 pages with 3,916 static indexable pages and matching sitemap destinations. All 195 repeated-opening flags cleared. The release preview passed. Production verification follows the merge separately. Indexing remains unverified.
+
+[Editorial parent 3e03296](https://github.com/elitemediagroup1/schoolsinmycity1/commit/3e0329637baec95e1d76567a4ceceb5fc2391c57) passed nationwide run 49104299700, School Commons mobile run 49104299596 and preview. Coverage 16672775160 matches the 1,120 full guides. Audit 16672074169 reached 321,448 pages, with 4,564 indexable pages, matching sitemap and zero automated findings. The draft already implements this layout with guide links and the full status registry. Keep its renderer, 92 holds and all editorial records. The merge into the draft changes only this log relative to its first parent.
+
+This handoff adds zero guides, short answers, cities or schools. No draft guides were published. Before writing, verify this draft head's build and preview. Continue the existing queue beginning 436818, 436827, 436836, 463056, 500306 and 450298, extending from the latest tracker. Keep the holds and source rechecks listed below.
+
 # 1,120 full college guides · December 13, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [1,096 nationwide verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49098125008) · [24-guide Colorado and Connecticut batch](scripts/editions/college-profiles-local/2026-12-13-colorado-connecticut-college-upgrades.json)
@@ -776,3 +784,13 @@ PR #2 merged into PR #1 at 0de568a. All 25 new answers included. Mobile controls
 
 
 
+
+## College layout release candidate · December 13, 2026
+
+Based on production 218ab268289295d44069c5f97803f4528493ed96. This isolated change uses the campus banner, facts, visit card and Blueprint and Rori actions from draft #3. It contains no editorial registry, routing, indexing, School Commons or deployment configuration changes.
+
+The production and candidate renderers both processed all 3,947 institutions from NCES HD2024. Of those pages, 3,664 gained the layout and retained 1,255 existing short answers. All 191 custom pages and 92 status exceptions matched production byte for byte, including 24 additional holds awaiting separate status updates in #3. The national inventory and 50 state directories also matched. Bel-Rea, Aurora nursing, Southeastern, Syracuse and Buffalo passed local browser checks at widths of 320, 375, 390, 428, 768 and 1,280 pixels.
+
+No new guides or short answers count toward coverage. Use the release PR for build, merge and deployment evidence. Search indexing remains unverified. Continue the editorial queue in the separate draft.
+
+The first [release crawl](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49108295064) reached all 321,448 pages and matched 3,916 sitemap destinations. It flagged 195 repeated openings from the general visit tip. The revised layout displays the existing campus question and a link to its answer on the 1,255 generated pages with published notes. All 195 flagged routes have a working answer target in the local build. Local comparisons passed for every campus and state directory, and six widths passed for the five campuses above plus Yale. No content registry changed.
