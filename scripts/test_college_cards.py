@@ -38,10 +38,29 @@ def check_destination(tab, site, uid, profile):
 def check_directory(site, origin, browser, profiles, width):
     page = browser.new_page(viewport={'width': width, 'height': 820}, reduced_motion='reduce')
     page.route('**/*', lambda r: r.continue_() if r.request.url.startswith(origin+'/') else r.abort())
+    checked = set()
     for uid, profile in profiles.items():
         path = profile['route']
         directory = path.rsplit('/', 2)[0]+'/'
         assert page.goto(origin+directory).ok, directory
+        if directory not in checked:
+            checked.add(directory)
+            assert page.locator('.state-college-hero:visible').count() == 1, directory
+            assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), directory
+            root = page.locator('#ipeds-institutions')
+            cards = root.locator('li[data-city]:visible')
+            assert root.locator('.campus-list').evaluate("el => getComputedStyle(el).display") == 'grid', directory
+            total = cards.count()
+            assert total, directory
+            city = cards.first.get_attribute('data-city')
+            root.locator('select').select_option(label=city)
+            assert cards.count() and cards.evaluate_all(
+                '(nodes, city) => nodes.every(node => node.dataset.city === city)', city), directory
+            search = root.locator('input[type=search]')
+            search.fill('zzzz absent campus')
+            assert cards.count() == 0 and 'No colleges' in root.locator('[role=status]').inner_text(), directory
+            root.locator('button').click()
+            assert cards.count() == total and search.evaluate('el => el === document.activeElement'), directory
         link = page.locator(f'#ipeds-institutions a[href="{path}"]')
         assert link.count() == 1 and link.is_visible(), uid
         link.click(timeout=5000)

@@ -168,8 +168,8 @@ def link(url, label):
 def metadata(obj):
     return '<script type="application/ld+json">' + json.dumps(obj,ensure_ascii=False).replace("<","\\u003c") + '</script>'
 
-def page(title, description, canonical, content, schema="", *, campus=False):
-    main_class = "campus-profile" if campus else "wrap"
+def page(title, description, canonical, content, schema="", *, campus=False, directory=False):
+    main_class = "campus-profile" if campus else ("state-directory" if directory else "wrap")
     if campus:
         schema += '<link rel="stylesheet" href="/assets/campus-profile.css">'
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -357,28 +357,55 @@ def nearby_section(record, neighbors):
         rows.append("<li>"+link("/"+peer["path"].removesuffix("index.html"),peer["name"])+" · "+esc(facts)+"</li>")
     return '<section class="wrap"><h2>Other colleges listed in '+esc(record["city"])+'</h2><ul>'+''.join(rows)+'</ul></section>'
 
-def directory_section(state, records):
+def directory_section(state, records, *, with_hero=False):
     by_city = defaultdict(list)
     for r in records:
         by_city[r["city"]].append(r)
     top = sorted(by_city, key=lambda city: (-len(by_city[city]), city.casefold()))[:2]
     highlights = " and ".join(f"{esc(city)} ({len(by_city[city])})" for city in top)
-    body = (f'<section class="wrap" id="ipeds-institutions"><h2>Degree-granting institutions in {esc(state)} by city</h2>'
-            f'<p>Start with {highlights} for the largest groups of college listings by mailing city in {esc(state)}. '
-            f'The 2024–25 NCES directory includes {len(records):,} degree-granting institutions open to the public across {len(by_city):,} mailing cities here. '
-            'Check the address for your program before comparing commute times.</p>')
-    for city,group in by_city.items():
-        body += '<h3>'+esc(city)+'</h3><ul>'
+    intro = (f'<p>The 2024–25 NCES directory lists {len(records):,} degree-granting institutions '
+             f'across {len(by_city):,} mailing cities in {esc(state)}. The largest groups are in {highlights}.</p>')
+    hero = ''
+    if with_hero:
+        hero = f'''<section class="hero college-decision-hero state-college-hero">
+          <div class="wrap college-hero-grid"><div class="college-hero-copy">
+          <a class="eyebrow" href="/college.html">← All states</a>
+          <h1>Colleges in {esc(state)}</h1>{intro}
+          <div class="actions"><a class="btn" href="#ipeds-institutions">Browse colleges</a>
+          <a class="btn alt" href="/blueprint.html">Build My Shortlist</a></div></div>
+          <aside class="rori-decision-card"><img src="/assets/rori-portrait.webp" alt="">
+          <span class="pill">Ask Rori</span><h2>Which campus fits your week?</h2>
+          <p>Bring two options and your class schedule. Compare the commute, costs after aid and support between classes.</p>
+          <a href="/rori.html">Compare with Rori →</a></aside></div></section>'''
+    cities = sorted(by_city, key=str.casefold)
+    options = ''.join(f'<option>{esc(city)}</option>' for city in cities)
+    body = hero + f'''<section id="ipeds-institutions" aria-labelledby="directory-heading"><div class="wrap">
+        <h2 id="directory-heading">Browse {esc(state)} colleges by city</h2>
+        {'' if with_hero else intro}
+        <p>Check the address for your program before comparing commute times.</p>
+        <div class="campus-filters" hidden>
+          <label>College or city<input type="search" placeholder="Search by name or city" autocomplete="off"></label>
+          <label>Mailing city<select><option value="">All cities</option>{options}</select></label>
+          <button type="button">Clear filters</button>
+        </div>
+        <p role="status" aria-live="polite">{len(records):,} listings</p>
+        <ul class="campus-list">'''
+    for city in cities:
+        group = by_city[city]
         names = [r["name"].casefold() for r in group]
-        for r in group:
+        for r in sorted(group, key=lambda row: row['name'].casefold()):
             label = r["name"]
             if names.count(label.casefold()) > 1:
                 label += " — " + (" ".join((r["street"] or "").split()) or "IPEDS "+r["unitid"])
-            if review := r.get("status_review"):
-                label += " – " + status_label(review)
-            body += '<li>'+link("/"+r["path"].removesuffix("index.html"),label)+'</li>'
-        body += '</ul>'
-    return body+'</section>'
+            review = r.get("status_review")
+            detail = status_label(review) if review else r["control"].capitalize()
+            action = "View status" if review else "Explore College"
+            href = "/" + r["path"].removesuffix("index.html")
+            body += (f'<li data-city="{esc(city)}"><a href="{esc(href)}">'
+                     f'<span class="campus-city">{esc(city)}</span><h3>{esc(label)}</h3>'
+                     f'<span class="campus-type">{esc(detail)}</span>'
+                     f'<span class="campus-action">{action} <span aria-hidden="true">→</span></span></a></li>')
+    return body+'</ul></div></section>'
 
 def remove_recruitment_card(content, path):
     path = re.escape(path)
@@ -491,7 +518,7 @@ def main():
     for state,group in groups.items():
         path = Path("colleges")/slug(state)/"index.html"
         source = args.root/path
-        section = directory_section(state,group)
+        section = directory_section(state,group,with_hero=not source.exists())
         if source.exists():
             original = source.read_text(encoding="utf-8")
             for r in group:
@@ -510,9 +537,10 @@ def main():
             output = original[:end.start()] + section + original[end.start():]
         else:
             title = "Colleges in "+state
-            nav = '<nav class="breadcrumb">'+link("/college.html","College")+' / '+esc(state)+'</nav>'
             output = page(title, f"Find degree-granting institutions in {state} by city, with verified institutional directory details.",
-                          ORIGIN+"/colleges/"+slug(state)+"/",nav+"<h1>"+esc(title)+"</h1>"+section)
+                          ORIGIN+"/colleges/"+slug(state)+"/",section,directory=True)
+        output = output.replace('</head>', '<link rel="stylesheet" href="/assets/college-directory.css">'
+                                '<script defer src="/assets/college-directory.js"></script></head>', 1)
         directory = {"@context":"https://schema.org","@type":"CollectionPage","name":"Colleges in "+state,
                      "url":ORIGIN+"/colleges/"+slug(state)+"/","about":{"@type":"State","name":state},
                      "mainEntity":{"@type":"ItemList","numberOfItems":len(group),
