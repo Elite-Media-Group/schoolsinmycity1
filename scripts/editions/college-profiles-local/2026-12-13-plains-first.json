@@ -1,0 +1,3869 @@
+{
+  "153825": {
+    "name": "Loras College",
+    "route": "/colleges/iowa/loras-college/",
+    "description": "Compare history teaching and archival work at Loras College in Dubuque, with advice on transfer credit, housing, merit aid and local research.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where could a student research an old Dubuque address at Loras College?",
+    "answer": "Try the Center for Dubuque History. Its city directories, early county plat books and 1909 Sanborn fire insurance map let a researcher compare a property across different kinds of records. The public can consult the collection on site. Materials stay at the center, and a fee may apply for scans or copies.",
+    "sources": [
+      [
+        "Center for Dubuque History collections and access",
+        "https://digitalcollections.loras.edu/about"
+      ],
+      [
+        "History BA, endorsements and internships",
+        "https://loras.edu/academics/history/"
+      ],
+      [
+        "Undergraduate admission and transfer credit",
+        "https://loras.edu/undergraduate-admission/"
+      ],
+      [
+        "Scholarships and renewal conditions",
+        "https://loras.edu/scholarships/"
+      ],
+      [
+        "Housing options and residency rules",
+        "https://loras.edu/housing/"
+      ],
+      [
+        "Learning Commons and Writing Center",
+        "https://loras.edu/academic-resources/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather teach history or work with collections?",
+        "Loras history majors learn to build arguments from primary sources. If you want to teach grades five through twelve, compare the American or world history endorsement with the broader social sciences option. The latter adds subjects such as economics and geography. Ask how much room each leaves for archival electives.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When does college coursework make you a transfer applicant?",
+        "Loras directs students who enrolled in college courses after high school graduation to its transfer application. Review the credit guides before choosing another community college history class. A course accepted as an elective can still leave you needing a particular history requirement after you arrive.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What could change a scholarship estimate?",
+        "Loras uses a weighted high school GPA on a four-point scale for first-year academic scholarships. Get the renewal conditions in writing, including the full-time enrollment rule. Complete the FAFSA and compare what you still owe for tuition and housing after counting grants and renewable scholarships once each.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Can you commute to Dubuque?",
+        "Loras generally requires college housing until you complete 90 credits or reach age 21 by the first day of fall classes. Exceptions include living nearby with parents or legal guardians. Confirm your address qualifies before budgeting for a commute, then check whether library hours fit the days you expect to drive in.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "What can a tutor do with a pile of notes?",
+        "The library’s Learning Commons houses a Writing Center that offers individual help from brainstorming through revision. Bring two conflicting accounts of a local event and a tentative claim. Ask a tutor where a reader will need more evidence before you write the remaining pages.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What would you do on a museum internship?",
+        "Loras describes local internships involving cataloging, research and public history. Ask for examples of what an intern produced at the Mississippi River Museum. Describing objects for a collection and writing exhibit labels for families give you different kinds of samples to show a future employer.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Could you reconstruct one city block?",
+        "Visit the Center for Dubuque History on the lower level of the Miller Academic Resource Center. Ask which directory years bracket the 1909 Sanborn map, how to follow changed street numbers and what permission you would need to reproduce a map detail in a public exhibit.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "153834": {
+    "name": "Luther College",
+    "route": "/colleges/iowa/luther-college/",
+    "description": "Explore food systems and biology at Luther College in Decorah, from seasonal garden shifts to summer research, with 2027–28 costs and scholarship guidance.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What work goes into growing food for Luther College's dining halls?",
+    "answer": "Luther's student gardeners help take produce from planting to the dining halls. Alongside planting and weeding, the job involves recognizing when a crop is ready, harvesting it and preparing it for the kitchen. A student weighing the work-study role should look at the seasonal shift requirements in the position description.",
+    "sources": [
+      [
+        "Student gardener position description (PDF)",
+        "https://www.luther.edu/wp-content/uploads/2023/03/student-gardener-position.pdf#page=1"
+      ],
+      [
+        "Biology research and internships",
+        "https://www.luther.edu/departments/biology/student-research-opportunities"
+      ],
+      [
+        "First-year admission requirements",
+        "https://www.luther.edu/admission-aid/how-to-apply/requirements"
+      ],
+      [
+        "Scholarships for fall 2027 entrants",
+        "https://www.luther.edu/admission-aid/cost-financial-aid/scholarships"
+      ],
+      [
+        "Tuition, food and housing rates",
+        "https://www.luther.edu/admission-aid/cost-financial-aid/tuition-fees"
+      ],
+      [
+        "Peer tutoring appointments",
+        "https://www.luther.edu/offices/student-success/academic-enrichment/student-support/tutoring"
+      ],
+      [
+        "Environmental studies career paths",
+        "https://www.luther.edu/academics/environmental-studies/program/careers-volunteer-corps"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which part of growing food interests you?",
+        "Luther’s environmental studies department identifies food systems as one possible career direction. If your question is how dining services can source local produce, start there. If you want to design a study of plant growth, compare the biology department’s course projects and options for independent research.",
+        [
+          6,
+          1
+        ]
+      ],
+      "admission": [
+        "Does your science preparation include a lab?",
+        "Luther asks first-year applicants for two years of natural science, including a year of laboratory science. If your transcript lists a general science course without describing the lab, get the course outline. Admissions considers gaps individually and may request more information from you or a teacher.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much could remain after a tuition award?",
+        "For 2027–28, Luther lists a $71,920 comprehensive fee including $57,160 in tuition. The college caps its scholarships at tuition, leaving $14,760 in the standard budget for a double room, food and fees before other assistance. For fall 2027 entrants, check the admission packet for automatic academic merit awards.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Would a garden shift fit between classes?",
+        "The student gardener description calls for seasonal shifts of at least two hours. Leave time to get from your residence hall to the garden and change before lab. Ask about evening and weekend work and how the supervisor reschedules a shift when weather delays harvest.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "What if you cannot find a science tutor?",
+        "Luther’s tutoring system lets you select a course and report a gap using the “Let your center know” button. While you wait, take one confusing graph to your professor. Bring your revised interpretation to a peer tutor and practice explaining how you reached it.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can you afford to stay in Decorah over summer?",
+        "Biology summer research assistantships typically include wages, campus housing and project funds. Before comparing one with a job back home, confirm the housing dates, weekly hours and out-of-pocket food costs. Ask whether you would collect data, analyze results or help present the findings at a conference.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Where does a harvest go next?",
+        "Ask the garden supervisor to trace one crop from the beds to a dining location. Who decides when to pick it, how do students package it, and what happens when the yield changes? Ask environmental studies faculty how a student could investigate that last question for credit.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "154095": {
+    "name": "University of Northern Iowa",
+    "route": "/colleges/iowa/university-of-northern-iowa/",
+    "description": "Plan a theatre design and production degree at UNI in Cedar Falls, including transfer requirements, studio visits, parking and summer internship approval.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a middle-school class take the University of Northern Iowa's admissions tour?",
+    "answer": "UNI reserves its admissions group tours for high-school and transfer students. Teachers with younger classes can plan a different visit to the Cedar Falls campus through the university's K–12 guide. For a class studying performance, the guide points to the Gallagher Bluedorn Performing Arts Center's Kaleidoscope Series.",
+    "sources": [
+      [
+        "K–12 campus programs and group visits",
+        "https://admissions.uni.edu/k12-visit-opportunities"
+      ],
+      [
+        "Theatre design and production major",
+        "https://chas.uni.edu/theatre/majors/theatre-design-production"
+      ],
+      [
+        "Transfer admission and course equivalencies",
+        "https://admissions.uni.edu/transfer-tools"
+      ],
+      [
+        "Undergraduate cost and aid",
+        "https://admissions.uni.edu/cost-aid"
+      ],
+      [
+        "Parking permits for students",
+        "https://publicsafety.uni.edu/parking-division/vehicle-permits"
+      ],
+      [
+        "Rod Library tutoring and coaching",
+        "https://tlc.uni.edu/student-resources/tutoring-services"
+      ],
+      [
+        "Theatre internship approval",
+        "https://chas.uni.edu/theatre/current-students/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you enjoy building a show backstage?",
+        "UNI’s theatre design and production major covers stage management as well as lighting, sound, costumes and scenery. Compare the challenge of coordinating a rehearsal with the challenge of turning a sketch into a usable set. Ask how early you can try both before choosing work for your portfolio.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which courses would shorten your degree?",
+        "UNI lists a minimum cumulative GPA of 2.00 for applicants with at least 60 transferable credits. You can submit unofficial college transcripts for review and must arrange for official copies before classes begin. Check general education equivalencies separately from the department’s evaluation of previous studio or production work.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What does the Cedar Falls budget include?",
+        "UNI estimates $21,151 in direct costs for a full-time Iowa resident in 2026–27, including a double room and an all-access meal plan. Start with that figure, subtract grants and scholarships shown after your aid review, then ask about supplies for design projects and portfolio printing.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Does an evening rehearsal change your parking options?",
+        "Off-campus students need a B permit for weekday use of B lots from 7 a.m. to 4 p.m. UNI also offers an R permit to commuters attending class after 4 p.m. Check whether a rehearsal qualifies and walk the route back from the theatre after dark.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where could you plan around a production week?",
+        "Academic coaches at The Learning Center in Rod Library help with time management. Bring the rehearsal calendar and a syllabus from a reading-intensive class. Map out what to finish before technical rehearsals begin. The center can also help identify tutors for courses missing from its drop-in list.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can a summer job carry internship credit?",
+        "The theatre department requires advance approval. Before leaving Cedar Falls, write a proposal and identify someone at the company who can evaluate your work and communicate with a faculty member. Agree on which drawings, schedules or photographs you can keep for your portfolio.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should you ask to see on campus?",
+        "Ask a student to trace a production from a test in the light lab to the finished stage. Which decisions were theirs? For a younger school group attending a Kaleidoscope performance, ask the presenter whether a discussion of backstage roles could accompany the show.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "154129": {
+    "name": "Northwest Iowa Community College",
+    "route": "/colleges/iowa/northwest-iowa-community-college/",
+    "description": "Map Northwest Iowa Community College’s heavy equipment diploma in Sheldon, including fall licensing deadlines, summer housing and a 41-credit tuition estimate.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Northwest Iowa’s heavy-equipment program teach maintenance as well as operation?",
+    "answer": "Yes. The Sheldon program combines operation of construction equipment with preventive maintenance and repair. If you’re choosing between field operation and shop work, look at the program’s course list and ask how much time students spend in each setting before enrolling.",
+    "sources": [
+      [
+        "Heavy equipment diploma and licensing requirements",
+        "https://nwicc.edu/academics/programs-of-study/heavy-equipment-operation-maintenance/"
+      ],
+      [
+        "Application checklist",
+        "https://nwicc.edu/admissions/checklist/"
+      ],
+      [
+        "2026–27 tuition and aid",
+        "https://nwicc.edu/tuition-financial-aid/"
+      ],
+      [
+        "Residence halls and summer rates",
+        "https://nwicc.edu/campus-life/residence/"
+      ],
+      [
+        "Learning Center services",
+        "https://nwicc.edu/catalog/learning-center/"
+      ],
+      [
+        "NCC Foundation scholarships",
+        "https://nwicc.edu/tuition-financial-aid/ncc-scholarships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Can you stay in Sheldon through summer?",
+        "The heavy equipment diploma takes 41 credits across two semesters and a summer term. Summer alone accounts for ten credits in equipment operation and maintenance. If a contractor offers you full-time work starting in May, compare the offer with the final two courses before promising a start date.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What has to happen in the first fall?",
+        "NCC admits this program in fall. Request high school and college transcripts and confirm your placement testing schedule. The program requires first-term drug and alcohol screening, a commercial learner’s permit by fall midterm and a valid commercial driver’s license by semester’s end. You must keep that license current throughout training.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "What would all 41 credits cost?",
+        "At the 2026–27 resident rate of $220 per credit, 41 credits would cost $9,020 before fees if all use that rate. Online classes have a separate rate. File the FAFSA, check NCC Foundation scholarship deadlines and request an estimate that includes licensing and screening expenses.",
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "How far is it from a suite to the job site?",
+        "NCC’s five housing complexes put you within walking distance of classes, but some training takes place off campus. Find out where students meet on those mornings. Compare the cost of driving from home with separate fall, spring and summer housing charges, including the summer meal plan.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you brush up on math?",
+        "Applied Math Topics arrives in the first semester, ahead of surveying and estimating in spring. Ask the Learning Center whether its free drop-in tutoring covers MAT104-C. If you need accommodations in class or in the field, contact the Academic Center Director in the library before training begins.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "How much of the job involves planning?",
+        "Students study plan reading, surveying and job estimating alongside equipment operation. Ask an instructor how students use those skills on a field assignment. A sample estimate can help you discuss with a contractor how you approached a job before you ever climbed into the cab.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Already licensed outside Iowa?",
+        "Bring your license information to an advising visit. NCC specifically asks out-of-state license holders to discuss course logistics and possible cost changes. Would your license affect the fall regulations course? What paperwork needs to be on file before spring registration, and who verifies it?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "154396": {
+    "name": "Southwestern Community College",
+    "route": "/colleges/iowa/southwestern-community-college/",
+    "description": "Prepare for the School for Music Vocations audition in Creston, check Southwestern’s private lesson fees and compare recording and performance opportunities.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Iowa Southwestern campus offers the Professional Music program?",
+    "answer": "Professional Music is based at the Creston campus through the School for Music Vocations. The college lists a two-year Associate of Applied Arts route. Use the program page to review the curriculum before arranging a music department visit, especially if you want to ask how it supports performance and teaching interests.",
+    "sources": [
+      [
+        "Professional Music courses and career options",
+        "https://www.swcciowa.edu/academics/areas-of-study/professional-music"
+      ],
+      [
+        "SWCC admissions requirements",
+        "https://www.swcciowa.edu/admissions/admissions-requirements"
+      ],
+      [
+        "Tuition and music fees",
+        "https://www.swcciowa.edu/business-office/tuition-and-fees"
+      ],
+      [
+        "Creston residence halls",
+        "https://www.swcciowa.edu/student-life/student-housing"
+      ],
+      [
+        "Academic support and peer tutoring",
+        "https://www.swcciowa.edu/campus-services/tutoring-academic-support"
+      ],
+      [
+        "School for Music Vocations audition requirements",
+        "https://www.swcciowa.edu/academics/areas-of-study/professional-music/audition-requirements"
+      ],
+      [
+        "Financial aid questions and FAFSA",
+        "https://www.swcciowa.edu/financial-aid/financial-aid-faq"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What if your main instrument is your voice?",
+        "Southwestern’s sample curriculum includes four levels of jazz keyboard and arranging alongside aural skills, theory and recitals. A singer should picture a week that includes piano practice and writing parts for other musicians. Ask how faculty set starting levels for someone with years of choral experience and little keyboard training.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When should you have two pieces ready?",
+        "The music school gives priority consideration to auditions by May 10 for the following school year. Prepare a classical selection and a jazz or pop song. Arrange for an accompanist or bring recorded backing. Separately, Southwestern requires official transcripts from every previous college, even if you want no credit transferred.",
+        [
+          5,
+          1
+        ]
+      ],
+      "cost": [
+        "Which lessons add to the bill?",
+        "For 2026–27, Southwestern lists $242 per resident credit including standard fees. The private music fee for half-hour lessons is $200 per course. Ask the business office to mark private, applied vocal and lab charges on your proposed schedule. File the FAFSA early because some funding is limited.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "How often would you make the drive to Creston?",
+        "Map your first class, last rehearsal and the gaps where you could practice. If driving home between commitments takes too long, compare a traditional room in West Hall with the apartment-style options on the southeast side of campus. Ask which spaces allow instruments and where to store yours.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Can you get help between rehearsals?",
+        "The Instructional Center’s 200 hall is where Southwestern offers free individual or small-group peer tutoring through TRIO Student Support Services. Call or stop by to arrange a time. Ask which music courses have tutors and where to take a specific question about hearing chord changes if one is unavailable.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Which side of the recording session interests you?",
+        "The course list includes both Recording Studio Performance and an introduction to engineering and production. Ask whether you can work on both sides of a single session. A recording and a short account of the choices you made at the controls would show two different skills to a studio.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What changes from one recital to the next?",
+        "Ask to compare freshman and sophomore recital programs. How much of the music did students arrange themselves? Who selected and rehearsed the other players? If teaching interests you, ask how conducting students receive feedback on explaining a musical idea to an ensemble.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "154572": {
+    "name": "Western Iowa Tech Community College",
+    "route": "/colleges/iowa/western-iowa-tech-community-college/",
+    "description": "Compare culinary training, apartment kitchens and meal plans at Western Iowa Tech in Sioux City. Separate program tuition from expenses billed each semester.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How do Western Iowa Tech housing students use their meal plan in Sioux City?",
+    "answer": "Present your student ID at the Overlook Café checkout. Western Iowa Tech lists 14 weekly meals for housing students and identifies the Overlook Café as a dining option on the Sioux City campus. Check dining hours before planning meals around classes or an evening shift.",
+    "sources": [
+      [
+        "Overlook Café and meal plans",
+        "https://www.witcc.edu/dining/"
+      ],
+      [
+        "Culinary Arts AAS and program estimates",
+        "https://www.witcc.edu/programs/243/"
+      ],
+      [
+        "Application and advising steps",
+        "https://www.witcc.edu/apply/"
+      ],
+      [
+        "Financial aid and MyWIT",
+        "https://www.witcc.edu/financial-aid/applying-for-financial-aid/"
+      ],
+      [
+        "Sioux City housing options",
+        "https://www.witcc.edu/housing/"
+      ],
+      [
+        "Comet Learning Center tutoring",
+        "https://www.witcc.edu/student-resources/tutoring/"
+      ],
+      [
+        "Net price calculator and data limits",
+        "https://www.witcc.edu/financial-aid/net-price-calculator/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you enjoy pricing a menu as much as cooking it?",
+        "The 64-credit Culinary Arts AAS in Sioux City pairs baking and sauce preparation with purchasing, cost control and front-of-house service. Picture planning dinner for a crowd. If choosing ingredients sounds appealing, consider how you would also keep portions consistent and bring the meal in under budget.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which classes fit around a restaurant job?",
+        "Complete the free online application and save the MyWIT credentials sent with your acceptance letter. Book time with the culinary advisor before committing to shifts at work. Ask which kitchen classes meet in long blocks, when cleanup ends and which courses you need before moving into the next term.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Is that estimate for one term or the whole degree?",
+        "In December 2026, the program page estimated $14,080 for in-state tuition and fees across the degree, while listing books at $150 per semester. Check individual course charges separately. The net price calculator uses earlier data. After filing the FAFSA, check MyWIT for your actual aid offer and outstanding documents.",
+        [
+          1,
+          6,
+          3
+        ]
+      ],
+      "daily": [
+        "Would you use an apartment kitchen?",
+        "Sun Ridge Court apartments have kitchens. Bur Oak Suites offers four students separate bedrooms and a shared living room. Compare the housing rates against how often you expect to cook outside class. Room and board already includes meals at the Overlook, so count groceries for the remaining days and shifts.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where can you practice food cost calculations?",
+        "Take a recipe, supplier prices and your first attempt at a per-serving calculation to the Comet Learning Center in the library. Its free math tutoring includes walk-ins. If your shift overlaps library hours, ask for a Zoom appointment or use Brainfuse through Canvas.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "What changes when the customer is a hospital?",
+        "Western Iowa Tech identifies restaurants and institutional food service at hospitals or universities as career options. Ask faculty to compare production schedules in those settings. Build a sample menu showing how you would adapt the same dish for different quantities, nutrition requirements and ingredient budgets.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "How do students handle a busy service?",
+        "Ask to see the teaching kitchen and follow the sequence of a recent class. Who ordered ingredients, who checked the finished plates and who calculated waste? Then stop at the Overlook and compare its carryout hours with the end of a typical lab.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "154800": {
+    "name": "Butler Community College",
+    "route": "/colleges/kansas/butler-community-college/",
+    "description": "Compare Butler Community College’s automotive certificate and degree, dealership rotations around Wichita and the cost of attending classes in El Dorado.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Butler Community College offer dealership experience to its auto tech students?",
+    "answer": "Yes. Butler’s Automotive Technology program describes a paid internship where students rotate through partner dealerships. The program names Rusty Eck Ford among its partners. Ask the program about the rotation schedule when working out how to get to class and the shops.",
+    "sources": [
+      [
+        "Automotive Technology and paid internships",
+        "https://acquia.butlercc.edu/academics/degrees-certificates/automotive-technology"
+      ],
+      [
+        "Butler application requirements",
+        "https://butlercc.edu/getting-started/apply"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://acquia.butlercc.edu/getting-started/cost-payments/tuition-fees"
+      ],
+      [
+        "Applying for aid at Butler",
+        "https://acquia.butlercc.edu/getting-started/cost-financial-aid/apply-for-aid"
+      ],
+      [
+        "2026–27 student handbook and El Dorado map",
+        "https://www.butlercc.edu/sites/default/files/2026-10/2026-2027_Student_Handbook.pdf#page=46"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose how long to spend in the shop",
+        "Butler lists a 42-credit automotive certificate and a 61-credit associate degree. The certificate packs engine repairs and local shop experience into two semesters. If you plan to earn the degree while working, ask which of those 42 credits count toward it and how often the remaining classes meet.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Set a start date for the automotive sequence",
+        "Butler’s free application asks when you want to begin and allows an undecided major. If you already know you want automotive training, select it and check the first available shop section. A start date that works for general education may leave a gap before your first lab.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price a full certificate schedule",
+        "For 2026–27, tuition and fees per credit total $109.25 for Butler County residents and $143.50 for other Kansas residents. Multiply your actual term credits by the applicable rate. Before counting on internship pay, get a tool list and check when aid arrives. Butler’s FAFSA code is 001906.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Map the drive beyond El Dorado",
+        "Butler’s campus map puts auto mechanics in Building 400 in El Dorado. The program also describes internships in and around Wichita. Try plotting a trip from home to the shop and back to class. A ride that works on campus days may be unavailable for an early dealership shift.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find help between rotations",
+        "Butler offers free tutoring with instructors and peers. If electrical diagnostics exposes a gap in your math skills, bring an example from class to a tutor. Check the subjects and available hours before each change of work site so you can keep a regular meeting on campus.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Learn how different shops explain a repair",
+        "Butler combines scanner and multimeter practice with customer service experience and preparation for ASE certification. During rotations, ask technicians at two shops how they document an intermittent fault. Practice describing the same finding for another technician and for a customer deciding whether to authorize the work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for a walk through one diagnosis",
+        "At Building 400, ask to see the Apollo D3 scanner. When do beginners first interpret its readings independently? Which equipment stays at Butler and which tools travel with you? Ask who arranges the next placement if two dealerships have different shift requirements.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "154907": {
+    "name": "Cloud County Community College",
+    "route": "/colleges/kansas/cloud-county-community-college/",
+    "description": "Plan a Concordia visit around Cloud County Community College’s drone training, GIS coursework, housing application and technical math support.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study drone mapping in Cloud County Community College’s remote pilot certificate?",
+    "answer": "Cloud’s 2025–26 academic map for the 30-hour certificate paired unmanned aircraft ground school and applications with GIS and GPS coursework. Ask an advisor which map applies to your start term and when the mapping course meets.",
+    "sources": [
+      [
+        "2025–26 remote pilot certificate map",
+        "https://www.cloud.edu/Assets/pdfs/academics/advising/academic-maps/2526-sUAS-30-Hour-Certificate-Academic-Map-Detailed.pdf"
+      ],
+      [
+        "Cloud admissions steps",
+        "https://www.cloud.edu/admissions/"
+      ],
+      [
+        "Live course schedule and advising",
+        "https://www.cloud.edu/academics/course-schedules/"
+      ],
+      [
+        "Financial aid cost of attendance",
+        "https://www.cloud.edu/students/financialaid/financial-aid-cost-of-attendance/"
+      ],
+      [
+        "Financial aid contacts by question",
+        "https://www.cloud.edu/students/financialaid/contact-us/"
+      ],
+      [
+        "Housing application instructions",
+        "https://www.cloud.edu/students/residence-life/apply-for-housing/"
+      ],
+      [
+        "Peer tutoring",
+        "https://www.cloud.edu/academics/student%20success%20center/peer-tutors/"
+      ],
+      [
+        "Concordia Student Success Center",
+        "https://www.cloud.edu/academics/student%20success%20center/"
+      ],
+      [
+        "Drone Technology equipment and inspection applications",
+        "https://www.cloud.edu/news/articles/2025/cccc-receives-drone-donation"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find the mapping course on the plan",
+        "The 2025–26 plan put ground school, applications and crew management in the fall. WE 240, GIS/GPS, appeared in the spring with a spring-only designation. If mapping is your priority, ask whether that pattern still holds and how a January start would affect your first chance to take it.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Request transcripts before choosing sections",
+        "Cloud asks applicants to have official transcripts sent from high school and any colleges attended. ACT and SAT scores are optional. If you have already taken technical writing or college math, bring those course descriptions to advising and ask which certificate requirements remain before choosing a full semester of classes.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Get a budget for the certificate length",
+        "Cloud’s financial aid budget combines charges on your student account with estimates for items such as transportation. Ask the aid office to price the specific number of terms you expect to attend. Confirm eligibility for the certificate you choose and check when refunds arrive relative to equipment purchases.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Confirm where you’ll fly before applying for housing",
+        "Check Cloud’s live course search for section locations because the schedule PDFs can lag behind changes. Ask where field sessions meet and whether students need a ride from Concordia. If campus housing works, complete admission first and use your iCloud login for the separate housing application.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Take a scale problem to GR 210",
+        "Cloud’s Student Success Center in Concordia offers free peer tutoring in a selection of subjects each semester. Check for Technical Math coverage early. Bring a sample problem involving distance or units and ask to work through a second example on your own while the tutor watches.",
+        [
+          6,
+          7,
+          0
+        ]
+      ],
+      "career": [
+        "Connect a flight to an inspection report",
+        "Cloud reported receiving two Skydio X10 drones in 2025 and identified infrastructure inspection as a use for the equipment. Ask whether students can practice turning observations into a map and a short written report. A prospective employer could then see how you communicate findings to someone on the ground.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to follow one project from start to finish",
+        "During a Concordia visit, ask which class first lets you collect data and which teaches you to map it. Can students use their own flight data in WE 240? How do instructors arrange another field session if weather interrupts the original plan?",
+        [
+          1,
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "154998": {
+    "name": "Dodge City Community College",
+    "route": "/colleges/kansas/dodge-city-community-college/",
+    "description": "Compare Dodge City Community College’s farm and ranch certificate and degree, from the irrigated circle and livestock labs to field travel and advising.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a Dodge City Community College agriculture student study crops and livestock together?",
+    "answer": "Yes. Farm and Ranch Management combines animal production, crop production and agribusiness courses. Dodge City also lists meat science as a way to extend the animal science curriculum. Bring your goals for a farm, ranch or agricultural job to advising when you decide which courses to emphasize.",
+    "sources": [
+      [
+        "Agriculture and Farm & Ranch Management plans",
+        "https://dc3.edu/future-students/degrees-certificates/agriculture-farm-ranch-management/"
+      ],
+      [
+        "33-credit agricultural production option",
+        "https://dc3.edu/degree-program/ag-production-farm-ranch-management/"
+      ],
+      [
+        "DC3 enrollment and financial aid steps",
+        "https://dc3.edu/future-students/admissions/"
+      ],
+      [
+        "2025–26 tuition and fee categories",
+        "https://dc3.edu/student-tuition-fees/"
+      ],
+      [
+        "Residence Life questions and contracts",
+        "https://dc3.edu/students/residence-life/faq/"
+      ],
+      [
+        "Student Achievement & Resources Center location and services",
+        "https://dc3.edu/location/student-achievement-resources-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What fits into a year of agriculture?",
+        "Dodge City lists a one-year, 33-credit certificate alongside a two-year, 60-credit option. The sample coursework ranges from Farm & Ranch Records to Beef Management and Crop Science with a lab. If you want to take over bookkeeping at home soon, ask how early you can take records alongside production classes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Make a stop at the Student Union",
+        "DC3 allows enrollment before transcripts arrive, but those records matter for placement, aid and graduation. Request them early and take a copy to a walk-in advisor in the Student Union. Have the advisor mark where prior coursework fits if you switch from the certificate to the longer plan.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the labs and check ConqMail",
+        "DC3’s 2025–26 fee schedule separated tuition, student fees and laboratory charges. Request a current estimate for your residency category with both crop science and soils labs included. Use the scholarship application covering financial aid and foundation awards, then watch ConqMail for requests that could delay your award.",
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Allow time for trips to local producers",
+        "The irrigated circle is on campus, while work with cooperating producers can take you to farms and ranches in the area. Ask where groups meet and whether transportation is provided. Before committing to a room, check travel times from home against field days. The housing application fee is nonrefundable.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Keep tutoring available during busy weeks",
+        "The Student Achievement & Resources Center in Science & Math Room 210 offers free tutoring online and in person. Ask about help with calculations in agricultural economics before harvest or calving tightens your schedule. An online appointment could spare you a return trip after an afternoon away from campus.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Trace a production choice through to the buyer",
+        "Dodge City offers live animal work and meat science coursework. If you’re weighing ranch employment against a job in food production, ask an instructor to connect a feeding decision with the resulting meat product. Find out where you can practice explaining that relationship to a producer or buyer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare a field day with a lab day",
+        "At the irrigated circle, ask what students measure and whether they use the results in farm records. At the live animal lab, ask how instructors divide handling time among students. Which activities would you have to reschedule in person if weather or work interrupted a week?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "155025": {
+    "name": "Emporia State University",
+    "route": "/colleges/kansas/emporia-state-university/",
+    "description": "Use Emporia State University’s Johnston Geology Museum to explore Earth Science, field studies, mapping courses and the costs of a full-time schedule.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can students see fossils from Kansas at Emporia State?",
+    "answer": "Head to the Johnston Geology Museum in Cram Science Hall at 14th and Merchant streets. Its displays include a western Kansas mosasaur, specimens from Hamilton Quarry and a mastodon tusk. Admission is free, and the museum lists weekday hours when the university is in session. Groups can contact the Department of Physical Sciences about arrangements.",
+    "sources": [
+      [
+        "Johnston Geology Museum exhibits and hours",
+        "https://www.emporia.edu/about-emporia-state-university/attractions-and-resources/johnston-geology-museum/"
+      ],
+      [
+        "BA in Earth Science",
+        "https://www.emporia.edu/school-of-science-mathematics/school-of-science-mathematics-undergraduate-programs/bachelor-arts-earth-science/"
+      ],
+      [
+        "First-time undergraduate admissions and scholarships",
+        "https://www.emporia.edu/admissions-costs/admissions-and-costs/undergraduate-admissions-process/"
+      ],
+      [
+        "Undergraduate tuition structure and housing contract",
+        "https://www.emporia.edu/admissions-costs/admissions-and-costs/undergraduate-tuition-costs/"
+      ],
+      [
+        "Jones Foundation Undergraduate Education Grant",
+        "https://www.emporia.edu/admissions-costs/admissions-and-costs/scholarships/jones-foundation-undergraduate-education-grant/"
+      ],
+      [
+        "Residential Life office and services",
+        "https://www.emporia.edu/student-life/res-life-dining/residential-life-emporia-state/"
+      ],
+      [
+        "Memorial Union tutoring and coaching",
+        "https://www.emporia.edu/academics-majors/academic-services-advising/academic-center-excellence-and-success/"
+      ],
+      [
+        "ESU Career Services",
+        "https://www.emporia.edu/alumni-careers/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a fossil or a landscape",
+        "Emporia State’s Earth Science BA includes field studies and lab work. Paleontology might draw you to the museum, while geomorphology and remote sensing offer ways to study entire landscapes. Ask a professor which introductory course lets you try both specimen identification and mapping before you choose advanced electives.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Send the college record for dual credit",
+        "First-time applicants who took dual-credit classes should send the college transcript along with their high school record. ESU allows secure uploads of unofficial transcripts and requires official records for scholarship awards. Ask which science requirements your previous work covers, especially if a lab appears separately on the college transcript.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Compare twelve credits with fifteen",
+        "ESU describes a tuition cap at twelve credits for full-time undergraduates taking at least one credit on campus. Confirm the policy and separate course fees for your year before adding a lab. If you’ve lived in Coffey, Lyon or Osage County for at least a year, check eligibility for the need-based Jones Foundation grant.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Walk from your prospective hall to Cram",
+        "Start with Residential Life in Abigail Morse Hall, Room 010. Review the housing and dining contract and ask which halls are options for your year. Walk from one of those halls to Cram Science Hall, then check whether field trips leave from the same part of campus before breakfast.",
+        [
+          5,
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Bring field notes to Memorial Union",
+        "ESU’s free academic support includes writing help, coaching and tutoring for most general education courses. Bring a lab report draft and the original notes to Memorial Union. Ask a reader to underline places where your account jumps from a direct observation to an interpretation without explaining the evidence.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Test a mapping interest against job descriptions",
+        "Take two postings to Career Services, one asking for GIS skills and another emphasizing field sampling. Use career counseling to compare the workdays. Then ask for résumé feedback on a class project that shows what data you gathered, how you analyzed it and what your map revealed.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Look closely at Hamilton Quarry",
+        "Visit on a weekday when classes are in session. Ask which Hamilton Quarry specimens illustrate how scientists reconstruct an environment. Could a beginning student work with comparable material in a lab? Ask the department how soon students can join a field outing and what travel expenses they cover.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "155061": {
+    "name": "Fort Hays State University",
+    "route": "/colleges/kansas/fort-hays-state-university/",
+    "description": "Explore geology at Fort Hays State University through the Sternberg fossil prep lab, field courses, online options and housing choices in Hays.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can visitors watch fossils being prepared at Fort Hays State's Sternberg Museum?",
+    "answer": "Yes. Windows at the Oceans of Kansas Paleontology Prep Lab let visitors see staff, graduate students and trained volunteers working on specimens. A monitor shows the view from the microscope, so a visitor can follow details that are difficult to see through glass. Ask about the museum's volunteer training if you want to do preparation work yourself.",
+    "sources": [
+      [
+        "Sternberg Museum’s Oceans of Kansas Paleontology Prep Lab",
+        "https://sternberg.fhsu.edu/research-collections/paleontology/paleopreplab.html"
+      ],
+      [
+        "Undergraduate geosciences emphases and formats",
+        "https://www.fhsu.edu/geo/academic-programs/undergraduategeosciences"
+      ],
+      [
+        "First-time freshman application and campus costs",
+        "https://www.fhsu.edu/admissions/admissions-application/first-time-freshman"
+      ],
+      [
+        "EmpowerED Dreams eligibility and funding",
+        "https://www.fhsu.edu/admissions/scholarships/empowered-dreams/"
+      ],
+      [
+        "FHSU residence hall options",
+        "https://www.fhsu.edu/reslife/housing/"
+      ],
+      [
+        "Peer tutoring and online alternatives",
+        "https://www.fhsu.edu/success/asp/courses-tutored/"
+      ],
+      [
+        "Jobs and internships through Handshake",
+        "https://www.fhsu.edu/career/jobs/"
+      ],
+      [
+        "Geosciences career and learning opportunities",
+        "https://www.fhsu.edu/geo/students/opportunities"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide where you want to study geology",
+        "Fort Hays State describes its Geology emphasis as field oriented and identifies Applied Geology as an option students can complete online. Ask to compare the field assignments in both plans. If preparing fossils is what drew you to Hays, discuss museum volunteer training separately from degree requirements.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Report college classes taken in high school",
+        "FHSU’s first-time freshman instructions include a section for college or dual-credit work. Gather records from each institution so admissions can evaluate those credits. If you completed a science lecture and lab under different course numbers, ask the department to check both before you reserve a seat in an introductory class.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate a first-year award from recurring costs",
+        "FHSU’s on-campus estimates assume 30 credits per year. As of December 2026, EmpowerED Dreams describes a one-time $1,500 housing award for qualifying full-time Kansas freshmen pursuing their first bachelor’s degree, living in a residence hall and taking at least one campus course. Funding is limited. Compare second-year costs without the award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the trip from your hall to Sternberg",
+        "McMindes Hall and the suites at Tiger Place both accommodate freshmen. Compare the two living arrangements and then time the trip from each to the museum. If you hope to volunteer between classes, ask how long a typical preparation session lasts before choosing a gap in your timetable.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find support for the writing behind a specimen",
+        "Academic Success Programs offers free peer tutoring for selected general education courses and points students toward online help when a peer tutor is unavailable. Check the composition tutoring guidelines before bringing in a draft. Ask a geology instructor separately to check your interpretation of a specimen.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Look for work that uses careful observation",
+        "Use a TigerNetID to search Handshake for internships, then compare those listings with the department’s geosciences resources. Pick a posting that mentions specimen records or field documentation. Ask a professor what class assignment could show an employer how carefully you record small details.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Watch the microscope feed with a question in mind",
+        "At the prep lab window, ask how the preparator spots a microfossil that might otherwise go unnoticed. Which tasks do new volunteers practice first? Find out when the next training takes place and whether a student can keep working with the same specimen over multiple sessions.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "155104": {
+    "name": "Garden City Community College",
+    "route": "/colleges/kansas/garden-city-community-college/",
+    "description": "Compare Garden City Community College’s Animal Science transfer and workforce plans, Meat Lab training, judging opportunities and Finney County tuition.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do Garden City Community College animal science students train in a meat lab?",
+    "answer": "Yes. Garden City uses its Meat Lab and industry partnerships for practical training. The livestock curriculum also covers nutrition, reproduction, welfare and food safety. If you’re planning a transfer, ask which lab and livestock courses fit the requirements at the four-year program you have in mind.",
+    "sources": [
+      [
+        "Animal Science awards, agreements and judging teams",
+        "https://www.gcccks.edu/academics/programs/animal-science.html"
+      ],
+      [
+        "Garden City application and returning students",
+        "https://gcccks.edu/admissions/apply.html"
+      ],
+      [
+        "Enrollment checklist and financial aid applications",
+        "https://www.gcccks.edu/admissions/home.html"
+      ],
+      [
+        "2026–27 tuition and additional course fees",
+        "https://gcccks.edu/paying-for-college/tuition-fees.html"
+      ],
+      [
+        "Residential Life and Beth Tedrow Student Center",
+        "https://gcccks.edu/student-life/residential-life.html"
+      ],
+      [
+        "Comprehensive Learning Center and Communication Center tutoring",
+        "https://www.gcccks.edu/academics/tutoring/home.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the degree by what comes next",
+        "Garden City identifies the 60-credit Animal Science AS as its transfer option and the 64-credit AAS as its workforce option. Students seeking a shorter commitment can compare 17- and 35-credit certificates. Ask how your course choices would change if you focused on food safety instead of livestock production.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Put the destination major on your advising sheet",
+        "GCCC’s application is free. If you applied or attended within the past two years, the college says you can skip reapplying. Check myGCCC for outstanding items. Bring the transfer agreement for your intended major, such as agriculture at Fort Hays State, so your advisor can check electives before registration.",
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare a lab schedule with an online section",
+        "For 2026–27, Garden City lists tuition and general fees of $134 per credit for Finney County residents, $138 for other Kansas residents and $160 for online courses. Ask about additional lab materials before comparing totals. Complete the scholarship application separately from the FAFSA and check which awards apply to your credential.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Start at the Beth Tedrow Student Center",
+        "Garden City’s residence halls sit in or alongside the student center, close to the cafeteria and across the street from the library. Walk to the Meat Lab from there. Ask where students meet industry partners and how often you would need transportation beyond the usual trip to class.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Use two kinds of feedback on a lab report",
+        "The CLC offers free math and science tutoring by appointment or walk-in. Take in the calculations behind a nutrition assignment and ask how to check the units. When you have results to explain, the Communication Center works with writers on assignments from any class.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "See what a judging team adds",
+        "Garden City lists both livestock and meat judging teams. Ask each coach to describe a typical practice and the decisions students must defend. If you want to work in quality assurance, compare the feedback you would get in judging with what instructors assess during a Meat Lab exercise.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Follow one product through the lab",
+        "Ask an instructor where animal nutrition, welfare and food safety come together in a practical assignment. What records do students keep? Which steps does each student perform individually? If you are considering the shorter certificate, find out whether it includes that particular lab experience.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "155195": {
+    "name": "Hutchinson Community College",
+    "route": "/colleges/kansas/hutchinson-community-college/",
+    "description": "Plan a Hutchinson Community College Fire Science schedule across South Campus, compare the academy and AAS, and estimate tuition and travel.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Are Hutchinson Community College's two fire science buildings at the same address?",
+    "answer": "The college lists separate locations for the East and Northeast buildings. Fire Science Building East is at 11211 South Saratoga Road, while Fire Science Building Northeast is at 11319 South Halstead Road. Match the building name in your course or training information before setting your route to Hutchinson.",
+    "sources": [
+      [
+        "2026–27 annual report, South Campus building addresses",
+        "https://www.hutchcc.edu/cms/files/305#page=8"
+      ],
+      [
+        "Fire Science programs and academy format",
+        "https://www.hutchcc.edu/fire"
+      ],
+      [
+        "Fire Science AAS degree pathway",
+        "https://www.hutchcc.edu/academics/public-safety/fire-science-aas-5507/pathway"
+      ],
+      [
+        "First-time degree student enrollment checklist",
+        "https://www.hutchcc.edu/first-time"
+      ],
+      [
+        "2026–27 costs and Reno County credit",
+        "https://www.hutchcc.edu/cost-and-fees"
+      ],
+      [
+        "Rimmer Learning Resource Center tutoring",
+        "https://www.hutchcc.edu/rlrc-tutoring"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much time can you set aside?",
+        "HutchCC’s Fire Science AAS takes 64 credits and includes Emergency Medical Technician and Construction Methods and Materials. The accelerated Fire Academy combines online work with two intensive weeks in person for Firefighter I and II. Ask how academy work counts toward the degree before choosing a format or requesting leave from work.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Use the right checklist for your goal",
+        "First-time degree students receive instructions for DragonZone after applying. Use that account to prepare for enrollment, send your high school transcript and check placement requirements with an advisor. If you only want academy training, contact Fire Science about its registration steps before assuming the college application reserves a spot.",
+        [
+          3,
+          1
+        ]
+      ],
+      "cost": [
+        "Recalculate the sample year for your course load",
+        "HutchCC’s 2026–27 in-state estimate of $3,264 in yearly tuition covers 24 credits at $136 each. A 64-credit degree spread over two years averages 32 credits a year. Ask for a term estimate with course fees and any Reno County adjustment. Check aid eligibility before booking stand-alone training.",
+        [
+          4,
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Save two South Campus destinations",
+        "The South Campus complex has distinct street addresses. Save the Saratoga Road and Halstead Road buildings separately, then match each class location to your calendar. If your day includes a main campus class, test that drive at the hour you would actually need to leave training.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Schedule study help around the academy",
+        "Rimmer Learning Resource Center offers free drop-in help with study skills. Take the deadlines for your online coursework and build a plan that leaves time for review before the in-person block. During fall and spring, students can request individual tutoring if subject coverage or drop-in times pose a problem.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Separate course completion from hiring requirements",
+        "HutchCC offers certification testing after successful academy completion. The college also describes the Candidate Physical Ability Test as part of hiring at many Kansas departments. Compare a department’s job announcement with the academy calendar and ask which test results you need in hand by the application deadline.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for the schedule from a recent class",
+        "Where did students report on the first morning and when did they change buildings? Which expenses came due before online coursework began? Have the department point out where Emergency Medical Technician fits if you continue into the AAS after the academy.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "155210": {
+    "name": "Johnson County Community College",
+    "route": "/colleges/kansas/johnson-county-community-college/",
+    "description": "Plan for selective admission to Johnson County Community College’s Dental Hygiene AAS, patient scheduling, the instrument kit and aid changes tied to credits.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does a Johnson County Community College dental hygiene student get clinical experience?",
+    "answer": "Students work with patients at JCCC’s clinic under the supervision of dentists and registered dental hygienists. Students schedule patients according to their training requirements. A course of care can span several appointments, so clinical work includes arranging follow-up visits as well as chairside practice.",
+    "sources": [
+      [
+        "Dental Hygiene Clinic scheduling and patient expectations",
+        "https://www.jccc.edu/community-resources/dental-hygiene-clinic/"
+      ],
+      [
+        "Dental Hygiene AAS semester sequence",
+        "https://www.jccc.edu/academics/credit/dental-hygiene/"
+      ],
+      [
+        "Selective application and transcript instructions",
+        "https://www.jccc.edu/academics/credit/dental-hygiene/dhyg-applicaion-instructions.html"
+      ],
+      [
+        "Dental hygiene equipment costs and financial aid examples",
+        "https://www.jccc.edu/academics/credit/dental-hygiene/dhyg-costs.html"
+      ],
+      [
+        "Campus parking locations and restrictions",
+        "https://www.jccc.edu/about/campus/maps/parking.html"
+      ],
+      [
+        "Student Basic Needs Center support",
+        "https://www.jccc.edu/campus-life/student-life-leadership/basic-needs-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find your first semester with patients",
+        "In JCCC’s two-year Dental Hygiene program, students practice with classmates first and see community patients in the second semester. The third adds the Oral Health on Wheels mobile unit. Compare those commitments with your work schedule before choosing how many general education courses to leave for the clinical semesters.",
+        [
+          1,
+          3
+        ]
+      ],
+      "admission": [
+        "Allow time for two applications",
+        "New applicants and students away from JCCC for more than two years first need college admission. Use your JCCC ID to complete the separate Dental Hygiene application. The program requires a cumulative GPA of at least 3.0. Arrange official college transcripts and track the file in MyJCCC before the published deadline.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Run the numbers before taking Sociology early",
+        "JCCC’s December 2026 cost page estimates $5,000 for the instrument kit alone. Taking Sociology before admission can ease the first term, but the college’s example drops from 14 credits to 11. Ask Financial Aid to calculate both awards and find out when you must pay for the kit.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Leave room for a patient to come back",
+        "JCCC has free parking around campus. Check lot closures and time the walk from a second parking choice to the clinic. A patient may need several appointments to finish care, so compare your return-trip options on possible follow-up days before arranging a regular ride or work shift.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find practical help in GEB 153",
+        "If equipment purchases or reduced hours at work leave you short on groceries, visit the Student Basic Needs Center. Its Cav Cupboard offers supplemental food and personal care items. Ask about MealSHARE eligibility and when to apply so you can plan meals on longer clinic days.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Practice managing a patient schedule",
+        "Students arrange appointments around their clinical requirements. Ask how faculty help students manage cancellations and document follow-up needs. During the mobile unit semester, compare how you explain a return visit in each setting. Fourth-semester exam preparation gives you another reason to protect regular study time.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Discuss one hypothetical patient visit",
+        "Ask a faculty member how students select someone from the clinic request list and decide how many visits to reserve. What happens if the patient cannot return before the semester ends? Ask where students report on mobile clinic days and how early they receive that schedule.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "155317": {
+    "name": "University of Kansas",
+    "route": "/colleges/kansas/university-of-kansas/",
+    "description": "Explore museum work at the University of Kansas with a history of art minor, paid Spencer tours, scholarship planning and the commute to Lawrence.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I work at KU’s Spencer Museum of Art while majoring in another subject?",
+    "answer": "Yes. Look for student hourly openings, including paid work leading school tours. You can also join the Spencer Student Advisory Board from any field of study if you want to get involved before applying for a job.",
+    "sources": [
+      [
+        "History of art minor requirements",
+        "https://catalog.ku.edu/liberal-arts-sciences/history-art/minor/"
+      ],
+      [
+        "Spencer Museum student jobs and advisory board",
+        "https://spencerart.ku.edu/education-and-research/university/student-opportunities"
+      ],
+      [
+        "Freshman scholarship conditions",
+        "https://admissions.ku.edu/afford/scholarships"
+      ],
+      [
+        "K-10 Connector and Lawrence transfers",
+        "https://academicsupport.ku.edu/parking-transportation"
+      ],
+      [
+        "Wingspan tutoring options",
+        "https://learningandwriting.ku.edu/tutoring"
+      ],
+      [
+        "KU cost calculator and scholarships",
+        "https://admissions.ku.edu/afford"
+      ],
+      [
+        "Application routes and deadlines",
+        "https://admissions.ku.edu/apply"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much room would an art history minor take?",
+        "KU’s history of art minor takes 18 credit hours, including 12 at the 300 level or higher. If your main degree includes design or architecture history, bring that syllabus to the art history adviser. The department can approve one closely related outside course toward the minor.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When should I apply if I need a scholarship?",
+        "KU uses one application for admission and scholarships. Admission rolls through the year, but the December 2026 checklist lists December 1 for freshman and spring transfer scholarships and August 1 for fall transfers. If your date has passed, ask which funding options remain before counting on an award.",
+        [
+          6
+        ]
+      ],
+      "cost": [
+        "Would cutting back on classes affect my award?",
+        "Run KU’s cost calculator with your residency and housing plans. For domestic freshman merit awards, KU’s December 2026 renewal terms include full-time enrollment and a 3.0 KU GPA. Before trading a course for more paid hours, have financial aid check how the lighter schedule would affect next year’s bill.",
+        [
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Could I commute from the Kansas City area?",
+        "Students can park free at KU Edwards and ride the K-10 Connector to Lawrence. Budget for the fare and a second bus from Central Station. Try the route at the hour you would leave for a morning tour shift, including the walk from your campus stop.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where could I get help between trips?",
+        "Wingspan offers free virtual and in-person tutoring in selected courses. Check the course list when registration opens. A commuter with a long gap in Lawrence could try a drop-in subject table, while an individual online appointment could save a trip on a day without classes.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Who gets to lead a school tour?",
+        "Spencer trains paid Student Ambassadors to guide third and fourth graders. That role lets you try explaining an unfamiliar work of art to a young audience. Undergraduates should search the hourly listings. The museum’s graduate internships require enrollment in a KU master’s or doctoral program.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Can the museum fit around my major?",
+        "Ask a Student Ambassador how early school groups arrive and whether the same morning must stay open each week. Then show an adviser your transfer coursework. Which nine upper-level hours would you still need to earn through KU to meet the minor’s residency rule?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "155399": {
+    "name": "Kansas State University",
+    "route": "/colleges/kansas/kansas-state-university/",
+    "description": "Compare majors at Kansas State University in Manhattan with degree audits, pre-law advising, commuter exemptions and the cost of changing course.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I prepare for law school at K-State before settling on a major?",
+    "answer": "Yes. K-State offers pre-law advising to students in any major. The same center also helps students explore degree options, so you can discuss law school while comparing the undergraduate subjects you’d like to study.",
+    "sources": [
+      [
+        "Exploratory Studies questions and degree audits",
+        "https://www.k-state.edu/ppeac/exploratory-studies/resources/faq.html"
+      ],
+      [
+        "Pre-Professional and Exploratory Advising Center",
+        "https://www.k-state.edu/ppeac/"
+      ],
+      [
+        "Competitive scholarship application steps",
+        "https://www.k-state.edu/sfa/scholarships-aid/awards/additional-opportunities/freshman/competitive/process.html"
+      ],
+      [
+        "Manhattan undergraduate costs and adjustments",
+        "https://www.k-state.edu/sfa/cost/manhattan-campus-costs/index.html"
+      ],
+      [
+        "First-year residency policy and exemptions",
+        "https://www.k-state.edu/policies/ppm/8500/8510.html"
+      ],
+      [
+        "Career Center assessments and events",
+        "https://www.k-state.edu/careercenter/"
+      ],
+      [
+        "Admissions by applicant type",
+        "https://www.k-state.edu/admissions/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could I study alongside pre-law?",
+        "Try comparing two subjects you enjoy enough to pursue even if you ultimately decide against law school. At the Pre-Professional and Exploratory Advising Center, ask for an exploratory appointment to narrow those choices and a pre-law appointment to discuss how each degree might prepare you for legal study.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What comes after the application?",
+        "Choose the freshman or transfer route according to your college history. If you’re applying for competitive freshman scholarships, look in the Admitted Student Portal for supplemental applications. K-State’s December 2026 instructions suggest allowing 30 to 60 minutes per application. Set aside time after admission to finish them.",
+        [
+          6,
+          2
+        ]
+      ],
+      "cost": [
+        "What would another semester cost?",
+        "Start with the Manhattan undergraduate estimate. If a major change adds a term, count housing, food and transportation as well as tuition. Ask financial aid when your scholarships expire. An adviser can also review unusual expenses such as child care for a possible budget adjustment, which doesn’t guarantee extra grant money.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Could I live with family in Manhattan?",
+        "Full-time first-year degree students generally live in residence halls for two semesters. One Manhattan exemption covers commuting from a qualifying relative’s home within 40 miles. The relative must be at least 21. Gather proof of address and apply through Housing and Dining before relying on that saving.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who can help if my grades limit my options?",
+        "If a program has a GPA threshold you haven’t met, take your grades to a peer adviser in the Berney Family Welcome Center. Ask which classes could serve a second major choice while you work toward admission to your preferred one.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "How could I test an interest in legal work?",
+        "The Career Center also operates in Berney and offers free assessments and employer events. Bring one assessment result to career advising and ask which employers hire undergraduates for research or client-facing work. Compare what you’d actually do in those roles with what attracts you to law.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Which degree could I finish sooner?",
+        "Ask to see a sample What If DARS report for each major. Which requirements would your completed classes cover? If both reports show the same number of remaining credits, ask which prerequisites or once-a-year courses could push graduation back a semester.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "155450": {
+    "name": "Labette Community College",
+    "route": "/colleges/kansas/labette-community-college/",
+    "description": "Plan Labette Community College’s distance sonography route around prerequisites, the entrance exam, local clinical rotations and summer travel costs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I finish Labette’s sonography program without moving to Parsons?",
+    "answer": "Yes, if you secure an approved clinical site near you. Lectures are online. Clinical work takes 24 hours a week in fall and spring and 32 hours in summer, so the trip to that site may decide whether the program fits.",
+    "sources": [
+      [
+        "Sonography tracks, clinical hours and application steps",
+        "https://labette.edu/sonography/index.html"
+      ],
+      [
+        "Labette application and visit options",
+        "https://labette.edu/admissions/index.html"
+      ],
+      [
+        "Financial Aid and Scholarships",
+        "https://labette.edu/financialaid/index.html"
+      ],
+      [
+        "College cost of attendance assumptions",
+        "https://labette.edu/financialaid/cost.html"
+      ],
+      [
+        "Student Success Center services",
+        "https://labette.edu/ssc/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which credential comes first?",
+        "Labette expects applicants to have an associate or bachelor’s degree already. First-time sonography students earn an applied associate degree in one concentration. Choose general for abdominal and OB/GYN imaging or vascular for blood vessel imaging. You can return for a certificate in the other concentration after finishing the first.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Why start before the February deadline?",
+        "The 2026–27 application cycle closes February 11, 2027, but exam availability ends January 28. Submit Labette’s free college application and get all college transcripts reviewed before requesting the test. Check the 2.5 cumulative GPA minimum, science prerequisites and six months of qualifying patient care within the past two years first.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What should I budget for fourteen months?",
+        "In December 2026, Labette estimated $14,000 to $20,000 for sonography depending on residency and concentration. Its general college budget assumes two 16-credit semesters. Ask financial aid for a June-to-completion breakdown showing summer charges, scholarships and any loans separately. Add travel and income lost when clinical hours increase.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How far could I travel for clinicals?",
+        "Pick two facilities you could reach for an early shift. The engagement coordinator checks whether your proposed site can host a rotation after you submit contact information. A facility may welcome an observer yet lack room for a student. In that case you’ll need another observation elsewhere.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get help with prerequisites?",
+        "Labette’s Student Success Center offers free tutoring to enrolled students and a textbook lending library for general education courses. If you’re taking college algebra or physics through Labette from home, ask which tutoring appointments you can attend remotely and how you could collect a borrowed book.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Which workplace should I observe?",
+        "Labette identifies hospitals, outpatient imaging centers and physicians’ offices as possible workplaces. Ask a sonographer how case variety differs across those settings. Then ask faculty how the proposed rotation would prepare you for the American Registry for Diagnostic Medical Sonography exams in your chosen concentration.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I bring to the program meeting?",
+        "After passing the exam, applicants meet the program specialist on Zoom. Bring your proposed sites and work calendar. When must observations be complete? Who should contact each facility first? Request the optional coordinator meeting if you need help approaching a second site.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "155511": {
+    "name": "McPherson College",
+    "route": "/colleges/kansas/mcpherson-college/",
+    "description": "Compare McPherson College’s restoration paths, portfolio review, athletic restrictions, residence halls and the Student Debt Project earnings match.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does getting into McPherson College reserve a place in automotive restoration?",
+    "answer": "No. College acceptance gives you access to the program’s portfolio upload. Faculty review the work and select candidates to interview. McPherson asks applicants to wait for a program offer before paying the nonrefundable deposit.",
+    "sources": [
+      [
+        "C.A.R.S. Club and festival",
+        "https://www.mcpherson.edu/autorestoration/cars/"
+      ],
+      [
+        "Automotive restoration degree options",
+        "https://www.mcpherson.edu/programs/auto-restoration/"
+      ],
+      [
+        "First-year and transfer records",
+        "https://www.mcpherson.edu/admissions/requirements/"
+      ],
+      [
+        "Student Debt Project earnings match",
+        "https://www.mcpherson.edu/debtproject/"
+      ],
+      [
+        "Housing options and meal plans",
+        "https://www.mcpherson.edu/student-life/housing/"
+      ],
+      [
+        "Miller Library academic support",
+        "https://www.mcpherson.edu/academics/academic-support/"
+      ],
+      [
+        "Career and Experiential Learning",
+        "https://www.mcpherson.edu/experiences/career/"
+      ],
+      [
+        "Restoration selection process and athletics policy",
+        "https://www.mcpherson.edu/programs/auto-restoration/ar-admissions/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would I rather restore a car or tell its story?",
+        "Compare Automotive Restoration Technology with Automotive Communications. One emphasizes careful hands-on work, while the other brings photography, public relations and web design into the collector car world. If keeping a collection running interests you more than either task, look at Automotive Restoration Management as a third option.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When should my portfolio be ready?",
+        "Get the college application and school records in early enough to receive the upload link. In December 2026 the department listed October 31 and January 31 portfolio deadlines for its two rounds. Prospective college athletes face a separate decision. McPherson bars restoration program students from competing as McPherson athletes because schedules conflict.",
+        [
+          2,
+          7
+        ]
+      ],
+      "cost": [
+        "How much could a part-time job offset?",
+        "Under the Student Debt Project terms posted in December 2026, participants earn a 25-cent match per dollar of earnings paid toward their account, up to $3,500 in matching funds per academic year. Paying $2,000 from wages would add $500. Ask how that fits your aid offer and leave room for daily expenses.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Where do restoration students live?",
+        "McPherson says restoration majors often live in Bittinger or Morrison alongside students from other class years. Compare those halls with Dotzour and Metzler, which focus on first-year students. Include the Bulldog Choice meal plan in your hall budget and check dining hours against a typical afternoon in the shop.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where could I get help documenting a project?",
+        "Academic Support on the first floor of Miller Library offers free help through the Writing Center and subject tutors. Take a draft project description and ask whether a reader can follow the sequence of decisions. Use Penji to schedule tutoring for a specific class.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Can I try event work on campus?",
+        "Students across majors can join C.A.R.S. Club, which hosts the Car & Motoring Festival. Volunteer to document an exhibit or coordinate with owners. Take those examples to Career and Experiential Learning when discussing internships in a museum, private collection or restoration business.",
+        [
+          0,
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should I look for during a demonstration?",
+        "Ask a faculty member to show the same project at two stages. Which choices did the student make independently? What photos or notes would help a portfolio reviewer see those choices? Ask a current student when they fit paid work around the longest shop session.",
+        [
+          7,
+          3
+        ]
+      ]
+    }
+  },
+  "156189": {
+    "name": "Alice Lloyd College",
+    "route": "/colleges/kentucky/alice-lloyd-college/",
+    "description": "Estimate costs beyond Alice Lloyd College’s tuition guarantee and see how a campus job, teacher preparation and commuting fit together in Pippa Passes.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I choose my first job at Alice Lloyd College?",
+    "answer": "You can describe your experience and skills before arrival. The college assigns first-year jobs, often in dining, grounds or custodial work. After freshman year you can submit a job preference form and approach a supervisor about work closer to your major.",
+    "sources": [
+      [
+        "Leadership coursework and work expectations",
+        "https://alc.edu/our-values/"
+      ],
+      [
+        "Student Work Program assignments and hours",
+        "https://alc.edu/student-work-program/"
+      ],
+      [
+        "Application, FAFSA and interview sequence",
+        "https://alc.edu/how-to-apply/"
+      ],
+      [
+        "Appalachian service area tuition guarantee",
+        "https://alc.edu/our-tuition-guarantee/"
+      ],
+      [
+        "Housing, board and resident advisers",
+        "https://alc.edu/student-life-at-alice-lloyd-college/housing-residence-life/"
+      ],
+      [
+        "Financial aid and costs beyond tuition",
+        "https://alc.edu/financial-aid-faqs/"
+      ],
+      [
+        "Career Services planning by year",
+        "https://alc.edu/career-services/"
+      ],
+      [
+        "Teaching and non-teaching degrees",
+        "https://alc.edu/degrees-majors/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which biology degree leads toward a classroom?",
+        "Alice Lloyd lists a non-teaching biology BS with several pre-professional paths and a Biological Science Education major for grades 8–12. Anyone torn between teaching and a health profession should compare the first two science sequences. Ask which labs count toward both degrees and where the required leadership coursework fits.",
+        [
+          7,
+          0
+        ]
+      ],
+      "admission": [
+        "When should I schedule the interview?",
+        "Apply free through EagleNet, send official transcripts and include Alice Lloyd on the FAFSA. Once admissions confirms you meet academic requirements, contact the office to schedule the required interview. Completed files receive priority. If you’re considering Honors, plan to send ACT or SAT scores even though general admission is test-optional.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What would I owe with tuition covered?",
+        "Full-time students from the college’s 108-county Appalachian service area qualify for the tuition guarantee. Verify your county before comparing offers. Request an account estimate that includes room and board or commuter fees, plus health, service and technology fees. Campus earnings go toward education costs, so avoid budgeting those wages twice.",
+        [
+          3,
+          5,
+          1
+        ]
+      ],
+      "daily": [
+        "Can I commute to Pippa Passes?",
+        "Full-time students generally live in approved housing unless commuting from an immediate family member’s home. Other arrangements need Student Services approval. Residents participate in the board plan. Compare that cost with a round trip timed to a dining shift, which might start well before your first lecture.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Who can help me settle into a hall?",
+        "Resident advisers are upper-class students who live in the halls. If an early campus shift clashes with your roommate’s late study routine, ask an adviser about quiet places to work and help setting room expectations. Student Services handles questions about the room assignment itself.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How could my next job help me test teaching?",
+        "Ask about teaching assistant positions as your first year ends. Career Services recommends exploring opportunities early and offers résumé reviews. Take a description of your first job and an example of showing a new coworker a task. Ask how to describe that experience to an education supervisor.",
+        [
+          0,
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What happens during a school placement?",
+        "Full-time students owe at least ten work hours weekly and 160 per semester. Ask an education adviser how a recent student fit those hours around travel to a school. Could an approved community assignment reduce the number of trips? Who authorizes a change of shifts?",
+        [
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "156213": {
+    "name": "Asbury University",
+    "route": "/colleges/kentucky/asbury-university/",
+    "description": "Compare Asbury University’s equine majors in Wilmore, from the two-mile trip to the farm and horse boarding costs to fieldwork in Kentucky.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study horses at Asbury University without bringing a car?",
+    "answer": "Asbury offers van transportation for requested classes at its Equine Center, two miles from the main campus. Check coverage for your particular sections. A weekend barn visit or internship elsewhere may require a separate ride.",
+    "sources": [
+      [
+        "Equine Center transport, boarding and field experience",
+        "https://www.asbury.edu/schools/shaw-school-of-sciences/equine-studies-department/equine-opportunities/"
+      ],
+      [
+        "Freshman application and dual credit rules",
+        "https://www.asbury.edu/undergraduate/admissions/freshmen/"
+      ],
+      [
+        "Net price calculator and aid application",
+        "https://www.asbury.edu/undergraduate/cost-and-aid/net-price-calculator/"
+      ],
+      [
+        "Off-campus housing eligibility",
+        "https://www.asbury.edu/undergraduate/life-at-asbury/housing/off-campus-housing/"
+      ],
+      [
+        "Center for Academic Excellence services",
+        "https://www.asbury.edu/undergraduate/student-support/center-for-academic-excellence/"
+      ],
+      [
+        "Equine majors and minors",
+        "https://www.asbury.edu/schools/shaw-school-of-sciences/equine-studies-department/"
+      ],
+      [
+        "2027–28 undergraduate charges",
+        "https://www.asbury.edu/undergraduate/cost-and-aid/tuition-and-costs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which degree fits the work I enjoy?",
+        "Asbury offers separate bachelor’s degrees in Equine Assisted Services, Equine Science and Equine Studies. Think about whether you’d most like to work with riders who need support, investigate animal science or train horses. For an interest in managing a barn, look at the Equine Business Management minor alongside your intended major.",
+        [
+          5,
+          0
+        ]
+      ],
+      "admission": [
+        "Do dual credits make me a transfer applicant?",
+        "Asbury treats you as a freshman for admission and aid if you haven’t taken college classes since the summer after high school graduation. Have your high school send an official transcript for review. After acceptance, request a transcript from the college that sponsored your dual credits so Asbury can evaluate them.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What costs belong outside the tuition estimate?",
+        "For 2027–28, Asbury lists annual tuition of $35,974 at 12 to 18 credits per semester. Add student fees, housing and meals, then use the net price calculator and file the FAFSA. Equine majors and minors bringing a horse should request separate boarding quotes for pasture and private paddock options.",
+        [
+          6,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Would commuting from home simplify the trip?",
+        "Asbury generally expects full-time single students to live on campus. Living at a parent’s primary residence is one route to off-campus approval. Submit the housing form before making plans. Time both legs of your day, including the trip from a main-campus lecture to a farm session.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I take a rough field report?",
+        "The Center for Academic Excellence welcomes writing at any stage. Bring your barn notes to a peer consultant and identify observations that need more detail before drafting a report. For a difficult concept from class, check whether individual or group tutoring fits between your van trips.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "What could an equine internship look like?",
+        "The department lists EQ 435 as the field experience for equine majors. Past examples in Nicholasville include grooming at Taylor Made Farm and photography and video at Taylor Made Bloodstock Agency. Ask how to propose a placement that combines horse knowledge with a second skill you want to demonstrate.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask at the farm?",
+        "Visit when a class van arrives. How long does it take to reach the arena and get ready? Ask students in Service Mounts which duties fall outside scheduled class time and how they arrange transportation when a horse needs attention on a weekend.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "156231": {
+    "name": "Ashland Community and Technical College",
+    "route": "/colleges/kentucky/ashland-community-and-technical-college/",
+    "description": "Plan for Ashland Community and Technical College’s lineworker selection, Class A driving requirements, up-front costs and travel between training sites.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Should I sign up for a separate CDL class before Ashland’s lineworker program?",
+    "answer": "Check with Workforce Solutions first. The lineworker program includes Class A commercial driver training. If you already hold a CDL, Ashland says you can skip that class and complete the other requirements.",
+    "sources": [
+      [
+        "Lineworker application, expenses and CDL requirements",
+        "https://ashland.kctcs.edu/workforce-solutions/programs/lineman.aspx"
+      ],
+      [
+        "Workforce Solutions training options",
+        "https://ashland.kctcs.edu/workforce-solutions/index.aspx"
+      ],
+      [
+        "ACTC admissions contacts",
+        "https://ashland.kctcs.edu/Admissions/"
+      ],
+      [
+        "Directions to Technology Drive",
+        "https://ashland.kctcs.edu/about/campuses/technology-drive-campus/directions_to_the_tdc.aspx"
+      ],
+      [
+        "Tutoring and disability services",
+        "https://ashland.kctcs.edu/about/student-life/index.aspx"
+      ],
+      [
+        "Career coaching and Handshake",
+        "https://ashland.kctcs.edu/about/student-life/career-services/index.aspx"
+      ],
+      [
+        "College Drive and Technology Drive campuses",
+        "https://ashland.kctcs.edu/about/campuses/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would I want both parts of the training?",
+        "Ashland lists 288 hours of lineworker instruction and 160 hours of Class A driving instruction. The lineworker portion includes outdoor work at heights as well as classroom study. If commercial driving is the part that interests you, compare Workforce Solutions’ separate CDL offering before committing to both.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where is the certificate on the application?",
+        "Choose Applied Process Technology, then Basic Lineman in the submenu. Applicants need to be at least 18 with a diploma or GED. Confirm that admissions has your school records. Seats are limited and selection is first come, first served. Ask when your file will count as complete.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How much cash would I need at the start?",
+        "Ashland’s December 2026 page still quotes a fall 2025 rate of $7,500 plus roughly $300 to $500 for items including boots, tools and screening. Request a current total before enrolling. File the FAFSA and arrange any unpaid balance with the coordinator by the first week. The program warns aid covers only part.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Which address should I put in my map?",
+        "College Drive is in Ashland. Technology Drive, which hosts some Workforce Solutions classes, is in EastPark off Interstate 64 at exit 179. Get the reporting address for each training block before timing your commute. Ask whether field practice and driving instruction begin at the same location.",
+        [
+          6,
+          3
+        ]
+      ],
+      "support": [
+        "Can I get help with classroom work?",
+        "The certificate includes maps, electrical concepts and career planning. Check with ACTC’s tutoring team about coverage for those topics and whether appointments fit a short training schedule. Students seeking accommodations can ask disability services how requests apply across classroom, field and driving sessions.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Would my age affect placement?",
+        "Ashland warns that job placement help is limited before age 21 and that out-of-state students under 21 cannot complete its CDL portion. Confirm eligibility before paying. Ask career staff to help you compare entry requirements in local utility and communications openings on Handshake.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What if I already drive commercially?",
+        "Bring your license to Workforce Solutions. Which days would you still attend, and would tuition change if you skip driving instruction? Ask to see a typical training calendar and how weather cancellations affect the date you can return to a regular work schedule.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "156295": {
+    "name": "Berea College",
+    "route": "/colleges/kentucky/berea-college/",
+    "description": "Compare Berea College’s chemistry concentrations, student laboratory jobs, first-year housing and the fall 2027 financial aid pledge.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can my Berea College campus job be in chemistry?",
+    "answer": "Yes, if the department hires you. Chemistry offers primary positions of ten or fifteen hours a week and smaller secondary assignments. Duties can include preparing labs, grading and helping other students understand their coursework.",
+    "sources": [
+      [
+        "Weekly Labor Program commitment",
+        "https://www.berea.edu/the-great-commitments/the-dignity-of-labor"
+      ],
+      [
+        "First-year application checklist",
+        "https://www.berea.edu/admissions/admission-information/apply/checklist-items"
+      ],
+      [
+        "Cost of attendance and travel estimates",
+        "https://www.berea.edu/student-financial-aid/berea-college-cost-of-attendance-for-2026-2027-fall-spring"
+      ],
+      [
+        "Chemistry labor assignments and tutoring",
+        "https://www.berea.edu/academics/departments-programs/chemistry/chm-department-pages/chemistry-labor-program"
+      ],
+      [
+        "Kentucky-Talcott first-year housing",
+        "https://www.berea.edu/life-at-berea/housing-dining/kentucky-talcott"
+      ],
+      [
+        "Financial Freedom Pledge and sample awards",
+        "https://www.berea.edu/financial-aid-financial-freedom/sample-aid-package"
+      ],
+      [
+        "Chemistry concentrations and research",
+        "https://www.berea.edu/academics/departments-programs/chemistry"
+      ],
+      [
+        "Admissions financial eligibility",
+        "https://www.berea.edu/admissions/admission-information/am-i-eligible/financial-eligibility"
+      ],
+      [
+        "Career Development services",
+        "https://www.berea.edu/career-development"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which chemistry concentration should I choose?",
+        "Berea offers general, professional and biochemistry concentrations within its chemistry BA. The professional route carries American Chemical Society certification. Ask faculty to compare its upper-level labs with biochemistry requirements, then find out how early you could try research before deciding which direction to take.",
+        [
+          6
+        ]
+      ],
+      "admission": [
+        "Why check financial eligibility before applying?",
+        "Berea considers financial circumstances as part of admission. Start with its eligibility estimator and ask admissions about household circumstances the form doesn’t capture. The domestic first-year checklist calls for an online application, high school transcript or GED and FAFSA. Check whether Berea also needs proof of residency from you.",
+        [
+          7,
+          1
+        ]
+      ],
+      "cost": [
+        "What changes if I start in fall 2027?",
+        "Starting in fall 2027, Berea pledges to cover tuition, housing, food, fees and supplies without loans. The published 2026–27 attendance budget separately estimates transportation and personal expenses. Price your own trips home and ask how much of your work earnings you can count on for those purchases.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "Where could I study after a shift?",
+        "Kentucky-Talcott houses first-year students mostly in double rooms. Each floor has study space, laundry and a kitchen. If you expect to finish work after your roommate goes to sleep, look at the second-floor small group room and ask how late residents can use it.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How could I fit in tutoring around work?",
+        "Chemistry teaching assistants help run tutoring on Sunday afternoons and Monday through Thursday evenings. Check the current schedule alongside your shifts before a lab report comes due. Take one calculation you can explain through the point where you got stuck, plus your attempt at the next step.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "What could a lab job lead to?",
+        "Chemistry selects a student manager to coordinate other workers. If you enjoy organizing people as much as laboratory work, ask what experience would make you a candidate. Career Development can help you connect with alumni to compare daily responsibilities in laboratory operations and research roles.",
+        [
+          3,
+          8
+        ]
+      ],
+      "visit": [
+        "Would a longer contract crowd out research?",
+        "Berea requires at least ten hours of work each week. Ask a chemistry student to put a fifteen-hour contract beside a lab-heavy semester on a calendar. Which shifts move during exams? How would a secondary job count toward your commitment if a primary chemistry position were unavailable?",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "156392": {
+    "name": "Bluegrass Community and Technical College",
+    "route": "/colleges/kentucky/bluegrass-community-and-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Plan a Bluegrass Community and Technical College equine schedule around the March riding assessment, summer barn work, financial aid and trainer placements.",
+    "question": "Can I start racehorse riding at Bluegrass by enrolling for summer alone?",
+    "answer": "Plan to attend earlier. BCTC requires three equine courses in the preceding fall or spring and a March assessment before granting permission for the summer riding courses.",
+    "sources": [
+      [
+        "BCTC Equine summer riding requirements",
+        "https://bluegrass.kctcs.edu/about/nara/index.aspx"
+      ],
+      [
+        "Admissions checklist and teaching locations",
+        "https://bluegrass.kctcs.edu/admissions/index.aspx"
+      ],
+      [
+        "Program applicability, aid and tuition",
+        "https://bluegrass.kctcs.edu/affording-college/index.aspx"
+      ],
+      [
+        "Accessibility Services and accommodation meetings",
+        "https://bluegrass.kctcs.edu/about/student-life/accessibility-services/index.aspx"
+      ],
+      [
+        "Equine Studies degrees and internships",
+        "https://bluegrass.kctcs.edu/education-training/program-finder/equine-studies.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do I need the riding certificate to work around horses?",
+        "The Equine Studies associate degree offers another route. You can learn horse handling in the barn, then pursue an internship after completing the equine labs. Compare the business and animal health coursework with the riding certificate if you’re still choosing between barn management and work in the saddle.",
+        [
+          4,
+          0
+        ]
+      ],
+      "admission": [
+        "Which classes come before the riding assessment?",
+        "Use the college enrollment checklist, then bring EQS 104, 130 and 223 to an equine adviser. BCTC requires those courses before summer. If you’re taking them in spring, confirm how to reserve a March assessment while grades are pending. You’ll need to pass both the fitness and basic riding portions.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Will aid extend through summer?",
+        "Use the net price calculator for a first estimate. Take both the prerequisite schedule and the proposed summer credits to financial aid for a program applicability review. Ask how much grant aid you would have left for summer and when you would need money for riding gear.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Which Lexington destination should I try first?",
+        "Start with the Thoroughbred Training Center, where students learn on retired racehorses during summer. Time the trip from home at the hour instructors expect you at the barn. Check each classroom address separately before accepting a work shift between classes at different locations.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "When should I arrange access at the barn?",
+        "Contact Accessibility Services early if you need accommodations. The office doesn’t hold accommodation meetings during finals week. Describe the March assessment, summer riding sessions and classroom work separately so staff can discuss arrangements with the instructors involved before each activity begins.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "How does training with a professional begin?",
+        "Students who pass the summer courses move into cooperative work with a licensed trainer as preparation for exercise rider licensing. Ask who records your progress there. For a different kind of placement, compare the broader equine internship options and which degree classes you could continue online.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What if I need another try in March?",
+        "Ask the coordinator to show you the assessment calendar and explain when you could try again. Which barn courses could you still take that summer? Would an internship keep you moving toward the associate degree while you wait for another riding opportunity? Ask to see that alternate schedule on paper.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "156408": {
+    "name": "Centre College",
+    "route": "/colleges/kentucky/centre-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Weigh a CentreTerm class against a 120-hour internship at Centre College in Danville, including winter housing, aid deadlines and help finding a placement.",
+    "question": "Can I earn three credits through a CentreTerm internship instead of a class?",
+    "answer": "Yes, beginning with sophomore standing. Centre requires 120 hours of full-time work over three to four weeks for this option. You can’t take a class alongside the internship.",
+    "sources": [
+      [
+        "Academic calendar and CentreTerm",
+        "https://www.centre.edu/academics/academic-calendar"
+      ],
+      [
+        "Application plans and financial aid forms",
+        "https://www.centre.edu/apply/deadlines-important-dates"
+      ],
+      [
+        "Residence Life and exemption rules",
+        "https://centre.edu/about/offices/residence-life"
+      ],
+      [
+        "Finding an internship with a career adviser",
+        "https://careers.centre.edu/channels/search-for-an-internship/"
+      ],
+      [
+        "Academic internships and required hours",
+        "https://careers.centre.edu/resources/academic-credit-internships/"
+      ],
+      [
+        "Internship funding applications",
+        "https://careers.centre.edu/resources/internship-funding/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What fits in a winter term?",
+        "A typical CentreTerm class meets three hours each class day for roughly three weeks and earns three credits. Look for a course that satisfies a major or minor requirement, then compare it with a winter study trip. Check when the required course will run again before giving up the seat.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which deadlines should my family put on the calendar?",
+        "Centre accepts the Common Application without a fee. Match the admission plan you select to its financial aid timetable. Domestic applicants seeking aid should prepare both the FAFSA and CSS Profile. Check the aid notification date separately so you know when you can compare offers with your family.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How could I afford an unpaid placement?",
+        "Centre awards competitive funding for unpaid or low-paid CentreTerm and summer internships. Build a budget for travel, meals and any second place to stay. The application asks for proposed expenses and a résumé. Decide whether you could accept the placement without an award before promising a start date.",
+        [
+          5
+        ]
+      ],
+      "daily": [
+        "Could I commute from my family’s home?",
+        "Living with a parent or guardian within 30 miles of Danville is one basis for requesting a housing exemption. You need to reapply each year and still carry a meal plan. For winter work, check whether your shift would let you get back to campus for meals.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Who helps me turn an idea into a placement?",
+        "Bring the Center for Career & Professional Development a short list of tasks you want to try. Staff can help you locate and apply to a host. You’ll also choose a faculty adviser who can help turn a workplace question into the academic part of your internship.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Would I learn more over a full semester?",
+        "A three-credit fall or spring internship spreads the same 120 hours across roughly ten hours a week. That could let you watch a project develop over months. Choose winter for a closer look at full workdays. Either way, plan to document hours and receive a supervisor evaluation.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "When would I need to return to Danville?",
+        "Ask to see the fall meeting date for winter interns and the residence hall opening calendar. If a host needs four weeks, which days would fall outside CentreTerm? Who could confirm access to housing and meals on those extra days before you book travel?",
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  },
+  "156620": {
+    "name": "Eastern Kentucky University",
+    "route": "/colleges/kentucky/eastern-kentucky-university/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Compare Eastern Kentucky University aviation concentrations, flight fees, campus simulator sessions and travel to Central Kentucky Regional Airport.",
+    "question": "Will my Eastern Kentucky University aviation classes all meet at the airport?",
+    "answer": "EKU has simulator labs on campus and bases flight training at Central Kentucky Regional Airport, about 15 minutes south of campus. Check the location of each lab before pairing it with another class.",
+    "sources": [
+      [
+        "School of Aviation facilities and briefings",
+        "https://www.eku.edu/jsms/aviation/"
+      ],
+      [
+        "Aviation concentrations and transfer review",
+        "https://www.eku.edu/jsms/aviation/bs-aviation/"
+      ],
+      [
+        "EKU admissions and prior learning",
+        "https://www.eku.edu/admissions/"
+      ],
+      [
+        "Tuition estimates and net cost calculator",
+        "https://www.eku.edu/tuition-and-aid/"
+      ],
+      [
+        "Big E Central billing and aid",
+        "https://www.eku.edu/bigecentral/"
+      ],
+      [
+        "Center for Student Accessibility",
+        "https://www.eku.edu/accessibility/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What part of aviation interests me?",
+        "Professional Flight includes preparation for commercial flying and flight instruction. Aerospace Management offers a way to study the business of aviation. Ask to see the two course sequences side by side, especially the first term when choosing one direction would add flight time and expenses to your week.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "How much of my earlier training will count?",
+        "EKU offers a free application and reviews previous credits upon admission. Bring transcripts and a list of any pilot credentials to your program adviser. Ask which courses the review could replace and whether those changes would actually move up your first available flight lab.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What should I add to tuition?",
+        "Start with EKU’s net cost calculator, then check which flight costs the estimate includes. Request the current rate for each lab and a second estimate allowing for additional flying hours. Take both budgets to Big E Central in Whitlock 210 to check aid eligibility and billing dates.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Is a quarter hour between classes enough?",
+        "The school’s 15-minute estimate covers the drive south. Leave time to reach your car, park and report to your instructor. Ask whether the school offers transportation for early or late sessions. Confirm arrangements before committing to housing in Richmond if you won’t have a car.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Who can help with access in different locations?",
+        "The Center for Student Accessibility coordinates access across programs and campus facilities. Schedule a Whitlock Building appointment with the locations of your classroom, simulator and airport sessions. Ask who will coordinate arrangements at each site if a lab moves to another time or instructor.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Could I try airport operations while studying?",
+        "EKU operates the airport’s fixed base business and identifies employment opportunities for students there. Ask which positions are open to undergraduates and what shifts involve. A job dealing with aircraft services could help you decide whether you prefer managing operations or teaching others to fly.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "How do I see both training sites?",
+        "Book an aviation briefing if the airport matters to your decision. The school limits airport visits to these briefings. Register separately for a general campus tour. Ask a current student to walk you through a week when weather forced changes to the flight schedule. How much notice did they get before a replacement session?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "156790": {
+    "name": "Hazard Community and Technical College",
+    "route": "/colleges/kentucky/hazard-community-and-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Check Hazard Community and Technical College’s summer 2026 studio artist change and explore arts transfer credits, advising and travel between Hazard and Hyden.",
+    "question": "Can new students still choose the Professional Studio Artist program at Hazard?",
+    "answer": "No. HCTC stopped accepting new students into the Professional Studio Artist degree, diploma and certificates in summer 2026. Continuing students can finish. If you planned to study bluegrass music, talk with an adviser before selecting a different credential.",
+    "sources": [
+      [
+        "Professional Studio Artist notice for new and continuing students",
+        "https://hazard.kctcs.edu/education-training/program-finder/professional-studio-artist.aspx"
+      ],
+      [
+        "Associate in Arts transfer planning",
+        "https://hazard.kctcs.edu/education-training/program-finder/associate-in-arts.aspx"
+      ],
+      [
+        "Enrollment checklist and placement",
+        "https://hazard.kctcs.edu/Admissions/"
+      ],
+      [
+        "Financial aid checklist and grants",
+        "https://hazard.kctcs.edu/affording-college/"
+      ],
+      [
+        "Hazard and Hyden campus locations",
+        "https://hazard.kctcs.edu/about/campuses/index.aspx"
+      ],
+      [
+        "Finding an academic adviser",
+        "https://hazard.kctcs.edu/education-training/academic-advising.aspx"
+      ],
+      [
+        "HCTC Works career services",
+        "https://hazard.kctcs.edu/workforce-solutions/hctc-works.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would the Associate in Arts fit my plans?",
+        "The Associate in Arts is designed for transfer to a bachelor’s program. It can help you cover general education while exploring a major, but it serves a different purpose from studio training. If you want performance lessons or recording experience right away, ask a prospective university when those sequences begin.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Which courses will count toward my eventual major?",
+        "Follow HCTC’s enrollment checklist and check whether you need placement testing. Before registration, bring the first two years of your target university’s curriculum to advising. Mark any courses required for entry into the major and ask which HCTC sections the university will accept for those specific requirements.",
+        [
+          2,
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "What would an extra semester cost?",
+        "HCTC describes a two-year Associate in Arts plan for full-time students. Use the financial aid checklist and compare available grants with your expected tuition. Price a second schedule that leaves time for work or private music lessons. Ask which aid would change if you took fewer credits each semester.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Which drive should I budget for?",
+        "The Leslie County Center in Hyden is 21 miles west of the Highway 15 campus in Hazard. The Technical Campus is three miles from Highway 15. Check each section’s location before grouping classes on one day, especially if you also plan to visit career services on the Technical Campus.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Can I meet an adviser without driving to Hazard?",
+        "HCTC offers virtual advising and email help as well as appointments on campus. After enrollment, look in the Student Center through MyPath to find your assigned adviser. Send your tentative schedule ahead and ask to review any courses that might transfer only as electives.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How can I describe creative work to employers?",
+        "HCTC Works offers résumé help and interview preparation in the Devert Owens Building, room 114. Take an example of a performance you organized or a recording you helped produce. Ask how to describe your own responsibilities for deadlines, equipment or promotion when applying for a first job.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should continuing music students ask?",
+        "Bring your remaining requirements to an advising meeting. Which term and location will each outstanding class use? Who can approve an alternate plan if two required classes overlap? Ask for a written completion schedule before cutting work hours or arranging regular transportation to Hyden.",
+        [
+          0,
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  "157058": {
+    "name": "Kentucky State University",
+    "route": "/colleges/kentucky/kentucky-state-university/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Explore Kentucky State University’s student farm in Frankfort, compare class visits with undergraduate research jobs and plan travel to Mills Lane.",
+    "question": "Can undergraduates at Kentucky State work on the farm beyond a class visit?",
+    "answer": "Yes. Student research assistants and summer interns help run a farm within the Harold R. Benson Research and Demonstration Farm. The agriculture division also lists undergraduate research positions during the academic year and summer.",
+    "sources": [
+      [
+        "Harold R. Benson Farm research and tours",
+        "https://www.kysu.edu/academics/college-ahnr/school-of-anr/facilities/harold-r-benson-research-and-demonstration-farm.php"
+      ],
+      [
+        "Undergraduate and transfer admissions",
+        "https://www.kysu.edu/student-success-and-retention/admissions/index.php"
+      ],
+      [
+        "Financial aid review and work-study",
+        "https://www.kysu.edu/finance-and-administration/financial-aid/index.php"
+      ],
+      [
+        "Accessibility and Disability Services",
+        "https://www.kysu.edu/academics/disability-svcs/index.php"
+      ],
+      [
+        "Student Run Farm projects",
+        "https://www.kysu.edu/academics/college-ahnr/school-of-anr/co-op/urban-ag/student-run-farm.php"
+      ],
+      [
+        "Agriculture research areas and undergraduate positions",
+        "https://www.kysu.edu/academics/college-ahnr/school-of-anr/ag-res/division-of-agriculture-and-natural-resources.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which kind of fieldwork would suit me?",
+        "Undergraduate classes at Benson might sample soil, collect insects or visit floating raceways. The Student Run Farm gives students a chance to follow crops from planting through harvest. If you enjoy tracking changes over time, ask which courses lead into a longer project in horticulture, insect science or soil management.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "admission": [
+        "Where do I start with Kentucky community college credits?",
+        "Kentucky State’s admissions office provides transfer information specifically for KCTCS students. If your only college work was dual credit in high school, check which applicant category fits before submitting forms. Bring lab syllabi for review and ask which field courses you could enter in your first semester in Frankfort.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Could a research position help cover my expenses?",
+        "Use the financial aid office’s cost of attendance and net price calculator to estimate what remains after grants. Then ask whether a particular undergraduate research job draws on Federal Work Study or a separate budget. Confirm pay, weekly hours and start date before counting any earnings toward your first bill.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "How far apart are the destinations on my schedule?",
+        "Map the trip from the university’s East Main Street campus to 1525 Mills Lane in Frankfort. A class that travels together and an individual shift tending crops could involve different transportation arrangements. Check the meeting point for each and time the return trip before choosing an afternoon lab.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Can I discuss access before touring the fields?",
+        "The Office of Accessibility and Disability Services in Hathaway Hall 107 assists visitors as well as enrolled students. Contact the office with your visit date and request a route description from the farm tour contact. Ask about distances between the raised beds, field plots and indoor meeting space.",
+        [
+          3,
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "What would I have to show a future employer?",
+        "Student farm work can include drip irrigation, composting and crop rotation. Ask a supervisor whether you could keep a record of a planting decision and its outcome. For an extension role, see if you can also explain that work to visitors during a demonstration.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "Who should arrange a class visit?",
+        "Use the farm page’s tour contact, which is listed separately from the contact for reserving the event center. Tell the organizer whether you’re interested in honeybees, aquaculture or vegetable production. Which activity will be underway that week, and could a student assistant describe a typical shift?",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "157085": {
+    "name": "University of Kentucky",
+    "route": "/colleges/kentucky/university-of-kentucky/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Explore engineering at the University of Kentucky before declaring a major. Compare Pigman Hall, scholarship conditions, first-year design work and co-ops.",
+    "question": "Can I live with other UK engineering students while deciding on a specialty?",
+    "answer": "Yes. UK’s Engineering Living Learning Program welcomes undergraduate engineering and computer science students. You can enter engineering undeclared and choose a major in spring as you register for sophomore classes. Housing requires a separate request.",
+    "sources": [
+      [
+        "Living Learning Program application steps",
+        "https://studentsuccess.uky.edu/residence-life/living-learning-program"
+      ],
+      [
+        "UK undergraduate admissions",
+        "https://admission.uky.edu/"
+      ],
+      [
+        "Student financial aid portal",
+        "https://studentsuccess.uky.edu/financial-aid-and-scholarships"
+      ],
+      [
+        "First-Year Engineering courses and scholarships",
+        "https://engr.uky.edu/academics/undergraduate-studies/first-year-engineering-program"
+      ],
+      [
+        "Pigman Hall and engineering peer mentors",
+        "https://engr.uky.edu/student-success/ellp"
+      ],
+      [
+        "Engineering Career and Co-op Center",
+        "https://pigmancareers.uky.edu/channels/student/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which classes leave my options open?",
+        "First-Year Engineering includes a working design project. Look at the curriculum sheets for two possible majors before choosing your other first-year courses. Calculus appears across the options, while some paths also call for a chemistry lab, physics lab or computer science course that you could fit into year one.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "When can I request the engineering community?",
+        "After UK admits you, submit the housing and dining application and contract through myUK. Rank up to three Living Learning Programs and watch email for an offer. Return to myUK to accept it. Verify both deadlines for your entering class because the posted walkthrough references an earlier housing cycle.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Can changing majors affect my scholarship?",
+        "The engineering college cautions that an award tied to your stated interest may end in later years if you choose another major. Check award details in myUK and ask for renewal terms in writing. Include a laptop in your budget because first-year engineering classes require one at every meeting.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "What would I share in Pigman Hall?",
+        "The engineering program describes suites with two individual bedrooms, a shared bathroom and common living space. Discuss visitors and late project work with a potential roommate. If you already have someone in mind, ask housing how the pairing would work if only one of you receives an engineering offer.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "What could a peer mentor help me figure out?",
+        "The residential program offers peer mentors to incoming first-year students. Ask a mentor how they assembled a study group and which engineering clubs let newcomers try unfamiliar work. Take questions about prerequisite credit or changing your course sequence to an engineering adviser for a degree review.",
+        [
+          4,
+          3
+        ]
+      ],
+      "career": [
+        "Could my design project help me find work?",
+        "Save sketches, test results and a description of your individual contribution as the project develops. Book a Handshake appointment with the Engineering Career and Co-op Center. Ask how to discuss one failed test in an interview and compare internship and co-op timing for your intended field.",
+        [
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I try on a Lexington visit?",
+        "Walk from Pigman Hall to a first-year design class with a laptop in your bag. Where could a team meet after dinner? Ask a resident and a student living elsewhere how they arrange evening work and which activities are available to both groups.",
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "157377": {
+    "name": "Midway University",
+    "route": "/colleges/kentucky/midway-university/",
+    "description": "Compare Midway University’s equine programs, riding teams and online business degree, then plan for course fees, barn time and internships in Kentucky.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How can a Midway student pursue competitive riding alongside equine studies?",
+    "answer": "Midway lists Hunt Seat and Western riding teams and directs prospective riders to an online recruitment form. The academic program is based on a 200-acre working horse farm where students can work in the barns and explore internships. Use the team form for riding recruitment and the department’s visit information to see the teaching facilities.",
+    "sources": [
+      [
+        "Equine studies and riding teams",
+        "https://www.midway.edu/academics/schools/departments/equine-studies.html"
+      ],
+      [
+        "Steps for incoming undergraduates",
+        "https://www.midway.edu/admissions/next-steps-trd-students.html"
+      ],
+      [
+        "KCTCS transfer pathways and visits",
+        "https://midway.edu/admissions/undergraduate/kctcs.html"
+      ],
+      [
+        "Tuition, course fees and financial aid",
+        "https://www.midway.edu/financial-aid/tuition.html"
+      ],
+      [
+        "Student Success Center",
+        "https://www.midway.edu/academics/student-success-center.html"
+      ],
+      [
+        "Career Services and internship listings",
+        "https://www.midway.edu/career-services/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much horse handling do you want?",
+        "If you want to run a barn, Equine Management covers operations and facilities. Equine Rehabilitation takes you into exercise physiology and nutrition. Prospective veterinarians can compare the Equine Science coursework with veterinary school prerequisites. For a sales career that takes you away from the stalls, Midway also offers Equine Business and Sales entirely online.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring college credit into the conversation early",
+        "KCTCS students can start with Midway’s degree transfer pathways. Mark the courses you’ve finished and ask which ones satisfy the equine core. Even if you earned college credit in high school, send a final official college transcript showing completed courses so Midway can award the credit.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What will a semester in the barns cost?",
+        "Midway identifies equine supplies among the reasons some courses carry extra fees. Ask for the fees attached to each section on your proposed schedule and a separate list of equipment you’ll buy yourself. After filing the FAFSA, check Self-Service in MyMidway for awards and distinguish grants from loans.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Time the trip to your first barn assignment",
+        "Incoming campus students planning to commute need to submit a housing exemption form through eRezLife. Check eligibility before relying on savings from living at home. If you plan to live on campus, Midway requires a housing deposit before you can access the application. Walk from a prospective residence hall to the barns.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "Make room for a standing study appointment",
+        "Ask the Student Success Center about peer tutoring for your first science course. Take a calendar of barn commitments and competition dates to a coaching session and work out which study periods you can protect even during a week away with the team.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "What could you learn off the farm?",
+        "Look through Career Services’ internship listings alongside the department’s suggestions. Compare a placement where you’d help manage feed and facilities with one where you’d observe rehabilitation work. Ask who supervises students and what tasks you could describe on a résumé by the end of each placement.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Use an equine preview day to separate class and team commitments",
+        "Ask a faculty member to show you a typical student’s barn schedule. Which assignments run on weekends? Then ask a coach how riders handle a competition that conflicts with assigned barn work. If you’re still deciding about competition, what riding opportunities would remain without a team spot?",
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "157386": {
+    "name": "Morehead State University",
+    "route": "/colleges/kentucky/morehead-state-university/",
+    "description": "Map a Morehead State space engineering degree from calculus to capstone, with co-op options, tutoring, financial aid and the commuter waiver.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Morehead State’s Space Systems Engineering degree require a capstone?",
+    "answer": "Yes. The degree catalog lists a Capstone Design Project as part of how Morehead State assesses technical and professional skills. Its degree requirements also list a two-course Satellites and Space Systems sequence. Use those courses as a starting point when you ask an engineering advisor how early classes build toward the capstone.",
+    "sources": [
+      [
+        "2026–27 Space Systems Engineering BS",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/greene-college-of-science-and-engineering/engineering-sciences-department/space-systems-engineering/space-systems-engineering-area-bachelor-of-science"
+      ],
+      [
+        "Undergraduate admission",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/admission-and-residency/admission"
+      ],
+      [
+        "Housing and commuter waivers",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-affairs/housing"
+      ],
+      [
+        "Tuition and billing",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-services/tuition-and-fee-information"
+      ],
+      [
+        "Financial aid applications",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-services/financial-aid"
+      ],
+      [
+        "Tutoring and Learning Center",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-success/tutoring-and-learning-center"
+      ],
+      [
+        "Career development and experiential education",
+        "https://moreheadstate.smartcatalogiq.com/en/2026-2027/undergraduate-catalog/student-success/center-for-career-development-and-experiential-education"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you enjoy the work behind a satellite?",
+        "The 120-credit Space Systems Engineering degree includes three calculus courses, two engineering physics courses and differential equations. Look at the electives to see where your interests fit. A student drawn to programming could explore flight software, while someone interested in what a satellite measures could investigate remote sensing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which prior courses will move you forward?",
+        "Morehead State uses an Undergraduate Admission and Scholarship Application and asks for supporting academic records. A preliminary decision can change as final documents arrive. If you’ve taken calculus elsewhere, ask whether it satisfies MATH 175 and which math and physics courses you can enter in your first semester.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Read the aid offer one semester at a time",
+        "Morehead State generally divides annual aid between fall and spring. File the FAFSA early, then line up each term’s share with tuition, housing, meals, books and fees. If you expect to take summer classes to stay on track in math, request a separate summer aid estimate before registering.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Can you commute from home?",
+        "Under the 2026–27 catalog, students under 21 with fewer than four semesters in residence generally live on campus. Students commuting from a parent’s or guardian’s permanent home within 50 driving miles can request a housing and dining waiver. Wait for approval before taking those fees out of your budget.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Where can you get help with a difficult prerequisite?",
+        "The engineering program requires at least a C in required courses, including prerequisites. Check TracCloud for a free peer tutoring appointment before the first calculus exam. If a lab fills your afternoons, look for evening or weekend availability through the Tutoring and Learning Center in Camden-Carroll Library.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Could a co-op count toward the degree?",
+        "The program lists cooperative education and directed research among its electives. Search Eagle CareerNet for internships and bring a posting to your advisor. Ask whether the work qualifies for cooperative education credit and how many of the four required program elective credits it could cover.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see a project at two stages",
+        "During a department visit, ask how a team’s work changes between Senior Design Project I and Capstone Design in SSE. What must students deliver at each stage? How do teammates divide testing and documentation, and when do they need to be in the same room?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "157401": {
+    "name": "Murray State University",
+    "route": "/colleges/kentucky/murray-state-university/",
+    "description": "Explore riding and horse science at Murray State University, including transfer criteria, Tennessee tuition eligibility, housing and equine internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a Murray State equine science student take riding classes for the program?",
+    "answer": "Yes. Murray State lists Basic and Intermediate Riding alongside courses such as Equine Health Management and Horse Science. Ask the Hutson School of Agriculture which riding level and course sequence match your experience, and look at its equine clubs if you also want time with horses outside class.",
+    "sources": [
+      [
+        "Equine science coursework and clubs",
+        "https://www.murraystate.edu/programs/soa/tech-equine-science.aspx"
+      ],
+      [
+        "Transfer admission standards",
+        "https://murraystate.edu/admissions/transfer/GettingAdmitted.aspx"
+      ],
+      [
+        "Tuition and regional eligibility",
+        "https://www.murraystate.edu/admissions/BursarsOffice/tuition/index.aspx"
+      ],
+      [
+        "Housing and parking questions",
+        "https://www.murraystate.edu/campus/Housing/housingfaq.aspx"
+      ],
+      [
+        "Lowry Tutoring Center",
+        "https://www.murraystate.edu/about/administration/StudentAffairs/departments/success/tutoring-center.aspx"
+      ],
+      [
+        "Career Services internships",
+        "https://www.murraystate.edu/about/Offices/CareerServices/internships/index.aspx"
+      ],
+      [
+        "Financial aid and scholarship requirements",
+        "https://www.murraystate.edu/admissions/financialaid/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose electives by what you want to do with horses",
+        "Murray State’s equine science page describes a minor and lists electives ranging from nutrition and reproduction to selection and evaluation. If you want to assess horses for purchase, compare the evaluation course with advanced riding. Ask the department to show where each fits alongside your main field of study.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count completed hours before you apply",
+        "Murray State lists a minimum cumulative GPA of 2.0 for transfer applicants. With fewer than 24 earned degree credit hours at application, you must also meet freshman admission requirements. Ask each prior college to send an official transcript and check whether a course still in progress affects your application category.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Live in Tennessee? Check your county first",
+        "Eligible students from Henry, Obion, Stewart and Weakley counties pay Kentucky resident tuition. Confirm your classification before comparing offers across state lines. Murray State also requires undergraduates to complete the FAFSA for institutional scholarships or discounts to reach their accounts. Check that step even if you intend to decline loans.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Plan the trip from a residence hall to riding class",
+        "Murray State requires freshmen and sophomores to live on campus unless they receive an exemption. Ask where your riding section meets and whether you’ll need transportation. Drivers register their vehicles and park in assigned zones, so include the walk to your car when judging a tight class change.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Fit tutoring around practice",
+        "Lowry Tutoring Center offers free help with a range of University Studies courses. If riding practice overlaps with the in-person timetable, check Penji for an evening or weekend online appointment. Name the specific topic you want to review when booking so the tutor can prepare.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare a semester internship with a shorter assignment",
+        "Career Services links to Handshake for internship listings and Parker Dewey for paid short projects. A semester placement might let you follow changes in a horse’s conditioning over time. If you need academic credit, get faculty approval and check how an unpaid placement would affect your work schedule.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Which activities put you in the saddle?",
+        "Ask the department how instructors place students who already ride and which skills they expect at the intermediate level. Then talk to the Dressage Club or Rodeo Club. How much time goes to riding, how much to events, and what travel or equipment expenses do members cover?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "157447": {
+    "name": "Northern Kentucky University",
+    "route": "/colleges/kentucky/northern-kentucky-university/",
+    "description": "Find NKU courses with fieldwork, compare software internships and research, and check how credit load and commuting affect your Highland Heights budget.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How can an NKU student spot hands-on courses while building a schedule?",
+    "answer": "Look for the HIP column in MyNKU. Northern Kentucky uses it to flag courses with experiences such as field placements, service learning or research. If you want a placement with an employer, NKU also points students to Handshake. Ask the department how the work fits around the rest of your semester.",
+    "sources": [
+      [
+        "Experiential learning in MyNKU",
+        "https://www.nku.edu/gero/outreach-and-engagement/experiential-learning/"
+      ],
+      [
+        "Freshman admission pathways",
+        "https://www.nku.edu/admissions-aid/choose-your-path/undergraduate/admissions-process/standards/index.html"
+      ],
+      [
+        "Financial aid and FAFSA",
+        "https://www.nku.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "First-year residency exemptions",
+        "https://www.nku.edu/university-housing/about/policies/first-year-residency-requirement/index.html"
+      ],
+      [
+        "PLUS Tutoring Programs",
+        "https://www.nku.edu/plus-tutoring-programs/"
+      ],
+      [
+        "Career Services for students",
+        "https://www.nku.edu/career-services/students/"
+      ],
+      [
+        "2026–27 tuition schedule",
+        "https://www.nku.edu/student-account-services/tuition/"
+      ],
+      [
+        "Software engineering at NKU",
+        "https://www.nku.edu/academics/programs/ai-enabled-software-engineering/bachelor-software-engineering.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build an application or investigate a question?",
+        "NKU’s on-campus software engineering program covers interface design, team development and presenting work. A co-op could give you practice building for a client. If you’d prefer to study how people use a particular interface, ask the Institute for Student Research and Creative Activity how to connect with a faculty mentor.",
+        [
+          7,
+          0
+        ]
+      ],
+      "admission": [
+        "Where would you start academically?",
+        "NKU offers test-optional freshman admission. Degree-seeking applicants with an unweighted high school GPA of 2.5 or above are eligible for admission. Those with a 2.0 to 2.49 generally start through Pathfinders in an associate degree track. Applicants in that range who are at least 21 when the semester starts use a learning contract instead.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What happens if internship credit puts you over 16 hours?",
+        "For 2026–27, NKU lists $5,856 per semester for 12 to 16 undergraduate credits at the Kentucky, Ohio and Indiana resident rate for new campus students. Additional hours cost extra. Before adding a placement to a full term, ask Student Financial Assistance to compare that bill with taking summer credit after filing your FAFSA.",
+        [
+          6,
+          2
+        ]
+      ],
+      "daily": [
+        "Measure the route from the Student Union",
+        "First-time, full-time undergraduates generally live on campus for two semesters. In 2026–27, commuting from a parent’s or guardian’s primary home within 40 miles of the Student Union can qualify for an exemption. The address must match your admission application. Submit the exemption request through the Housing Portal.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Keep a study session on placement days",
+        "PLUS offers individual and small-group peer tutoring online and in person. Check which of your courses have coverage. If an off-campus workday makes it hard to return to Highland Heights, see whether you can schedule an online appointment to review that week’s material.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Turn a team project into an interview example",
+        "Book a résumé review through Handshake. Bring a description of a co-op you want and an example from a group project. Ask the reviewer whether an employer could tell which features you designed, which decisions you shared and what changed after someone tested your work.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "Ask for two examples from the course schedule",
+        "Have an advisor pull up a HIP course with a community partner and another with a faculty research project. Who secures the placement? How often must students leave campus? For software projects, what can students show publicly in a portfolio after the semester ends?",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "157483": {
+    "name": "West Kentucky Community and Technical College",
+    "route": "/colleges/kentucky/west-kentucky-community-and-technical-college/",
+    "description": "Plan a visual art degree in Paducah with WKCTC’s studio locations, transfer agreements, tuition, tutoring and questions to ask at the Bill Ford Gallery.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Paducah location should I use for art studios and the Bill Ford Gallery?",
+    "answer": "Go to the Paducah School of Art and Design in Lower Town at 905 Harrison Street. The gallery is in the 2D and Graphics Design Building. Ceramics and small jewelry share another building, while sculpture has its own, so check your class or exhibition location before arriving.",
+    "sources": [
+      [
+        "Main campus and Lower Town buildings",
+        "https://westkentucky.kctcs.edu/about/campuses/index.aspx"
+      ],
+      [
+        "First-time freshman checklist",
+        "https://westkentucky.kctcs.edu/admissions/information-for/first-time-freshman.aspx"
+      ],
+      [
+        "Grants, work-study and scholarships",
+        "https://westkentucky.kctcs.edu/affording-college/paying-for-college/index.aspx"
+      ],
+      [
+        "Associate in Fine Arts and transfer agreements",
+        "https://westkentucky.kctcs.edu/education-training/program-finder/associate-in-fine-arts.aspx"
+      ],
+      [
+        "Student Success Center tutoring",
+        "https://westkentucky.kctcs.edu/education-training/student-success-center/tutoring.aspx"
+      ],
+      [
+        "Career Services for job seekers",
+        "https://westkentucky.kctcs.edu/alumni/career-services/"
+      ],
+      [
+        "2026–27 tuition and course charges",
+        "https://westkentucky.kctcs.edu/affording-college/tuition-costs/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where could two years in Paducah lead?",
+        "The Associate in Fine Arts in Visual Art combines drawing, visual fundamentals and art history with studio practice. WKCTC lists agreements with Murray State and Southern Illinois University Carbondale for two years here followed by two at the university. Compare both plans before choosing a studio elective you hope to count toward a bachelor’s degree.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "Plan your first studio semester",
+        "First-time applicants can complete the free application and arrange an official high school or GED transcript. WKCTC also asks for ACT, SAT or placement results. Bring those results to a faculty advisor and ask which combination of general education and studio courses keeps the two-year full-time plan within reach.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Would an online class save money?",
+        "In 2026–27, a Kentucky resident taking a regular three-credit course pays $594 in tuition plus a $24 mandatory fee. An online-only section adds $60 in distance learning charges. Compare that with the trips you could avoid. File the FAFSA for grant consideration and request supply lists before setting your materials budget.",
+        [
+          6,
+          2
+        ]
+      ],
+      "daily": [
+        "Leave time to clean up and cross town",
+        "A history class in Rosenthal Hall and a ceramics session in Lower Town put you at different sites. Try the trip at class-change time, allowing for cleanup and parking. Also confirm the gallery name on exhibition notices. The Clemens Fine Arts Center has its own gallery on the main campus.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Who can help with a written critique?",
+        "The Student Success Center lists ART 100, ENG 101 and ENG 102 for free peer tutoring. Take your prompt and a rough draft to a session. Ask how to organize observations about a work of art into an argument and which details need stronger evidence.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Show employers how you work",
+        "Use Career Services’ job listings to find a position that interests you. Compare the skills in the posting with two pieces from your studio classes. Take a résumé draft to the application support team and ask how to describe your process, including revisions you made after a critique.",
+        [
+          5,
+          3
+        ]
+      ],
+      "visit": [
+        "Tour the studios with a project in mind",
+        "In the sculpture building, ask where students store work between sessions and when they can use equipment outside class. At the Bill Ford Gallery, ask how students submit work for consideration. Which pieces should you photograph before a transfer portfolio review?",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "157535": {
+    "name": "University of Pikeville",
+    "route": "/colleges/kentucky/university-of-pikeville/",
+    "description": "Compare the University of Pikeville’s Optometry Scholars route with regular admission, plan undergraduate labs and estimate housing and tuition in Pikeville.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do I need to finish a bachelor’s degree before applying to Pikeville’s optometry school?",
+    "answer": "You can apply without one. The Kentucky College of Optometry requires at least 90 undergraduate credits, a C average or better and the specified prerequisites or equivalents. It gives preference to bachelor’s degree holders. Students entering without that degree have extra coursework requirements.",
+    "sources": [
+      [
+        "Optometry prerequisites and course age limits",
+        "https://www.upike.edu/optometry/admissions/course-requirements/"
+      ],
+      [
+        "First-time freshman records",
+        "https://www.upike.edu/undergraduate/admissions/first-time-freshmen/"
+      ],
+      [
+        "2026–27 undergraduate tuition and housing",
+        "https://catalog.upike.edu/2026-2027-tuition-food-and-housing-cost"
+      ],
+      [
+        "Housing and meal plan applications",
+        "https://www.upike.edu/undergraduate/student-affairs/residence-life/apply-for-housing/"
+      ],
+      [
+        "Academic assistance and residential life",
+        "https://www.upike.edu/life-at-upike/"
+      ],
+      [
+        "Pre-optometry and Optometry Scholars",
+        "https://www.upike.edu/optometry/admissions/preopto-programs/"
+      ],
+      [
+        "Undergraduate financial aid",
+        "https://www.upike.edu/undergraduate/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you need before the 90-credit mark?",
+        "Work backward from the laboratory sequences. The Kentucky College of Optometry requires biology, general chemistry and physics with labs for two semesters each, plus organic chemistry with lab for one semester. Students entering without a bachelor’s degree face additional humanities and social science requirements. Check the ten-year limit on science prerequisites if you’re returning to college.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "High school seniors have a separate opportunity",
+        "Send UPIKE your high school transcript and college transcripts for dual credit. If you’re considering the Optometry Scholars Program, review its separate checklist early. It includes test scores, an essay and three recommendations, including one from an optometrist outside your family. Seats are awarded on a rolling basis and continued admission depends on meeting program conditions.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "Build separate budgets for the two degrees",
+        "For 2026–27, UPIKE lists undergraduate tuition of $13,250 per semester for 12 to 18 hours. One multiple-occupancy room and board option adds $9,650 for the academic year. Use FAFSA code 001980 and subtract offered grants and scholarships. Request a separate professional school estimate to see how borrowing could change after admission.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "How many meals would you eat on campus?",
+        "UPIKE asks all new students to report housing plans for 2026–27. Commuters can select a meal plan on the application. Count the days a morning class and an afternoon lab would keep you in Pikeville over lunch. Compare that pattern with the convenience of a residence hall within walking distance.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Protect both grade averages",
+        "Optometry Scholars must maintain a 3.4 cumulative GPA and a 3.4 science GPA, with at least a C in each prerequisite. Track those averages separately. The Academic Assistance Center offers free tutoring primarily in science, mathematics and writing. Ask about support for the first lab science on your schedule.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Learn what an optometrist does between exams",
+        "UPIKE describes shadowing, research and faculty mentorship among its pre-optometry opportunities. Ask which options are open to students outside the scholars program. During a shadowing visit, pay attention to how the optometrist explains findings to patients and decide whether that part of the work appeals to you.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Bring a transcript to the Health Professions Building",
+        "Ask optometry admissions which AP or dual credit courses satisfy individual prerequisites and where laboratory credit must appear. If you pursue the scholars route, when should you submit OptomCAS, and what happens if you miss the science GPA threshold for one term?",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "157553": {
+    "name": "Big Sandy Community and Technical College",
+    "route": "/colleges/kentucky/big-sandy-community-and-technical-college/",
+    "description": "Find Big Sandy’s science center in Prestonsburg and compare dental programs in Paintsville and London, from observation hours to 2027 deadlines.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Big Sandy campus has the East Kentucky Science Center and Varia Planetarium?",
+    "answer": "Go to the Prestonsburg campus. The Science Center has a hands-on STEM exhibit hall and a planetarium with a 40-foot dome. The college lists astronomy, planetarium and laser shows, and asks visitors to confirm the schedule before coming because special events can change the hours.",
+    "sources": [
+      [
+        "East Kentucky Science Center and Varia Planetarium",
+        "https://bigsandy.kctcs.edu/community/eksc/"
+      ],
+      [
+        "First-time freshman admission",
+        "https://bigsandy.kctcs.edu/admissions/information-for/first-time-freshman.aspx"
+      ],
+      [
+        "How your major affects aid",
+        "https://bigsandy.kctcs.edu/affording-college/program-applicability/index.aspx"
+      ],
+      [
+        "Dental assisting and hygiene programs and locations",
+        "https://bigsandy.kctcs.edu/education-training/program-finder/dental-hygiene.aspx"
+      ],
+      [
+        "Academic resources and tutoring",
+        "https://bigsandy.kctcs.edu/current-students/academic-resources/tutoring/academic-resources-for-students.aspx"
+      ],
+      [
+        "Prestonsburg CARES Center career services",
+        "https://bigsandy.kctcs.edu/about/student-life/career-services/index.aspx"
+      ],
+      [
+        "2026–27 tuition and charges",
+        "https://bigsandy.kctcs.edu/affording-college/tuition-costs/tuition-fees.aspx"
+      ],
+      [
+        "Dental application requirements",
+        "https://bigsandy.kctcs.edu/education-training/program-finder/dental-hygiene-pages/ApplicationRequirements.aspx"
+      ],
+      [
+        "Required pre-admission conferences",
+        "https://bigsandy.kctcs.edu/education-training/program-finder/dental-hygiene-pages/Pre-AdmissionConferences.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two roles in the same dental office",
+        "Big Sandy offers a dental assisting diploma and a dental hygiene associate degree. Assistants work alongside the dentist and handle lab and X-ray tasks. Hygienists perform cleanings, exams and X-rays under a dentist’s supervision. As you compare the programs, consider how much of your day you’d like to spend providing preventive care.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "Keep the two applications separate",
+        "First-time students complete Big Sandy’s free application and submit a final high school or GED transcript and test or placement results. Dental applicants must also attend a pre-admission conference and assemble a separate program application. The published 2027 deadlines are April 1 for hygiene and April 30 for assisting.",
+        [
+          1,
+          7,
+          8
+        ]
+      ],
+      "cost": [
+        "Check aid coverage while taking prerequisites",
+        "Big Sandy’s 2026–27 resident rate for regular campus courses is $198 per credit plus an $8 mandatory fee per credit. Before adding a class to improve your dental application, run the academic requirement report through MyPath. A course outside your declared major can affect federal aid even if it helps you prepare.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Which campus will you actually drive to?",
+        "You can visit the planetarium in Prestonsburg, but dental training takes place at the Mayo Campus in Paintsville or at Somerset Community College’s satellite site in London. Try the drive to your preferred training location and check where you’d take general education courses before planning consecutive classes.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Get help without another round trip",
+        "Big Sandy lists peer and professional homework help in subjects including math and writing. If a visit to a tutoring center would add another drive, open Blackboard and try NetTutor. The college lists round-the-clock online help. Ask which subjects have specialists available when you usually study.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Use the required observation hours to compare careers",
+        "Dental applicants need at least four hours observing in a dental office, with a signed and dated form to upload. Ask to follow a patient’s visit from setup through cleanup. Bring questions about the roles you observed to a career conversation at the Prestonsburg Student Center’s CARES Center.",
+        [
+          7,
+          5
+        ]
+      ],
+      "visit": [
+        "Bring a calendar to the conference",
+        "Ask whether the Paintsville and London programs have different clinic days and how applicants indicate a site preference. Which supplies must you buy before your first session? If you also plan to see the science center, confirm its schedule separately before driving to Prestonsburg.",
+        [
+          3,
+          8,
+          0
+        ]
+      ]
+    }
+  },
+  "157711": {
+    "name": "Somerset Community College",
+    "route": "/colleges/kentucky/somerset-community-college/",
+    "description": "Compare Somerset’s short 3D printing certificates, estimate Kentucky tuition, plan makerspace visits and check the skills local manufacturers request.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I study 3D printing at Somerset Community College without starting a full associate degree?",
+    "answer": "Yes. Somerset lists short credentials such as Additive Application Fundamentals and 3D Printing Technician Level I. The program page says its certificate options span six to 18 credit hours. Ask an advisor which certificate covers the skills you need and when those courses are offered.",
+    "sources": [
+      [
+        "Additive Manufacturing Engineering certificates",
+        "https://somerset.kctcs.edu/education-training/program-finder/digital-printing-technology-3d-printing.aspx"
+      ],
+      [
+        "First-time freshman steps",
+        "https://somerset.kctcs.edu/admissions/information-for/first-time-freshman.aspx"
+      ],
+      [
+        "Financial aid and Work Ready Kentucky",
+        "https://somerset.kctcs.edu/affording-college/index.aspx"
+      ],
+      [
+        "Learning Commons Makerspace",
+        "https://somerset.kctcs.edu/current-students/student-resources/learning-commons/makerspace.aspx"
+      ],
+      [
+        "SCC tutoring by location",
+        "https://somerset.kctcs.edu/current-students/student-resources/learning-commons/tutoring.aspx"
+      ],
+      [
+        "Career Coach and employment services",
+        "https://somerset.kctcs.edu/about/student-life/career-services/index.aspx"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://somerset.kctcs.edu/affording-college/tuition-costs/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a project you want to finish",
+        "Bring an example of an object you’d like to design or improve to an advising session. Ask for a side-by-side look at the assignments in both certificates. Which one takes you from creating a digital model through testing a printed part? Somerset says completion within a year depends on scheduling.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out when you can take the first course",
+        "Somerset’s first-time student checklist starts with a free application, final high school or GED records, and ACT, SAT or placement results. Send dual credit transcripts too. Before committing to a start date, ask whether the introductory class runs every term and what placement you need.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much would six credits cost?",
+        "At Somerset’s 2026–27 Kentucky resident rate, six regular campus credits would cost $1,188 in tuition and $48 in mandatory fees before supplies. Give Financial Aid the exact certificate title and credit load. Ask whether that combination qualifies for grants or Work Ready Kentucky funding and what you would pay for printing materials.",
+        [
+          6,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Coordinate lab days and makerspace appointments",
+        "SCC’s Learning Commons Makerspace lists a Bambu Lab X-1 Carbon printer and an appointment link. Confirm which site hosts your classes and where you can book practice time. If you’re driving in after work, ask how long a print can run and when you can collect it.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Book help across campuses",
+        "Currently enrolled students can use free tutoring at any SCC location regardless of where they take classes. Check the subject lists across centers for math help. Tutors also offer virtual meetings during their scheduled hours, so you could review measurements between lab days without making a second trip.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Read local job descriptions before choosing a certificate",
+        "Career Coach combines local openings, wage information and education options. Search for manufacturing jobs near home and mark which employers ask for design skills, production experience or inspection work. Show an instructor the results and ask which course projects could demonstrate the most frequently requested skills.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What happens after the first print?",
+        "Ask to see a student project that took several attempts. What changed between versions? Which machines can beginners use independently, and what training comes first? Ask whether you can use the Learning Commons printer for coursework when the program lab is busy.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "157739": {
+    "name": "Southeast Kentucky Community & Technical College",
+    "route": "/colleges/kentucky/southeast-kentucky-community-and-technical-college/",
+    "description": "Compare Southeast Kentucky’s electrical certificates and diplomas, locate Harlan labs and find the right office for employer-requested mine safety training.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Who handles mine-safety workforce training at Southeast Kentucky Community and Technical College?",
+    "answer": "Start with the college’s Kentucky Coal Academy contact. The academy works with industry partners to train workers on mining health, safety and production hazards. When calling, tell the workforce office what kind of training your employer asked for so it can identify the right offering.",
+    "sources": [
+      [
+        "Kentucky Coal Academy at Southeast",
+        "https://southeast.kctcs.edu/workforce-solutions/kentucky-coal-academy.aspx"
+      ],
+      [
+        "Electrical Technology credentials and application steps",
+        "https://southeast.kctcs.edu/education-training/program-finder/electrical-technology.aspx"
+      ],
+      [
+        "Admissions and placement resources",
+        "https://southeast.kctcs.edu/admissions/index.aspx"
+      ],
+      [
+        "Tuition, financial aid and program eligibility",
+        "https://southeast.kctcs.edu/affording-college/index.aspx"
+      ],
+      [
+        "Campuses and technical offerings",
+        "https://southeast.kctcs.edu/about/campuses/index.aspx"
+      ],
+      [
+        "Academic Support Center services",
+        "https://southeast.kctcs.edu/about/student-life/academic-support-center.aspx"
+      ],
+      [
+        "Career and Transfer Services Center",
+        "https://southeast.kctcs.edu/current-students/student-services/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much electrical training do you need?",
+        "Southeast lists an eight-credit Industrial Electrician Level I certificate and a 53–60 credit industrial electrician diploma track. Bring a local job posting to a faculty meeting. Circle the skills the shorter option covers and ask which additional courses introduce motor controls and programmable logic controllers.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "What should I have ready for the faculty meeting?",
+        "The Electrical Technology page asks applicants to apply, send high school or GED records, provide ACT scores and meet with program faculty. If you have no ACT results, contact admissions about placement before making the trip. Bring any previous technical coursework for review.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Could a short certificate qualify for tuition help?",
+        "Southeast advertises tuition assistance for eligible Kentucky residents in Electrical Technology. Have financial aid check your exact credential, prior degrees and remaining eligibility before you price either option. Use the college’s aid checklist and add tools, books and fuel to the amount you expect to pay.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Should I plan my drive to Cumberland?",
+        "Southeast lists electrical technology at Harlan, while the original Cumberland campus offers associate degrees in arts, science and applied science. Check the location of each lab and general education section. A morning class close to home could leave too little time to drive to an afternoon lab.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I work on technical math?",
+        "The Academic Support Center offers individual and group study sessions and computers with internet access. Ask which location has a math tutor on your lab day. Bring a problem from class and your calculations so the tutor can see where the units stopped making sense.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which office can help with an employer’s request?",
+        "For an employer’s mine safety requirement, send the exact wording to the Kentucky Coal Academy contact. For help finding work or comparing further education, try the Career and Transfer Services Center. Southeast lists counselors at Harlan, Middlesboro and Whitesburg.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask in the Harlan lab?",
+        "Ask an instructor to show you one assignment from the first industrial certificate and one from the diploma. Which classes count toward both credentials? If you take a job after Level I, when could you return for the next course on your shift schedule?",
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "157809": {
+    "name": "Thomas More University",
+    "route": "/colleges/kentucky/thomas-more-university/",
+    "description": "Plan a Thomas More life science degree around Ohio River research, academic scholarships, campus housing and the summer field station application.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What costs does Thomas More cover for a summer research intern on the Ohio River?",
+    "answer": "The biology field station provides housing and a stipend, while interns cover food and travel. Projects in northern Kentucky can include fish research, aquatic monitoring or harmful algal blooms. The season runs from late May to early August with a short break around July 4.",
+    "sources": [
+      [
+        "Biology Field Station summer internship and 2027 deadline",
+        "https://www.thomasmore.edu/academics/explore-campus/biology-field-station/undergraduate-summer-research-internships/"
+      ],
+      [
+        "Life Science BA curriculum",
+        "https://www.thomasmore.edu/program/life-sciences/"
+      ],
+      [
+        "Undergraduate applications and scholarships",
+        "https://www.thomasmore.edu/admissions/"
+      ],
+      [
+        "Office of Financial Aid",
+        "https://www.thomasmore.edu/admissions/scholarships-financial-aid/"
+      ],
+      [
+        "Housing application and residency exemptions",
+        "https://www.thomasmore.edu/student-affairs/residence-life/housing-application/"
+      ],
+      [
+        "Student accessibility forms",
+        "https://www.thomasmore.edu/academics/student-success/office-of-student-accessibility/"
+      ],
+      [
+        "Internship search assistance",
+        "https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/student-resources/"
+      ],
+      [
+        "Career and graduate school advising",
+        "https://www.thomasmore.edu/academics/student-success/thomas-more-success-center/republic-bank-foundation-institute-for-career-development-and-graduate-school-planning/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much room is there for another major?",
+        "The Life Science BA gives students latitude to pair science with another discipline. Aquatic Biology and Animal Behavior are among the upper-level options. If you want a second major, map its required courses alongside those labs and ask when each science elective usually runs.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which applications are separate?",
+        "Your undergraduate application puts you in consideration for academic scholarships. Achievement awards such as the James Graham Brown Scholars Program have their own applications. Apply separately for summer research, too. The field station lists February 5, 2027, at 5 p.m. Eastern as its summer 2027 deadline.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Could the stipend cover my summer expenses?",
+        "Keep two budgets. Ask the Office of Financial Aid to show you what remains after grants and scholarships for the academic year. For summer, estimate groceries and travel, including the July break. Confirm the first stipend payment date so you know how much cash to bring.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "When do I need a campus room?",
+        "Thomas More requires first- and second-year students to live on campus for four full semesters unless they qualify for an exemption. Fall entrants confirm enrollment before applying through MyTMU. Spring entrants contact housing directly. Check when you would have to move between campus and the field station.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How do I request access in both settings?",
+        "The Office of Student Accessibility uses separate forms for academic and housing accommodations. You may need both. Describe the demands of a lab day and an overnight stay, then ask how to arrange accessible activities and sleeping quarters at the river site.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Who helps me find a second research option?",
+        "The career institute coaches students on résumés, networking and internship searches. You apply to employers yourself. Take a sample description of your lab work and ask how to translate it into a résumé entry for an environmental agency or a testing laboratory.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "What would my week on the river look like?",
+        "Interns may work with local agencies and contribute to school outreach. Ask a mentor how time divides between sampling, analysis and teaching. Can a summer project satisfy the university’s experiential learning requirement, and who must approve that arrangement before work begins?",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "157818": {
+    "name": "Transylvania University",
+    "route": "/colleges/kentucky/transylvania-university/",
+    "description": "Check Transylvania’s May term dates, Lexington housing exemptions and internship options alongside biology course planning, application materials and aid.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How many classes do Transylvania students take during May term?",
+    "answer": "Students concentrate on one class for four weeks in May, after fall and winter terms that normally contain four courses each. The Lexington university also uses May term for international study. Check the May dates as a separate part of the calendar when planning travel or a summer job.",
+    "sources": [
+      [
+        "Academic calendar for 2026–27",
+        "https://www.transy.edu/academics/academic-calendar-2026-27/"
+      ],
+      [
+        "Molecular and cellular biology course sequence",
+        "https://www.transy.edu/academics/program/biology/course-sequence/molecular-cellular/"
+      ],
+      [
+        "Application options and test policy",
+        "https://www.transy.edu/admission/apply-now/"
+      ],
+      [
+        "Net price and Pell Guarantee",
+        "https://www.transy.edu/financial-aid/"
+      ],
+      [
+        "Housing exemptions and residence life",
+        "https://www.transy.edu/parents-families/frequently-asked-questions/housing-residence-life-information/"
+      ],
+      [
+        "Academic and residential accommodations",
+        "https://www.transy.edu/campus/accessibility-services/"
+      ],
+      [
+        "Academic and noncredit internships",
+        "https://www.transy.edu/career-development/resources/jobs-and-internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Can I leave May open for another subject?",
+        "Look at the molecular and cellular biology track. Its suggested sequence pairs introductory biology courses across fall and winter and puts Organic Chemistry I and II in the second year. Sketch those sequences first. Then ask where a team-taught May class outside the major might fit.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Do I need scores for scholarship consideration?",
+        "Transylvania accepts its own application and the Common App. First-year applicants can leave out ACT or SAT scores and still receive consideration for merit scholarships. Get your official high school transcript moving early. If using the Transy application, check whether a graded high school essay meets its writing guidelines.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much extra should I set aside for May?",
+        "Use Transylvania’s net price calculator for an initial estimate and ask about the Pell Guarantee if you qualify for a federal Pell Grant. For a travel class, request an itemized quote. Compare it with staying in Lexington, including what happens to meals and housing while you’re away.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Can I commute from my family’s home?",
+        "Full-time students generally live on campus. Living with a parent or legal guardian within 50 miles is one listed exception. Contact Housing and Residence Life about an exemption. For residents skipping May term in 2027, the calendar lists a 6 p.m. hall closure on April 23.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "When should I arrange support for a short course?",
+        "May term starts April 28 in 2027 and the add/drop deadline is April 29. Student Accessibility Services develops academic and residential accommodation plans. Bring the course itinerary to that office well before the first meeting, especially if the class changes locations during the month.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "Will an internship appear on my transcript?",
+        "Career Development distinguishes faculty-supervised academic internships from noncredit work experiences. The credit option carries academic assignments and a minimum number of work hours. Bring the employer’s schedule to a professor to see whether you can meet both requirements in the time available.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask before accepting a summer job?",
+        "The 2027 May term ends with final exams on May 25. Ask a student who took a similar class how long each day lasted. For an international section, what is the actual return date, and how soon afterward would you need to move out?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "157951": {
+    "name": "Western Kentucky University",
+    "route": "/colleges/kentucky/western-kentucky-university/",
+    "description": "Explore WKU field geology courses and research, then plan Bowling Green housing, TOPDollar scholarships, accessible trips and career preparation.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How can a WKU geology student get field experience during the degree?",
+    "answer": "Western Kentucky students can join faculty-mentored research or take GEOL 380, Introduction to Field Techniques. Ask an advisor to check where that course and GEOL 455 fit in your degree plan before committing to a field trip.",
+    "sources": [
+      [
+        "Environmental and Geological Sciences field experiences",
+        "https://www.wku.edu/geology/get_involved/field/field_experiences.php"
+      ],
+      [
+        "WKU application and orientation checklist",
+        "https://www.wku.edu/admissions/timeline/index.php"
+      ],
+      [
+        "How WKU awards aid and pays student workers",
+        "https://www.wku.edu/financialaid/basics/awarding.php"
+      ],
+      [
+        "Required housing and exemptions",
+        "https://www.wku.edu/housing/apply/requirement-exemptions.php"
+      ],
+      [
+        "Student Accessibility Resource Center",
+        "https://www.wku.edu/sarc/"
+      ],
+      [
+        "Career Studio and document review",
+        "https://www.wku.edu/career/services_offered/resumes.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which class gets me started with mapping?",
+        "Introduction to Field Techniques covers sampling, rock identification, field notes and laboratory analysis. WKU shows students taking measurements on campus. Field Geology, GEOL 455, includes mapping and data collection in different settings. Compare the assignments and find out when you could progress from one course to the other.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When can I put science courses on my schedule?",
+        "WKU’s undergraduate application requires neither essays nor recommendation letters. First-year applicants should arrange an official high school transcript and check the personalized list in the application portal. Bring previous science course records to Topper Orientation Program, where incoming students schedule their first semester.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Will a campus job reduce my first bill?",
+        "Submit the FAFSA for federal aid and campus employment, and use TOPDollar to pursue WKU scholarships. Work-study earnings arrive through payroll as you work. Leave them out when calculating how much you’ll need for the first bill. Ask separately about transportation and equipment charges for field classes.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Can I rent near campus with advanced credit?",
+        "WKU generally requires full-time undergraduates to live on campus for two years. First-time, full-time students within a year of high school graduation fall under the policy regardless of earned credits. Have Housing and Residence Life check any exemption before signing a Bowling Green lease.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How can I prepare for work away from campus?",
+        "The Student Accessibility Resource Center reviews documentation and coordinates accommodations with university departments. Ask the field instructor for a description of the terrain, transport and sample collection tasks. Bring it to the center so you can discuss both outdoor work and the lab analysis that follows.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "What belongs in a geology résumé?",
+        "Try a paragraph about a single field exercise. Name the measurements you took, the material you identified and what a reader could learn from your map. Bring the draft to the drop-in Career Studio in DSU 2001 or email a PDF for review.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask a faculty mentor?",
+        "Ask to see a field notebook and the finished work it supported. Which observations did undergraduates make independently? Could a beginner join a project between classes, or would sampling require entire days away from Bowling Green? Check which dates could conflict with paid shifts.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "158662": {
+    "name": "Delgado Community College",
+    "route": "/colleges/louisiana/delgado-community-college/",
+    "description": "Find Delgado’s New Orleans East maritime center, compare Basic Training modules and check registration, tuition and commuting before booking time off.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where should I go for Delgado’s maritime fire school in New Orleans?",
+    "answer": "Head to the maritime training facility at 13200 Old Gentilly Road in New Orleans East. The college directs drivers to the green Delgado sign just before NASA. Once inside the main entrance, follow the road to the back and turn left for the Fire School. The directions page also has a downloadable site map.",
+    "sources": [
+      [
+        "Maritime facility directions and site map",
+        "https://www.dcc.edu/about/locations/maritime/directions.aspx"
+      ],
+      [
+        "Maritime training schedule and tuition, January–March 2027",
+        "https://www.dcc.edu/documents/workforce-development/maritime/1qa2027.pdf#page=1"
+      ],
+      [
+        "College applications and enrollment coaches",
+        "https://www.dcc.edu/admissions/default.aspx"
+      ],
+      [
+        "Financial aid steps and LoLA award notices",
+        "https://www.dcc.edu/student-services/financial-aid/default.aspx"
+      ],
+      [
+        "City Park and New Orleans East locations",
+        "https://www.dcc.edu/about/locations/default.aspx"
+      ],
+      [
+        "Accessibility services and testing",
+        "https://www.dcc.edu/student-services/disability-services/services.aspx"
+      ],
+      [
+        "Workforce Development and career support",
+        "https://www.dcc.edu/workforce-development/community-economic-development/default.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do I need all five days of Basic Training?",
+        "Delgado’s first-quarter 2027 maritime schedule lists a five-day Basic Training course and separately priced modules covering personal safety, water survival, first aid and firefighting. Send the center a copy of your employer’s requirements and any previous certificates before deciding whether to book the full week.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Who actually reserves my seat?",
+        "The maritime schedule directs students to fireschool@dcc.edu or 504-671-6620 to enroll. Include the course name and dates in your request and wait for confirmation before changing shifts. If you also want to pursue a degree, contact an enrollment coach about the separate college application.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I compare the price of a module?",
+        "For January through March 2027, Delgado lists $1,125 for Basic Training and $500 for the two-day Basic Firefighting module. Check employer reimbursement and ask Financial Aid whether your course qualifies for assistance. Degree students can track requested documents and award information in LoLA.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Which address should I put in my phone?",
+        "Save Old Gentilly Road for maritime classes. Delgado’s City Park campus is a separate destination. The college’s driving directions use the Almonaster exit off I-510 and show parking options by the gate. Test the drive at your expected arrival time before the first morning.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I discuss accommodations for practical sessions?",
+        "Student Accessibility offers academic advising, adaptive equipment and services such as captioning. Describe the classroom and practical portions of the specific module when you contact the office. Ask which services extend to workforce training at Old Gentilly Road and how early to arrange them.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "What if I’m still choosing a maritime job?",
+        "Delgado’s Workforce Development team offers career services for people entering work. Take two job announcements to a conversation with staff. Compare the credentials each employer expects at hiring with training it provides later. That distinction could change which class you pay for yourself.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I bring to the training center?",
+        "For a return visit, take your previous certificate and sea service records. The 2027 schedule lists prior training and sea time for Basic Training revalidation. Which documents will staff accept, and when will they verify eligibility before you pay for a seat?",
+        [
+          1
+        ]
+      ]
+    }
+  }
+}
