@@ -1,0 +1,90 @@
+/* Keep the complete federal directory separate from curated state cards. */
+.state-directory .state-college-hero { padding: 0; min-height: 0; display: block; }
+.state-directory .college-hero-grid { width: min(1180px,92vw); padding-block: clamp(1.6rem, 4vw, 3.5rem); }
+.state-directory .college-hero-copy { overflow-wrap: anywhere; }
+.state-directory .college-hero-copy .eyebrow { color: #8bf5ed; text-underline-offset: .25em; }
+.state-directory .college-hero-copy p { font-size: 1.1rem; font-weight: 500; }
+.state-directory .rori-decision-card { grid-template-columns: 4rem minmax(0,1fr); align-items: center; }
+.state-directory .rori-decision-card img { width: 4rem; height: 4rem; border-radius: 50%; }
+.state-directory .rori-decision-card :is(h2, p, a) { grid-column: 1/-1; }
+.state-directory .rori-decision-card h2 { font-size: clamp(1.5rem, 2.1vw, 2rem); }
+.state-directory .rori-decision-card a { font-weight: 800; color: var(--purple); }
+#ipeds-institutions {
+  background: linear-gradient(#f4f0fc, #faf9ff 35rem);
+  padding: clamp(1.75rem,4vw,3.5rem) 0;
+  scroll-margin-top: 7rem;
+  overflow-wrap: anywhere;
+  color: var(--deep);
+}
+#ipeds-institutions h2 { font-size: clamp(1.65rem, 3vw, 2.55rem); }
+#ipeds-institutions p { margin: .45rem 0; color: #524768; }
+#ipeds-institutions [hidden] { display: none; }
+#ipeds-institutions .campus-filters:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) auto;
+  align-items: end;
+  gap: 1rem;
+  padding: 1.2rem;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 1.4rem;
+  margin: 1.3rem 0 1rem;
+}
+#ipeds-institutions label { color: var(--purple); font-weight: 800; min-width: 0; }
+#ipeds-institutions :is(input, select, button) {
+  display: block;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  width: 100%;
+  min-width: 0;
+  height: 3rem;
+  margin: .3rem 0 0;
+  border-radius: .85rem;
+  border: 1px solid #9387ab;
+  padding: 0 .85rem;
+  color: var(--ink);
+  background: white;
+}
+#ipeds-institutions button { cursor: pointer; color: white; background: var(--purple); font-weight: 750; }
+#ipeds-institutions [role=status] { font-weight: 750; margin-block: 1rem; }
+#ipeds-institutions .campus-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#ipeds-institutions li { min-width: 0; margin: 0; }
+#ipeds-institutions li a {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.35rem;
+  background: white;
+  border: 1px solid #e1daef;
+  box-shadow: 0 6px 18px #2513430a;
+  border-radius: 1.4rem;
+  text-decoration: none;
+}
+#ipeds-institutions li a:hover { border-color: var(--purple); }
+#ipeds-institutions :focus-visible { outline: 3px solid #00727b; outline-offset: 3px; }
+#ipeds-institutions .campus-city {
+  background: #e4f7f6;
+  color: #005861;
+  padding: .2rem .65rem;
+  border-radius: 1rem;
+  font-size: .88rem;
+  font-weight: 800;
+}
+#ipeds-institutions h3 { font-size: 1.3rem; line-height: 1.2; color: var(--deep); margin: .8rem 0 .45rem; }
+#ipeds-institutions .campus-type { color: #524768; margin-bottom: 1rem; }
+#ipeds-institutions .campus-action { color: var(--purple); font-weight: 850; margin-top: auto; }
+@media (max-width: 720px) {
+  #ipeds-institutions .campus-filters { grid-template-columns: minmax(0,1fr); gap: .65rem; padding: 1rem; }
+  .state-directory .college-hero-grid { gap: 1.25rem; }
+  .state-directory .college-hero-copy h1 { font-size: clamp(2rem, 10vw, 3rem); }
+  .state-directory .actions > a { width: 100%; }
+}

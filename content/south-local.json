@@ -1,4 +1,10 @@
 {
+  "georgia/acworth": {
+    "heading": "How can I check a bus route for an Acworth address in Cobb County?",
+    "text": "For an address served by Cobb County School District, open its Bus Route Finder and enter the street address. Use DFLT in the program menu for regular 2026–27 service and check the result for your child’s grade. If two children attend different schools, look up each trip. The district cautions that stops and boundaries can change, so confirm the route again before a move.",
+    "source_label": "Cobb County School District bus routes and attendance information",
+    "source_url": "https://www.cobbk12.org/bus-route-finder"
+  },
   "alabama/birmingham": {
     "heading": "How does a Birmingham family apply to Ramsay I.B. High School?",
     "text": "Ramsay appears in Birmingham City Schools’ specialty-school application alongside programs for younger students. Open the Ramsay entry to check the high-school selection criteria. If your child already attends BCS, use the existing-student instructions. Families joining or returning to the district start with the new-student PowerSchool instructions.",
