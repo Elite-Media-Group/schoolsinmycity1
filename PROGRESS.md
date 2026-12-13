@@ -1,3 +1,15 @@
+## 1,210 full college guides · December 13, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [early checkpoint a74c906](https://github.com/elitemediagroup1/schoolsinmycity1/commit/a74c906fc9e3df7eec680b40317276447b3cea68) · [44-guide continuation](scripts/editions/college-profiles-local/2026-12-13-georgia-hawaii-idaho-illinois-continuation.json)
+
+- Added 44 further full guides by upgrading verified short-answer-only records across Georgia, Hawaii, Idaho and Illinois. Together with the four-guide early checkpoint, this run generated, validated and rendered 48 distinct full profiles. No first full profiles, new short notes, city answers or K–12 answers were counted.
+- The durable full-profile tracker advances from 1,162 to 1,210 of 3,947 institutions. After this run, 2,645 eligible records still require full guides: 807 short-answer-only campuses and 1,838 without either format; 92 separate status reviews remain. Individualized college editorial remains 2,018 because all 48 campuses already had individually sourced short answers. Cities remain 1,766 with 33,470 open. Schools remain 1,670 with 121,707 open and 19 status reviews.
+- The 44-guide continuation contains seven differentiated decision topics per campus, 21,099 section-body words and 312 distinct current official institutional sources. All 44 passed exact identity, route, citation-index, source-coverage, minimum-depth and duplicate-section validation. The combined registry contains 1,210 profiles; the renderer placed each new guide on its exact campus route while preserving canonicals, Blueprint and Rori controls.
+- The verified parent SHA 392a609 passed nationwide run 49122127283, School Commons mobile run 49122127318 and Netlify preview. Coverage artifact 16680041262 reconciled 1,162 full guides. Hosted audit artifact 16679299500 inspected 321,448 pages, all reachable, with 4,564 indexable pages, 4,564 sitemap destinations and zero automated findings. These are draft-branch and packaged-site results, not proof of production deployment, search indexing, ranking or live third-party playback.
+- The next verified short-answer upgrade queue begins 246813, 438586, 244437, 482149, 458919, 244446, 458441, 482699, 419244, 440059, 447689, 482158, 434159, 420431, 425250, 475121, 372921, 366465, 487162, 368911, 483045, 485458, 455114 and 145646. Retain verification holds 196307, 172644, 218858, 490975, 189413, 197045, 199494, 417327, 192110, 447847, 161864 and 127389, and recheck 236692, 223816 and 229160 after blocked or broken primary pages.
+- Generated this run: 48. Locally validated and rendered: 48. Committed to the editorial draft: 4 in a74c906 plus 44 pending this checkpoint. Merged: 0. Production-deployed: 0. Confirmed indexed: unknown. Keep PR 3 in draft and do not merge or publish automatically.
+
+
 ## 1,166 full college guides · December 13, 2026 · early checkpoint
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [verified parent build](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49122127283) · [4-guide Georgia early batch](scripts/editions/college-profiles-local/2026-12-13-georgia-early-upgrades-2.json)
@@ -7,7 +19,7 @@
 - These four guides contain seven differentiated topics per campus, 1,671 section-body words and 30 distinct current official institutional sources. They passed exact identity, route, citation-index, source-coverage, minimum-depth and duplicate-section validation against the fresh 3,947-campus inventory.
 - Parent SHA 392a609 passed nationwide run 49122127283, School Commons run 49122127318 and Netlify preview. Coverage artifact 16680041262 reconciled 1,162 full guides. Hosted audit 16679299500 inspected 321,448 pages, all reachable, with 4,564 indexable pages, 4,564 sitemap destinations and zero automated findings. These are draft-branch results, not proof of production deployment, search indexing, ranking or live third-party playback.
 - The continuation queue starts with 139940, 139959, 140243, 140252, 140331, 140340 and the remaining assigned Georgia, Hawaii, Idaho and Illinois campuses. Retain verification holds 196307, 172644, 218858, 490975, 189413, 197045, 199494, 417327, 192110, 447847, 161864 and 127389, and recheck 236692, 223816 and 229160 after blocked or broken primary pages.
-- Generated: 4. Locally validated and rendered at checkpoint construction: 4. Committed to the editorial draft: pending this checkpoint. Merged: 0. Production-deployed: 0. Confirmed indexed: unknown. Keep PR 3 in draft and do not merge or publish automatically.
+- Generated: 4. Locally validated and rendered at checkpoint construction: 4. Committed to the editorial draft: 4 in a74c906. Merged: 0. Production-deployed: 0. Confirmed indexed: unknown. Keep PR 3 in draft and do not merge or publish automatically.
 
 
 ## 1,162 full college guides · December 13, 2026
