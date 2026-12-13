@@ -1696,5 +1696,29 @@
     "text": "Start on the district’s Infinite Campus page. AGWSR has separate instructions for new and existing families, alongside the everyday parent and student sign-ins. If one child already attends and another is starting school, check with the office before opening a second household account. A student using the district Google login is following a different set of steps from a parent registering a child.",
     "source_label": "AGWSR registration guides and portal access",
     "source_url": "https://www.agwsr.org/page/infinite-campus/"
+  },
+  "missouri/adrian": {
+    "heading": "Do returning Adrian R-III families need to verify their address again?",
+    "text": "Yes. Adrian R-III checks residency annually. For a currently enrolled student, start the annual update in the Infinite Campus Parent Portal. For a child who has never attended the district, choose New Student Registration. Before uploading a lease, check that it lists everyone living there, the rental dates and the landlord’s contact details and signature.",
+    "source_label": "Adrian R-III registration and residency documentation",
+    "source_url": "https://www.adrian.k12.mo.us/page/registration"
+  },
+  "missouri/advance": {
+    "heading": "Which link should I use to register a new student in Advance?",
+    "text": "Choose New Student Registration on the Advance R-IV homepage. Both that link and Student Information Access take families to TeacherEase, so start with the district link that matches your task. If you already have a login for a sibling and cannot add the new student, contact the central office at 573-722-3581 before setting up another account.",
+    "source_label": "Advance R-IV family links and school offices",
+    "source_url": "https://www.advancehornets.org/"
+  },
+  "missouri/albany": {
+    "heading": "Will signing in to Lumen sign me up for Albany school alerts?",
+    "text": "Albany R-III gives families two separate links. Use Lumen Portal for your school account and Warrior Alerts Sign up to reach the district’s TextCaster service. If a second caregiver needs notices, check the alert sign-up separately before relying on a shared school login.",
+    "source_url": "https://www.albany.k12.mo.us/",
+    "source_label": "Albany R-III family links and Warrior Alerts"
+  },
+  "missouri/alma": {
+    "heading": "How do I reach TeacherEase from the Alma district website?",
+    "text": "Santa Fe R-X links to TeacherEase under both SIS at the top and Teacher Ease beside the district calendar. If your family has children at different buildings, check which student you see after signing in. For help identifying the correct office, call the district in Alma at 660-674-2238.",
+    "source_url": "https://www.santafechiefs.k12.mo.us/",
+    "source_label": "Santa Fe R-X district calendar and student information links"
   }
 }

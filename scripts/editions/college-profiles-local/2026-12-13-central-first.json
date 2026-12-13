@@ -1,0 +1,1112 @@
+{
+  "177144": {
+    "name": "Culver-Stockton College",
+    "route": "/colleges/missouri/culver-stockton-college/",
+    "description": "Plan a Culver-Stockton semester in Canton around a faculty-led trip, transfer credits, travel grants, first-year housing and an internship in sport management.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can Culver-Stockton’s Travel Study Grant cover my regular college bill?",
+    "answer": "No. The grant covers approved travel course expenses. You’ll need a separate plan for tuition, housing, meals and books, and the amount available for a trip depends on how long you’ve been enrolled.",
+    "sources": [
+      [
+        "Travel courses and grant restrictions",
+        "https://culver.edu/academics/travel-study"
+      ],
+      [
+        "Transfer credit and two-year guarantee",
+        "https://culver.edu/admissions/transfer-readmit-students/"
+      ],
+      [
+        "Rooms in Sperry and Wood halls",
+        "https://culver.edu/campus-life/residence-halls/"
+      ],
+      [
+        "Peer tutoring in the library",
+        "https://culver.edu/academics/peer-tutoring/"
+      ],
+      [
+        "Career and Internship Center planning guide",
+        "https://culver.edu/academics/career-internship-center/"
+      ],
+      [
+        "Individual visits in Canton",
+        "https://culver.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a project before a destination",
+        "Culver-Stockton students have studied rural businesses with Lewis County entrepreneurs and gained sport management experience at the Boca Raton Bowl. Both examples show what a faculty-led trip can offer after the 12-week term. Compare the assignment you’d complete in the final three weeks with an option that keeps you in Canton.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Test the two-year plan against your transcript",
+        "Sport Management is among the majors covered by the college’s two-year graduation guarantee for qualifying associate degree holders. The registrar works with departments to evaluate previous courses. Ask for a semester plan showing how you’ll meet upper-level requirements and still have a short term available for travel.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check the grant balance before booking",
+        "As of December 2026, the first semester brings a $100 travel grant. The additional $400 comes at the start of the third consecutive semester. Continuous full-time enrollment and good academic standing matter. To redeem the grant, clear any account balance unrelated to the travel charge.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Compare a double with a triple",
+        "Sperry and Wood both house mostly first-year students and have shared bathrooms on each floor. Wood offers some triples and a kitchen. If you expect to leave for a three-week class, talk through luggage storage and an early departure with the people sharing your room.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Get a study plan in place before departure",
+        "The library’s west wing houses the Tutoring and Academic Success Center. Free peer tutoring covers time management as well as individual subjects. Take the syllabus for your short course to a session and work out which readings you can finish before the group leaves.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Distinguish a travel course from an internship",
+        "Most Culver-Stockton undergraduates must complete an internship. If a bowl game sparked your interest in event operations, bring a description of your duties to the Career and Internship Center. Find out what additional responsibilities a placement would need to satisfy your major.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring two calendars to the faculty meeting",
+        "An individual campus visit includes time with faculty and an admission counselor. Ask a professor to mark travel days and assignment deadlines on a sample semester. How would those dates line up with your team schedule or a job back home? Which costs come due first?",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "177214": {
+    "name": "Drury University",
+    "route": "/colleges/missouri/drury-university/",
+    "description": "See how Drury University students can combine Fusion courses, transfer work and Springfield nonprofit projects while planning for housing and internship credit.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a course for my major also satisfy a Drury Exploration requirement?",
+    "answer": "Yes, some courses can count toward both. Drury allows overlap between the seven Exploration categories and majors, minors or certificates. Have an advisor check the specific course against your degree plan before you register.",
+    "sources": [
+      [
+        "Fusion requirements and course lists",
+        "https://www.drury.edu/academics/drury-fusion-curriculum/"
+      ],
+      [
+        "Transfer guides and advance approval",
+        "https://www.drury.edu/compass-center/registrar/transfer-credit/"
+      ],
+      [
+        "Day School and DruryGO charges",
+        "https://www.drury.edu/financial-aid/tuitionfees/"
+      ],
+      [
+        "Drury financial aid and scholarships",
+        "https://www.drury.edu/financial-aid/"
+      ],
+      [
+        "First-year housing and exemptions",
+        "https://www.drury.edu/housing/applying-for-campus-housing-freshmen/"
+      ],
+      [
+        "Community Impact Grant applications",
+        "https://www.drury.edu/academics/community-partnership-grants/"
+      ],
+      [
+        "Internship approval and registration",
+        "https://www.drury.edu/compass-center/career/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a skill you want to practice",
+        "Themed sections of Frontiers introduce college writing and research. For Creative Explorations, Drury lists both Graphic Design I and Presentational Speaking. If your goal is working with a Springfield nonprofit, which would help you more this year, designing its outreach materials or pitching an idea to its board?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Follow the right OTC transfer guide",
+        "Drury publishes separate OTC guides for Day School and DruryGO. Match the guide to your intended program and have each prior college send an official transcript to Admissions. Once you’re enrolled at Drury, secure signed approval through MyDrury before taking a summer class elsewhere.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the program you plan to attend",
+        "Drury separates traditional Day School charges from DruryGO rates. For a residential Day School estimate, include your chosen room and meal plan, then ask Financial Aid which scholarships will renew. Keep any money you hope to win for a community project separate from your tuition budget.",
+        [
+          2,
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Wait for the housing decision before signing a lease",
+        "Full-time day students generally live on campus. If you intend to commute, file the exemption form and wait for email approval. For campus housing, deposit and contract timing matter at Lydy and Wallace, while Sunderland’s first-year living-learning communities weigh the essay.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Find a Springfield partner and a faculty mentor",
+        "Drury’s Community Impact Grants support projects with local nonprofits. A full-time student with a project in mind needs a workshop and a signed statement from each partner. Meet the organization first to agree on what you’ll deliver and how you’ll measure the result.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Get the placement onto your schedule",
+        "An internship offer still leaves academic paperwork. Gather your course code, assignments and job duties for the Internship Commitment Form. Career Planning & Development seeks approval from your faculty sponsor, advisor and site supervisor. Check MyDrury for the course after the registrar confirms enrollment.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see a project from both sides",
+        "Arrange a campus tour through Admission and ask to meet a professor who has worked with a nonprofit. What did a student produce that the partner kept using? Could you earn internship credit for similar work, and which academic assignments would you owe the professor?",
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "180489": {
+    "name": "The University of Montana",
+    "route": "/colleges/montana/the-university-of-montana/",
+    "description": "Explore wildlife biology at the University of Montana in Missoula, from choosing a concentration to finding a fisheries project and budgeting for field days.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I try fisheries work at UM before choosing a major?",
+    "answer": "Yes. All UM students can join the American Fisheries Society student chapter. Ask about a river cleanup or habitat restoration day and talk to members about the work they do between trips.",
+    "sources": [
+      [
+        "Aquatic wildlife biology curriculum",
+        "https://www.umt.edu/academics/programs/wildlife-biology-aquatic/"
+      ],
+      [
+        "Terrestrial wildlife biology curriculum",
+        "https://www.umt.edu/academics/programs/wildlife-biology-terrestrial/"
+      ],
+      [
+        "UM transfer credit review",
+        "https://www.umt.edu/admissions/admission-requirements/transfer/transfer-credits.php"
+      ],
+      [
+        "Academic Achievement Scholarship conditions",
+        "https://www.umt.edu/student-financial-services/scholarships/scholarships-new-students/umaas.php"
+      ],
+      [
+        "UDASH fares and routes",
+        "https://www.umt.edu/transportation-parking-services/bus/"
+      ],
+      [
+        "Field courses at Lubrecht and Bandy",
+        "https://www.umt.edu/lubrecht-forest-bandy-ranch/education/"
+      ],
+      [
+        "Wildlife and fisheries student chapters",
+        "https://www.umt.edu/wildlife-biology/resources/clubs.php"
+      ],
+      [
+        "Undergraduate research interest form",
+        "https://www.umt.edu/wildlife-biology/resources/undergrad-research.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you measure along a stream?",
+        "If you want to know why fish populations change, the aquatic concentration builds from basic biology into watershed hydrology, freshwater ecology and fisheries. If you keep looking up at the birds nesting along the bank, compare the terrestrial concentration’s ornithology and habitat courses. Both paths involve population studies and fieldwork.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Where will your biology labs count?",
+        "Try Transferology for a preview. UM issues its official evaluation after admission and can award elective credit for a course without a UM equivalent. Bring lab descriptions to a wildlife biology adviser and check whether you can start the upper-level aquatic sequence when you expect.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How far does a merit award go?",
+        "UM automatically considers applicants seeking a first bachelor’s degree for its Academic Achievement Scholarship, including transfers. The award covers tuition only. If you have another tuition waiver, ask how much of each award you can use together. Budget separately for housing and ask about Franke College scholarships.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Which trips can you make by bus?",
+        "Anyone can ride UDASH free without a pass, so try the trip from a prospective Missoula apartment on a weekday. Field courses can take you to Lubrecht Experimental Forest or Bandy Ranch. Find out where the class gathers for those trips and whether you can catch the first departure.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help you find a first project?",
+        "Start with the fisheries chapter for local conservation contacts. For a lab introduction, use the program’s undergraduate research interest form. Graduate students recommend emailing a professor or graduate researcher directly. Mention one project you’d like to help with and which mornings or afternoons you can reliably give.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What follows a day of fish sampling?",
+        "A fisheries biologist may need to explain a pattern to people who manage habitat. Look for a project that lets you follow a sample from the stream into a statistical analysis. Ask whether you could also practice presenting the results to a conservation group.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Could you see the evidence behind a decision?",
+        "Ask an instructor to show you a student field record from Lubrecht or Bandy. What did the class measure about water or wildlife? How did they check an unusual reading? Ask a student how long it took to turn those observations into a finished assignment.",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "180647": {
+    "name": "Salish Kootenai College",
+    "route": "/colleges/montana/salish-kootenai-college/",
+    "description": "Compare Salish Kootenai College’s hydrology degrees in Pablo, including technician roles, quarterly costs, transit planning and support for science courses.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I prepare for a water quality job with an associate degree at SKC?",
+    "answer": "Yes. Salish Kootenai College designed its hydrology associate degree to prepare students for technician work. The bachelor’s program goes further into designing and directing research. Compare the duties of jobs you want before deciding how long to study.",
+    "sources": [
+      [
+        "Hydrology degrees and Tribal water priorities",
+        "https://naturalresources.skc.edu/hydrology/"
+      ],
+      [
+        "Academic transfer assistance",
+        "https://www.skc.edu/transfer-students/"
+      ],
+      [
+        "Tuition and quarterly fee schedule",
+        "https://www.skc.edu/tuition-and-fees/"
+      ],
+      [
+        "FAFSA review and award letters",
+        "https://www.skc.edu/financial-aid/applying-receiving-aid/"
+      ],
+      [
+        "SKC transportation directory",
+        "https://prevention.skc.edu/transportation/"
+      ],
+      [
+        "Math, science and writing tutors",
+        "https://das.skc.edu/tutoring/"
+      ],
+      [
+        "Admissions and new student orientation",
+        "https://interested.skc.edu/"
+      ],
+      [
+        "Campus employment and Handshake",
+        "https://career.skc.edu/employment-and-internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Who decides what to measure?",
+        "SKC teaches students to monitor water and to consider Tribal perspectives on water rights, agriculture and environmental health. Take irrigation as an example. Measuring how much water reaches a field answers one question. Deciding which other effects matter to the community takes a different kind of inquiry. Ask how students practice both.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What can you bring into hydrology?",
+        "SKC has an academic transfer specialist you can reach at transfer@skc.edu. Send a list of the science and math courses you’ve taken and ask which course descriptions the specialist needs. Then have the department mark where you could enter the hydrology sequence and which labs you would still take in Pablo.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much would another class cost?",
+        "SKC’s 2025–26 table grouped 12 through 18 credits together and listed quarterly fees alongside tuition. Confirm the current rates and your tuition category before comparing two schedules. After submitting the FAFSA, watch your email for documentation requests. SKC requires extra steps for work-study and loans.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Will you have a ride home on Friday?",
+        "SKC’s transportation directory lists CSKT Transit service Monday through Thursday with advance notice. Call to confirm pickup options from your home and the last ride from Pablo. Take a separate look at Friday classes and any field outing that might return after service ends.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can you work through a lab report?",
+        "Use new student orientation to meet classmates who might want to compare notes after lab. Take a calculation you can’t reproduce to the math and science tutors in Beaverhead 109. Once you can explain the result, bring the draft to the writing tutors in Michel 103 for feedback on organization.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What does an agency expect of a technician?",
+        "Search SKC’s Handshake listings for water quality work with Tribal and government agencies. Compare a seasonal posting with a permanent one. Highlight the sampling methods and software each employer names, then ask a faculty member which skills you can practice in an internship before graduation.",
+        [
+          7,
+          0
+        ]
+      ],
+      "visit": [
+        "What would you learn from a local project?",
+        "Ask to hear about a water study that students can discuss publicly. Who helped define the question? What did an associate student do in the field, and how did a bachelor’s student help interpret the findings? Ask how the team shared results with the people affected.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "181020": {
+    "name": "Doane University",
+    "route": "/colleges/nebraska/doane-university/",
+    "description": "Explore psychology research and internships at Doane University in Crete, with advice on transferring credits, paying for housing and finding peer tutors.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can Doane psychology students join a professor’s research project in Crete?",
+    "answer": "Yes. Students have worked with faculty through Doane’s undergraduate summer research program and individually with professors. Past projects have explored why people struggle to get mental health services and how people cope after a breakup.",
+    "sources": [
+      [
+        "Four-year academic planning",
+        "https://www.doane.edu/four-year-graduation-guarantee"
+      ],
+      [
+        "Psychology research, club and internship examples",
+        "https://www.doane.edu/programs/psychology"
+      ],
+      [
+        "Crete residential tuition and expenses",
+        "https://www.doane.edu/crete-tuition-and-indirect-costs"
+      ],
+      [
+        "Housing and dining in Crete",
+        "https://www.doane.edu/student-life/housing-and-dining"
+      ],
+      [
+        "Crete transfer application and aid",
+        "https://www.doane.edu/admission-and-aid/transfer-to-doane/crete"
+      ],
+      [
+        "Peer tutoring in Crete",
+        "https://web.doane.edu/offices-services/student-services/academic-success-center/tutoring"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try out a research question",
+        "Doane offers both a psychology major and a minor in Crete. Suppose you want to study how stereotypes influence decisions. Ask which courses would prepare you to design a study and interpret the results. Compare the minor alongside another major with the time a psychology major could spend on a faculty project.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Get a course review for Crete",
+        "The Crete transfer checklist asks for official high school and college transcripts. If you’ve taken statistics or introductory psychology elsewhere, ask for a breakdown of which courses meet department requirements. Bring that evaluation to a planning meeting so you can see when you could start research.",
+        [
+          4,
+          1
+        ]
+      ],
+      "cost": [
+        "Find the textbook charge in the estimate",
+        "Doane’s 2026–27 Crete budget lists $45,500 for full-time tuition and fees plus $13,432 for campus housing and food. The first figure includes a $260 course materials bundle each semester. Compare buying materials yourself before the opt-out deadline. Transfer applicants can use the residential transfer calculator and apply for transfer scholarships.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Make a separate summer housing plan",
+        "Crete students generally live on campus for four years. Only Residential Life and Education can approve an exception. If a professor suggests a summer project, check which hall would be available and what happens to your belongings between the end of spring classes and your summer move.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Meet students from two departments",
+        "The Psych/Soc Club brings psychology and sociology students together for service and career activities. Ask members which local projects they’ve joined. For help with a particular course, sign into Nimbus with your Doane account to find a free individual appointment with a peer tutor.",
+        [
+          1,
+          5
+        ]
+      ],
+      "career": [
+        "Compare two past internship settings",
+        "Doane lists both Cedars Home for Children and National Research Corporation among past internship sites. Ask what students did in a typical week at each. A student curious about working with families might value very different assignments from someone eager to analyze survey responses.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Put a project on the academic plan",
+        "Ask an adviser to show you a four-year plan with space for a mentored internship. When would you approach a professor about a summer study? If you arrive with college credits, how would the timing change and which graduation guarantee provisions, if any, would apply?",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "181127": {
+    "name": "Hastings College",
+    "route": "/colleges/nebraska/hastings-college/",
+    "description": "Find out how Hastings College students join livestream crews, apply for media scholarships and fit an internship around eight-week classes in Nebraska.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can you join a Hastings College broadcast crew if you major in something else?",
+    "answer": "Yes. The Center for Applied Media Arts brings together students from different majors to stream sports, concerts and other campus events. You can also explore podcasting, photography or the student newspaper, The Collegian.",
+    "sources": [
+      [
+        "Eight-week blocks and Common Student Hour",
+        "https://www.hastings.edu/academics/hastings-college-block-schedule/"
+      ],
+      [
+        "Center for Applied Media Arts and scholarships",
+        "https://www.hastings.edu/academics/undergraduate-majors/center-for-applied-media-arts/"
+      ],
+      [
+        "First-year application",
+        "https://www.hastings.edu/admissions/apply-to-hastings/first-year-students/"
+      ],
+      [
+        "Hastings costs for 2026–27",
+        "https://www.hastings.edu/admissions/cost-aid/cost-of-attendance/"
+      ],
+      [
+        "Housing Office exemption criteria",
+        "https://housingoffice.hastings.edu/residency-requirement-off-campus"
+      ],
+      [
+        "Studio 200 academic counseling",
+        "https://www.hastings.edu/student-life/student-services/academic-counseling/"
+      ],
+      [
+        "Internship credit and supervision",
+        "https://careerservices.hastings.edu/internships/applying-for-credit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide whether to add Sports Media",
+        "If you enjoy producing a livestream, look at the Sports Media minor. It combines production with communication and marketing courses. Compare the minor with joining a crew for experience alone. Ask an adviser which electives you’d give up and when each required course runs in the block schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Tell Hastings what you’d like to make",
+        "The first-year admission form collects information for scholarship consideration. The Center for Applied Media Arts also invites prospective students to indicate interest through its media scholarship link. Follow up about an interview and ask whether a clip from a school broadcast or a page layout would help explain your role.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate what a media award would cover",
+        "Hastings lists $41,244 in tuition and fees and $13,200 in housing and food for 2026–27. Start with that $54,444 total and subtract the grants and scholarships in your own offer. Ask how many productions a media scholarship recipient typically works and what counts toward renewal.",
+        [
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Plan for the end of the game",
+        "Hastings generally requires campus housing through junior year. One exemption covers living all academic year with a parent or legal guardian at their primary residence within 30 miles of Hastings. You’ll need notarized documentation. Before choosing that commute, time the drive home after the crew puts the equipment away.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "Rehearse a pitch at Studio 200",
+        "Take a presentation for class to Studio 200 in Hazelrigg Student Union. You can practice delivery, get feedback on your writing or meet teammates for a group project. Wednesday afternoon’s class break also gives you a chance to meet a professor during Common Student Hour.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Fit a longer internship into a short block",
+        "A Hastings internship can run beyond the registration block if some work falls within it. Each credit takes about 35 to 40 hours on site. Full-time students need at least sophomore standing, a 2.5 GPA and a faculty sponsor in the department awarding credit. Summer credit carries tuition.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to follow a broadcast from start to finish",
+        "Have a crew member walk you through the last home game. Who planned the coverage, who trained new camera operators and who selected clips afterward? Ask which pieces students may put in a portfolio and how they credit teammates on a shared production.",
+        [
+          1
+        ]
+      ]
+    }
+  },
+  "181464": {
+    "name": "University of Nebraska-Lincoln",
+    "route": "/colleges/nebraska/university-of-nebraska-lincoln/",
+    "description": "Plan a food science degree at Nebraska–Lincoln with a look at sensory labs, transfer scholarships and weekday trips to Nebraska Innovation Campus.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can I get to UNL’s Food Innovation Center from City Campus without a car?",
+    "answer": "Yes. During the school week, Route 22 connects City Campus to Nebraska Innovation Campus, home of the Food Innovation Center. From East Campus, look for Route 23. Check the return schedule before taking an evening shift.",
+    "sources": [
+      [
+        "Food Science and Technology degree and coursework",
+        "https://foodscience.unl.edu/major/food-science-and-technology/"
+      ],
+      [
+        "Food Innovation Center facilities",
+        "https://innovate.unl.edu/food-innovation-center/"
+      ],
+      [
+        "Transfer admission documents",
+        "https://admissions.unl.edu/apply/admission-requirements/transfer/"
+      ],
+      [
+        "Transfer Student Tuition Scholarship terms",
+        "https://admissions.unl.edu/cost/scholarships/transfer-student-tuition-scholarship/"
+      ],
+      [
+        "Routes between UNL campuses",
+        "https://parking.unl.edu/campus-bus-service/"
+      ],
+      [
+        "Student bus passes and campus vans",
+        "https://parking.unl.edu/campus-bus-service/bus-riders-user-guide/"
+      ],
+      [
+        "Food Processing Center student employment",
+        "https://fpc.unl.edu/food-processing-center/student-worker-application/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "From a taste test to a product launch",
+        "UNL’s 120-credit Food Science and Technology major combines lab work with decisions about how a product will sell. In Sensory Evaluation, students use statistics to interpret food tests. Food Product Development Concepts I brings packaging and marketing into the picture. Compare the two syllabi to see how much time goes to analysis and how much to making samples.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare a complete transfer file",
+        "Include your high school and every college you’ve attended. UNL will evaluate unofficial transcripts uploaded through MyRED, but requires official copies before enrollment. If you’ve already taken chemistry, bring the lab syllabus to advising and find out which food science courses you could start right away.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the 52-credit threshold",
+        "As of December 2026, Nebraska residents selected for the Transfer Student Tuition Scholarship receive $500 per semester. The maximum duration drops from three years to two above 52 credits. Ask how your completed hours count, then compare the award period with the time left in your major. Renewal carries grade and credit requirements.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Practice the trip before lab",
+        "Activate your StarTran pass through Token Transit using your NU email and student number. Student transit fees cover it. The East Campus van on Route 23 doesn’t require a pass. Try the trip at your actual class time, including the walk from the stop to the lab.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Find teammates for a first recipe",
+        "The department points students toward the Food Science Club and national product development competitions. Ask a club member how beginners join a team. Someone who likes statistics could offer to organize tasting results while learning how classmates revise a recipe between trials.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Look for a paid shift in a pilot plant",
+        "The Food Processing Center describes student work ranging from making ice cream to helping companies test new products. Ask about openings and the shortest shift available. If your goal is quality assurance, find out what measurements a student records during a production run.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Spend part of your visit on Innovation Campus",
+        "Request a stop at the Food Innovation Center. Where do undergraduates first use the pilot plants? Can a student show you how a small test batch changed when the team made a larger one? Ask which facilities are available through class and which require a job or research appointment.",
+        [
+          1,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "181491": {
+    "name": "Northeast Community College",
+    "route": "/colleges/nebraska/northeast-community-college/",
+    "description": "Compare drone and crop coursework, summer internship options and the cost of living in Norfolk while studying precision agriculture at Northeast Community College.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Do all Northeast precision agriculture majors take a drone operations lab?",
+    "answer": "No. The published associate degree plan gives students a choice in the second spring. You can take Crop Chemicals or pair Drone Operations with its lab. Either option fills two credits.",
+    "sources": [
+      [
+        "Precision Agriculture facilities and degree",
+        "https://northeast.edu/Degrees-and-Programs/precision-agriculture"
+      ],
+      [
+        "Precision Agriculture AAS semester plan",
+        "https://northeast.edu/_documents/programs/precision-agriculture-aas.pdf#page=1"
+      ],
+      [
+        "Application and enrollment checklist",
+        "https://northeast.edu/admissions/"
+      ],
+      [
+        "Norfolk housing and meal rates",
+        "https://northeast.edu/costs-aid/tuition/housing-costs"
+      ],
+      [
+        "Agriculture scholarship qualifications",
+        "https://northeast.edu/costs-aid/scholarships/ag"
+      ],
+      [
+        "Student groups and club advisors",
+        "https://northeast.edu/student-life/student-groups-and-clubs"
+      ],
+      [
+        "Career Services and Handshake",
+        "https://northeast.edu/support-services/career-services/jobs-internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the field as well as the map",
+        "The 67–68 credit Associate of Applied Science starts with soil science and precision irrigation. By the first spring, you’ll study geographic information systems alongside plant science and applied statistics. If you’re drawn to equipment service, look ahead to the second year’s electronics, hydraulics and precision hardware labs.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Bring your first fall schedule to enrollment",
+        "Start with Northeast’s application, then use the enrollment checklist with a specialist. The sample first fall carries 17 credits, including a separate Soil Science Lab. If you earned college credit in high school, ask whether it covers both parts of a lecture and lab pair before dropping either.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for meals and a later scholarship",
+        "In 2026–27, Simon Hall costs $2,565 per semester. Adding the minimum resident meal plan brings that to $4,130 before tuition. The Donald Liedman & Dorrine Liedman Agriculture Scholarship requires at least one completed Northeast semester. Revisit it after your first grades arrive and check the enrollment, GPA and financial need criteria.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan for days at the college farm",
+        "Students work at the Pohlman Ag Complex and the 500-acre Acklie Family College Farm. Ask where each lab meets and whether transportation leaves from campus. If you commute to Norfolk, compare your earliest field start with the drive from home and the cost of a residence hall suite.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Meet the people who buy farm technology",
+        "The Ag Business Club organizes travel, networking and social activities. Contact its advisor about the next outing and ask whether a precision agriculture student can join. A conversation with a producer about the cost of upgrading equipment could give you a question to investigate in class.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Choose a summer experience before taking a job",
+        "Crops and Irrigation is one summer option in the degree plan. Cooperative Internship I is another way to meet the internship requirement. Search Handshake for openings and ask your advisor whether a job you already have could qualify, especially if you work on a family farm.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Follow a field map through the lab",
+        "Try the virtual Precision Ag Lab tour before coming to Norfolk. On site, ask to see a map made from farm data. Which measurements did students collect themselves? How did they check an unusual result in the field before recommending a change in irrigation?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "181783": {
+    "name": "Wayne State College",
+    "route": "/colleges/nebraska/wayne-state-college/",
+    "description": "Weigh a senior move to Norfolk or Grand Island against four years in Wayne, Nebraska. Check Career Scholars eligibility, housing and scholarship limits.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Would I spend all four years in Wayne as a Career Scholar?",
+    "answer": "Plan for a move. After three years at Wayne State College, Career Scholars live in designated apartments in Norfolk or Grand Island while working for a local employer. Consider whether you can leave your current job or share of a lease by senior year.",
+    "sources": [
+      [
+        "Wayne State Career Scholars requirements and timeline",
+        "https://www.wsc.edu/career-scholars"
+      ],
+      [
+        "Wayne State admissions by student type",
+        "https://www.wsc.edu/admissions"
+      ],
+      [
+        "Undergraduate expenses for 2026–27",
+        "https://www.wsc.edu/cost/cost-of-attendance"
+      ],
+      [
+        "Wayne residence hall comparison",
+        "https://www.wsc.edu/housing/compare-residence-halls"
+      ],
+      [
+        "Writing Help Desk submission guidelines",
+        "https://www.wsc.edu/success-center/writing-help-desk"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which classes would have to come first?",
+        "Wayne lists both computer science and several computer information systems options, including Web Specialist, for Career Scholars. Ask each department to draw up a schedule through junior spring. If a class you want usually falls in senior year, find out whether you could take it earlier or complete it from your work city.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What earns an invitation to Commitment Day?",
+        "Apply to Wayne State first. For Career Scholars, incoming freshmen need a participating major and either a verified ACT of at least 18 or a cumulative high school GPA of at least 3.0. Wayne invites eligible admitted students to Commitment Day. Transfer applicants should use the separate college transfer process and discuss other internships.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much of the award helps in year one?",
+        "Wayne’s 2026–27 example totals $18,455.50 for 30 credits, fees, a standard Morey Hall room and a meal plan. The first-year Career Scholars award is $5,000. Ask for a revised estimate with your actual room and any competing Wayne scholarships. The college says it awards the higher scholarship amount.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Where would my classmates live?",
+        "Neihardt Hall houses the Career Scholars living-learning community. Picture sharing a basement kitchen and using a sink in your room. Scholars can choose another campus hall in year two. Junior year allows off-campus living, so check when a local lease would end relative to the move for work.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Who could review my first cover letter?",
+        "The Writing Help Desk accepts applications and cover letters as well as class papers. Try an appointment while you are still in Wayne, then practice using the email service before moving. Attach a Word document and leave time to revise it before an employer’s deadline.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What does the workweek look like?",
+        "Employer visits and job shadowing give you a chance to compare roles before junior-year interviews. By senior year, expect roughly 30 to 40 paid hours a week for nine months. Ask how your supervisor and faculty mentor would evaluate the work for up to 18 credits.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask the community representatives?",
+        "At Commitment Day, ask representatives from both cities to describe a recent placement in your field. Could you reach that employer from the designated apartment without a car? What happens if the role you want is available only in your second-choice city?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "181817": {
+    "name": "Western Nebraska Community College",
+    "route": "/colleges/nebraska/western-nebraska-community-college/",
+    "description": "Compare Western Nebraska Community College’s aviation awards in Sidney, check FAA exam eligibility and budget for apartment living without a meal plan.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Does graduating from WNCC give me an aircraft mechanic license?",
+    "answer": "Graduation leaves an exam step. Western Nebraska Community College says completing its approved aviation maintenance program makes you eligible for Federal Aviation Administration exams. Get a testing timeline and a separate exam budget from the Sidney staff before estimating when you could start work.",
+    "sources": [
+      [
+        "WNCC Aviation Maintenance in Sidney",
+        "https://www.wncc.edu/academics/programs-of-study/aviation-maintenance"
+      ],
+      [
+        "Transfer application and transcript instructions",
+        "https://www.wncc.edu/admissions-aid/how-to-apply/transfer-students"
+      ],
+      [
+        "WNCC tuition and Sidney room rates",
+        "https://www.wncc.edu/admissions-aid/tuition-fees/index"
+      ],
+      [
+        "Financial aid calendar for 2026–27",
+        "https://www.wncc.edu/admissions-aid/financial-aid/financial-aid-dates"
+      ],
+      [
+        "Sidney Living apartments",
+        "https://www.wncc.edu/student-life/residence-life/sidney-living"
+      ],
+      [
+        "Academic Testing and Tutoring",
+        "https://www.wncc.edu/academics/academic-resources/academic-testing-tutoring"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would the associate degree add another term?",
+        "Sidney offers a certificate and an Associate of Applied Science in Aviation Maintenance. WNCC describes at least 1,900 clock hours of training across general, airframe and powerplant work. Lay the two course lists side by side. Ask which degree requirements fit between technical classes and which would extend your stay.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can earlier training shorten the sequence?",
+        "WNCC considers prior courses and military training for aviation requirements. After applying, send official college transcripts to the Registrar and arrange for your high school or GED record. Ask how to document training separately. An exemption saves calendar time only if the next class is available when you need it.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "When will I need cash for supplies?",
+        "For 2026–27, Nebraska residents pay $111.50 in tuition and $18.50 in fees per credit before any course-specific costs. Use your registered credits for this calculation. For spring 2027, eligible students can start charging books December 28, but the first scheduled refund date is February 5. Price any required tools before then.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What would dinner cost in Sidney?",
+        "WNCC lists an annual double room at $3,450.50 in Sidney for 2026–27. There is no campus meal plan here. Residents share a full kitchen, so add groceries and shopping trips to your estimate. With space for only 24 students, check availability before counting on a room.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "Could I study with someone who takes my class?",
+        "Ask your instructor whether a peer leader attends your section. WNCC offers free group and individual study sessions in selected courses. The main tutoring office is in Scottsbluff, so call 308-635-6072 to check your options from Sidney before planning a trip.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which shifts should I expect after school?",
+        "WNCC names commercial airlines and agricultural aviation operators among possible employers. Some maintenance jobs involve night shifts. Ask for a conversation with a graduate from each setting about scheduling, travel and the credentials an employer expected on the first day.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Can I see a full training week?",
+        "During a Sidney visit, request a timetable from each phase. When does the earliest session start, and how late could a make-up session run? Walk from the apartments to the first meeting point and check where you would need transportation on other days.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "182829": {
+    "name": "University of New Hampshire-Franklin Pierce School of Law",
+    "route": "/colleges/new-hampshire/university-of-new-hampshire-franklin-pierce-school-of-law/",
+    "description": "Explore trademark law at UNH Franklin Pierce in Concord, including first-year JD registration, clinic and residency choices, scholarship timing and nearby housing.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Where can a UNH Franklin Pierce JD student get practical experience with trademarks?",
+    "answer": "The school recommends its IP and Transaction Clinic or a legal residency with relevant assignments. Ask what trademark work students actually handled last term before choosing between the two.",
+    "sources": [
+      [
+        "JD curriculum and trademark courses",
+        "https://law.unh.edu/program/jd/juris-doctor"
+      ],
+      [
+        "JD application materials",
+        "https://law.unh.edu/admissions/jd-admissions/how-apply"
+      ],
+      [
+        "Law scholarships and disbursements",
+        "https://law.unh.edu/admissions/financial-aid"
+      ],
+      [
+        "Concord housing and first-year registration",
+        "https://law.unh.edu/admissions/jd-admissions/information-admitted-jd-students"
+      ],
+      [
+        "Student Activity Fair and organizations",
+        "https://law.unh.edu/student-life/student-organizations"
+      ],
+      [
+        "Daniel Webster Scholar curriculum",
+        "https://law.unh.edu/academics/daniel-webster-scholar-honors-program"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build toward a trademark specialty",
+        "The law school registers entering residential JD students for fall courses including Civil Procedure and Torts. For later terms, its trademark guidance pairs Fundamentals of Intellectual Property with Trademarks & Deceptive Practices. Ask when you can add Federal Trademark & Copyright Registration Practice if you want experience preparing filings.",
+        [
+          3,
+          0
+        ]
+      ],
+      "admission": [
+        "Give recommenders time to submit",
+        "Apply through the Law School Admission Council. Alongside your résumé and Credential Assembly Service report, the school asks for two or three recommendations. Use the two double-spaced pages of your personal statement to connect an experience that sparked your interest in law to specific training you want in Concord.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the semester award from wages",
+        "Franklin Pierce offers merit and need-based scholarships. Check Webcat for your award and compare each semester’s share against that term’s bill. Scholarships usually arrive in two installments. If you qualify for work-study, those earnings come through biweekly paychecks, so leave room for expenses due before the first payday.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Start the apartment search in spring",
+        "The school recommends looking in spring because Concord rentals turn over quickly into summer. Before signing a lease, time the trip to school with a full bag of casebooks. Check whether your trip home after a student meeting would require a different route or more expensive parking.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Meet students curious about brands",
+        "Look for Masters of the Trade(marks) at the Student Bar Association’s fall activity fair. Ask members which practitioner discussions helped them discover an unfamiliar industry. If you are still choosing a specialty, compare their answers with what students interested in licensing discuss at their events.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Choose the kind of feedback you need",
+        "A live-client clinic and an externship can offer different views of a trademark matter. Ask the clinic who reviews a student’s first draft. For a residency, ask whether the host expects students to follow one client’s work over time or contribute research to several matters.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring two calendars to Concord",
+        "Daniel Webster Scholars take intensive courses and compile work for bar examiners during years two and three. Could a scholar fit a trademark residency and advanced coursework into those years? Ask an adviser to sketch that schedule alongside the options available if you pursue the regular JD curriculum.",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "183026": {
+    "name": "Southern New Hampshire University",
+    "route": "/colleges/new-hampshire/southern-new-hampshire-university/",
+    "description": "Compare game art, programming and design at Southern New Hampshire University’s Manchester campus, with studio projects, transfer planning and commuter costs.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Do all SNHU game development students on campus specialize in programming?",
+    "answer": "No. The campus BS in Game Design and Development has three concentrations. Game Art focuses on visual assets, Game Programming on the systems behind play and Game Design on the player’s experience.",
+    "sources": [
+      [
+        "Campus game degree and studio courses",
+        "https://campus.snhu.edu/programs/undergraduate/bs-game-design-and-development"
+      ],
+      [
+        "Transfer and readmission to campus",
+        "https://campus.snhu.edu/admission/transfer-and-readmits"
+      ],
+      [
+        "2026–27 campus tuition and fees",
+        "https://campus.snhu.edu/tuition-and-financial-aid/campus-tuition"
+      ],
+      [
+        "Student clubs and involvement",
+        "https://campus.snhu.edu/student-life/student-clubs-and-organizations"
+      ],
+      [
+        "Campus Career Services",
+        "https://campus.snhu.edu/student-life/student-services/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Imagine building one level together",
+        "Think about what you would like to change in a game that feels too easy. A designer might redraw the route, an artist might model obstacles and a programmer might change how enemies react. At SNHU, Game Studio I brings different skills together as a team plans and prototypes a project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check where your previous courses fit",
+        "Campus transfer applicants submit a high school completion attestation and transcript request form. SNHU says to expect a decision and official credit evaluation within 30 days after all forms arrive. Take that evaluation to the department and check which previous art or computing credits advance your preferred concentration.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price a year of studio work",
+        "For 2026–27, SNHU lists $17,790 in standard campus undergraduate tuition for 30 credits and an annual $1,800 comprehensive fee. Subtract grants and scholarships from your own offer. Then ask the department whether your current computer will handle the modeling or programming work you plan to do.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Budget for evening team meetings",
+        "Campus parking falls under the comprehensive fee. Commuters can skip a dining plan or buy a commuter membership. Before comparing that arrangement with campus housing, estimate how often you would stay through dinner to finish a prototype and what a second round trip from home would cost.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Find collaborators and playtesters",
+        "SNHU lists a Game Design and Development Club and a separate Gaming Club. Ask the first where beginners can meet people with complementary skills and the second whether members would try an unfinished level. The Office of Student Involvement can confirm which organizations are active this term.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Give an interviewer a playable example",
+        "Campus Career Services helps students pursue academic internships and practice interviews. Bring a short recording of a prototype and a résumé draft. Practice explaining one design choice, the problem a teammate noticed and the change you made before the next test.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see a project before it worked",
+        "During a Manchester visit, ask a Game Studio I instructor to show how a team narrowed its original proposal. What got cut to finish the prototype? How did the team document who built each feature, and which parts could individual students later show an employer?",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  }
+}

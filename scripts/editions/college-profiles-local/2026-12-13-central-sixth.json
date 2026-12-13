@@ -1,0 +1,993 @@
+{
+  "198516": {
+    "name": "Elon University",
+    "route": "/colleges/north-carolina/elon-university/",
+    "description": "Compare Elon’s eight-week summer research experience with a Charlotte internship, including grant options, housing rules and community service approval.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Elon cover summer housing for students selected for SURE?",
+    "answer": "Yes. For the 2027 Summer Undergraduate Research Experience, Elon covers eight weeks of on-campus housing in a double room. Participants also receive a stipend for full-time research with a faculty mentor.",
+    "sources": [
+      [
+        "SURE eligibility and summer funding",
+        "https://www.elon.edu/u/academics/undergraduate-research/summer-programs/sure/"
+      ],
+      [
+        "Five Elon Experiences and service requirements",
+        "https://www.elon.edu/u/academics/access-and-success/firstgen/the-5-elon-experiences/"
+      ],
+      [
+        "Undergraduate application requirements",
+        "https://www.elon.edu/u/admissions/undergraduate/apply/application-requirements/"
+      ],
+      [
+        "Two-year residency and transfer policy",
+        "https://www.elon.edu/u/residence-life/resources/residency-requirement/"
+      ],
+      [
+        "Queen City Internship Grant in Charlotte",
+        "https://www.elon.edu/u/national-campus/elon-charlotte/queen-city-internship-grant/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a time of year for fieldwork",
+        "Elon requires two experiential learning units. Compare an eight-week summer research commitment with an internship during a Study USA Charlotte semester. For each, ask an advisor which units you’d earn, how the work fits your major and whether you could still take a required course offered only once a year.",
+        [
+          1,
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Tell the story behind a project",
+        "First-year applicants can use Elon’s application or the Common Application. Elon describes a test-optional review that emphasizes academic performance and then the essay. If you write about research or service, focus on a decision you made when a project went differently from what you expected.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate a stipend from project expenses",
+        "SURE participants can apply for additional grants to purchase research materials. Draft a budget with your mentor before committing to a project. Which supplies will the department provide, which need a separate request and how much of your stipend will remain for food and transportation?",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Check both the term and summer housing rules",
+        "Elon generally requires two years on campus. Transfers who have completed four full-time semesters elsewhere meet the stated transfer threshold. Check any exemption with Residence Life before signing a lease. Ask about the gap between spring move-out and the start of a funded summer room.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Get a service project approved before counting hours",
+        "The Kernodle Center for Civic Life connects students with community organizations. A designated course can satisfy the service option, or you can pursue a preapproved project of at least 40 hours. Talk with a partner about a weekly schedule that keeps you available when the organization needs help.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "Consider a first internship in Charlotte",
+        "The Queen City Internship Grant supports eligible fall and spring Study USA Charlotte participants. Priority includes unpaid roles, nonprofit internships and first internships for academic credit. Bring the proposed hours and responsibilities to program staff so you can estimate the financial gap before accepting a position.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Meet a possible research mentor",
+        "SURE lists completion of the first year and at least a 3.0 cumulative or major GPA among eligibility criteria. Ask a faculty member how students develop a question before applying. Could you see a past project and learn what its author accomplished in the first two weeks?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "198534": {
+    "name": "Fayetteville Technical Community College",
+    "route": "/colleges/north-carolina/fayetteville-technical-community-college/",
+    "description": "Plan online accounting study at Fayetteville Tech with certificate and degree options, state authorization, computer lab hours, financial aid and career help.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I complete an accounting credential online at Fayetteville Tech?",
+    "answer": "Yes. FTCC lists its Accounting & Finance associate degree and several specialized certificates as fully online. If you live outside North Carolina, check whether the college can offer online education in your state before you register.",
+    "sources": [
+      [
+        "Fully online credentials and state authorizations",
+        "https://faytechcc.edu/academics/online-programs/"
+      ],
+      [
+        "FTCC application and financial aid steps",
+        "https://faytechcc.edu/financial-aid/"
+      ],
+      [
+        "Main and Spring Lake lab schedules",
+        "https://faytechcc.edu/campus-life/academic-resources/open-computer-lab/"
+      ],
+      [
+        "Disability Support Services for online students",
+        "https://faytechcc.edu/campus-life/disability-support-services/"
+      ],
+      [
+        "Career Development Center job leads and workshops",
+        "https://faytechcc.edu/career-development-center/"
+      ],
+      [
+        "Virtual admissions sessions and campus maps",
+        "https://faytechcc.edu/about-us/visit-campus/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide which accounting tasks you want to practice",
+        "FTCC’s online certificates include Computerized Accounting, Cost/Managerial Accounting and Payroll Accounting. Compare those course lists with the Accounting & Finance associate degree. If you want to start with payroll and return for a degree later, ask which certificate classes would satisfy specific degree requirements.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the state where you’ll be studying",
+        "FTCC directs prospective online students to its state authorization information because eligibility can vary by residence. Check the location where you plan to live during the term, especially if you expect to relocate. Complete the college application online and confirm your program choice with Admissions before registration.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Watch your college inbox after filing",
+        "Once FTCC receives your FAFSA information, it sends next steps to your student email. Check Self-Service for your financial aid record and ask whether your specific certificate qualifies. Compare the aid offer with tuition, course materials and any accounting software you would need on a home computer.",
+        [
+          1,
+          0
+        ]
+      ],
+      "daily": [
+        "Keep a backup computer within reach",
+        "For nearby online students, the December 2026 schedule lists later Monday through Thursday hours at the Advanced Technology Center’s Room 120 than at Spring Lake’s Room 214. Neither lists regular weekend access. Call ahead to verify the software you need before driving over after work.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Arrange online accommodations before an assessment",
+        "After reviewing and approving documentation, Disability Support Services can conduct the initial interview virtually. Bring examples of the online assignments you expect to encounter. Sign the service contract and submit the semester request so your instructors receive notice of the accommodations approved for your courses.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Practice describing a payroll assignment",
+        "The Career Development Center posts job leads and points students to the C.A.P.E.S. Lab for résumé and interview preparation. Pick a posting that mentions the accounting skills you’re learning. Ask how to describe a course project accurately to an employer when you have limited office experience.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Use a virtual session to test the schedule",
+        "Bring a work calendar to one of FTCC’s virtual admissions sessions. Do your first accounting sections require scheduled meetings or exams? Which software can you access remotely? If you live nearby, use the campus maps to identify the computer lab that stays open after your shift.",
+        [
+          5,
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "198622": {
+    "name": "Guilford Technical Community College",
+    "route": "/colleges/north-carolina/guilford-technical-community-college/",
+    "description": "Compare GTCC aviation management and pilot training, find the right Greensboro building and check where to get tutoring between aviation classes.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does Guilford Technical Community College have an aviation degree for someone who wants to work on the ground?",
+    "answer": "Yes. Aviation Management combines business and leadership with aviation operations. GTCC lists airport operations, airline management and logistics as potential directions. Students who want professional flight training should compare the separate Career Pilot option.",
+    "sources": [
+      [
+        "Aviation Management degree and certificates",
+        "https://www.gtcc.edu/academics/academic-programs/programs/manufacturing-transportation-construction/aviation-management.php"
+      ],
+      [
+        "Aviation programs and employer partnerships",
+        "https://www.gtcc.edu/aviation/index.php"
+      ],
+      [
+        "GTCC application and prerequisite records",
+        "https://gtcc.edu/admissions-and-aid/apply-now.php"
+      ],
+      [
+        "Access Amazing and Next NC",
+        "https://www.gtcc.edu/admissions-and-aid/how-to-pay-for-college/financial-aid/access-amazing-next-nc-scholarships.php"
+      ],
+      [
+        "Aviation Campus building directory",
+        "https://www.gtcc.edu/about/campuses/aviation.php"
+      ],
+      [
+        "Parking permits and campus pickup",
+        "https://www.gtcc.edu/student-life/campus-safety-and-police/traffic-and-parking-information.php"
+      ],
+      [
+        "Center for Academic Engagement tutoring",
+        "https://gtcc.edu/student-life/tutoring-center-for-academic-engagement/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What kind of airport problem interests you?",
+        "Imagine a delayed flight disrupts the next several departures. If you want to understand how an airline reorganizes staff and schedules, start with Aviation Management. GTCC also offers management certificates. Ask which courses carry into the associate degree and what you could finish while holding a full-time job.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Taking one class while enrolled elsewhere",
+        "Visiting students must show that they meet course prerequisites before registering. GTCC lists unofficial college transcripts among possible evidence. If you plan to earn the degree here instead, send official records and use the transfer equivalency search to identify business courses you may already have completed.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Which costs might a local scholarship cover?",
+        "Access Amazing targets eligible students who graduated from a Guilford County high school within the past five years. It covers remaining tuition and required fees after other aid. Submit the FAFSA and ask whether your chosen certificate qualifies. Budget separately for trips between campuses and any supplies the program requires.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Check the building number before leaving home",
+        "The college’s Jamestown mailing address won’t get you to Aviation I. That building is at 260 North Regional Road in Greensboro. Other aviation buildings have different street addresses. Verify the room on your schedule and get a current parking permit before driving to class.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can you study with a tutor?",
+        "The Center for Academic Engagement lists in-person locations in Jamestown, Greensboro and High Point. If your group meets at Aviation Campus, check Teams tutoring by subject or use Tutor.com for a paper review. That could save a second drive when everyone has a different shift after class.",
+        [
+          6,
+          4
+        ]
+      ],
+      "career": [
+        "Compare cargo and passenger operations",
+        "GTCC names FedEx among its aviation industry partners. Ask whether a logistics professional could discuss an entry-level role with your class. Compare the responsibilities with a passenger airline opening and identify which decisions a new employee can make independently during a busy shift.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Can you follow an operations assignment?",
+        "Ask a management instructor to show you a project involving an airport or airline. Which information did the students receive, and which assumptions did they have to defend? Ask where that class meets and whether a visit to another aviation building fits before your next class.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "198640": {
+    "name": "Halifax Community College",
+    "route": "/colleges/north-carolina/halifax-community-college/",
+    "description": "Choose among three early childhood education tracks at Halifax Community College in Weldon and plan for placement, scholarships and transfer to a UNC campus.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I transfer from Halifax in early childhood education without planning to become a licensed teacher?",
+    "answer": "Yes. The non-licensure transfer track prepares students for related bachelor’s degrees at participating University of North Carolina institutions. Check which universities offer the particular degree you want before selecting courses.",
+    "sources": [
+      [
+        "Early childhood education track codes",
+        "https://halifaxcc.edu/what-we-offer/programs-training/early-childhood-education/"
+      ],
+      [
+        "New student application steps",
+        "https://halifaxcc.edu/apply/new-student/"
+      ],
+      [
+        "RISE placement and exemptions",
+        "https://halifaxcc.edu/services-support/testing-and-tutoring/"
+      ],
+      [
+        "Foundation scholarship matching",
+        "https://halifaxcc.edu/getting-started/scholarships/"
+      ],
+      [
+        "Weldon tuition and parking charges",
+        "https://halifaxcc.edu/financial-aid/tuition-rates-fees/"
+      ],
+      [
+        "Counseling and disability services",
+        "https://halifaxcc.edu/services-support/counseling-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the destination before the track",
+        "Halifax offers three versions of the applied science degree. Compare the licensure route with the non-licensure transfer option if you want a bachelor’s. The third route prepares students to work after the associate degree. Ask what would change in your first year if you moved between those choices.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Returning to school after a long break",
+        "Complete residency determination and save the number for your online CFNC application. If you finished high school more than ten years ago, Halifax requires RISE placement testing unless you qualify for a waiver. Ask about that waiver early so you can plan your first English and math courses.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Write one statement for several awards",
+        "The Halifax Foundation matches applicants to scholarships through a single application. Your explanation of financial need carries substantial weight. Describe how the cost of getting to Weldon affects your course load. Check the next deadline because the listed May 2026 cutoff for the 2026–27 cycle has passed.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What does another trip to Weldon cost?",
+        "Halifax lists parking charges alongside activity and technology fees. Compare two schedules carrying the same credits across different numbers of days. Estimate fuel and any extra childcare for each trip. Ask whether meetings at another location would add travel beyond the days shown on your timetable.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Build a weekly routine with a counselor",
+        "Halifax counselors help students work on study habits and time management. Bring a weekly calendar that includes family responsibilities and a regular study period with classmates. If you need disability accommodations, Halifax encourages submitting documents at least 30 days before the semester and offers remote consultations.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare preschool with after-school work",
+        "The workforce track prepares students for settings including preschools and after-school programs. Ask a director in each setting how new staff plan activities and communicate with families. Compare the ages served and the daily hours before choosing where to seek your first position after graduation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Can you see three versions of one assignment?",
+        "Ask an instructor how students would develop the same activity for children of different ages. Which changes would an instructor look for in a lesson plan? Then ask an adviser to show you how that course fits the requirements at a participating university you would consider.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "198710": {
+    "name": "Isothermal Community College",
+    "route": "/colleges/north-carolina/isothermal-community-college/",
+    "description": "Explore video and audio production at Isothermal in Spindale. Plan a visit near WNCW, compare tuition rates and see how instructors evaluate student work.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Does Isothermal teach video production outside a studio?",
+    "answer": "Yes. The Audio and Video Production Technology program expects students to use a camera and lighting on location and in a studio. Students also learn to edit sound and video with professional software.",
+    "sources": [
+      [
+        "Audio and Video Production Technology",
+        "https://isothermal.edu/academics/audio-video-production-technology/index.html"
+      ],
+      [
+        "Tuition calculator",
+        "https://www.isothermal.edu/getstarted/tuition/index.html"
+      ],
+      [
+        "Next NC application process",
+        "https://www.isothermal.edu/finaid/aid-types/nextnc/index.html"
+      ],
+      [
+        "Residency and transcript steps",
+        "https://www.isothermal.edu/getstarted/requirements/index.html"
+      ],
+      [
+        "Rutherford Campus and WNCW",
+        "https://www.isothermal.edu/about/locations/"
+      ],
+      [
+        "Tutoring Center",
+        "https://www.isothermal.edu/students/tutoring/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a production role to try",
+        "Isothermal offers Basic Audio and Podcast Streaming certificates. If you want to shoot interviews as well as record them, compare those options with the broader production curriculum. It covers script writing, camera work and postproduction, along with the business decisions and ethical questions that come up in broadcasting.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Save your residency number before applying",
+        "Complete North Carolina’s online Residency Determination Service interview first. You’ll need the resulting certification number for the college application. Ask your school to send official records directly to Admissions. Isothermal treats transcripts sent from a student’s own email account as unofficial, even when the attachment looks complete.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Check the fee lines in the calculator",
+        "In December 2026, Isothermal listed tuition at $76 per credit for residents and $268 for nonresidents. Enter your planned load to see technology, activity and campus access charges as well. Ask Financial Aid whether your chosen production certificate qualifies for Next NC and which FAFSA year covers your start date.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Locate the station in Spindale",
+        "Isothermal’s main Rutherford Campus is home to public radio station WNCW and the Performing Arts and Conference Center. Check where your actual production classes meet before planning a commute. If a team needs to record elsewhere, ask how students get equipment back to campus by the return deadline.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Give a script a second reader",
+        "The Tutoring Center offers walk-in assistance for selected courses and accepts questions through an online forum. Check the current schedule for writing help. Bring a script that sounds clear to you and ask another reader to flag sentences that are hard to understand on a first hearing.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Build evidence of your editing work",
+        "The department uses a rubric to evaluate professional editing skills. Ask whether you can save an early cut and the finished version of a team project. A short explanation of how you improved pacing or clarity gives a prospective employer a way to judge your individual contribution.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about radio access and student roles",
+        "Can a student arrange to observe a shift at WNCW? Ask the department which experiences require a separate application. In the production space, find out how classmates rotate through microphone, camera and editing work so everyone gets a chance to practice.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "198729": {
+    "name": "James Sprunt Community College",
+    "route": "/colleges/north-carolina/james-sprunt-community-college/",
+    "description": "Plan a James Sprunt diesel degree in Warsaw and see how the East Carolina industrial technology agreement affects transfer credits, costs and advising.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can a James Sprunt diesel graduate transfer into industrial technology at East Carolina University?",
+    "answer": "Yes. James Sprunt’s agreement lists guaranteed admission to ECU’s industrial technology bachelor’s program and 54 transfer credits for qualifying Diesel and Heavy Equipment Technology associate graduates with at least a 2.0 GPA.",
+    "sources": [
+      [
+        "Next NC eligibility",
+        "https://jamessprunt.edu/admissions-aid/next-nc-scholarship/"
+      ],
+      [
+        "Application steps",
+        "https://jamessprunt.edu/admissions-aid/steps-to-apply/"
+      ],
+      [
+        "WestPark and main campus directions",
+        "https://jamessprunt.edu/about/campus-directions/"
+      ],
+      [
+        "Student Success Center",
+        "https://jamessprunt.edu/student-services/student-success-center/"
+      ],
+      [
+        "ECU industrial technology agreement",
+        "https://jamessprunt.edu/news/new-partnership-with-ecu-opens-doors-for-jscc-graduates/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare routes into industrial technology",
+        "James Sprunt lists Electrical Systems Technology alongside Diesel and Heavy Equipment Technology in its ECU agreement. Ask an adviser how the two associate programs differ in practical work. Choose the field you would most enjoy working in if you take a job before finishing the bachelor’s degree.",
+        [
+          4
+        ]
+      ],
+      "admission": [
+        "Keep both colleges in the conversation",
+        "Get your North Carolina Residency Certification Number for the James Sprunt application. Recent graduates of North Carolina public high schools may be able to request transcripts through CFNC. Once admitted, ask when to contact ECU about documenting the associate degree and how the universities calculate the qualifying GPA.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Check the six-credit threshold",
+        "For 2026–27, James Sprunt lists up to $3,000 through Next NC. Applicants need at least six credits per semester in an eligible program. Other criteria include resident tuition eligibility and household adjusted gross income of $80,000 or less. Submit the FAFSA and ask what remains for tools and travel.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Navigate to Warsaw for diesel classes",
+        "The main campus sits near Kenansville on Highway 11 South. Diesel and Heavy Equipment Technology operates at WestPark, 946 Penny Branch Road in Warsaw. Check where your general education classes meet and allow time to travel between sites before accepting two classes on the same morning.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Get support between shop sessions",
+        "The Student Success Center offers English and math tutoring alongside independent learning materials and academic advising. Ask which services you can use from Warsaw. If a calculation in a technical class gives you trouble, take the original assignment and your attempt to a math session.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Explore a local business option",
+        "WestPark also houses the Small Business Center. If you hope to run a service business eventually, ask about help estimating expenses and identifying customers. Compare that route with continuing directly to ECU and ask which industrial technology courses would prepare you to supervise a team.",
+        [
+          2,
+          4
+        ]
+      ],
+      "visit": [
+        "Request a sample transfer evaluation",
+        "Have an adviser mark the 54 credits on a recent graduate’s sample plan. Which courses still remain at ECU? Ask whether a student who works in Warsaw could finish those requirements while employed and how often the remaining classes meet in person.",
+        [
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "198871": {
+    "name": "Louisburg College",
+    "route": "/colleges/north-carolina/louisburg-college/",
+    "description": "Plan both sides of a Louisburg College transfer, from incoming credits and second-year scholarships to choosing a four-year destination and preparing applications.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can I get help choosing a four-year school before I finish my first year at Louisburg?",
+    "answer": "Yes. Transfer advising starts in the first semester. The Great Futures Office helps with applications, college fairs, visits and scholarship searches. Bring two possible majors to your first meeting so you can compare their prerequisites.",
+    "sources": [
+      [
+        "Transfer advising and Great Futures Office",
+        "https://www.louisburg.edu/academics/transfer"
+      ],
+      [
+        "Incoming transfer and exam credit limits",
+        "https://www.louisburg.edu/admissions/apply/transfer-applicants"
+      ],
+      [
+        "Academic scholarships and renewal GPAs",
+        "https://www.louisburg.edu/admissions/financial-aid/scholarships"
+      ],
+      [
+        "Residence hall styles and Joyner House",
+        "https://www.louisburg.edu/admissions/faqs"
+      ],
+      [
+        "Accessibility appointments and semester reviews",
+        "https://www.louisburg.edu/academics/accessibility-services/how-to-qualify"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose classes that keep two routes open",
+        "Louisburg lists Health and Human Performance alongside Science and Pre-Professional among its transfer pathways. If you’re weighing coaching against further science study, compare the first year at two potential destinations. Mark the math and lab courses both require and identify the semester when their plans begin to differ.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Sort out credit coming into Louisburg",
+        "Students arriving from another college must provide high school and college transcripts. Louisburg allows up to 45 semester hours of transfer or examination credit toward its degree and requires at least a C for eligible college coursework. Ask the registrar to evaluate any exam scores recorded on official transcripts.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check two separate scholarship decisions",
+        "As of December 2026, Louisburg lists an $8,000 annual Presidential Scholarship with a 3.65 GPA threshold for second-year renewal. Check the terms of your own award. While budgeting for the bachelor’s degree, ask Great Futures about separate transfer scholarships offered by each school on your list.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Choose how much space to share",
+        "Louisburg describes both suite and community living in its residence halls. Ask a student to show you where they study when a roommate has friends over. For the second year, look into the Joyner House living and learning community and ask how academic eligibility is determined.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Set a regular time to review progress",
+        "Learning Partners offers individual coaching with specialists, alongside the college’s broader tutoring options. Ask what each service costs and how often you can meet. Students using Accessibility Services should schedule a review each semester so disclosure forms reflect the instructors teaching their new classes.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Take a career question to a college fair",
+        "Ask representatives which upper-level internships are available to incoming transfers. If a placement requires a course offered only in fall, work backward with a Louisburg advisor. You may need a specific spring class to stay eligible for that opportunity at your destination.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring two degree plans to Great Futures",
+        "Request a side-by-side review of your likely four-year schools. Which Louisburg courses meet a major requirement at both? Which count only as electives? Ask when you could visit each campus and whether scholarship applications close before the regular transfer deadline.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "198899": {
+    "name": "Mars Hill University",
+    "route": "/colleges/north-carolina/mars-hill-university/",
+    "description": "Explore Mars Hill University’s Appalachian Studies minor through oral history, festival work and archival projects, with housing and first-year costs in view.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Can I combine biology with Appalachian Studies at Mars Hill University?",
+    "answer": "Yes. The minor welcomes students from any major and includes BIO 214, Natural History of the Southern Appalachians, among its core offerings. You could pair field observations with an oral history project about how people remember the same landscape.",
+    "sources": [
+      [
+        "Appalachian Studies minor and course projects",
+        "https://www.mhu.edu/about/what-to-do-and-see/ramsey-center/regional-studies-program/"
+      ],
+      [
+        "First-year application and scholarship review",
+        "https://www.mhu.edu/future-students/traditional-undergraduate/first-year-students/"
+      ],
+      [
+        "2027–28 traditional undergraduate charges",
+        "https://www.mhu.edu/future-students/traditional-undergraduate/financial-aid/tuition-fees-financial-aid-traditional/"
+      ],
+      [
+        "Residence requirements and parking",
+        "https://www.mhu.edu/current-students/residential-living/frequently-asked-questions-about-residence-life/"
+      ],
+      [
+        "Commuter exemption application",
+        "https://www.mhu.edu/current-students/residential-living/incoming-residents/"
+      ],
+      [
+        "Ramsey Center community programs",
+        "https://www.mhu.edu/about/what-to-do-and-see/ramsey-center/"
+      ],
+      [
+        "Archives and festival contacts",
+        "https://www.mhu.edu/about/what-to-do-and-see/ramsey-center/contact-us-arrange-visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow one place through several courses",
+        "Mars Hill’s Appalachian Studies minor draws on biology, history, religion and literature. Start with a familiar place such as a creek or a family farm. Compare the questions you could investigate in Natural History of the Southern Appalachians with the ones you could ask a longtime resident in Oral History Practicum.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide whether to include test scores",
+        "The first-year application is free and Mars Hill asks your counselor to send an official transcript. SAT and ACT scores are optional, though the university says they may improve scholarship eligibility. Ask admissions for a review of your options before deciding whether to order a score report.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Include service hours in your aid plan",
+        "For 2027–28, Mars Hill lists $41,350 in traditional undergraduate tuition including required textbooks, plus a $250 student fee. Appalachian Studies minors can inquire about the Montgomery Scholarship. Check the current application cycle and what service at the Ramsey Center and a regional organization would involve.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Budget for getting to community projects",
+        "Full-time students generally live on campus. If you qualify to commute, submit the exemption application through the Housing Portal. First-year residents can bring a car after registering it with Campus Security. Ask whether students share rides to service placements and how often those trips happen.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Meet neighbors through the Lunsford Festival",
+        "Students in the minor often help stage the annual Bascom Lamar Lunsford Festival. Contact the program coordinator to ask what beginners can do before and during the event. A role welcoming participants could help you meet musicians or community members whose work you later study.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Turn a class exhibit into a work sample",
+        "Students in Creative Traditions in Southern Appalachia have produced an online exhibit. Review it with an instructor and ask how students divided research, writing and editing. For museum or community outreach work, keep an example of how you explained a source to someone unfamiliar with the region.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request an archival appointment",
+        "Contact the Southern Appalachian Archives director before your visit with a place name and time period. Which materials would help you check an interviewee’s recollection? Ask the Ramsey Center coordinator how students handle permission to share an interview in an exhibit or festival program.",
+        [
+          5,
+          6,
+          0
+        ]
+      ]
+    }
+  },
+  "198914": {
+    "name": "Mayland Community College",
+    "route": "/colleges/north-carolina/mayland-community-college/",
+    "description": "Plan a STEM teaching transfer from Mayland Community College, with Spruce Pine lab days, tutoring, tuition and a visit to the Bare Dark Sky Observatory.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Which Mayland science degree would fit someone who wants to teach elementary school?",
+    "answer": "Mayland identifies its Associate in Science Teacher Preparation degree as an option for future K–6 teachers interested in math and science. Compare it with the general Associate in Science using the education requirements at the university where you hope to finish.",
+    "sources": [
+      [
+        "Mayland science teacher preparation",
+        "https://www.mayland.edu/degrees-programs/associate-in-science-teacher-preparation/"
+      ],
+      [
+        "Mayland transfer degrees and advising",
+        "https://www.mayland.edu/degrees-programs/transfer-programs/"
+      ],
+      [
+        "New student orientation",
+        "https://www.mayland.edu/future-students/admissions/new-student-orientation/"
+      ],
+      [
+        "Mayland tuition by residency",
+        "https://www.mayland.edu/catalog_post/tuition-fees-and-expenses/"
+      ],
+      [
+        "Campus and learning center locations",
+        "https://www.mayland.edu/locations/"
+      ],
+      [
+        "Academic Support Center and NetTutor",
+        "https://www.mayland.edu/catalog_post/academic-support-center-asc/"
+      ],
+      [
+        "NCWorks Career Centers",
+        "https://www.mayland.edu/continuing-education/ncworks-career-centers/"
+      ],
+      [
+        "Bare Dark Sky Observatory access",
+        "https://www.mayland.edu/foundation/foundation-events/earth-to-sky-observatory/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What should I compare beyond the degree names?",
+        "Put the university’s education course list beside Mayland’s two science plans. The teacher preparation option requires a C or better in courses counted toward graduation. Find out which math classes would prepare you to teach a concept to children and which also advance a science major if your plans change.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When should I contact the university?",
+        "Mayland recommends taking ACA 122, College Transfer Success, near the beginning of your studies and consulting the intended university about class selection. Complete the online new student orientation and bring a proposed first semester to both advisors. Ask whether admission to the education program requires a second application.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What would a three-credit class cost?",
+        "As checked in December 2026, Mayland lists tuition of $76 per credit for North Carolina residents and $268 for nonresidents up to sixteen credits. Three credits would mean $228 or $804 before fees. Verify residency and ask Financial Aid how dropping a lecture would affect your award.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I go for a lab?",
+        "Mayland’s main campus is at 200 Mayland Drive in Spruce Pine. It also lists learning centers in Avery and Yancey counties. Check every section location, especially if you want to combine an online lecture with a lab. The observatory near Burnsville has separate arrangements for evening visitors.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Can I find help after the drive home?",
+        "On campus, look for the Academic Support Center in Gwaltney Hall G205. Curriculum students can also reach free NetTutor help through Moodle, with many subjects available around the clock. Try explaining a problem aloud before a session and ask where the reasoning becomes hard to follow.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I test my interest in teaching?",
+        "Ask NCWorks about local jobs that involve helping younger learners. Compare those duties with a classroom teacher’s responsibilities. Bring one experience of explaining a math problem to a child to a conversation with your faculty advisor about the next steps toward a teaching degree.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Could I turn an evening visit into a lesson?",
+        "The observatory requires advance tickets for telescope events, while the parking area allows independent stargazing. Ask an educator how they would teach the same idea to children with and without a telescope. What could the group still observe on a cloudy evening?",
+        [
+          7
+        ]
+      ]
+    }
+  },
+  "198969": {
+    "name": "Methodist University",
+    "route": "/colleges/north-carolina/methodist-university/",
+    "description": "Compare Methodist University’s tennis management minor and business concentration in Fayetteville, with extra fees, housing and internship preparation.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Could I study tennis management at Methodist without choosing a business major?",
+    "answer": "Yes. Professional Tennis Management is available as a minor across Methodist’s majors. The Reeves School of Business also offers a concentration for students pursuing a business-related bachelor’s. Both options deserve a schedule check if your other coursework involves labs or field placements.",
+    "sources": [
+      [
+        "Professional Tennis Management pathways",
+        "https://www.methodist.edu/academics/program/ptm/"
+      ],
+      [
+        "First-year application and transcript requirements",
+        "https://www.methodist.edu/admissions-aid/undergraduate/first-year-students/"
+      ],
+      [
+        "Methodist undergraduate charges for 2027–28",
+        "https://www.methodist.edu/admissions-aid/financial-aid/tuition-fees/"
+      ],
+      [
+        "Garber Hall floor plan and housing options",
+        "https://www.methodist.edu/life-at-mu/housing-residence-life/residence-halls/"
+      ],
+      [
+        "Temporary accommodations and intake meetings",
+        "https://www.methodist.edu/academics/one-stop/accessibility/temporary-accommodations/"
+      ],
+      [
+        "Methodist Career Advising",
+        "https://www.methodist.edu/academics/one-stop/career-advising/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which route leaves enough time on court?",
+        "The program combines coursework with player development sessions and professional seminars. Compare a business concentration schedule with the minor alongside your preferred major. Ask which practice blocks and certification requirements the two routes share. Students who already hold a college degree can also consider an 18-credit certificate.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Can I apply before final grades arrive?",
+        "Methodist accepts preliminary or unofficial high school transcripts for an initial first-year review. Arrange for the official final record before enrollment. While the university considers your application, contact the tennis program to ask whether a playing assessment or separate meeting affects your first semester of training.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Does the residential estimate include tennis?",
+        "Methodist’s published 2027–28 residential total of $63,765 excludes tennis fees. The university also suggests allowing $400 each semester for books and materials. Request a separate estimate for the program, including certification expenses, and ask how your scholarships would apply during terms when you have an internship.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "What would a shared suite feel like before practice?",
+        "At Garber Hall, two double rooms share a bathroom. Check the floor plan with a potential roommate and consider where four students would store equipment or get ready for early classes. Walk from the hall to the place where player development sessions start before choosing housing.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Who could help if an injury disrupts classes?",
+        "Methodist’s temporary accommodation process includes a student information form, professional documentation and an intake meeting to agree on support and an end date. Bring a list of classroom and court commitments. Ask the program separately how missed practice or an assessment could be rescheduled.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "How would I compare internship offers?",
+        "Use the tennis program’s industry network to explore sites and bring two listings to Career Advising. Compare the hours devoted to instruction, event organization and club administration. Ask for help revising your résumé so it shows a time you organized people as well as your playing experience.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Could I watch a student coach?",
+        "Request a visit during player development and ask how students practice explaining a correction to a beginner. Who observes the lesson and gives feedback? Find out when students first work with players outside their own group and which teaching experiences they can document for employers.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "199139": {
+    "name": "University of North Carolina at Charlotte",
+    "route": "/colleges/north-carolina/university-of-north-carolina-at-charlotte/",
+    "description": "Plan a UNC Charlotte Architecture BA application with fall entry steps, studio budgeting, Blue Line station choices and questions about graduate pathways.",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Does admission to UNC Charlotte give me a place in architecture?",
+    "answer": "No. The David R. Ravin School of Architecture has a second application process and admits students for fall. First-year applicants should list Architecture as their intended major and watch the Future 49er Portal for instructions.",
+    "sources": [
+      [
+        "Architecture BA and fall 2027 admissions",
+        "https://coaa.charlotte.edu/architecture/academics/undergraduate-programs/"
+      ],
+      [
+        "Student funding and NinerScholars",
+        "https://mvs.charlotte.edu/prospective-students"
+      ],
+      [
+        "Blue Line stations serving campus",
+        "https://pats.charlotte.edu/transportation/cats-pass/light-rail/"
+      ],
+      [
+        "Student CATS pass information",
+        "https://pats.charlotte.edu/contact-pats/transportation-faqs/"
+      ],
+      [
+        "Student Accommodation Portal instructions",
+        "https://accommodation.charlotte.edu/portal"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the four-year degree",
+        "Charlotte’s Architecture BA starts with a two-year core and offers three concentrations. It is a pre-professional degree that can lead to professional graduate study. Compare that route with a concentration suited to planning or development. Ask what additional years of school each career goal would involve.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Account for a spring arrival",
+        "For fall 2027 entry, the school gives separate instructions to students starting at the university in spring 2027. They should enroll first and follow the change-of-major process for current students. Ask which spring courses could advance the degree while you wait for the next fall class.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Build a studio budget",
+        "UNC Charlotte directs students to submit the FAFSA annually for federal or state aid and offers a shared scholarship application through NinerScholars. Before comparing awards, ask an architecture student what printing, models and supplies cost during a busy review week. Include potential graduate tuition in longer-term comparisons.",
+        [
+          1,
+          0
+        ]
+      ],
+      "daily": [
+        "Try both Blue Line stops",
+        "The Blue Line serves J.W. Clay/UNC Charlotte and UNC Charlotte Main. The student CATS All-Access Pass covers unlimited light rail rides. Test both walks to the building where your first studio would meet, especially if you expect to carry large drawings or a model.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Discuss access in a studio setting",
+        "The Student Accommodation Portal accepts the intake form and supporting documentation. Newly approved students schedule an interactive meeting with a coordinator. Bring examples of how a long studio session, a group critique or moving between workspaces might affect your participation so the discussion covers practical needs.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Explore a career in architectural history",
+        "The Architectural History and Heritage minor emphasizes interpreting buildings through research and writing. Compare its seminars with the design work in the BA. If cultural research appeals to you, ask what kinds of written and visual evidence students assemble for a final project.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare work from two concentrations",
+        "Ask to see a common second-year assignment next to later projects from students pursuing different careers. At what point did their schedules diverge? Could you still prepare for a professional graduate degree if you discovered an interest in urban planning midway through the program?",
+        [
+          0
+        ]
+      ]
+    }
+  }
+}
