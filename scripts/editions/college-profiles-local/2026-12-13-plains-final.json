@@ -1,0 +1,1622 @@
+{
+  "163286": {
+    "name": "University of Maryland-College Park",
+    "route": "/colleges/maryland/university-of-maryland-college-park/",
+    "description": "Explore sheep care at Maryland’s Campus Farm, compare animal science tracks and internships, and plan College Park housing around spring lambing.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where do Maryland animal science students care for sheep in College Park?",
+    "answer": "The Campus Farm sits beside the Animal and Avian Sciences building, down the road from the Xfinity Center. Students in Sheep Management care for the flock and monitor ewes during spring lambing. The department offers a virtual tour for people interested in seeing the teaching farm before visiting.",
+    "sources": [
+      [
+        "Campus Farm and virtual tour",
+        "https://ansc.umd.edu/about/campus-farm"
+      ],
+      [
+        "Freshman application checklist",
+        "https://admissions.umd.edu/apply/freshman-applicants"
+      ],
+      [
+        "2026–27 Maryland resident cost estimates",
+        "https://financialaid.umd.edu/resources-policies/cost-attendance"
+      ],
+      [
+        "College Park Scholars housing and commuting",
+        "https://scholars.umd.edu/about/housing"
+      ],
+      [
+        "Writing Center consultations",
+        "https://english.umd.edu/writing-programs/writing-center"
+      ],
+      [
+        "Animal sciences internship sites",
+        "https://ansc.umd.edu/undergraduate/current-students/internships/internship-opportunities"
+      ],
+      [
+        "Animal sciences tracks and student-led visits",
+        "https://www.ansc.umd.edu/undergraduate/prospective-students"
+      ],
+      [
+        "Student Financial Aid and FAFSA",
+        "https://financialaid.umd.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do you want to manage a flock or pursue veterinary school?",
+        "The Animal Care and Management track emphasizes management and advanced animal electives. The Science/Pre-Professional track includes physics and biochemistry alongside animal coursework. If you want both extensive livestock experience and veterinary school preparation, bring a target school’s prerequisites to advising and compare how many elective slots each track leaves.",
+        [
+          6
+        ]
+      ],
+      "admission": [
+        "Who needs to send your records?",
+        "Maryland’s freshman application includes an essay and two recommendations, one from a teacher and one from a school counselor. Each recommender sends the letter directly. Request official transcripts from every high school you attended and every college where you completed coursework, including college science classes taken during high school.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a year in College Park",
+        "Maryland’s 2026–27 estimates for an in-state student living on campus include $11,014 for tuition and $1,820 for mandatory fees, plus $10,290 for housing and $7,180 for an average food plan. Use FAFSA code 002103. Ask about need-based grants for eligible Maryland residents before comparing your net cost with commuting.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "Could you get to the barn overnight?",
+        "Sheep Management students monitor ewes around the clock during spring lambing. Find out how shifts are assigned before committing to a commute. If you join College Park Scholars, its Cambridge Community sits near the Xfinity Center. Scholars can also commute and use designated residence hall common spaces.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Get another reader for a science paper",
+        "The Writing Center works with undergraduates in Tawes Hall, through live online sessions and through written feedback. After a week of irregular barn shifts, the written option may be easier to arrange. Ask whether your draft clearly distinguishes observations about animal behavior from your interpretation.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "What comes before a farm internship?",
+        "Campus Farm internships are for currently enrolled Maryland students and generally call for animal care coursework or farm volunteering. Ask the farm manager how to begin volunteering. For a different setting, compare the department’s example of beef cattle work at the Wye Research Facility in Queenstown.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Start with the virtual tour, then visit the barns",
+        "Ask the department about upcoming student-led tours. In the multi-species Dairy Barn, ask which tasks a beginning student handles and which require a course or internship. How do instructors accommodate someone interested in sheep who has never worked around large animals?",
+        [
+          0,
+          6,
+          5
+        ]
+      ]
+    }
+  },
+  "163295": {
+    "name": "Maryland Institute College of Art",
+    "route": "/colleges/maryland/maryland-institute-college-of-art/",
+    "description": "Plan a printmaking portfolio at MICA, compare Risograph and studio access, and budget for supplies, apartment living and career reviews in Baltimore.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can a MICA student use a Risograph without majoring in printmaking?",
+    "answer": "MICA makes the Risograph available to students across the college during the regular school year. The printmaking studio at 1515 West Mount Royal Avenue links to file preparation and pricing. Other equipment in the department has separate access rules, so check the process your project needs.",
+    "sources": [
+      [
+        "Printmaking studio access at 1515",
+        "https://www.mica.edu/campus-life-and-resources/places-and-spaces/maker-spaces-fabrication-studios/printmaking-studio/"
+      ],
+      [
+        "Admissions portfolio preparation",
+        "https://www.mica.edu/admissions/undergraduate-admission/portfolio-preparation/"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://www.mica.edu/admissions/financial-aid/tuition-fees/undergraduate-tuition-fees/undergraduate-cost-of-attendance/"
+      ],
+      [
+        "New student housing and roommate matching",
+        "https://www.mica.edu/campus-life-and-resources/residence-life/on-campus-housing/signing-up-for-housing-2/new-student-housing-sign-up-frequently-asked-questions/"
+      ],
+      [
+        "Writing Studio appointments",
+        "https://www.mica.edu/academics/student-academic-success/writing-studio/faqs/"
+      ],
+      [
+        "Career counseling and professional portfolios",
+        "https://www.mica.edu/about-mica/centers-of-excellence/career-development/appointments/"
+      ],
+      [
+        "Printmaking major and Globe collection",
+        "https://www.mica.edu/academics/undergraduate-majors-minors/printmaking-major/"
+      ],
+      [
+        "Undergraduate financial aid",
+        "https://www.mica.edu/admissions/financial-aid/undergraduate-financial-aid/"
+      ],
+      [
+        "Risograph file preparation and turnaround",
+        "https://www.mica.edu/campus-life-and-resources/places-and-spaces/maker-spaces-fabrication-studios/printmaking-studio/risograph-file-prep/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much press access will your projects need?",
+        "The Printmaking major gives students a chance to work with historic Globe materials such as wood type while learning letterpress and screenprinting. For access beyond the Risograph, other majors can enroll in a printmaking class. Students who previously took one need approval from a faculty member or the studio manager to return.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Edit the application portfolio as a series",
+        "MICA asks for 10 to 15 works and provides no assigned prompt. Lay out the images together and remove pieces that repeat an idea without developing it. For a printed book, consider how to convey the sequence of pages. Photograph finished work in clear light against a neutral background.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Will the materials allowance cover your editions?",
+        "MICA’s 2026–27 undergraduate budget lists $58,310 in tuition and estimates $1,545 for books, materials, supplies and equipment combined. Price a small edition with paper, proofs and extra copies before setting a semester budget. MICA requires BFA acceptance and a FAFSA for consideration for need-based aid.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "A single bedroom still means sharing an apartment",
+        "MICA’s residence halls use apartments. A single gives you a private bedroom with shared kitchen, bathroom and common space. Without a roommate group, your housing profile and room preferences guide matching. Discuss how you’ll store flat work and handle late returns from the studio before moving in.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Read an artist statement alongside the prints",
+        "The Writing Studio offers free individual appointments online and on the second floor of 81 Mosher. Bring your images and a statement draft. Ask the tutor which sentences help them understand why you chose the process and which only describe what they can already see.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Tailor a portfolio to a particular internship",
+        "Career Development reviews portfolios, websites and application materials. Forward your work to the advisor ahead of the meeting with a description of the position. Ask whether a production studio would want more evidence of your process and which finished pieces could make room for it.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Take a two-color idea to the studio",
+        "At 1515 West Mount Royal Avenue, ask a technician to explain the separate grayscale layers for each ink. What happens to small lettering if the colors shift slightly? MICA asks for class files at least a week before the deadline. When could you collect proofs and revise them?",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "163338": {
+    "name": "University of Maryland Eastern Shore",
+    "route": "/colleges/maryland/university-of-maryland-eastern-shore/",
+    "description": "Plan for UMES PGA Golf Management admission, playing records, internship locations and the cost of moving between campus and golf facilities.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Does admission to UMES give me a place in its PGA Golf Management program?",
+    "answer": "First gain admission to the university, then petition separately for the competitive golf management program. UMES lists a USGA handicap of 12 or less, a playing ability form completed by a PGA professional or high school golf coach, and successful completion of the PGA Playing Ability Test. Ask when each item is due.",
+    "sources": [
+      [
+        "PGA Golf Management petition and handicap verification",
+        "https://www.umes.edu/pga/admission-criteria/"
+      ],
+      [
+        "Cooperative internship requirements and past sites",
+        "https://www.umes.edu/pga/https-wwwcp-umes-edu-pga-wp-content-uploads-sites-108-2024-04-umes-2024-internship-web-pdf/"
+      ],
+      [
+        "UMES freshman application and transcript instructions",
+        "https://www.umes.edu/admissions/freshman/"
+      ],
+      [
+        "Spring 2027 new student housing process",
+        "https://www.umes.edu/reslife/office-of-residence-life/"
+      ],
+      [
+        "UMES Office of Student Financial Aid",
+        "https://www.umes.edu/financialaid/"
+      ],
+      [
+        "Mathematics Tutor Lab",
+        "https://www.umes.edu/math/mathematics-tutor-lab/"
+      ],
+      [
+        "Career and Professional Development Center",
+        "https://www.umes.edu/careers/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Make room for sixteen months of work",
+        "UMES describes at least 16 months of golf internships before graduation, primarily in full-time positions. The assignments earn academic credit and must meet PGA site requirements. If you already work at a driving range, ask which hours could qualify and when you would need to work at another facility.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Prepare school and playing records separately",
+        "Ask each high school or college you attended to send official transcripts directly to UMES. An upload to the Hawk Portal counts as unofficial. While those records travel, get your handicap documentation ready. The golf program determines available places each year in part from expected graduations and continuing enrollment.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for the gap before a placement starts",
+        "The spring 2027 housing instructions list a $100 university acceptance fee and a $300 nonrefundable room deposit. Add travel and any second housing deposit if an internship takes you away from campus. Ask Student Financial Aid how internship credits affect your award and when funds will reach your account.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "Match the housing contract to your golf calendar",
+        "New spring 2027 residents apply through Hawkville in MyUMES after setting up university access. Before signing, compare the housing dates with the reporting date at your prospective course. Ask where you can store clubs on campus and whether early shifts would require a car or a shared ride.",
+        [
+          3,
+          1
+        ]
+      ],
+      "support": [
+        "Bring a specific calculation to the math lab",
+        "UMES offers free walk-in help in algebra, statistics and other subjects through the Mathematics Tutor Lab. If you’re working on averages, try bringing a table of rounds played by day. Ask how a few unusually busy weekends affect your estimate for a typical day at a course.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare a resort with a municipal course",
+        "Both appear among the kinds of facilities UMES identifies for internships. Use the Career and Professional Development Center’s interview preparation to practice asking a supervisor about daily duties. Compare opportunities to work with beginning golfers, see tournament planning and learn how staff schedule a crowded tee sheet.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask for a recent student’s placement sequence",
+        "Which experience fulfilled the required green grass facility placement? How did the student get approval for the next site, and when did the search begin? Ask who reviews playing records if a handicap changes while your petition is under consideration.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "163426": {
+    "name": "Montgomery College",
+    "route": "/colleges/maryland/montgomery-college/",
+    "description": "Compare credit and noncredit training at Montgomery College’s Gudelsky Institute, including Rockville automotive labs, commuting and specialty certificates.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Montgomery College campus should I visit for automotive or construction training?",
+    "answer": "The Homer S. Gudelsky Institute for Technical Education is at the Rockville campus. It brings automotive, building and construction, and workforce technology instruction into the same technical education facility. Look up the Gudelsky Institute when arranging a visit focused on those trades.",
+    "sources": [
+      [
+        "Gudelsky Institute programs and registration options",
+        "https://www.montgomerycollege.edu/academics/departments/gudelsky-institute-technical-education/"
+      ],
+      [
+        "Automotive lab and specialty certificates",
+        "https://www.montgomerycollege.edu/academics/programs/automotive-technology/"
+      ],
+      [
+        "Credit applications and noncredit contacts",
+        "https://www.montgomerycollege.edu/admissions-registration/application.html"
+      ],
+      [
+        "2026–27 tuition and fee examples",
+        "https://www.montgomerycollege.edu/paying-for-college/tuition/current-rates.html"
+      ],
+      [
+        "Student financial aid options",
+        "https://www.montgomerycollege.edu/paying-for-college/financial-aid/"
+      ],
+      [
+        "Ride On access and campus parking",
+        "https://www.montgomerycollege.edu/about-mc/campuses-and-locations/transportation-and-parking.html"
+      ],
+      [
+        "Rockville student resources and tutoring",
+        "https://www.montgomerycollege.edu/_documents/about-mc/campuses-and-locations/rockville/rockville-student-resources.pdf#page=1"
+      ],
+      [
+        "Automotive Technology AAS and ASE exam preparation",
+        "https://www.montgomerycollege.edu/academics/programs/automotive-technology/automotive-technology-aas-degree.html"
+      ],
+      [
+        "Student Career and Employment Services",
+        "https://www.montgomerycollege.edu/life-at-mc/student-career-and-employment-services/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the credential before choosing a section",
+        "Many Gudelsky classes have credit and noncredit listings. Someone looking to improve a specific shop skill could consider noncredit training. If you want an automotive credential, compare the AAS with specialist certificates in electrical systems, engine performance, powertrain or undercar work. Ask which courses count toward both awards.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Check the registration office on the listing",
+        "For a credit program, create an account and complete the online admissions application. Workforce Development and Continuing Education handles noncredit accounts and registration. If two listings show the same instructor and meeting time, confirm which one will put the credit you need on your record before paying.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the correct version of the course",
+        "Montgomery College’s 2026–27 examples put tuition and fees for six credits at $1,107.60 for county residents and $2,137.20 for other Maryland residents. Noncredit training has separate pricing. Ask Financial Aid which credential qualifies for grants or scholarships and request a supply list before comparing out-of-pocket costs.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the trip to the Rockville service bays",
+        "Students can ride Ride On buses free with a current college ID and sticker available from Public Safety. Try the route to the Gudelsky Institute at your actual lab time. Check the return timetable and ask which items you must carry home after an evening session.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Get help with the numbers behind a repair",
+        "Rockville’s Ackerman STEM Learning Center offers tutoring, calculators and review sessions. Bring a sample calculation from an electrical systems class and ask whether a tutor can help with the algebra. For a question about using the shop equipment, arrange time with your automotive instructor. Take your lab notes so the instructor can see which reading puzzled you.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Connect a lab assignment with a technician interview",
+        "The automotive AAS prepares students for seven ASE automobile technician exams. Keep a record of a problem you diagnosed on a donated vehicle. Book interview preparation with a student employment specialist and practice explaining which observation led you to choose the next test.",
+        [
+          7,
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "Look beyond the main automotive lab",
+        "At Gudelsky, ask to compare the general service bays with a smaller specialty lab. How often does each student work directly on a vehicle? Which classes share space with noncredit students, and when can you return to finish a project that took longer than expected?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "163453": {
+    "name": "Morgan State University",
+    "route": "/colleges/maryland/morgan-state-university/",
+    "description": "Compare Morgan State’s architecture BS and professional M.Arch paths, graduate credit requirements, Baltimore housing choices and studio visit questions.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Which Morgan State architecture degree has professional architecture accreditation?",
+    "answer": "Morgan’s School of Architecture and Planning identifies the Master of Architecture as its NAAB-accredited professional program. If you are comparing an undergraduate pathway with the graduate professional degree, start with the school’s accreditation page to see precisely which credential carries that designation.",
+    "sources": [
+      [
+        "NAAB accreditation and M.Arch credit paths",
+        "https://www.morgan.edu/architecture/architecture/accreditation"
+      ],
+      [
+        "School of Architecture and Planning degree programs and facility notice",
+        "https://www.morgan.edu/school-of-architecture-and-planning/academics/degree-programs"
+      ],
+      [
+        "Freshman application and portal access",
+        "https://www.morgan.edu/office-of-undergraduate-admission-and-recruitment/how-to-apply/freshman-applicants"
+      ],
+      [
+        "Fall 2026 and spring 2027 tuition and fees",
+        "https://www.morgan.edu/bursar/tuition-and-fees/fall-2026-spring-2027"
+      ],
+      [
+        "Financial aid timeline and FAFSA priority date",
+        "https://www.morgan.edu/office-of-financial-aid/applying-for-aid/timelines"
+      ],
+      [
+        "University-managed housing options",
+        "https://www.morgan.edu/residence-life-and-housing/our-housing-options"
+      ],
+      [
+        "Tutoring appointments through Navigate 360",
+        "https://www.morgan.edu/tutoring"
+      ],
+      [
+        "Center for Career Development student resources",
+        "https://www.morgan.edu/center-for-career-development/studentsalumni"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Map the route from a bachelor’s to the M.Arch",
+        "Morgan offers a BS in Architecture and Environmental Design. Its accreditation page lists several paths to the professional master’s, including a 3+2 option with 38 graduate credits, a 60-credit route for pre-professional graduates and a 90-credit route for other backgrounds. Ask which route your coursework would support and when students apply.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Follow one freshman application through to the portal",
+        "Morgan asks applicants to choose one application platform and use a personal email address. Students applying through the Common App or Common Black College Application may wait up to a week for portal instructions. Use that time to ask the architecture school how students enter the first design course.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget separately for undergraduate and graduate terms",
+        "For fall 2026 and spring 2027, Morgan lists full-time undergraduate tuition and fees of $4,233 per semester for Maryland residents and $9,898 for nonresidents. Compare the graduate rate for the credits in your intended path. Morgan’s financial aid timeline identifies March 1 as its FAFSA priority date.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Check the studio location before planning your commute",
+        "Morgan manages housing both on and off campus. In December 2026, the architecture school’s pages carried a temporary closure notice for the Center for the Built Environment and Infrastructure Studies and the adjacent North Parking Garage. Confirm current studio and parking locations before timing a trip from a prospective residence.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Build a tutoring appointment around a deadline",
+        "Morgan uses Navigate 360 for tutoring appointments. Filter by course and meeting format, then describe the problem in the comments. If you’re having trouble with scale conversions, bring both your calculations and a sketch. Save questions about design choices for your studio instructor.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Read internship descriptions alongside your portfolio",
+        "Morgan’s Center for Career Development links students to Handshake and résumé resources. Pick two internship postings and note which ask for drawings, software experience or teamwork. Choose a project that demonstrates one requested skill and write a caption explaining exactly what you contributed to the group’s design.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "Compare a first review with graduate work",
+        "Ask where you can see a beginning BS project alongside work from the professional master’s. What changed after each student received critique? Ask the advisor when a student must decide about the 3+2 route and what happens to the remaining timetable if a required studio is delayed.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "163657": {
+    "name": "Prince George's Community College",
+    "route": "/colleges/maryland/prince-george-s-community-college/",
+    "description": "Explore culinary arts at Prince George’s Community College in Largo, from pastry and banquet classes to county tuition, parking and internship questions.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "What spaces do Prince George’s culinary students use for baking and event service?",
+    "answer": "The Culinary Arts Center has dedicated training kitchens for hot food, cold production, and baking and pastry. Flexible function rooms can serve as a dining hall, meeting space or reception area. A student interested in catering can see how food production and the service side of an event fit within the same facility.",
+    "sources": [
+      [
+        "Culinary Arts Center kitchens and function rooms",
+        "https://www.pgcc.edu/culinaryartscenter/"
+      ],
+      [
+        "Culinary Arts AAS requirements",
+        "https://www.pgcc.edu/programs-courses/program-finder/culinary-arts-aas/"
+      ],
+      [
+        "First-time enrollment steps",
+        "https://www.pgcc.edu/enrollmentsteps/first-time-college/"
+      ],
+      [
+        "Tuition and instructional fees",
+        "https://www.pgcc.edu/paying-for-college/tuition-and-costs/"
+      ],
+      [
+        "Largo parking policies",
+        "https://www.pgcc.edu/about-pgcc/college-safety/campus-parking-and-visitor-information/"
+      ],
+      [
+        "Learning Commons tutoring",
+        "https://www.pgcc.edu/student-life-support-services/academic-support-and-tutoring/"
+      ],
+      [
+        "Financial aid appointments",
+        "https://www.pgcc.edu/paying-for-college/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Would you rather make desserts or run the banquet?",
+        "The Culinary Arts AAS gives you a chance to explore both. Advanced Baking and Pastry develops one side of that interest. Catering and Banquet Operations and a course in purchasing and cost controls address the other. Ask how students plan production when a client changes the guest count.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "When do you choose your kitchen classes?",
+        "First-time students submit high school transcripts, activate Owl Link and complete mandatory orientation as part of enrollment. Schedule an appointment with an Academic and Career Advisor. The degree plan flags Foodservice Operations as a critical course, so ask what later classes could be delayed if your preferred section fills.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "How much does county residency matter?",
+        "In fall 2026, tuition for a three-credit class was $357 for county residents and $642 for other Maryland residents. The $47 per-credit instructional service fee adds $141 in either case. Ask a financial aid coordinator to review grant eligibility and any additional culinary expenses before you register.",
+        [
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "What does a drive to the center involve?",
+        "Parking at the Largo campus is free, and students do not need faculty or staff permits. Find a general parking space and walk to the Culinary Arts Center carrying what you expect to bring for class. Check parking separately for any internship or event away from campus.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Can someone check your catering math?",
+        "The Learning Commons brings together math and writing support with online and in-person options. Take a practice banquet estimate to a math tutor and check your conversions and cost per guest. Then ask a writing tutor whether a customer could understand which services the quoted price includes.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Which internship would build the skills you lack?",
+        "The degree includes a one-credit culinary internship. If you already bake professionally, ask about a placement that adds ordering, event setup or staffing responsibilities. If you usually work in guest service, ask how many shifts would put you in the production kitchen and who evaluates that work.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Can you follow a menu through the building?",
+        "Ask to trace one reception menu from the baking and cold production kitchens into a function room. Where do students coordinate service times with the hot kitchen? Who decides how much to prepare, and how do students compare actual food costs with the original estimate?",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "163851": {
+    "name": "Salisbury University",
+    "route": "/colleges/maryland/salisbury-university/",
+    "description": "Plan history study at Salisbury University around Nabb Center collections, transfer requirements, commuter parking and the time commitment for HIST 498.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can I look for family letters or photographs from Maryland’s Eastern Shore?",
+    "answer": "Salisbury’s Nabb Research Center collects Delmarva family histories, correspondence, photographs, ledgers and diaries. Its regional holdings also include artifacts and books about the greater Chesapeake. The research library is non-circulating, so plan to consult its materials through the center.",
+    "sources": [
+      [
+        "Nabb Research Center collections",
+        "https://www.salisbury.edu/libraries/nabb/"
+      ],
+      [
+        "History student opportunities",
+        "https://www.salisbury.edu/academic-offices/liberal-arts/history/student-opportunities.aspx"
+      ],
+      [
+        "Transfer admission requirements",
+        "https://www.salisbury.edu/admissions/transfer-students/admissions-requirements.aspx"
+      ],
+      [
+        "2026–27 undergraduate costs",
+        "https://www.salisbury.edu/admissions/financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Parking permits for students",
+        "https://www.salisbury.edu/police/parking-services/"
+      ],
+      [
+        "University Writing Center",
+        "https://www.salisbury.edu/administration/academic-affairs/university-writing-center/"
+      ],
+      [
+        "History internship credit and placements",
+        "https://www.salisbury.edu/academic-offices/liberal-arts/history/internships.aspx"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.salisbury.edu/admissions/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could a family business tell you about the Eastern Shore?",
+        "Salisbury’s history department points students toward local research at the Nabb Center. Try matching an account ledger with newspaper advertisements and an oral history. The ledger might show who bought goods on credit, while an interview might explain the relationships behind the transactions. Which source would you trust for each claim?",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "How much college work counts for admission?",
+        "Salisbury lists at least 12 transferable semester hours, a cumulative GPA of 2.0 or higher and good standing with a clear disciplinary record at your last institution. Applicants with fewer than 30 transferable hours should check how first-year criteria apply. Ask separately which survey courses meet history requirements.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How much of the estimate appears on your bill?",
+        "For 2026–27, Salisbury estimates $25,984 in direct charges for a full-time Maryland resident with a double room and All Access dining. The $31,496 total budget also includes indirect expenses. File the FAFSA each year and use confirmed grants to estimate your bill before budgeting for books and internship travel.",
+        [
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Can one parking permit cover two family cars?",
+        "Salisbury allows students one vehicle per permit and requires a registered permit even for short visits. If your family alternates cars, ask Parking Services how to change the registration. Time the walk from your eligible lot to the fourth floor of the Academic Commons for a research appointment.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "How do you handle a gap in the record?",
+        "The University Writing Center’s peer consultants work with projects at any stage. Bring a photograph with an uncertain date and your draft caption. Ask the consultant to underline what sounds certain, then compare that reading with the evidence you can actually document from the collection.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How many hours would an internship take?",
+        "HIST 498 carries one to four credits at 30 hours on site per credit. Discuss options during the preceding semester. The Nabb Center is a typical campus placement. Students interested in an outside institution such as the Maryland State Archives apply independently before registering for credit.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Could you finish the research in one visit?",
+        "Ask staff how to locate a family name that appears under several spellings. Which business records have indexes? Can you request photographs and oral histories together, and what permission would you need to include images in a public presentation after leaving the reading room?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "163912": {
+    "name": "St. Mary's College of Maryland",
+    "route": "/colleges/maryland/st-mary-s-college-of-maryland/",
+    "description": "Plan a double major and one St. Mary’s Project, with environmental studies examples, transfer timing, Maryland resident costs and questions for both chairs.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Do double majors at St. Mary’s College of Maryland complete two St. Mary’s Projects?",
+    "answer": "No. Students may earn credit for only one eight-credit St. Mary’s Project. Work with both department chairs to determine how it meets each major’s capstone rules and whether a different senior experience is needed for the second major.",
+    "sources": [
+      [
+        "St. Mary’s Project planning and registration",
+        "https://www.smcm.edu/academics/capstone-experience/requirements-planning-registration/"
+      ],
+      [
+        "Environmental studies fieldwork and research",
+        "https://www.smcm.edu/program-environmental-studies/"
+      ],
+      [
+        "Transfer application and priority registration",
+        "https://www.smcm.edu/admissions/how-to-apply/transfer-students/"
+      ],
+      [
+        "2026–27 tuition and housing estimates",
+        "https://www.smcm.edu/businessoffice/students-parents/tuition-and-fees/"
+      ],
+      [
+        "Off-campus options and housing priority",
+        "https://www.smcm.edu/residencelife/housing/off-campus-housing/"
+      ],
+      [
+        "Writing and Speaking Center",
+        "https://www.smcm.edu/writingcenter/"
+      ],
+      [
+        "Environmental studies careers",
+        "https://www.smcm.edu/program-environmental-studies/careers-in-environmental-studies/"
+      ],
+      [
+        "Applying for financial assistance",
+        "https://www.smcm.edu/student-financial-assistance/how-to-apply/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could connect environmental studies with another major?",
+        "Environmental studies students can gather natural history data in wetlands, work on the campus farm or record community stories. Think of a question that needs two perspectives. For example, how do residents’ accounts of changes in a wetland compare with field observations? Ask both departments what evidence they would expect.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Why apply early as a transfer student?",
+        "St. Mary’s gives priority transfer applicants earlier access to course registration. That can matter if a field course must come before your proposed project. All eight project credits must be earned at St. Mary’s. Ask each chair to map the remaining courses against your transfer evaluation before your first registration appointment.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "What could a packed final year cost?",
+        "For 2026–27, the college estimates Maryland residents will pay $32,525 in direct charges with traditional housing and the Silver meal plan, or $16,350 as commuters. File the FAFSA and request an aid estimate for your living arrangement. Check for overload fees if adding project credits takes you above 19 in a semester.",
+        [
+          3,
+          7,
+          0
+        ]
+      ],
+      "daily": [
+        "Could a commute fit around fieldwork?",
+        "Residence Life lists several Lexington Park apartments more than five miles from campus. Test the trip for an early field session and a later mentor meeting. Returning students already living on campus have priority in fall housing selection, so ask about availability before assuming you can move back for senior year.",
+        [
+          4,
+          1
+        ]
+      ],
+      "support": [
+        "How do you explain the project to two audiences?",
+        "Peer tutors at the Writing and Speaking Center help with planning and revision. Bring a short account of your proposed research and explain it without slides. Ask the listener where a technical term needs a definition and whether the connection between your two fields comes through clearly.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Would you prefer conservation work or public education?",
+        "Environmental studies graduates work as naturalists, educators and resource managers. Compare a field placement with a public program internship. Ask which would let you create a useful work sample, such as a habitat report for land managers or a short interpretive talk for visitors.",
+        [
+          6,
+          1
+        ]
+      ],
+      "visit": [
+        "What should both chairs confirm before registration?",
+        "Bring a draft plan with the first four credits under course 493 and the second four under 494. Which department approves the proposal? Who signs as mentor? Ask each chair to identify any separate senior requirement and check departmental deadlines before submitting the signed registration form.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "164216": {
+    "name": "Washington College",
+    "route": "/colleges/maryland/washington-college/",
+    "description": "Fit Washington College’s Chesapeake Semester into a four-year plan, including the regional studies minor, extra travel charges and fall absences from Chestertown.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I take the Chesapeake Semester if I’m majoring outside environmental science?",
+    "answer": "Yes. Washington College welcomes rising sophomores, juniors and seniors from any major, with no prerequisites. Reserve a full fall for four courses and frequent travel. One more approved elective completes the Chesapeake Regional Studies minor.",
+    "sources": [
+      [
+        "Chesapeake Semester courses, travel and expenses",
+        "https://www.washcoll.edu/learn-by-doing/ces/chesapeake-semester.php"
+      ],
+      [
+        "Center for Environment and Society internships",
+        "https://www.washcoll.edu/learn-by-doing/ces/"
+      ],
+      [
+        "First-year application requirements",
+        "https://www.washcoll.edu/admissions/apply/Freshman/index.php"
+      ],
+      [
+        "Maryland Tuition Commitment eligibility",
+        "https://www.washcoll.edu/financial-aid/tuition-commitment.php"
+      ],
+      [
+        "Residence requirements and exemptions",
+        "https://www.washcoll.edu/campus-community/housing-and-dining/residency-requirements-current-students.php"
+      ],
+      [
+        "Writing Center consultations",
+        "https://www.washcoll.edu/offices/writing-center/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would replace my usual fall classes?",
+        "The 16-credit Chesapeake Semester combines study of the bay’s ecology, history and culture. A morning collecting observations in a marsh might feed into both a science exercise and an essay. Check your major’s required fall courses early, especially any offered once a year that you need before a spring class.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "When can I start planning for the program?",
+        "For college admission, submit the application, official high school transcripts, a counselor recommendation and either SAT or ACT scores or the test-optional form. During freshman year, contact Chesapeake Semester staff about a future fall. Groups typically include eight to twelve students, so ask how and when participants are chosen.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Would tuition assistance cover the field semester?",
+        "Eligible Maryland residents can explore Washington College’s Tuition Commitment. Ask the aid office to check family income, application timing and full-time enrollment. Get a separate estimate for Chesapeake Semester fees, which cover expenses such as boat trips, lodging and travel. Budget for personal gear, books and field guides too.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "How often would I be away from Chestertown?",
+        "Full-time students generally live on campus. During the field semester some journeys last ten to twelve days, while other trips end back on campus that evening. Before agreeing to weekly paid shifts or a team schedule, show the travel calendar to the person who would need to arrange coverage.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help turn field notes into a paper?",
+        "Peer consultants at the Writing Center in Goldstein 106 work with students across majors and can also help with presentations. Reserve a session between trips. Bring a page of observations and ask which details support your argument and which still need outside evidence.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Could I return to the watershed for paid work?",
+        "The Center for Environment and Society offers paid internships with its own staff and external partners. Ask about positions that build on a field assignment you enjoyed. E&S Fellows workshops and guest speakers can help you compare environmental careers before choosing where to apply.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "What equipment should I see before committing?",
+        "Ask program staff to show you a recent packing list. Washington College supplies tents and stoves, but students need a suitable sleeping bag and waterproof clothing. Which items could you borrow, and what would you need to carry on a typical overnight journey?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "164270": {
+    "name": "McDaniel College",
+    "route": "/colleges/maryland/mcdaniel-college/",
+    "description": "Plan McDaniel College’s first January in Westminster, compare later travel fees and use My Design to connect a major with a possible internship.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Should I budget for a study tour in my first January at McDaniel?",
+    "answer": "Start with My Design, the required first-year course. Its tuition, room and board are part of fall costs. A later three-week January Term can include a faculty-led trip, with separate fees for travel courses.",
+    "sources": [
+      [
+        "January Term, My Design and past travel courses",
+        "https://www.mcdaniel.edu/academics/special-academic-opportunities/january-term-courses"
+      ],
+      [
+        "First-year application and transcripts",
+        "https://www.mcdaniel.edu/admissions-cost/undergraduate-admissions/first-year-student-admissions"
+      ],
+      [
+        "2027–28 tuition, fees and merit awards",
+        "https://www.mcdaniel.edu/admissions-cost/cost-financial-aid/undergraduate-tuition-fees"
+      ],
+      [
+        "Residential rules and upperclass options",
+        "https://www.mcdaniel.edu/student-life/living-campus/housing/explore-upperclass-housing"
+      ],
+      [
+        "Center for Experience and Opportunity internships",
+        "https://www.mcdaniel.edu/mcdaniel-commitment/my-career"
+      ],
+      [
+        "Academic advising, peer mentors and accessibility",
+        "https://www.mcdaniel.edu/academics/student-success-support"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How could I use January to choose a major?",
+        "My Design asks you to consider your strengths and what you want from McDaniel. Bring two possible directions and one experience that could help you choose. Past January courses have taken students to a mathematics conference and into tropical marine biology. Check which topics will actually run during your later years.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Do I need to order an official transcript right away?",
+        "McDaniel accepts an unofficial high school transcript for initial review and needs an official one after graduation before enrollment. Choose either the free McDaniel application or Common Application. The college leaves test scores up to you and uses your admission materials to consider you for merit scholarships.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How much room is there for travel?",
+        "For 2027–28, McDaniel lists annual tuition of $56,500, a standard double at $7,600 and the Gold meal plan at $7,500. Include the comprehensive fee and subtract confirmed grants and scholarships. Before choosing a later off-campus January course, ask for its full travel price and the deadline for a deposit.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Would I need a room in Westminster?",
+        "McDaniel generally requires students to live on campus through junior year, with exceptions for those living with parents or older than 25. Commuters should check the daily hours of My Design. A concentrated three-week schedule may require very different arrangements from a fall timetable with days off.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Who can help me organize a short term?",
+        "Ask a first-year peer mentor what they wish they had finished before winter break. A faculty adviser can review where a future January course fits in your degree. For disability accommodations, take the proposed itinerary to Student Accessibility and Support Services early enough to discuss arrangements for each location.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How do I take a January interest further?",
+        "The Center for Experience and Opportunity connects students with internships through fairs and advising. McDaniel lists the Maryland Science Center among past internship sites. If a science course sparks an interest in public education, ask what experience would help you compete for a role working with visitors.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask a tour leader?",
+        "Request a day from a recent January itinerary. How much time went to travel, supervised activities and independent assignments? Which expenses fell outside the course fee? Ask a student how they turned the experience into a spring project or a conversation at an internship fair.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "164313": {
+    "name": "Wor-Wic Community College",
+    "route": "/colleges/maryland/wor-wic-community-college/",
+    "description": "Compare Wor-Wic’s Class A, Class B, bridge and refresher driver courses in Salisbury, including placement, county pricing and training grants.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does Wor-Wic decide which truck driving course an experienced driver needs?",
+    "answer": "The transportation department interviews drivers and considers verifiable commercial driving experience before placing them in an upgrade or refresher course. Call Continuing Education for an assessment and ask what records to bring from previous employers.",
+    "sources": [
+      [
+        "Truck driver assessment and application",
+        "https://worwic.edu/programs-courses/non-credit-courses/transportation/truck-driver/"
+      ],
+      [
+        "Noncredit registration in Fulton-Owen Hall",
+        "https://worwic.edu/apply-register/register-for-non-credit-courses/"
+      ],
+      [
+        "Noncredit financial assistance and scholarships",
+        "https://www.worwic.edu/Pay-For-College/Paying-for-Non-Credit-Courses/Financial-Assistance/"
+      ],
+      [
+        "Salisbury campus map and driving directions",
+        "https://www.worwic.edu/wp-content/uploads/2023CampusMapDirections021323.pdf#page=1"
+      ],
+      [
+        "Career Services job bank and résumé review",
+        "https://worwic.edu/services-support/career-services/employment-and-internship-opportunities/"
+      ],
+      [
+        "Truck driver course hours, costs and payment resources",
+        "https://worwic.edu/wp-content/uploads/CDL-Student-Information-guide.pdf"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Do I need a full Class A course?",
+        "Wor-Wic offers a bridge for Class B license holders seeking Class A and refresher training for current or former drivers. Its guide lists shorter options of 20, 40 and 80 hours. Tell the department what you’ve driven, how recently and what license your intended employer requires before choosing a course.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Does ordinary noncredit registration reserve a driving seat?",
+        "Use the truck driver page’s dedicated application for the next available class. Continuing Education follows up by phone and email after processing it. Read the student information guide and ask when to complete the required DOT drug screen. For in-person registration help, visit Fulton-Owen Hall, room 102.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How much would an upgrade save?",
+        "In December 2026, Wor-Wic’s guide listed a $4,775 base cost for Class A and $2,500 for the 80-hour upgrade for Wicomico, Worcester and Somerset residents. Other counties pay more. Once staff confirms placement, ask whether that exact course qualifies for a noncredit scholarship or American Job Center grant.",
+        [
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Could I keep my weekday job?",
+        "The standard Class A schedule in the December 2026 guide runs Monday through Thursday from 7 a.m. to 5:30 p.m. for eight weeks. Time the drive to Route 50 and Walston Switch Road in Salisbury. Confirm the reporting point for range days before negotiating a temporary shift change.",
+        [
+          5,
+          3
+        ]
+      ],
+      "support": [
+        "Who handles accommodations during training?",
+        "The driving guide directs students to Disability Services and offers alternative formats, including large print and audio. Contact the office before the class begins to discuss the classroom, simulation and driving portions separately. Ask which arrangements need advance coordination with transportation faculty.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I compare local and long-distance jobs?",
+        "Career Services offers the College Central Network job bank and résumé feedback. Ask how a noncredit student activates access. Compare a local route with an overnight opening and note each employer’s experience requirements. Request feedback on how to document your previous driving responsibilities accurately.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "What if my employer offers to pay?",
+        "Bring the proposed course and start date to Continuing Education. Wor-Wic accepts employer sponsorship and describes an authorization letter for direct billing. Which costs will the company approve? If the assessment changes your course length, will payroll need to issue a new letter before registration?",
+        [
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "164465": {
+    "name": "Amherst College",
+    "route": "/colleges/massachusetts/amherst-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Plan an Amherst College schedule across Five College campuses, including interchange registration, bus routes, transfer aid and shared academic programs.",
+    "question": "Can I take an Amherst class without transferring from another Five College campus?",
+    "answer": "Yes. Start the interchange request through your home institution. Amherst registers you after it receives the request, and course access in Moodle follows registration. Check whether a limited class still needs first-day confirmation.",
+    "sources": [
+      [
+        "Registration for visiting Five College students",
+        "https://www.amherst.edu/academiclife/registrar/fivecolleges/fc_students"
+      ],
+      [
+        "Transfer admissions and Loeb Center support",
+        "https://www.amherst.edu/admission/"
+      ],
+      [
+        "Financial aid application categories",
+        "https://www.amherst.edu/offices/financialaid"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://www.amherst.edu/offices/student-affairs/accessibility-services"
+      ],
+      [
+        "Five College bus and registration policies",
+        "https://www.amherst.edu/academiclife/registrar/fivecolleges/General"
+      ],
+      [
+        "Shared majors and certificate programs",
+        "https://www.amherst.edu/academiclife/fivecollege"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "When does a course elsewhere make sense?",
+        "The Five College Consortium offers shared majors and specialized certificates alongside individual courses. Pick a subject you would like to pursue beyond one semester. Ask an Amherst adviser which requirements you can complete locally and how often you would need to travel elsewhere for the remaining classes.",
+        [
+          5
+        ]
+      ],
+      "admission": [
+        "Am I an interchange or transfer applicant?",
+        "If you’re staying enrolled at a partner college and seeking one Amherst class, use your home registration process. If you intend to move your degree studies to Amherst, review the transfer application and its financial aid calendar. Have an adviser explain how each choice affects your existing credits.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How would I budget for a full transfer?",
+        "Amherst says it meets transfer students’ calculated need in full and includes grants, scholarships and student employment in its offers. Separate employment earnings from amounts credited toward your bill. Compare the remaining family contribution with your current college’s costs before deciding whether to change institutions for academic access.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Could I make it back for my next class?",
+        "The B43 connects Amherst and Smith, with free semester rides for students carrying valid Five College identification. Try the trip between actual classrooms. Schedules change during exams and reading days, and visiting Five College students cannot rely on daytime campus parking at Amherst.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "How do support arrangements travel with me?",
+        "Amherst’s Student Accessibility Services invites students to discuss individual needs in a meeting. Contact your home office and the host campus while planning your schedule. Ask who handles accommodation notices, where an exam would take place and how to manage a room change between two campuses.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "What can I build from courses at two colleges?",
+        "Amherst students can work with the Loeb Center on internship and interview preparation from their first year. Bring a project from a shared certificate course. Ask how to explain your contribution to an employer unfamiliar with the consortium and which instructor might be a useful reference.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "What if I lose my place during the first week?",
+        "Ask how a visiting student finds out whether a tentative seat in a limited course becomes final. Amherst directs students still on the list to attend the first meeting. Which home-campus alternative could you keep available until the instructor confirms the roster?",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "164580": {
+    "name": "Babson College",
+    "route": "/colleges/massachusetts/babson-college/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Explore Babson College’s student-run businesses, how venture funding works and what to ask about team schedules, personal costs and internships in Wellesley.",
+    "question": "Do Babson students have to fund their own FME business?",
+    "answer": "Babson provides the venture funding. Student teams develop and operate a business as part of the full-year course. They also coordinate a charitable project supported by profits from the venture.",
+    "sources": [
+      [
+        "FME1001 course requirements and team funding",
+        "https://undergraduatecatalog.babson.edu/babson-college/fme1001"
+      ],
+      [
+        "Undergraduate application process",
+        "https://www.babson.edu/undergraduate/admission/"
+      ],
+      [
+        "Undergraduate aid and net price calculator",
+        "https://www.babson.edu/tuition-and-financial-aid/"
+      ],
+      [
+        "Accessibility Services registration",
+        "https://www.babson.edu/health-and-wellness/advising-and-support/accessibility-services/"
+      ],
+      [
+        "Undergraduate internships and career advising",
+        "https://www.babson.edu/undergraduate/outcomes/resources/internships-and-professional-opportunities/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What will I do if I’m more interested in data than sales?",
+        "The FME catalog includes accounting, operations and information systems alongside management. Teams use tools such as spreadsheets and databases to run a business. Ask how students divide responsibility for tracking orders, managing inventory and explaining results, and whether you could try another function during the second semester.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Where should a transfer student start?",
+        "Babson uses the Common Application for both first-year and transfer applicants. Bring earlier business course descriptions to an adviser and ask how Babson evaluates them against its introductory sequence. The FME1001 listing names FME1000 and ACC1000, so confirm which courses you would take together and when you could join a team.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How much will my family have to cover?",
+        "Use Babson’s net price calculator to estimate your own tuition and living costs. Compare need-based grants and scholarships with the remaining cash you would need each term. Keep the college’s business funding separate from your household budget and ask how teams handle purchases and reimbursements.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "When will the whole team be together?",
+        "A full-year project means arranging group work around two semesters of changing schedules. On a Wellesley visit, try the walk from a possible residence hall or commuter parking area to a meeting space. Ask current students when their group handled orders and whether shifts extended past dinner.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "How do accommodations work for a group project?",
+        "Students can submit an application and documentation through Babson’s AIM portal and complete an intake interview with Accessibility Services. Explain how meetings, presentations and individual assignments fit together. Ask who coordinates approved arrangements with faculty before the team begins assigning responsibilities for the year.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Could my FME work lead to an internship?",
+        "Internships are optional at Babson. Take a specific business decision to a one-on-one appointment with the Hoffman Family Undergraduate Center for Career Development. Practice explaining what information you had, what you recommended and how the result affected your team. Use that example to explore roles beyond sales.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "What happens if sales disappoint?",
+        "Ask a team how it chose a charitable project before knowing the final profit. What did the students promise their partner, and how did they adjust expenses when demand changed? Ask an instructor how individual contributions to financial decisions and community work are evaluated.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "164739": {
+    "name": "Bentley University",
+    "route": "/colleges/massachusetts/bentley-university/",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "description": "Find Bentley University’s Bloomberg terminals in Waltham, compare finance lab support and software certifications, and plan transfer records and aid appointments.",
+    "question": "Where can I learn to use a Bloomberg terminal at Bentley University?",
+    "answer": "Head to the Hughey Center’s Trading Room in suite 226 of the Smith Academic Technology Center. Analysts help students use the software during business hours. Ask about open workstations before scheduling time for a project.",
+    "sources": [
+      [
+        "Hughey Center for Financial Services",
+        "https://www.bentley.edu/centers/trading-room"
+      ],
+      [
+        "Transfer application and records",
+        "https://www.bentley.edu/undergraduate/apply/transfer-applicant"
+      ],
+      [
+        "Financial assistance and counselor appointments",
+        "https://www.bentley.edu/offices/student-financial-services/financial-assistance"
+      ],
+      [
+        "Trading Room location, terminals and analysts",
+        "https://www.bentley.edu/centers/trading-room/resources"
+      ],
+      [
+        "Financial software certifications",
+        "https://www.bentley.edu/centers/trading-room/certification-programs"
+      ],
+      [
+        "Learning labs and finance tutoring",
+        "https://www.bentley.edu/academics/learning-labs"
+      ],
+      [
+        "Undergraduate tours and visits",
+        "https://www.bentley.edu/undergraduate"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What could I investigate in the Trading Room?",
+        "Bloomberg combines company accounts, industry information and historical data with market updates. Pick two firms in the same industry and explore how each reports its results. A project comparing those reports could help you decide whether you enjoy corporate finance, data analysis or following markets as news breaks.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Which records should I request before transferring?",
+        "Bentley accepts transfer applications through the Common App. Arrange for every college you attended to submit official transcripts directly, and request the separate Transfer College Report from your institution. Bring prior accounting and statistics syllabi to advising so you can ask how soon you might enter a finance course with lab work.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Can I compare costs without another trip to Waltham?",
+        "Student Financial Services offers virtual as well as in-person appointments through your assigned counselor. Bring two estimates covering campus housing and commuting. Ask which aid documents remain outstanding and how a change in the number of semesters you need after transfer could affect your total borrowing.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Where should I leave a gap in my schedule?",
+        "Walk from your likely bus stop, parking area or residence hall to Smith 226 during a campus visit. The room has 24 Bloomberg terminals. Check when classes use the space and whether you could get help during the same period you plan to work independently.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Who can help when the numbers look wrong?",
+        "Trading Room analysts can help with software setup and research. If you can retrieve the figures but need help understanding the underlying accounting or finance concept, try Bentley’s LEAF learning lab. Bring the assignment and a small example so a tutor can see where your reasoning changed.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "Can I train on the software outside a finance class?",
+        "The Hughey Center offers Bloomberg and Morningstar certification opportunities to enrolled students. Ask which program best matches the research you want to do. Pair the credential with a short account of how you checked a data source, resolved a discrepancy and communicated the result to someone unfamiliar with the software.",
+        [
+          4,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I ask a Trading Room analyst?",
+        "Could you show me how a beginner finds a company report and checks the date behind a figure? Which parts of that assignment could I finish away from Smith? Ask how students reserve time when several courses have research projects due in the same week.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "164748": {
+    "name": "Berklee College of Music",
+    "route": "/colleges/massachusetts/berklee-college-of-music/",
+    "description": "Prepare a live Berklee audition, compare bachelor’s routes and plan Boston rehearsal travel, housing, financial aid and career advising.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Where can I practice the improvisation and sight-reading portions of a Berklee audition?",
+    "answer": "Berklee College of Music publishes audio tracks and lead sheets for audition practice. Look for materials in the voicing and key that suit your instrument, then try an unfamiliar style so you practice both reading and responding to what you hear.",
+    "sources": [
+      [
+        "Practice recordings and lead sheets",
+        "https://college.berklee.edu/admissions-and-financial-aid/undergraduate-admissions/audition-and-interview-process/practice-exercises"
+      ],
+      [
+        "Live audition guidelines",
+        "https://college.berklee.edu/admissions-and-financial-aid/undergraduate-admissions/audition-and-interview-process/audition-guidelines"
+      ],
+      [
+        "Undergraduate application and merit review",
+        "https://college.berklee.edu/admissions-and-financial-aid/undergraduate-admissions/how-apply-berklee-college-music"
+      ],
+      [
+        "Need-based aid forms",
+        "https://www.berklee.edu/student-financial-services/financial-aid"
+      ],
+      [
+        "Boston housing and residential education",
+        "https://www.berklee.edu/life-berklee/housing-and-residential-education"
+      ],
+      [
+        "Accessibility Resources for Students",
+        "https://www.berklee.edu/accessibility-resources"
+      ],
+      [
+        "Berklee Career Center",
+        "https://www.berklee.edu/life-berklee/student-services-and-support/career-center"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Does every bachelor’s applicant audition?",
+        "Berklee uses a live audition for the Bachelor of Music and exempts Bachelor of Arts applicants from that step. For the music degree, plan to demonstrate ear training, sight-reading and improvisation alongside your prepared performance. Ask how often you would use those skills in your intended major.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which piece should I prepare?",
+        "Choose a three- to five-minute piece you can play live on the primary instrument listed on your application. Berklee welcomes different styles. Time a complete run and listen for what comes through clearly on the first take. Check the application checklist separately for supplemental materials and interview instructions. If you play several instruments, check that your application names the one you plan to perform on.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Do scholarships require a second application?",
+        "Berklee automatically considers applicants for merit scholarships. Need-based aid uses separate paperwork. Check which forms apply to you, including the FAFSA for federal funds and the CSS Profile for institutional assistance. When comparing offers, leave room for instrument upkeep and trips across Boston.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How close should I live to rehearsal?",
+        "Berklee’s campus housing is in Back Bay. Compare the walk from a residence hall with the full journey from an apartment you could afford. Try the route carrying your instrument and check how you would get home if a rehearsal ran later than expected.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Who can help with an accessible music setup?",
+        "Contact Accessibility Resources for Students to discuss accommodations. Describe how you read a score, follow spoken directions and handle your instrument. Ask how to request support for the admission audition and which arrangements to revisit before starting ensemble classes.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How can I turn a performance into a work sample?",
+        "The Career Center offers advising, drop-in help and networking events. Bring a short recording and describe the kind of work you want. Ask which excerpt would make sense for a live band audition and what a studio collaborator would want to hear instead.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "How should I use the practice tracks?",
+        "Berklee suggests choosing a track without your own instrument on it. Ask a student ambassador how they practiced entering at the right moment and recovering after a missed measure. Which exercise most closely resembled the pace of their first ensemble rehearsal?",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "164775": {
+    "name": "Berkshire Community College",
+    "route": "/colleges/massachusetts/berkshire-community-college/",
+    "description": "Compare business degrees at Berkshire Community College and plan the West Street bus commute, Massachusetts tuition aid and Pittsfield internships.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "Can I reach Berkshire Community College’s West Street campus by bus from downtown Pittsfield?",
+    "answer": "Yes. Berkshire Regional Transit Authority buses connect downtown Pittsfield with the college’s main campus on West Street. BCC describes hourly arrivals and links to the weekly schedule. To check your return trip after class, choose your route and stop in RouteShout or call BRTA at 413-499-2782.",
+    "sources": [
+      [
+        "West Street campus bus directions",
+        "https://www.berkshirecc.edu/about-bcc/map-directions-transportation/"
+      ],
+      [
+        "Business degrees and entrepreneurship certificate",
+        "https://berkshirecc.edu/academics/programs-and-classes/business/index.php"
+      ],
+      [
+        "Official admission documents",
+        "https://www.berkshirecc.edu/admission-and-aid/admission-process/index.php"
+      ],
+      [
+        "Aid appointments and free community college",
+        "https://www.berkshirecc.edu/admission-and-aid/financial-aid/index.php"
+      ],
+      [
+        "Academic advising and coaching",
+        "https://www.berkshirecc.edu/student-engagement/support.php"
+      ],
+      [
+        "Pittsfield internship eligibility",
+        "https://www.berkshirecc.edu/student-engagement/career-services-and-experiential-learning/internships.php"
+      ],
+      [
+        "Business Careers AS curriculum",
+        "https://www.berkshirecc.edu/academics/programs-and-classes/business/business-careers-as-degree.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which business credential fits my plans?",
+        "BCC designed the Business Administration AA for students continuing toward a bachelor’s degree. The Business Careers AS focuses on employment after graduation. If starting a company is the immediate goal, compare the Entrepreneurship certificate with the AS courses in marketing, accounting and business law.",
+        [
+          1,
+          6
+        ]
+      ],
+      "admission": [
+        "Can I send my own transcript?",
+        "Have the issuing school send official records directly to BCC. A final high school transcript should include senior grades and graduation date. Other routes include an official equivalency score report or official transcripts showing at least 60 credits from a regionally accredited college. Check admission separately from transfer credit.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Could state aid cover my books?",
+        "BCC describes tuition and fee coverage for qualifying Massachusetts residents without a bachelor’s degree. Only some students receive a book and supply allowance. File the FAFSA and book a virtual financial aid appointment to check eligibility before deciding how many work hours you can give up.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can I get from a morning class to my shift?",
+        "BCC reports hourly bus arrivals from downtown Pittsfield. Look up the trip in both directions for the weekday you expect to attend. Time the walk between your last classroom and the stop, then check when the next bus leaves if a group presentation runs late. Save that departure as a backup for exam week.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "What should I bring to academic coaching?",
+        "BCC offers advising and coaching to help clarify academic and career goals. Bring a job listing and the degree requirements from a possible transfer school. Ask which first-semester business classes keep both options open and which choice would commit you to a different sequence.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Can I complete a local internship alongside classes?",
+        "BCC’s Pittsfield internship program requires city residency and typically involves 10 to 15 hours per week for about a semester. The stipend follows completion. Map travel to the employer and ask how you could cover transportation costs before that payment arrives.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What would make the visit useful?",
+        "Ask a business instructor to show you an assignment involving a real operating decision. Would you analyze sales, prepare a budget or recommend a marketing change? Ask Career Services which local employers use those skills and whether you could reach their offices from campus by bus.",
+        [
+          6,
+          5,
+          0
+        ]
+      ]
+    }
+  },
+  "164872": {
+    "name": "Boston Architectural College",
+    "route": "/colleges/massachusetts/boston-architectural-college/",
+    "description": "Compare Boston Architectural College Practice milestones, creative samples and tuition, then test the commute between a design firm and Newbury Street.",
+    "status": "complete",
+    "checked": "2026-12-13",
+    "question": "How does Boston Architectural College assess professional practice alongside studio coursework?",
+    "answer": "Architecture, interior architecture and landscape architecture students track Practice hours and meet individually with licensed design professionals for periodic assessments. Plan for both pieces when discussing how a job or project will fit your program.",
+    "sources": [
+      [
+        "Practice milestones and prior experience",
+        "https://the-bac.edu/study-career-combined/practice-learn-through-experience/requirements"
+      ],
+      [
+        "Degree requirements by entry year",
+        "https://the-bac.edu/info-for/current-students/academic-support/advising-services/degree-requirement"
+      ],
+      [
+        "Undergraduate creative sample and portfolio rules",
+        "https://the-bac.edu/how-to-apply/how-to-apply-undergraduate"
+      ],
+      [
+        "Undergraduate cost of attendance for 2026–27",
+        "https://the-bac.edu/cost-of-attendance"
+      ],
+      [
+        "Accessibility and accommodation requests",
+        "https://the-bac.edu/compliance/accessibility"
+      ],
+      [
+        "Practice Department career advising and events",
+        "https://the-bac.edu/study-career-combined/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How many professional hours should I plan for?",
+        "The BAC’s Practice chart lists 3,000 hours by graduation for the Bachelor of Architecture and 900 for the bachelor’s programs in interior architecture and landscape architecture. Use the curriculum for your entry year to mark portfolio reviews on a calendar. Work backward from each review to estimate the weekly commitment.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Do I need a finished design portfolio?",
+        "The undergraduate application accepts a creative sample, which might be photography, creative writing or music. The online Bachelor of Science in Architecture requires a portfolio. If you choose a single work, select one whose development you can explain from your first idea through revision.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Would taking fewer classes save money?",
+        "For 2026–27 the BAC lists undergraduate tuition of $15,561 per term for 12–18 credits and $1,486 per credit below 12. At those rates, 11 credits cost $16,346. Ask Financial Aid how changing course load would affect your award and check whether another term would be necessary.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Can I get from a design office to studio?",
+        "Use 320 Newbury Street as a starting point for a campus visit. Try the trip from a prospective employer at the time you would leave work. Compare housing near the office with housing near campus, accounting for days you need to carry models or pick up supplies.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "How should I prepare for studio accommodations?",
+        "The BAC encourages early contact with the Disability Services Coordinator. Distance students can arrange an alternative to delivering documents in person. Describe studio critiques, presentations and portfolio reviews when you meet so the coordinator can consider the different ways you will demonstrate your work.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Where could I get feedback before approaching firms?",
+        "Career Services offers portfolio preparation workshops and a Practice Networks career fair with individual conversations and feedback. Bring a project that shows how you responded to critique. Ask a designer which drawings explain your contribution clearly and which leave the division of work on a team ambiguous.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Could earlier employment count toward Practice?",
+        "Bachelor and Master of Architecture students can petition to transfer up to 1,500 prior Practice hours. Bring a job description and project list to the department. Which hours could count, what proof would a supervisor need to supply, and where would your first assessment fall?",
+        [
+          0
+        ]
+      ]
+    }
+  }
+}
