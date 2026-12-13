@@ -1,0 +1,944 @@
+{
+  "436818": {
+    "name": "University of Connecticut-Waterbury Campus",
+    "route": "/colleges/connecticut/university-of-connecticut-waterbury-campus/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Waterbury undergraduate programs",
+        "https://waterbury.uconn.edu/academics/undergraduate/"
+      ],
+      [
+        "Regional campus applicants",
+        "https://admissions.uconn.edu/apply/regional-campus-applicants/"
+      ],
+      [
+        "UConn 2026–27 cost of attendance",
+        "https://financialaid.uconn.edu/cost/"
+      ],
+      [
+        "Waterbury academic resources and student services",
+        "https://waterbury.uconn.edu/academics/resources-services/"
+      ],
+      [
+        "Waterbury academics and community experience",
+        "https://waterbury.uconn.edu/academics/"
+      ],
+      [
+        "Waterbury Urban and Community Studies",
+        "https://waterbury.uconn.edu/academics/undergraduate/urban-and-community-studies/"
+      ],
+      [
+        "Waterbury advising FAQ",
+        "https://studentservices.waterbury.uconn.edu/blank/advisingfaq/"
+      ],
+      [
+        "UConn campus-change financial-aid guidance",
+        "https://financialaid.uconn.edu/impact-to-coa/"
+      ]
+    ],
+    "question": "Who is UConn Waterbury best suited for?",
+    "answer": "UConn Waterbury is best suited to a student who wants a smaller downtown campus, expects to commute, and will deliberately use the Greater Waterbury community for internships or service. Fit depends on whether the intended major can be completed there or requires a later move to Storrs, and on building a realistic transportation and living budget.",
+    "description": "A practical guide to UConn Waterbury covering complete and start-here majors, regional-campus admission, commuter costs, advising, internships, support, and campus visits.",
+    "sections": {
+      "path": [
+        "Separate Waterbury degrees from start-here options",
+        "Waterbury lists several programs that can be completed at the campus, while students in many other UConn majors begin regionally and later transition to Storrs. Business Administration and Waterbury Business Undecided carry particular campus-change limits unless the student declares or enters another major. Compare the catalog plan for the intended degree with the Waterbury program list, then mark which semesters and courses require another campus before choosing the convenience of a local start.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply to the campus you intend to attend",
+        "The regional-campus application follows UConn’s first-year or transfer process, with a May 1 fall deadline listed for regional first-year and transfer applicants. UConn says students in start-here majors usually transition after about 54 credits, but that is a planning guide rather than permission to change automatically. Ask Admissions how the offer identifies Waterbury, whether the selected major is complete there, and what academic steps govern any later campus move.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the commute as part of attendance",
+        "UConn’s 2026–27 regional-campus estimate separates tuition and average regional fees from books, transportation and personal expenses, and assumes a typical dependent regional student lives with parents. Replace that assumption with the student’s actual arrangement. Add parking or transit, meals between classes and travel to another campus when required. If housing status or campus changes, notify Financial Aid because UConn recalculates cost of attendance and the aid offer may change.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "Test a downtown Waterbury school day",
+        "The campus emphasizes internships, service opportunities and job shadowing in Greater Waterbury. On a visit, arrive the way the student expects to commute, walk from the entrance to likely classrooms and the library, and identify a quiet place for a long gap between courses. Ask whether required classes for the intended major are offered at workable times and how students reach an internship without missing the return ride or an evening responsibility.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Know where regional-campus help begins",
+        "Waterbury’s resources page connects students to advising, the library, career readiness, accessibility coordination and Student Services. Begin an accommodation request with the campus coordinator before the semester rather than asking an instructor to arrange one informally. An undecided student should schedule advising through Nexus, bring two possible degree maps, and ask which first-year courses preserve both options without delaying prerequisites or a later campus transition.",
+        [
+          3,
+          6
+        ]
+      ],
+      "career": [
+        "Use Waterbury as a community laboratory",
+        "Urban and Community Studies explicitly combines qualitative, quantitative, archival, geographic-information-system and survey methods with interests such as public health and community organizing. Students in other majors can still use Waterbury’s local internship, service and job-shadowing connections. Ask the career team for one placement tied to the intended field, then identify the skill and work sample it could produce instead of treating any internship as equally useful.",
+        [
+          5,
+          4,
+          3
+        ]
+      ],
+      "visit": [
+        "Leave with a campus-by-campus degree map",
+        "Bring the proposed major requirements, a draft weekly schedule and the regional cost categories. Ask an advisor which courses can be completed in Waterbury, when any transition would occur, how often the needed classes run, and whether the student can stay through graduation in the selected program. Then test the commute, locate accessibility and career contacts, and ask a current student how clubs, work and internships fit around a commuter timetable.",
+        [
+          0,
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "436827": {
+    "name": "University of Connecticut-Avery Point",
+    "route": "/colleges/connecticut/university-of-connecticut-avery-point/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Avery Point Marine Sciences",
+        "https://averypoint.uconn.edu/academics/undergraduate/marine-sciences/"
+      ],
+      [
+        "Regional campus applicants",
+        "https://admissions.uconn.edu/apply/regional-campus-applicants/"
+      ],
+      [
+        "UConn 2026–27 cost of attendance",
+        "https://financialaid.uconn.edu/cost/"
+      ],
+      [
+        "Avery Point facilities",
+        "https://averypoint.uconn.edu/about/our-facilities/"
+      ],
+      [
+        "Avery Point academic resources",
+        "https://averypoint.uconn.edu/academics/resources-services/"
+      ],
+      [
+        "Avery Point student services",
+        "https://averypoint.uconn.edu/student-services/"
+      ],
+      [
+        "Avery Point academic advising",
+        "https://averypoint.uconn.edu/academics/resources-services/academic-advising/"
+      ],
+      [
+        "UConn campus-change cost guidance",
+        "https://financialaid.uconn.edu/impact-to-coa/"
+      ]
+    ],
+    "question": "Who is UConn Avery Point best suited for?",
+    "answer": "UConn Avery Point is best suited to a student who wants a small coastal campus and will use its marine laboratories, shoreline fieldwork, library collection, or regional community as part of the education. A family should confirm whether the intended degree stays at Avery Point or later moves to Storrs, then budget for commuting and any campus change.",
+    "description": "A practical guide to UConn Avery Point covering marine science, regional admission, commuter costs, coastal facilities, advising, career preparation, and visit questions.",
+    "sections": {
+      "path": [
+        "Test the marine-science work, not only the shoreline",
+        "Avery Point’s Marine Sciences major integrates biological, chemical, geological and physical marine science. The program describes field experience beginning in the first semester, upper-level specialization and independent research with faculty. Read two course descriptions and one faculty research page before visiting. Ask what beginners measure or collect in nearby habitats, which quantitative skills arrive earliest, and how often weather or vessel schedules change the planned work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Know whether Avery Point is the destination or the starting campus",
+        "UConn’s regional application mirrors its first-year and transfer processes and lists May 1 as the regional-campus fall deadline. Students may begin many UConn majors regionally and transition after roughly 54 credits, while Marine Sciences is among the programs that can require coursework across campuses. Ask Admissions to identify the admitted campus and major, then have advising map any required Storrs semester before accepting the offer.",
+        [
+          1,
+          0,
+          7
+        ]
+      ],
+      "cost": [
+        "Build a coastal commuter budget",
+        "The 2026–27 regional-campus cost table separates tuition and regional fees from books, transportation and personal costs and generally assumes a dependent student lives with parents. Add the actual trip to Groton, meals during laboratory days, field clothing and any major-specific supplies. If the degree later requires a different campus or housing arrangement, UConn says the cost of attendance and possibly the financial-aid offer are recalculated, so price both stages.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "Walk the facilities used by the intended program",
+        "The Academic Building includes classrooms, the bookstore and auditorium, while the Marine Sciences Building supports the marine programs. The library holds both a general collection and marine and coastal science materials, and the Community Professional Building includes classrooms, Student Support Services and program space. Follow a likely class sequence across these buildings, check the parking-to-lab walk, and ask where commuters work between an early lecture and afternoon field session.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Connect advising with the campus resource network",
+        "Avery Point Student Services handles academic standing, major or advisor changes, orientation, personal issues and withdrawals while linking students to career, disability, first-generation and wellness resources. Advising emphasizes academic, social and career development. Bring the intended major plan to a first meeting and ask which office owns each issue, including accommodations, tutoring and a possible campus change, so the student has named contacts before classes become demanding.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Turn coastal access into evidence of skill",
+        "Avery Point’s resources include career readiness and a library collection aligned with the campus’s coastal strengths. A marine student should ask when independent research, vessel work or a field project becomes realistic and what preparation faculty expect. A non-marine student can ask Career Services which southeastern Connecticut employers, schools, museums or agencies host interns. In either case, identify a concrete output such as a data analysis, field log, presentation or portfolio piece.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Ask how the campus changes the degree",
+        "Schedule enough time to see the Marine Sciences Building, library, Student Services and a general classroom rather than stopping at the waterfront. Ask which majors finish at Avery Point, what a typical transition to Storrs looks like, how research access is assigned, and what transportation is required for fieldwork or internships. Compare the official regional budget with the actual commute, and request access arrangements before the tour if needed.",
+        [
+          1,
+          2,
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  "436836": {
+    "name": "University of Connecticut-Stamford",
+    "route": "/colleges/connecticut/university-of-connecticut-stamford/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Stamford academic resources",
+        "https://stamford.uconn.edu/academics/resources-services/"
+      ],
+      [
+        "Regional campus applicants",
+        "https://admissions.uconn.edu/apply/regional-campus-applicants/"
+      ],
+      [
+        "UConn 2026–27 cost of attendance",
+        "https://financialaid.uconn.edu/cost/"
+      ],
+      [
+        "Stamford campus housing",
+        "https://stamford.uconn.edu/university-life/housing/"
+      ],
+      [
+        "Stamford facilities",
+        "https://stamford.uconn.edu/about/our-facilities/"
+      ],
+      [
+        "Stamford Digital Media and Design",
+        "https://stamford.uconn.edu/academics/undergraduate/digital-media-design/"
+      ],
+      [
+        "Stamford academic advising",
+        "https://academicadvising.stamford.uconn.edu/advising-services/"
+      ],
+      [
+        "About UConn Stamford",
+        "https://stamford.uconn.edu/about/about-uconn-stamford/"
+      ],
+      [
+        "UConn campus-change cost guidance",
+        "https://financialaid.uconn.edu/impact-to-coa/"
+      ]
+    ],
+    "question": "Who is UConn Stamford best suited for?",
+    "answer": "UConn Stamford is best suited to a student who wants a downtown campus with access to housing, employers and community placements, and who will compare the majors completed in Stamford with majors that require a later move. It can work for commuters and residential students, but each needs a different cost and daily-life plan.",
+    "description": "A practical guide to UConn Stamford covering majors, regional admission, downtown housing, costs, academic support, internships, and questions for a campus visit.",
+    "sections": {
+      "path": [
+        "Choose between a Stamford degree and a regional start",
+        "Stamford offers distinctive academic routes, including Digital Media and Design BA and BFA options. The BA provides more liberal-arts flexibility for combining design with another field, while the BFA is the more concentrated studio route. For any major, compare the Stamford program list with the catalog and ask whether all required upper-level courses are available downtown or whether the plan includes Storrs or another campus.",
+        [
+          5,
+          1
+        ]
+      ],
+      "admission": [
+        "Make the campus choice explicit in the application",
+        "UConn says regional-campus applicants follow the first-year or transfer process and lists May 1 as the regional fall deadline. Students can begin many of UConn’s majors regionally and often transition after about 54 credits, but several programs have their own campus patterns. Ask Admissions to confirm Stamford on the offer, whether housing is a separate application, and which degree and campus rules apply to the intended major before paying deposits.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Compare commuter and residential Stamford budgets",
+        "UConn’s 2026–27 regional-campus table gives one estimate for a typical dependent student living with parents, while Stamford also offers university housing. Price both realities. Add tuition, regional fees, books, transportation and meals to the commuter version; add the actual housing contract, food and travel home to the residential version. UConn notes that housing or campus changes can alter cost of attendance and aid, so obtain an updated package for the chosen arrangement.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "daily": [
+        "Test life in a downtown campus footprint",
+        "Stamford’s university housing is within one to three blocks of the academic building. The facilities page also highlights the Synchrony Digital Technology Center and academic-year internships. Walk from a prospective apartment or transit stop to a classroom, food option, advising and a study space. Then time an evening return. A student should know whether a late studio, internship shift or club meeting still fits the commute or residential routine.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Use one advisor to connect the moving parts",
+        "Stamford assigns students an advisor based on the admitted major, either a faculty member or a professional in the Advising Center. Advisors can connect students with tutoring, career development, disability services and mental-health resources. Bring a degree audit and work or housing commitments to the meeting. Ask which gateway courses need early scheduling and where to seek support before a missed prerequisite or overloaded week changes the plan.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Use Stamford access with a specific goal",
+        "The campus describes downtown access to companies, nonprofits, schools, civic agencies and community organizations, and the facilities include a technology center offering academic-year internships. Start with one target role, not a vague hope to network. Ask Career Services which Stamford placements hire students in the intended major, what skills they screen for, and which course project can become a work sample before the application deadline.",
+        [
+          7,
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare the classroom, city and housing in one trip",
+        "See the academic building, an actual housing location, advising, career resources and the facilities used by the likely major. Ask whether the degree finishes in Stamford, how often required courses are offered, and what an internship week looks like alongside classes. Bring two cost scenarios and ask Financial Aid to explain the housing assumption. If the student may commute, repeat the journey at the expected class time.",
+        [
+          1,
+          2,
+          3,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "450298": {
+    "name": "Strayer University-Delaware",
+    "route": "/colleges/delaware/strayer-university-delaware/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Strayer Wilmington campus",
+        "https://www.strayer.edu/about-strayer/campus-locations/delaware/wilmington/"
+      ],
+      [
+        "2026–27 Strayer catalog",
+        "https://coursecatalog.strayer.edu/"
+      ],
+      [
+        "Strayer application process",
+        "https://www.strayer.edu/admissions/how-to-apply"
+      ],
+      [
+        "Strayer transfer-credit guidance",
+        "https://www.strayer.edu/buzz/transfer-credits-to-earn-a-degree-faster/"
+      ],
+      [
+        "Strayer financial planning checklist",
+        "https://www.strayer.edu/tuition-aid/financial-planning-checklist/"
+      ],
+      [
+        "Strayer financial aid",
+        "https://www.strayer.edu/tuition-and-financial-aid/financial-aid"
+      ],
+      [
+        "Strayer disability services",
+        "https://www.strayer.edu/student-consumer-information/disability-services"
+      ],
+      [
+        "Strayer support resources",
+        "https://www.strayer.edu/student-support"
+      ],
+      [
+        "Strayer business administration degree",
+        "https://www.strayer.edu/academic-programs/bachelors/bachelor-business-administration/"
+      ]
+    ],
+    "question": "Who is Strayer University-Delaware best suited for?",
+    "answer": "Strayer’s Wilmington location is best suited to a working adult who wants an online-first degree with local advising and study space and is comfortable confirming which courses, if any, meet on campus each quarter. The decision should be based on the accepted transfer credits, exact remaining program cost and a sustainable work-and-study schedule.",
+    "description": "A practical guide to Strayer University-Delaware covering online and Wilmington options, transfer review, tuition planning, local services, support, career preparation, and visits.",
+    "sections": {
+      "path": [
+        "Start with the current catalog and a job goal",
+        "Strayer’s catalog is the official source for current programs, concentrations, requirements and policies. Choose one target role, then compare the required courses with the skills employers ask for rather than selecting a broad degree title alone. For example, the business administration degree offers concentrations but still includes general education and a common business core. Ask which courses are available online, which may meet in Wilmington and which project can become evidence of applied work.",
+        [
+          1,
+          8,
+          0
+        ]
+      ],
+      "admission": [
+        "Get a course-by-course transfer evaluation",
+        "Strayer’s application process includes prior-school information and official transcripts. Transfer opportunities and limits vary by program and state, so do not budget from an informal credit estimate. Have the transcript evaluation team identify accepted courses and the requirement each satisfies. Ask whether prior professional training, military learning or recognized certifications receive review, then obtain the remaining course sequence and earliest realistic completion date before registering.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Calculate quarters remaining after transfer",
+        "Use the catalog’s current tuition section and a financial-aid conversation to price the exact remaining courses. Add books, technology, transportation to Wilmington and the time cost of reducing work hours. Strayer describes transfer credit, employer assistance, Sophia Learning general-education options and scholarships as possible savings, each with rules. Ask Student Services to show which options apply to this student and when any tuition-free course is actually redeemed rather than subtracting advertised savings immediately.",
+        [
+          1,
+          4,
+          5,
+          8
+        ]
+      ],
+      "daily": [
+        "Treat Wilmington as a service hub with variable classes",
+        "The campus at 800 North King Street welcomes appointments and walk-ins, offers Wi-Fi and study space, and is reachable by DART bus or light rail. Strayer says only selected courses may meet there and gives F-1 students priority in on-ground registration. Before planning a commute, confirm each course’s mode and meeting dates. Visit at the expected time, price weekday parking and decide whether campus study space improves an otherwise online routine.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Know the coach and accommodation process",
+        "The Wilmington page says students are paired with a student-services coach as the first quarter ends. Ask who supports registration before then, how quickly coaching appointments are available and what happens after a missed or withdrawn course. Disability Services follows a separate published process, so begin documentation early. Online learners should also test the learning platform, technical-help route and study expectations before the add/drop deadline rather than assuming flexibility means light weekly work.",
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Tie the degree to a promotion or transition",
+        "Strayer offers career support from the start through resume and interview guidance, webinars and workshops. Bring a current resume and two target job descriptions to a career conversation. Ask which required course develops each missing skill, what project can be shown to an employer and whether alumni in the intended field use the same concentration. A working student should also identify a current workplace problem that can ethically become a class project.",
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "Verify what is actually local",
+        "At the Wilmington campus, meet an advisor, see the study space and ask for the next quarter’s on-ground offerings. Bring transcripts, a degree objective and a financial ceiling. Request the accepted-credit report, remaining course sequence, current tuition assumptions, aid steps and coach contact. Test the DART, light-rail or parking route and ask whether required services, exams or group work demand additional travel beyond normal online participation.",
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "463056": {
+    "name": "University of Connecticut-Hartford Campus",
+    "route": "/colleges/connecticut/university-of-connecticut-hartford-campus/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Hartford undergraduate programs",
+        "https://hartford.uconn.edu/academics/undergraduate/"
+      ],
+      [
+        "Regional campus applicants",
+        "https://admissions.uconn.edu/apply/regional-campus-applicants/"
+      ],
+      [
+        "UConn 2026–27 cost of attendance",
+        "https://financialaid.uconn.edu/cost/"
+      ],
+      [
+        "Hartford directions and parking",
+        "https://hartford.uconn.edu/about/directions-and-parking/"
+      ],
+      [
+        "Hartford academic resources",
+        "https://hartford.uconn.edu/academics/resources-services/"
+      ],
+      [
+        "Hartford student services",
+        "https://hartford.uconn.edu/student-services/"
+      ],
+      [
+        "Hartford university life",
+        "https://hartford.uconn.edu/university-life/"
+      ],
+      [
+        "Hartford student employment",
+        "https://operations.hartford.uconn.edu/student-employment/"
+      ],
+      [
+        "UConn campus-change cost guidance",
+        "https://financialaid.uconn.edu/impact-to-coa/"
+      ]
+    ],
+    "question": "Who is UConn Hartford best suited for?",
+    "answer": "UConn Hartford is best suited to a student who wants a smaller city campus and will use Connecticut’s capital for internships, public-service work or community study. The decision should rest on whether the chosen major can be completed in Hartford, the practicality of a downtown commute, and the cost of any later campus transition.",
+    "description": "A practical guide to UConn Hartford covering complete and start-here majors, regional admission, commuting costs, academic support, capital-city internships, and visits.",
+    "sections": {
+      "path": [
+        "Distinguish Hartford majors from majors begun there",
+        "Hartford lists complete undergraduate programs including Business Data Analytics, Marketing Management, Social Work, Urban and Community Studies and several liberal-arts routes. It also lets students begin many UConn majors before moving to Storrs. Compare the intended program’s catalog requirements with the Hartford list and ask which experiential courses, internships or research are tied to the city. An undecided student can use ACES, but should still protect prerequisites for the leading options.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply regionally with the eventual campus in mind",
+        "UConn’s regional application uses the first-year or transfer process and lists May 1 as the regional-campus fall deadline. The university says many students transition after approximately 54 credits, while some Hartford degrees are completed there. Ask Admissions to confirm the campus and program on the decision, then ask advising for a semester map showing any campus change, competitive major admission or course that is not offered every term.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Add downtown travel to the regional estimate",
+        "The 2026–27 UConn regional-campus estimate separates tuition and fees from books, transportation and personal expenses and generally assumes a dependent student lives with parents. Replace the transportation allowance with the actual bus, rail, driving, parking and meal costs for the proposed schedule. If housing status or campus changes, UConn recalculates cost of attendance and aid may change. Price the whole degree path, including any Storrs year.",
+        [
+          2,
+          8
+        ]
+      ],
+      "daily": [
+        "Practice the Hartford commute before enrolling",
+        "UConn identifies paid visitor parking at the Front Street North and South, Convention Center and Science Center garages. Use the campus map to choose the garage or transit stop closest to the first class, then walk to a second classroom, advising and a study location. Repeat the route at the expected time of day. Ask whether late courses, internships or student events create a return trip that differs from the daytime tour.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Locate support in the Hartford Times Building",
+        "Hartford’s academic resources include coaching, workshops, peer mentoring, supplemental instruction, advising and free biology tutoring. Student Services at Level 1, Room 106 handles issues including major changes, academic standing, orientation, withdrawals and personal concerns while connecting students to disability, first-generation, wellness and career resources. Before the first term, identify the advisor, the support for the hardest gateway course and the process for requesting accommodations.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Use the capital city as part of the curriculum",
+        "Hartford highlights internships connected to the capital city’s cultural, political, social and economic institutions. Any UConn student may also seek Hartford campus student employment, with work-study awards managed across the academic year. Ask Career Services for placements tied to one concrete interest, such as data, public policy, community health or communications. Compare hours, supervision and expected output so the experience builds evidence of skill rather than only proximity.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Test the major and the city together",
+        "Bring the degree requirements and a realistic weekly calendar. Ask which courses finish the major in Hartford, whether the student will need Storrs, how internships fit around class times and where commuters spend long gaps. Walk from the planned garage or transit stop to the Hartford Times Building and likely classrooms. Visit Student Services, ask about tutoring and career appointments, and compare the actual trip with the transportation amount in the cost estimate.",
+        [
+          0,
+          2,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "500306": {
+    "name": "Arizona College of Nursing - Hartford",
+    "route": "/colleges/connecticut/arizona-college-of-nursing-hartford/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Hartford nursing campus",
+        "https://arizonacollege.edu/hartford-nursing-school/"
+      ],
+      [
+        "Hartford campus location and facilities",
+        "https://arizonacollege.edu/hartford-nursing-school/location/"
+      ],
+      [
+        "Hartford nursing FAQ",
+        "https://arizonacollege.edu/hartford-nursing-school/faq/"
+      ],
+      [
+        "Nursing admission requirements",
+        "https://arizonacollege.edu/admissions/"
+      ],
+      [
+        "Nursing financial aid",
+        "https://arizonacollege.edu/admissions/financial-aid/"
+      ],
+      [
+        "2026 College of Nursing catalog",
+        "https://arizonacollege.edu/wp-content/uploads/2025/12/AZC_Catalog_BSN_20260101_No26_V1.pdf"
+      ],
+      [
+        "Hartford campus net price calculator",
+        "https://www.arizonacollege.edu/admissions/financial-aid/net-price-calculator/"
+      ],
+      [
+        "Consumer information",
+        "https://www.arizonacollege.edu/consumer-information/"
+      ]
+    ],
+    "question": "Who is Arizona College of Nursing - Hartford best suited for?",
+    "answer": "The Hartford campus is best suited to a student committed to an accelerated, career-focused BSN and prepared for a fixed sequence of general education, nursing coursework, simulation, clinical rotations and licensure preparation. Fit depends on meeting the campus admission standards, understanding the full program price and fitting clinical obligations into work and family life.",
+    "description": "A practical guide to Arizona College of Nursing - Hartford covering the three-year BSN, admission testing, tuition, East Hartford logistics, support, clinical preparation, and visits.",
+    "sections": {
+      "path": [
+        "Evaluate the complete nursing sequence",
+        "The Hartford campus presents a three-year BSN that moves from foundational and general-education work into simulation, clinical nursing courses and Connecticut clinical rotations. The first four semesters use evening general-education courses completed in eight-week blocks, while later nursing work adds in-person and blended requirements. Ask for the term-by-term plan and identify when laboratory, clinical and daytime obligations begin; an early schedule may not predict the demands of the nursing core.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Confirm the Hartford entry requirements in writing",
+        "The campus lists a cumulative high-school or college GPA of at least 2.75 and a qualifying HESI A2 result, with a possible GPA waiver tied to HESI performance. Prior nursing-assistant experience is not required. Have Admissions review every transcript, explain which transfer credits apply and provide the start-date checklist. Ask separately about progression standards after enrollment because admission to the program does not guarantee advancement through every nursing term.",
+        [
+          0,
+          2,
+          3,
+          5
+        ]
+      ],
+      "cost": [
+        "Price the full program and licensure path",
+        "Use the current catalog and Hartford net price calculator, then request a written financial plan that separates tuition, required fees, books, uniforms, equipment, health requirements, transportation and indirect living costs. The Hartford FAQ also notes Connecticut’s RN licensure application fee, which arrives after school expenses. Compare total borrowing under the actual transfer-credit evaluation, not only a monthly payment or advertised scholarship. Ask which aid renews and what happens financially if a course must be repeated.",
+        [
+          2,
+          4,
+          5,
+          6
+        ]
+      ],
+      "daily": [
+        "Plan for East Hartford, not a generic Hartford pin",
+        "The campus is at 99 East River Drive, Suite 901, in East Hartford, near Interstate 84 and a short drive from downtown Hartford. Visit at the time a class would meet, confirm parking and building entry, and see the laboratories, classrooms, library access and student gathering areas. Then ask where clinical rotations occur and whether the student must supply transportation; the school commute and clinical commute may be very different.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Use support before a nursing course becomes a crisis",
+        "Hartford describes a student success coach, tutoring, peer mentoring, faculty office hours and a dedicated NCLEX-RN preparation class. Ask when each resource begins, whether tutoring covers both science and nursing courses, and how students arrange help around evening classes or clinical schedules. Review the catalog’s progression and student-support policies and start any disability-accommodation request through the published institutional process before clinical placement requirements become urgent.",
+        [
+          0,
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "Connect every stage to RN readiness",
+        "The program embeds NCLEX-style questions and clinical judgment exercises throughout the curriculum and includes simulation and healthcare-site experience. Ask how the campus documents clinical competencies, supports students in preparing for licensure, and helps graduates move from exam preparation to an employer search. Compare the available clinical specialties and locations with the area of nursing the student hopes to test, while recognizing that a specific placement or shift should be confirmed rather than assumed.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask for the schedule, price and clinical map",
+        "Tour the exact East Hartford suite, simulation spaces and study areas. Bring transcripts for a preliminary transfer discussion and request the term sequence, current catalog costs, aid assumptions, progression rules and clinical transportation expectations. Ask a student what changes when the program moves from evening general education into nursing-core terms. Leave with named contacts for admissions, finance, academic support and accommodations and with the next required deadline in writing.",
+        [
+          0,
+          1,
+          2,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "138600": {
+    "name": "Agnes Scott College",
+    "route": "/colleges/georgia/agnes-scott-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate majors and programs",
+        "https://www.agnesscott.edu/academics/majors-minors/index.html"
+      ],
+      [
+        "Transfer and nontraditional admission",
+        "https://www.agnesscott.edu/admission/undergraduate-admission/transfer-nontraditional-students/index.html"
+      ],
+      [
+        "2026–27 undergraduate cost of attendance",
+        "https://www.agnesscott.edu/_carnegie/admission/undergraduate-admission/cost-of-attendance.html"
+      ],
+      [
+        "Residence Life frequently asked questions",
+        "https://www.agnesscott.edu/office-of-residence-life/frequently-asked-questions.html"
+      ],
+      [
+        "Global Journeys",
+        "https://www.agnesscott.edu/summit/global-learning/global-journeys.html"
+      ],
+      [
+        "Accessible Education",
+        "https://www.agnesscott.edu/academicadvising/accessible-education/index.html"
+      ],
+      [
+        "SUMMIT advising team",
+        "https://www.agnesscott.edu/summit/four-year-experience/team-of-advisors.html"
+      ],
+      [
+        "Campus visits and events",
+        "https://www.agnesscott.edu/admission/undergraduate-admission/campus-visits-events.html"
+      ]
+    ],
+    "question": "Who is Agnes Scott College best suited for?",
+    "answer": "Agnes Scott is best suited to students who want a small liberal-arts setting in Decatur and will actively use its SUMMIT advising, global learning, Atlanta-area opportunities and faculty relationships. The fit depends on the exact major, the residential and travel expectations, the net cost after aid, and whether the college’s mission and learning environment match the student’s goals.",
+    "description": "A practical guide to Agnes Scott College covering majors, transfer credit, 2026–27 costs, Decatur housing, Global Journeys, advising, accessibility, careers, and visits.",
+    "sections": {
+      "path": [
+        "Build a liberal-arts plan around a real question",
+        "Start with Agnes Scott’s current majors and minors, then identify two departments that could approach the same question differently. A student interested in public health might compare biology, public health, psychology and data-related coursework rather than choosing from a label alone. Ask where mentored research, an internship, an Atlanta-area project or a global-learning component enters each path. Confirm sequencing for laboratory, language or methods courses so a late declaration does not close off an experience the student expects to complete.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Map transfer credit before relying on a partnership",
+        "Agnes Scott says eligible coursework from regionally accredited institutions may transfer when it fits a liberal-arts subject or the student’s degree, with a stated maximum of 64 academic credits plus two physical-education credits. Some partnership paths require substantial time at Agnes Scott before moving to another institution. A transfer applicant should request an evaluation for the intended major and ask which general-education, prerequisite and elective requirements each course meets before using an engineering, nursing or computer-science partnership as the basis for a decision.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the year that matches the student’s living plan",
+        "Use Agnes Scott’s 2026–27 undergraduate cost page as the starting budget, separating billed tuition and fees from housing, dining and estimated personal costs. Then replace published allowances with the student’s actual aid offer, likely travel and health or course expenses. Ask which scholarships renew, what academic progress is required and how living off campus or changing enrollment affects aid. A family should compare net cost across all four years, including any travel or experiential component, instead of comparing tuition alone.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Test both residential life and the global calendar",
+        "Residence Life notes that transfer housing depends on availability and that dining and campus services are limited during breaks. First-year Global Journeys sections prepare for travel and go during Peak Week before spring break, with destinations that may be domestic or international. Ask what is included in the travel experience, what documents and personal spending students need, and how housing works around breaks. On a visit, walk from a likely residence hall to classes, dining and the Decatur transit connection at the times the student would use them.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Assemble the support team before registration",
+        "Accessible Education has a separate process for disability-related academic, housing and dining accommodations, so begin that conversation early and ask what documentation and lead time apply. SUMMIT adds a four-year advisor, peer support early in the experience, a major advisor after declaration and career coaching. Bring a sample first-semester schedule to advising and ask who handles course planning, an accommodation in a travel course, tutoring and a change of major. Record names and next steps before an urgent deadline arrives.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Turn SUMMIT experiences into evidence of skills",
+        "Agnes Scott’s advising model includes career coaching and access to the SUMMIT Career Connect network. Ask how students in the intended major locate internships, faculty-mentored research or Atlanta-area projects and when career preparation begins. For each experience, keep a record of the problem addressed, the student’s contribution, tools used and result. That turns global learning or community work into specific material for a resume, portfolio or graduate-school statement rather than leaving it as a broad campus experience.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Use Decatur to test academic and daily fit",
+        "Register through the official visit calendar and choose an event that covers the student’s entry route. During the visit, ask to see facilities used by the likely major, a residence hall and dining area, Accessible Education and the place where SUMMIT or career appointments happen. Ask a student how advising and Global Journeys affected an actual semester. Leave with a sample four-year sequence, a net-cost checklist and clarity about campus housing and travel, not only an impression of the grounds.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "138655": {
+    "name": "Interactive College of Technology-Chamblee",
+    "route": "/colleges/georgia/interactive-college-of-technology-chamblee/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "North Atlanta and Chamblee campus",
+        "https://www.ict.edu/campuses/georgia-kentucky/atlanta-chamblee-ga/"
+      ],
+      [
+        "Admissions",
+        "https://www.ict.edu/admissions/"
+      ],
+      [
+        "Georgia net price calculator",
+        "https://www.ict.edu/admissions/price-calculator/npc-ga/"
+      ],
+      [
+        "Georgia and Kentucky 2026–28 catalog",
+        "https://www.ict.edu/wp-content/uploads/2026/03/Student-Catalog-GA-KY-2026-2028-Rev.-March-2026.pdf"
+      ],
+      [
+        "Student services",
+        "https://www.ict.edu/student-services/"
+      ],
+      [
+        "Career services and externships",
+        "https://www.ict.edu/services/"
+      ],
+      [
+        "Support for students with disabilities",
+        "https://www.ict.edu/student-services/support-for-disabled/"
+      ],
+      [
+        "How to pay for school",
+        "https://www.ict.edu/admissions/how-to-pay-for-school/"
+      ]
+    ],
+    "question": "Who is Interactive College of Technology-Chamblee best suited for?",
+    "answer": "ICT’s Chamblee campus is best suited to students seeking a career-focused associate, diploma or vocational English path in the Atlanta area who have verified that their exact program, schedule and externship are offered at this location. The decision should turn on total program cost, credential requirements, hands-on training and employer expectations rather than the school name alone.",
+    "description": "A practical guide to ICT’s Chamblee campus covering programs, admission, program cost, commuting, disability support, externships, career services, and visit questions.",
+    "sections": {
+      "path": [
+        "Verify the program at the Chamblee campus",
+        "ICT describes Chamblee as its North Atlanta flagship and lists associate and diploma options in business, technology and skilled trades, along with Vocational English as a Second Language. Use the campus page and current catalog together because a program or delivery format available in the wider institution may not be offered at every site. Ask for the current Chamblee sequence, weekly lab hours, equipment used, credential preparation and the exact award earned. Compare those details with job postings before choosing a shorter diploma or longer associate route.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Match the application to the intended start",
+        "Start on ICT’s admissions page, select the North Atlanta and Chamblee campus and name the exact program. Ask which identity, education and placement documents are required, when the next cohort begins and whether an information session or assessment comes before enrollment. If English-language preparation is part of the plan, confirm how VESL levels relate to later occupational coursework. Request written confirmation of the program length and schedule before signing enrollment documents, especially when work or caregiving limits the hours a student can attend.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Budget by program and full completion time",
+        "Run ICT’s Georgia net price calculator, then ask the campus for the current tuition, fees, books, tools, certification exams and other charges for the exact credential. The catalog notes that material costs can reflect what is issued and that charges may change with notice. Compare grants and loans with the remaining cash cost, commute and foregone work hours. The school’s payment page explains aid and payment options, but an aid offer is the document to use for the student’s decision. Ask how withdrawal or a schedule change affects the balance.",
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "Test the commute against the class and lab schedule",
+        "The Chamblee campus is at 5303 New Peachtree Road. Plan a trial trip at the hour classes begin, then locate parking or transit, the classroom, labs and the student-services contact. Ask whether every meeting is on campus, online or at an externship site and how far in advance schedules are published. Skilled-trade labs and VESL classes can create different daily routines, so use the schedule for the actual credential. Include travel to an externship and certification appointment when deciding whether the weekly plan is workable.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Identify academic and disability support early",
+        "ICT’s student-services page connects students with campus help and describes externship and placement support as part of the institution’s role. Disability support has its own request process. Before starting, ask who handles tutoring, attendance concerns, technology access and accommodation documentation at Chamblee, and when an approved adjustment reaches instructors. A student balancing work or English-language study should also ask how missed lab time is handled. Save the contact information and policy that apply to the program rather than relying on a general verbal assurance.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Connect the externship to a specific occupation",
+        "ICT says occupational-program students receive hands-on experience through an externship and that graduates can use career-placement support. Ask where recent Chamblee students in the intended program completed externships, how sites are assigned, which hours are required and whether transportation is the student’s responsibility. Compare the curriculum with two current entry-level job descriptions and any state or industry credential. Ask what employment assistance includes, how outcomes are measured for this campus and credential, and what happens if a proposed site does not provide the promised tasks.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Inspect the facilities used by this credential",
+        "Arrange a Chamblee visit through admissions and bring the program page, catalog sequence and a written cost checklist. Ask to see the specific lab or classroom, meet the campus contact for the program and review one recent schedule. Discuss the next start, externship, certification preparation, disability support and total charges. If equipment or software is central to the occupation, ask which version students use and how often. Leave with written documents tied to the Chamblee campus and exact credential before making an enrollment commitment.",
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    }
+  },
+  "138682": {
+    "name": "Albany Technical College",
+    "route": "/colleges/georgia/albany-technical-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Current approved programs",
+        "https://www.albanytech.edu/sacscoc-approved-programs"
+      ],
+      [
+        "Admission requirements",
+        "https://www.albanytech.edu/admissions/admission-requirements"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.albanytech.edu/admissions/tuition-fees"
+      ],
+      [
+        "Financial assistance",
+        "https://www.albanytech.edu/college-catalog/current/financial-assistance"
+      ],
+      [
+        "Student Affairs",
+        "https://www.albanytech.edu/student-affairs"
+      ],
+      [
+        "Fire and Emergency Services",
+        "https://www.albanytech.edu/video-blog/fire-emergency-services"
+      ],
+      [
+        "eCampus",
+        "https://www.albanytech.edu/areas-of-study/ecampus"
+      ],
+      [
+        "Contact and campus offices",
+        "https://www.albanytech.edu/about-us/contact-us"
+      ]
+    ],
+    "question": "Who is Albany Technical College best suited for?",
+    "answer": "Albany Tech is best suited to students who want a technical credential tied to a specific occupation and will compare the precise degree, diploma or certificate requirements, equipment and field experiences before enrolling. Fit also depends on admission requirements, Georgia residency, commuting, possible online coursework and whether the credential supports the license or job the student intends to pursue.",
+    "description": "A practical Albany Technical College guide covering programs, admission, tuition and aid, eCampus, student support, fire-service field training, careers, and visit questions.",
+    "sections": {
+      "path": [
+        "Choose the credential before choosing the field",
+        "Albany Tech’s approved list distinguishes associate degrees, diplomas and technical certificates across business, health, education, construction, transportation and public-service fields. Compare the course sequence, completion time and next occupational step for each award. In a field such as fire and emergency services, ask how live-fire training and emergency-medical ride-alongs fit into the curriculum and which participation requirements apply. For any regulated occupation, confirm separately whether the program prepares students for the required state exam or license and what additional costs remain.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Check program admission beyond general college entry",
+        "Albany Tech’s admission page explains placement evidence and notes that prior college English or mathematics with a grade of C or better may satisfy part of the requirement. Some health programs can require additional testing. Submit every required transcript and ask admissions to confirm in writing that the file is complete for the exact program and term. Then contact the program about competitive selection, prerequisite, background, health or driver requirements. General admission does not by itself establish a seat in a limited program or eligibility for every field experience.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Include tools, uniforms and residency in the budget",
+        "The college publishes tuition and fees and states that out-of-state tuition differs, while residents of specified Alabama counties adjoining its service area may receive the Georgia rate. The current catalog also notes required uniforms in some health, early-childhood and cosmetology programs. Build the budget from the actual program sequence, adding books, tools, uniforms, testing, transportation and lost work time. Complete the FAFSA annually for federal and state aid review, then subtract the student’s award from direct charges and living costs instead of treating the published tuition rate as the total price.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Compare campus, field and eCampus hours",
+        "Albany Tech participates in TCSG eCampus, where students can take online courses taught across the system while remaining enrolled through their home college. Ask whether each required course is on campus, online or at a clinical, ride-along or work site and whether an online section is synchronous. The eCampus page also points students to remote financial-aid, tutoring, career and placement support. Test the commute to Albany at class time and add travel to field placements. A workable plan must account for laboratories and supervised experiences that cannot be completed online.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Know which office owns the problem",
+        "Student Affairs spans recruitment, admission, enrollment, graduation, career planning and job-search help, and the college identifies access support for students with disabilities. Before classes start, locate the advisor for the program and ask how tutoring, technology help, accessibility requests and emergency needs are handled. Albany Tech lists the Titan Help Desk’s main location in Prosperity Hall 109 and publishes office contacts. Save the name of the person who can resolve registration, financial-aid and program questions, because these issues may involve different offices and deadlines.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "Ask what the employer will see you do",
+        "Use Career Services and the program faculty to connect every applied requirement to an employable skill. For fire and emergency services, ask what students do during live-fire work or a ride-along and who evaluates performance. In another program, identify the equivalent lab, clinical, internship or work-based learning component. Bring two local job postings and ask which tools, certificates and tasks the curriculum covers. Confirm that the placement site and schedule are available for the intended term, and keep examples of completed work that can be discussed with employers.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "Follow the path of one actual school day",
+        "Start with admissions, then visit the teaching space for the intended program, a student-support office and Career Services. Ask the program chair for a recent course sequence, typical weekly schedule, field-placement requirements and a list of student-paid equipment. If eCampus is part of the plan, request a demonstration of how students access the course and local support. Verify residency classification, financial-aid timing and the next competitive-program deadline. Leave with contacts for admissions, the program and student services rather than a general campus brochure.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  }
+}
