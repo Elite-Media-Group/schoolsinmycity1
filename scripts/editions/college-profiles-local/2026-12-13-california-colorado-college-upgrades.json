@@ -1,0 +1,2660 @@
+{
+  "113980": {
+    "name": "El Camino Community College District",
+    "route": "/colleges/california/el-camino-community-college-district/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "El Camino College academic programs",
+        "https://www.elcamino.edu/academics/programs-list.php"
+      ],
+      [
+        "El Camino College admission requirements",
+        "https://www.elcamino.edu/admissions/application-enrollment/requirements.php"
+      ],
+      [
+        "El Camino College cost of attendance",
+        "https://www.elcamino.edu/admissions/finances/financial-aid/cost-of-attendance.php"
+      ],
+      [
+        "El Camino College Transfer Center",
+        "https://www.elcamino.edu/academics/transfer-center/"
+      ],
+      [
+        "El Camino College academic counseling",
+        "https://www.elcamino.edu/support/counseling/"
+      ],
+      [
+        "El Camino College Special Resource Center eligibility and application",
+        "https://www.elcamino.edu/support/resources/src/apply-eligibility.php"
+      ],
+      [
+        "El Camino College Career Services",
+        "https://www.elcamino.edu/support/careers/"
+      ],
+      [
+        "El Camino College new-student resources",
+        "https://www.elcamino.edu/admissions/application-enrollment/new-student-resources.php"
+      ]
+    ],
+    "question": "How should an El Camino College student plan a transfer from the Torrance campus?",
+    "answer": "Choose the intended major and university before treating any course list as final. Build a comprehensive education plan with counseling, then use the Transfer Center to check major preparation, general education, admission deadlines and any campus-specific agreement. Recheck the plan before every registration because the associate degree and the receiving university can require different courses.",
+    "description": "Plan an El Camino College route through academic programs, admission, a realistic commuter budget, Torrance campus routines, disability support, career preparation and transfer advising.",
+    "sections": {
+      "path": [
+        "How should I choose an El Camino program and transfer route?",
+        "Start with the college's academic-program list, but translate the program name into a specific goal: certificate, associate degree, transfer, or a combination. A transfer student should take that goal and the intended university major to counseling for a comprehensive student education plan. Then use the Transfer Center to compare major preparation, general education and application timing for each possible destination. Do not assume that finishing a local degree automatically completes every university prerequisite; keep local graduation requirements and campus-specific transfer requirements visible as separate lines on the plan.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "What should happen after I apply to El Camino College?",
+        "Follow the new-student checklist for the correct student type and monitor MyECC for the college ID, placement survey, orientation, counseling and registration steps. Resolve residency questions early because classification changes the price, and submit prior college records when they are needed for prerequisite review or an education plan. Community-college admission does not reserve a seat in a full class or guarantee entry to a program with a separate selection process. Before building a schedule around nursing, another cohort, or a course with prerequisites, confirm its department rules and deadline.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "What belongs in an El Camino cost comparison?",
+        "Use the official cost-of-attendance table that matches residency and living arrangement. It combines direct college charges with estimates for books, food and housing, transportation and personal expenses, so it is a planning ceiling rather than one bill from the college. Price the actual number of weekly trips to 16007 Crenshaw Boulevard, parking or transit, meals during long class days, and supplies for the intended program. Compare that working budget with the financial-aid offer, not the sticker estimate alone, and ask Financial Aid how a changed family or necessary educational expense can be reviewed.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What daily routine should a Torrance commuter test?",
+        "Build the week from the live class schedule and the exact building for each section, then test the trip to the Torrance campus at the time a real class begins. Leave enough margin for the walk from parking or transit, and place tutoring, counseling, financial-aid and transfer appointments inside their posted service hours. A schedule with a long gap can be useful only if there is a realistic study or meal plan for that gap. Before registration, check whether a required course is online, on campus, or attached to a lab with different meeting details.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "How should I arrange disability or academic support at El Camino?",
+        "Contact the Special Resource Center early rather than assuming a high-school accommodation automatically follows the student. The SRC describes an individual process that includes college admission, placement and an appointment with a counselor or disability specialist; it also asks for verification appropriate to the request. Ask how approved accommodations work in laboratories, online courses, field placements and testing, and request alternate formats or other time-sensitive services before classes begin. For academic planning, keep the SRC conversation connected to the comprehensive education plan so support and course sequencing are considered together.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect an El Camino credential with work?",
+        "Use Career Services to move from a broad interest to a testable next step: career exploration, a resume, a job search, an interview, or a work-based experience. Bring the program map and proposed schedule so the advisor can identify when a portfolio, internship or campus job would be most useful without displacing a required course. A transfer student should also take the same career goal to the Transfer Center when comparing university majors. For a licensed occupation, verify eligibility and licensing steps with the academic department and regulator rather than treating a job posting as proof that the credential is sufficient.",
+        [
+          3,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify on an El Camino College visit?",
+        "Begin at the Student Services area and locate Admissions and Records, counseling, Financial Aid, the Transfer Center and the Special Resource Center. Then walk from the likely parking area or transit stop to the department, first-term classrooms, library or tutoring, and any laboratory used by the intended program. Time that route during a normal class period, not only on a quiet weekend. Ask where orientation and program information sessions occur, whether any first-term requirement meets elsewhere, and which office can clear a prerequisite based on prior coursework before the registration date arrives.",
+        [
+          0,
+          3,
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "114266": {
+    "name": "Evergreen Valley College",
+    "route": "/colleges/california/evergreen-valley-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Evergreen Valley College guided pathways",
+        "https://www.evc.edu/academics/guided-pathways/index.html"
+      ],
+      [
+        "Evergreen Valley College application steps",
+        "https://www.evc.edu/services/admissions/apply.html"
+      ],
+      [
+        "Evergreen Valley College fees",
+        "https://www.evc.edu/services/admissions/register/fees.html"
+      ],
+      [
+        "Evergreen Valley College Transfer and Career Center catalog",
+        "https://catalog.evc.edu/student-life-student-success-student-services-special-academic-programs/transfer-career-center/"
+      ],
+      [
+        "Evergreen Valley College campus map and directions",
+        "https://www.evc.edu/general/map.html"
+      ],
+      [
+        "Evergreen Valley College Disabilities Support Program",
+        "https://www.evc.edu/services/dsp/index.html"
+      ],
+      [
+        "Evergreen Valley College campus services",
+        "https://www.evc.edu/general/campus-services.html"
+      ],
+      [
+        "Evergreen Valley College Career Services",
+        "https://www.evc.edu/services/jobs/career-services.html"
+      ]
+    ],
+    "question": "How should an Evergreen Valley College student choose courses for transfer?",
+    "answer": "Begin with the intended major and receiving university, use the guided-pathway map as a draft, and verify the plan with counseling and the Transfer and Career Center. Separate EVC degree requirements from university major preparation and general education, because one course list may not satisfy every destination. Recheck articulation and application timing before each term.",
+    "description": "Evaluate Evergreen Valley College through guided pathways, San Jose commuter logistics, fees and aid, disability and student support, career preparation, and university transfer planning.",
+    "sections": {
+      "path": [
+        "How should I use Evergreen Valley College's guided pathways?",
+        "Choose the pathway that contains the intended program, then treat its map as a starting sequence rather than a promise that every transfer campus wants the same courses. A transfer student should name a major and at least one receiving university, compare major preparation and general education, and review the result with counseling and the Transfer and Career Center. Keep certificate or associate-degree requirements separate from university requirements on the education plan. If the career goal changes, ask which completed courses still advance the new plan before adding another semester.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should happen after an EVC application is filed?",
+        "Use EVC's application steps for the correct student category, then monitor the student account for the college ID and the tasks that lead to registration. Orientation explains degree, transfer, career and student-service resources, while counseling turns those options into an education plan. Send prior transcripts when they are needed for prerequisite or transfer review, and resolve residency before estimating charges. Admission to the college does not guarantee space in a full course or entry to a selective program; verify any separate application, prerequisite sequence and deadline directly with the program.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "How should I build an Evergreen Valley College budget?",
+        "Start with the current fees page, then separate charges paid to the college from living and commuting costs. Residency, unit load and optional or program-specific charges can change the amount, and a balance can affect registration, so review the student account before the payment deadline. Add books, tools, meals and the actual weekly trip to 3095 Yerba Buena Road. Ask Financial Aid about grants, fee waivers and required documents before assuming aid will cover a charge. Compare two schedules if an extra campus day materially increases transportation or child-care costs.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "What San Jose commute should an EVC student test?",
+        "Use the official directions and campus map to test the Yerba Buena Road trip at the time the first class would meet. Walk from the chosen parking or drop-off point to the exact classrooms, Student Services Complex, library or tutoring, and the Transfer and Career Center. A compact schedule can reduce trips, but do not put back-to-back sections together until the buildings and modality are confirmed. If a course is online or hybrid, identify the on-campus meetings and a dependable place and connection for remote work rather than treating the whole section as travel-free.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Where should an EVC student start when support is needed?",
+        "The campus-services directory is a practical first stop for admissions, counseling, financial aid and targeted student programs. A student seeking disability-related adjustments should apply to EVC first and then contact the Disabilities Support Program; the program describes advocacy, support and collaboration to provide access to courses, facilities and services. Ask how an approved adjustment works in laboratories, testing, online classes and work-based learning, and begin early when alternate media or other arrangements take time. Also ask counseling which academic or basic-needs resource matches the actual barrier rather than waiting for a failed course.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test a career direction at Evergreen Valley College?",
+        "Use Career Services for exploration, job-search preparation and the connection between a program and the local labor market. The Transfer and Career Center also helps students identify universities that fit a major and describes qualifying work experience that can combine employment with college credit. Before accepting that option, ask who approves the position, how it fits the education plan and what evidence of learning will be produced. For a technical or licensed field, confirm program admission, certification and licensing requirements directly rather than assuming a degree title or employer interest completes every step.",
+        [
+          3,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during an Evergreen Valley College visit?",
+        "Use the campus map to find the Student Services Complex, Admissions and Records, Financial Aid, counseling, DSP and the Transfer and Career Center, then walk to the department and first-term classrooms. Test the arrival from the actual commute route and note how long parking, drop-off or transit-to-class takes. Ask whether required labs, orientations or program meetings occur in another building or at another site. Before leaving, identify one person who can review prior coursework and one place to get help if registration, aid or a prerequisite is still unresolved.",
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "114433": {
+    "name": "Feather River Community College District",
+    "route": "/colleges/california/feather-river-community-college-district/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Feather River College degrees and certificates",
+        "https://www.frc.edu/instruction/academics"
+      ],
+      [
+        "Feather River College admissions",
+        "https://www.frc.edu/admissions/index.cfm"
+      ],
+      [
+        "Feather River College cost of attendance",
+        "https://www.frc.edu/financialaid/cost-of-attendance"
+      ],
+      [
+        "Feather River College transfer programs",
+        "https://www.frc.edu/instruction/transfer-programs"
+      ],
+      [
+        "Feather River College Transfer Center",
+        "https://www.frc.edu/advising/career-transfer"
+      ],
+      [
+        "Feather River College student housing",
+        "https://www.frc.edu/studentservices/housing"
+      ],
+      [
+        "Feather River College Disability Support Program for Students",
+        "https://www.frc.edu/dsps/index"
+      ],
+      [
+        "Feather River College student services",
+        "https://www.frc.edu/studentservices/index"
+      ],
+      [
+        "Feather River College tours",
+        "https://www.frc.edu/about/tours"
+      ]
+    ],
+    "question": "How should a Feather River College student plan for transfer and life in Quincy?",
+    "answer": "Choose the intended major and university, use the college's transfer-program information and ASSIST to draft major preparation, and review the sequence with advising and the Transfer Center. Then compare a realistic Quincy housing, food and transportation budget with the aid offer. A rural residential plan and a commuter plan create different costs and daily constraints.",
+    "description": "Assess Feather River College through degrees and transfer planning, admission, Quincy housing and travel, disability and student support, career preparation, and a campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose a Feather River College academic path?",
+        "Begin with the official degree and certificate list and decide whether the primary goal is transfer, workforce preparation or both. For transfer, name the receiving university and major before choosing electives. Feather River directs students to ASSIST for California articulation and major preparation, but the receiving campus's current requirements still control. Review the proposed sequence with advising and the Transfer Center, keeping the local degree, transfer general education and major prerequisites as separate checks. Ask whether a course is offered every term before building a tight sequence around it.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "What should I confirm after applying to Feather River College?",
+        "Follow the Admissions and Records instructions for the correct student type, then watch for the student ID, orientation, advising and registration tasks. Submit prior transcripts when needed to evaluate completed work or clear prerequisites, and resolve residency before relying on a fee estimate. Admission to the college does not by itself secure housing, a seat in a full class or entry to a program with additional selection rules. A student planning an agriculture, equine, allied-health or other sequenced program should ask the department which application, prerequisites and start term apply.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "How should I read Feather River College's cost of attendance?",
+        "Use the official cost-of-attendance estimate that matches residency and living arrangement, then separate direct college charges from estimated food, housing, books, transportation and personal expenses. Build a Quincy-specific budget: compare college housing or another lease, meal costs, travel home, local transportation, winter needs and program equipment. Tuition and fees are due through payment, aid or another approved arrangement, so confirm the account before the term starts. Compare the resulting net amount with the financial-aid offer and ask the office how a documented change or unusual necessary expense is reviewed.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "What daily-life question matters at Feather River College?",
+        "Decide whether the week is primarily residential or commuter-based before choosing class times. College housing can place a student near campus, but the housing application, contract, charges and move-in requirements are separate from college admission. A student living elsewhere should test the route to 570 Golden Eagle Avenue and plan for weather, evening classes and access to food or services between meetings. Confirm where labs, agriculture or equine activities occur and how students reach them. Keep enough unscheduled time for advising, tutoring and basic errands in Quincy.",
+        [
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a Feather River student begin when support is needed?",
+        "The Student Services directory connects students with advising, financial aid, housing and other support. For disability-related access, contact DSPS early; the program says the director and student use an interactive process to determine appropriate accommodations and create an Academic Accommodation Plan. Ask how approved support applies in online courses, laboratories, field settings, equine or outdoor activities and testing. Some arrangements require lead time, so do not wait until the first assessment. Keep the support plan connected to advising, especially when a reduced load or course substitution could affect aid, transfer or completion timing.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect a Feather River program with work or transfer?",
+        "Bring the academic plan to the Career and Transfer Center and ask for two outcomes: the next university step and a concrete way to test the occupation. The center offers information and assistance for educational and employment choices, while the transfer pages point students to articulation tools. Ask whether an internship, campus job, practicum or supervised program activity can build a reference, portfolio or verified skill without delaying a required course. For a regulated field, verify licensing and credential rules with the department and regulator; a college program or hands-on experience is not automatically a license.",
+        [
+          3,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Feather River College tour?",
+        "Schedule through the official tours page and tell the coordinator which program and living arrangement you are considering. Walk from a possible residence or parking area to the first-term classrooms, advising, Financial Aid, DSPS, library or tutoring and the relevant laboratory or program facility. Ask about updated travel information and accessible routes because a map alone does not show the time or conditions of a real day. If housing is part of the decision, confirm the current application process, contract questions and move-in logistics with Student Housing rather than treating a tour as a reservation.",
+        [
+          5,
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  "114716": {
+    "name": "Foothill College",
+    "route": "/colleges/california/foothill-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Foothill College career and academic pathways",
+        "https://www.foothill.edu/caps/index.html"
+      ],
+      [
+        "Foothill College admission requirements",
+        "https://www.foothill.edu/apply-and-register/admission/"
+      ],
+      [
+        "Foothill College student fees and tuition",
+        "https://www.foothill.edu/apply-and-register/cashier/fees.html"
+      ],
+      [
+        "Foothill College financial aid application",
+        "https://www.foothill.edu/financial-aid/apply.html"
+      ],
+      [
+        "Foothill College Transfer Center",
+        "https://www.foothill.edu/transfer/index.html"
+      ],
+      [
+        "Foothill College Disability Resource Center registration",
+        "https://foothill.edu/drc/drc-registration.html"
+      ],
+      [
+        "Foothill College campus map and locations",
+        "https://www.foothill.edu/map/"
+      ],
+      [
+        "Foothill College Transfer Center appointments",
+        "https://foothill.edu/transfer/contact.html"
+      ]
+    ],
+    "question": "How should a Foothill College student build a transfer plan?",
+    "answer": "Start with the intended university major and campus, use the career and academic pathway map as a draft, then meet with counseling and the Transfer Center to check major preparation, general education and application timing. Keep Foothill degree requirements separate from the receiving university's requirements, and revisit the plan before every quarter.",
+    "description": "Evaluate Foothill College through career and academic pathways, admission, fees and aid, Los Altos Hills commuting, disability support, transfer preparation and a campus visit.",
+    "sections": {
+      "path": [
+        "How should I use Foothill's career and academic pathways?",
+        "Choose the pathway that contains the intended program, then use its road map as one possible sequence rather than a universal transfer contract. Name the university major and at least one receiving campus, because major preparation and selection can differ. A counselor can adapt the map to prior coursework and course availability; the Transfer Center can help check university options, admission pathways and applications. Keep Foothill certificate or degree requirements, transfer general education and receiving-major prerequisites visible as separate parts of the plan, and review all three before every quarter's registration.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "What should I verify after applying to Foothill College?",
+        "Follow the admission route for the correct student category and monitor MyPortal for the college ID, placement, orientation, counseling and registration steps. Send prior transcripts when they are needed for a degree, aid, prerequisite review or transfer planning, and resolve residency before estimating tuition. Foothill notes that several career programs have additional admission procedures, so college admission alone may not enter a selective cohort. Confirm the department's prerequisites, application window and start term before arranging work or transportation around a program sequence.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "How should I compare Foothill College costs?",
+        "Begin with the current student-fees page and separate college charges from the broader cost of living in the Bay Area. Residency, unit load, campus fees and program materials can change the account. Then add books, food, child care if relevant, and the actual weekly trip to Los Altos Hills or the Sunnyvale Center. Apply for aid through the official process and ask whether the Foothill College Promise or another program fits the student's eligibility; do not subtract aid that has not been awarded. Compare schedules if consolidating campus days would materially reduce transportation or missed work.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What commute should a Foothill student test?",
+        "Confirm the location attached to every section before building the week: the main campus is at 12345 El Monte Road, while Foothill also lists its Sunnyvale Center. The campus page identifies VTA routes serving the main campus and provides current parking information, but a student should still test the route at the actual class time. Walk from the bus stop or parking area to each classroom and student-service office. For hybrid classes, list every required campus meeting; for a long gap, identify a dependable study and meal plan before committing.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "How should I arrange disability support at Foothill?",
+        "Apply to Foothill first, then register separately with the Disability Resource Center. The DRC explains that documentation needs depend on the disability and requested accommodation, so begin the interactive process rather than assuming a high-school plan automatically transfers. Ask how approved support works in laboratories, online courses, clinical or field placements and testing, and request time-sensitive services early. Use the campus accessibility map to test routes to classrooms and student services. If an accommodation or reduced course load changes the academic sequence, review the effect on transfer, program progress and financial aid with the appropriate offices.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I connect a Foothill program with a career?",
+        "Start with the career and academic pathway to identify the credential and likely skill sequence, then ask counseling how the plan can include a work-based project, internship or portfolio without replacing a required course. Transfer-oriented students should bring the same career goal to the Transfer Center so university majors are compared by preparation as well as name. Ask what evidence an employer or transfer program will actually see: completed courses, a certificate, supervised experience, work samples or a reference. For a licensed field, verify exam and eligibility rules separately with the department and regulator.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Foothill College visit?",
+        "Use the campus map to distinguish the Los Altos Hills campus from the Sunnyvale Center, then visit the location where the intended first-term courses actually meet. Walk from the likely VTA stop or parking area to Admissions and Records, Financial Aid, counseling, the Transfer Center, DRC, library or tutoring and the academic department. The map includes accessible routes and current parking guidance, so test the appropriate route instead of estimating from the street address. Bring a short university-and-major list to a Transfer Center appointment and ask which first-quarter decisions are hardest to reverse.",
+        [
+          4,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "114789": {
+    "name": "Fresno City College",
+    "route": "/colleges/california/fresno-city-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Fresno City College RAM Pathways",
+        "https://www.fresnocitycollege.edu/academics/guided-pathways/index.html"
+      ],
+      [
+        "Fresno City College admissions",
+        "https://www.fresnocitycollege.edu/admissions-aid/admissions-and-records-office/admissions/index.html"
+      ],
+      [
+        "Fresno City College financial aid",
+        "https://www.fresnocitycollege.edu/admissions-aid/financial-aid-office/index.html"
+      ],
+      [
+        "Fresno City College new student guide",
+        "https://www.fresnocitycollege.edu/uploaded-files/documents/admissions-aid/admissions-records/new-student-help/new-student-guide.pdf"
+      ],
+      [
+        "Fresno City College Disabled Students Programs and Services",
+        "https://www.fresnocitycollege.edu/student-services/disabled-students-program-and-services/index.html"
+      ],
+      [
+        "Fresno City College Transfer Center",
+        "https://www.fresnocitycollege.edu/transfercenter"
+      ],
+      [
+        "Fresno City College Career and Employment Center in the new student guide",
+        "https://www.fresnocitycollege.edu/uploaded-files/documents/admissions-aid/admissions-records/new-student-help/new-student-guide.pdf#page=17"
+      ],
+      [
+        "Fresno City College fall 2025 class schedule and site information",
+        "https://www.fresnocitycollege.edu/uploaded-files/documents/admissions-aid/schedules/2025-class-schedules/fall2025_classschedule_final.pdf#page=43"
+      ]
+    ],
+    "question": "Where do Fresno City College fire and police academy students train?",
+    "answer": "Fresno City College identifies its First Responders Campus at 3300 East North Avenue in southeast Fresno. The site supports fire and police academy instruction and advanced training, with dedicated training suites and a driving pad. Confirm the location on the current schedule because it is separate from the main campus on East University Avenue.",
+    "description": "Plan a Fresno City College route through RAM Pathways, enrollment, aid, main-campus support, transfer and career preparation, with a separate location check for first-responder training.",
+    "sections": {
+      "path": [
+        "How should I choose among Fresno City College programs?",
+        "Start with the five RAM Pathways, then narrow the choice to a specific certificate, associate degree, associate degree for transfer or bachelor’s option. A pathway groups programs with related foundation courses, but it is not a substitute for an individual education plan. Ask a pathway counselor to label every planned course by purpose: local degree, transfer general education, major preparation or career skill. Students considering fire, police, nursing, dental hygiene or another sequenced program should also verify the department’s separate prerequisites and selection process before building a timeline.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should happen after I apply to Fresno City College?",
+        "Follow the official admissions steps for the correct student type, then watch the college account for the student ID, orientation, placement, counseling and registration tasks. Send prior college transcripts early and ask Admissions and Records how a prerequisite is cleared before the registration date. Residency affects fees, while open admission does not guarantee entry to a full course or a separately admitted academy or health program. Use a counselor-approved first-term plan rather than selecting classes only because they still have seats.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "What should be included in a Fresno City College budget?",
+        "Separate the amount billed by the college from a full cost-of-attendance budget. Add enrollment and campus fees to books, required tools or uniforms, transportation, food and living costs. Then price the actual route to every instructional site; a student with courses at the main campus and First Responders Campus has a different travel budget from a fully main-campus schedule. File the FAFSA or California Dream Act application and use the Financial Aid Office to confirm eligibility, documentation, disbursement timing and whether a fee waiver changes the balance due.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What daily routine should an FCC student test before registration?",
+        "Map each course to its exact building and site, then test the trip at the time the class meets. On the main campus, locate counseling, the library, tutoring, the Career and Employment Center and Transfer Center. Students in fire or police academy courses should not assume those classes meet on East University Avenue: the schedule identifies the First Responders Campus on East North Avenue. Leave realistic time for parking, transit and a move between sites, and confirm whether an online course still has an on-campus exam or orientation.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I start when I need academic or disability support at FCC?",
+        "The new student guide points students to counseling, writing and reading help, math support, tutoring, technology loans and other campus resources. For disability-related accommodations, contact Disabled Students Programs and Services and complete its individual eligibility and accommodation process; a high-school IEP or 504 plan does not automatically activate college services. Ask early how testing, alternate media, interpreting or assistive technology will work in laboratories, field training and online classes. Save the current office contacts and verify hours before the term begins.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect an FCC program with a job or university transfer?",
+        "Use two planning tracks. The Transfer Center can help compare university requirements, build an education plan, review applications and connect with university representatives. The Career and Employment Center supports career exploration, resumes, interviews, job-search preparation and employment events. Bring both offices the same program map and ask where an internship, campus job or work-based course fits without delaying a prerequisite sequence. For a licensed occupation, confirm the program’s current approval and eligibility rules directly with the department before counting on a job title.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Fresno City College visit?",
+        "For the main campus, walk from the likely parking or transit stop to the first-term classrooms, counseling, financial aid, tutoring, the Transfer Center and the Career and Employment Center. Ask which requirements are offered only in a particular term and whether a program has a separate orientation. If considering fire or police training, arrange a separate route check for the First Responders Campus at 3300 East North Avenue; do not treat a main-campus tour as proof that the academy commute works. Confirm every location against the current schedule.",
+        [
+          3,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "114813": {
+    "name": "Fresno Pacific University",
+    "route": "/colleges/california/fresno-pacific-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Fresno Pacific University undergraduate programs",
+        "https://www.fresno.edu/undergraduate/programs"
+      ],
+      [
+        "Fresno Pacific University undergraduate admission",
+        "https://www.fresno.edu/undergraduate/admission"
+      ],
+      [
+        "Fresno Pacific University traditional undergraduate tuition and financial aid",
+        "https://www.fresno.edu/undergraduate/tuition-financial-aid"
+      ],
+      [
+        "Fresno Pacific University housing and commuter life",
+        "https://www.fresno.edu/undergraduate/student-life/housing-commuter-life"
+      ],
+      [
+        "Fresno Pacific University Disability Access and Education",
+        "https://www.fresno.edu/departments/disability-access-education"
+      ],
+      [
+        "Fresno Pacific University Calling and Career Center",
+        "https://www.fresno.edu/departments/calling-career-center"
+      ],
+      [
+        "Visit Fresno Pacific University",
+        "https://www.fresno.edu/undergraduate/visit"
+      ],
+      [
+        "Fresno Pacific University Integrated Teacher Education Program",
+        "https://www.fresno.edu/becoming-teacher/integrated-teacher-education-program"
+      ],
+      [
+        "Fresno Pacific University transfer students",
+        "https://www.fresno.edu/undergraduate/admission/transfer-students"
+      ]
+    ],
+    "question": "Can Fresno Pacific students combine an undergraduate degree with teacher preparation?",
+    "answer": "Yes. Fresno Pacific’s Integrated Teacher Education Program is a four-year pathway that combines a bachelor’s degree with preparation for a California Multiple Subject teaching credential. Transfer students have a related pathway, but credit placement and completion time depend on evaluated coursework, so confirm the sequence with undergraduate admission and the program before enrolling.",
+    "description": "Evaluate Fresno Pacific University by separating traditional undergraduate, transfer and degree-completion routes, then compare program sequence, net cost, housing or commuting, support and career preparation on the Fresno main campus.",
+    "sections": {
+      "path": [
+        "How should I compare Fresno Pacific undergraduate pathways?",
+        "Begin by deciding whether the goal belongs in traditional undergraduate study, degree completion or another university division; the calendar, location, admission route and aid can differ. Traditional undergraduates can compare the official program list by degree and emphasis, then map prerequisites and experiential requirements with an advisor. Prospective teachers should examine the Integrated Teacher Education Program separately because its bachelor’s and credential work follows a planned sequence. A transfer student should request an official credit evaluation before assuming a prior course shortens that sequence.",
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "admission": [
+        "What should a Fresno Pacific applicant verify before committing?",
+        "Use the undergraduate admission route for the intended entry type and submit every required transcript. Transfer applicants should distinguish the traditional undergraduate pathway on the Fresno main campus from degree-completion options and ask how each prior course applies to the chosen major, not merely how many units transfer. Review prerequisite, minimum-grade and cohort requirements with the program. After admission, complete advising and registration steps through the university account, and treat admission to the university as separate from any later clinical placement, credential or regulated-program requirement.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "How should I compare Fresno Pacific’s price with an aid offer?",
+        "Use the tuition page for the correct academic year and student population. Traditional undergraduate tuition and fees are only part of the budget: add the housing and meal plan that fits, or realistic commuting and living costs, plus books, transportation and program expenses. Compare the resulting total with grants and scholarships before loans, and note that transfer awards and housing charges have their own eligibility rules. Ask Student Financial Services what is renewable, what depends on full-time enrollment, and when outside credit could change the semesters needed.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What does daily life look like for a Fresno Pacific undergraduate?",
+        "Traditional undergraduate programs are centered on the Fresno main campus, so test the route to 1717 South Chestnut Avenue at actual class times. Residents should compare the four published housing styles and meal-plan rules; commuters can use the university’s commuter-life resources and should plan where to study between classes. Walk to the academic building, library, dining, advising and a likely evening activity. Ask whether a lab, clinical, field placement or teacher-preparation experience creates travel beyond campus and how that affects a work schedule.",
+        [
+          3,
+          6,
+          8
+        ]
+      ],
+      "support": [
+        "How does a Fresno Pacific student arrange support or accommodations?",
+        "Start with the university’s student-support offices rather than waiting for a problem to affect attendance. Disability Access and Education coordinates an individualized process and sends accommodation information for registered students; contact the office early to discuss documentation and how support applies in classes, testing, housing, fieldwork or clinical settings. Ask academic advising and tutoring about the specific major’s high-risk courses. Commuters and residents should also identify health, counseling and community resources they can realistically reach between scheduled classes.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can Fresno Pacific students build career evidence before graduation?",
+        "The Calling and Career Center supports career exploration, job-search preparation and connections to student employment. Meet early enough to turn a broad interest into a plan for experience: a supervised internship, research, service, campus work, clinical preparation or a portfolio may be more useful than waiting until the final term to write a resume. Bring the chosen major sequence and ask when experience fits without displacing prerequisites. Teacher candidates should connect career planning to credential milestones and verify current California requirements with the program.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Fresno Pacific visit?",
+        "Schedule the visit through undergraduate admission so it includes the Fresno main campus and the correct student population. Ask to see a classroom for the intended major, advising, the library, Disability Access and Education, the Calling and Career Center, dining, commuter space and the housing style under consideration. Transfer students should bring an unofficial transcript and ask what an official evaluation will decide. For ITEP or another structured program, request a term-by-term sequence and ask where field placements occur, what travel they require and which milestones could extend completion.",
+        [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "114859": {
+    "name": "Fullerton College",
+    "route": "/colleges/california/fullerton-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Fullerton College academics and Hornet Pathways",
+        "https://www.fullcoll.edu/academics/"
+      ],
+      [
+        "Fullerton College steps to enroll",
+        "https://admissions.fullcoll.edu/steps-to-enroll/"
+      ],
+      [
+        "Fullerton College fees and refunds",
+        "https://admissions.fullcoll.edu/fees-refunds/"
+      ],
+      [
+        "Fullerton College Transfer Center",
+        "https://transfer.fullcoll.edu/"
+      ],
+      [
+        "Fullerton College Disability Support Services",
+        "https://dss.fullcoll.edu/"
+      ],
+      [
+        "Fullerton College Career Center",
+        "https://careercenter.fullcoll.edu/"
+      ],
+      [
+        "Visit Fullerton College",
+        "https://www.fullcoll.edu/visit/"
+      ],
+      [
+        "Fullerton College Drone Lab degrees and certificates",
+        "https://drones.fullcoll.edu/degree-certificates/"
+      ],
+      [
+        "Fullerton College financial aid",
+        "https://financialaid.fullcoll.edu/"
+      ]
+    ],
+    "question": "What does Fullerton College’s Drone Technology bachelor’s program teach?",
+    "answer": "Fullerton College’s Drone Technology program describes a bachelor’s curriculum that includes flight operations, Python programming, autonomous devices, mapping, maintenance and weather. Because upper-division bachelor’s units carry a different fee and the cohort may have its own entry sequence, verify the current application, prerequisites and course order with the Drone Lab before planning around it.",
+    "description": "Plan a Fullerton College degree, certificate, transfer or Drone Technology bachelor’s route through official pathway maps, enrollment, current fees, commuter logistics, student support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I choose a Fullerton College pathway?",
+        "Use the Hornet Pathways and Program Mapper to compare the courses for an associate degree, certificate, transfer plan or career-education goal. Mark which classes satisfy the local award, Cal-GETC, major preparation and prerequisites, then have counseling review the sequence. The Drone Technology bachelor’s program is not interchangeable with a lower-division drone certificate: its curriculum includes upper-division work and specialized subjects. Confirm the current application and cohort sequence before treating a sample map as a guaranteed personal timeline.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should happen after a Fullerton College application?",
+        "Complete the college’s published enrollment steps, activate the student account and finish orientation, placement, counseling and registration tasks that apply to your status. Send prior transcripts early and ask how prerequisite clearance works before the registration appointment. Open community-college admission does not guarantee a seat in every class or entry to a selective program. A student pursuing the Drone Technology bachelor’s degree should verify any additional program application, prerequisite or cohort deadline rather than assuming the general college application is the final step.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "How should I build a Fullerton College cost estimate?",
+        "Start with the current fees page, because lower-division enrollment, nonresident tuition and upper-division bachelor’s coursework are charged differently. Add the term health and transportation fees, books, course materials, parking if used and living costs. The mandatory transportation fee includes OC Bus access in fall and spring, so compare that route with driving before buying a permit. File the FAFSA or California Dream Act application, then ask Financial Aid whether grants, the Promise Grant or the North Orange Promise apply to your exact enrollment pattern.",
+        [
+          2,
+          8
+        ]
+      ],
+      "daily": [
+        "What commute should a Fullerton College student test?",
+        "Use the current campus map to walk from the intended bus stop or parking area to first-term classrooms, counseling, the library, tutoring and student services. Test the trip when classes actually meet, especially for an evening laboratory. If using the OC Bus pass, verify the connection and the time needed to reach campus rather than counting only scheduled ride time. Drone students should ask where flight, maintenance or field exercises occur and whether any required activity is away from the main Fullerton campus.",
+        [
+          2,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a Fullerton College student begin when support is needed?",
+        "Counseling can connect the education plan with tutoring, basic-needs, cultural and cohort programs. Disability Support Services is the designated office for qualified students seeking accommodations and provides a student portal for instructor letters, testing appointments, note-taking, interpreting and alternate media. Contact DSS before the term so an individualized review can be completed; a high-school plan does not automatically put college accommodations in place. Ask how approved support works in online courses, laboratories, flight activities and other hands-on settings.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "How can Fullerton College connect study with work or transfer?",
+        "Use the Career Center’s separate career-exploration and career-readiness services to test a major, build a resume, prepare for interviews and identify experience. Use the Transfer Center for university selection, major preparation, applications and representative meetings. Bring both offices the same education plan and ask whether an internship, project or campus job fits without postponing a required course. Drone students should build evidence from programming, mapping, maintenance and flight work while confirming any current certification or employer requirement independently.",
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Fullerton College visit?",
+        "Download the current map and locate Admissions and Records, counseling, Financial Aid, Disability Support Services, the Transfer Center, Career Center, library and the department for the intended program. Walk the route from the likely bus stop or parking location and time it. Ask where each first-term class meets and whether a lab or field activity uses another site. For Drone Technology, request the current bachelor’s sequence, see the instructional facilities if tours allow, and ask which experiences happen away from the main campus.",
+        [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "114938": {
+    "name": "Gavilan College",
+    "route": "/colleges/california/gavilan-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Gavilan College enrollment guide",
+        "https://www.gavilan.edu/admit/schedule/enrollment_guide.php"
+      ],
+      [
+        "Gavilan College admissions",
+        "https://www.gavilan.edu/admit/index.php"
+      ],
+      [
+        "Gavilan College Financial Aid and Scholarship Services",
+        "https://www.gavilan.edu/finaid/"
+      ],
+      [
+        "Gavilan College Career and Transfer Center",
+        "https://www.gavilan.edu/student/ctc/index.php"
+      ],
+      [
+        "Gavilan College Accessible Education Center",
+        "https://www.gavilan.edu/student/aec/index.php"
+      ],
+      [
+        "Gavilan College counseling",
+        "https://www.gavilan.edu/counseling/index.php"
+      ],
+      [
+        "Gavilan College Hollister Campus",
+        "https://www.gavilan.edu/hollister/"
+      ],
+      [
+        "Gavilan College 2026 fall early-start schedule and aviation location",
+        "https://www.gavilan.edu/admit/schedule/2026_summer_fall/pdf/GC-2026Fall-EarlyStart.pdf#page=2"
+      ],
+      [
+        "Gavilan College 2025 institutional self-evaluation and approved locations",
+        "https://www.gavilan.edu/administration/accreditation/2025-ISER/Latest_GavilanCollege2025ISERReportC3-18-2025.pdf#page=85"
+      ]
+    ],
+    "question": "Where does Gavilan College teach aviation maintenance?",
+    "answer": "Gavilan’s current schedule places aviation maintenance instruction such as AMT 110 at its San Martin Airport site, separate from the Gilroy main campus. The college’s approved-location record identifies the San Martin Aviation Technology site on Murphy Avenue. Confirm the building, entrance and meeting dates with the aviation contact before traveling because the site is not the Gilroy campus.",
+    "description": "Plan a Gavilan College certificate, degree, transfer or aviation route by matching the program to the Gilroy, Hollister, Coyote Valley or San Martin location, then verifying enrollment, cost, support and career steps.",
+    "sections": {
+      "path": [
+        "How should I build a Gavilan College program plan?",
+        "Start with the intended certificate, associate degree, transfer degree or career goal, then meet with counseling to create an education plan. Label each course by its role in the local award, general education, transfer major preparation or career sequence. Use the Career and Transfer Center to check the receiving university rather than assuming one transfer pattern fits every campus. Location matters too: ask which requirements are offered in Gilroy, Hollister, Coyote Valley or at the San Martin Aviation Technology site and how often each required course runs.",
+        [
+          0,
+          3,
+          5,
+          8
+        ]
+      ],
+      "admission": [
+        "What should happen after I apply to Gavilan College?",
+        "Follow the admissions and enrollment guide for the correct student type, activate the college account and complete orientation, placement, counseling and registration steps that apply. Send prior transcripts and request prerequisite review before the registration date. Resolve residency questions early because they affect fees. Open admission does not guarantee a space in a full class or a special program, and aviation or another sequenced pathway may have additional prerequisites, safety expectations or orientations. Confirm those details with the department before finalizing the first term.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "What belongs in a Gavilan College budget?",
+        "Use the current enrollment guide for fees and refund rules, then add books, supplies, transportation, food and living expenses. Build the travel estimate from the actual course locations: a Gilroy schedule, a Hollister schedule and a San Martin aviation schedule create different mileage and time costs. Apply through FAFSA or the California Dream Act application and ask Financial Aid about the California College Promise Grant, Gavilan College Promise, work-study and documentation deadlines. Do not treat the full cost-of-attendance estimate as the amount billed by the college.",
+        [
+          0,
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "Which Gavilan location should I test before registration?",
+        "Match every course section to its listed site before judging the commute. The district’s approved locations include the Gilroy main campus, Coyote Valley Center, Hollister Campus and San Martin Aviation Technology site. Walk from the actual parking or drop-off point to the classroom and a student-service office at the time class meets. Aviation students should test the separate Murphy Avenue route and confirm the exact entrance. A schedule split across locations needs enough travel time; nearby cities do not make a same-day connection automatic.",
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where can a Gavilan student start when support is needed?",
+        "Counseling provides academic, career, transfer and personal planning and can refer students to tutoring, basic-needs and cohort programs. Students seeking disability-related accommodations should contact the Accessible Education Center early for an individualized review and plan; the office coordinates services such as testing accommodations, alternate media, assistive technology, interpreting and counseling when approved. Ask how support works at the specific class location, including Hollister or San Martin, and whether a service is in person, remote or arranged in advance.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can Gavilan connect a program with a job or transfer?",
+        "The Career and Transfer Center offers in-person appointments in Gilroy as well as virtual and telephone options. Use career advising to explore occupations and prepare for a job search, while using transfer advising to compare university major preparation, agreements and application timing. Bring a single education plan to both conversations and identify where an internship, work experience or portfolio project fits. Aviation students should ask the department how each course connects to current certification preparation and employer expectations rather than inferring qualification from a course title alone.",
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Gavilan College visit?",
+        "Visit the location where the intended program is actually taught. At Gilroy, locate the Welcome Center, counseling, Financial Aid, the Career and Transfer Center, Accessible Education Center, library and first-term classrooms. For Hollister, review that campus’s available courses and services rather than assuming the Gilroy schedule is duplicated. Aviation students need a separate San Martin Airport site check: confirm the Murphy Avenue address, entrance, parking, lab expectations and contact route. Ask whether any required course rotates among sites or is offered only in certain terms.",
+        [
+          3,
+          4,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "115001": {
+    "name": "Glendale Community College",
+    "route": "/colleges/california/glendale-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "How do I join Glendale Community College’s field studies program in Baja California?",
+    "answer": "Apply through the Baja Program’s special admission process. Its courses use Estación del Mar Cortés, the college’s own field station, for subjects that have included marine biology, oceanography and geology. Check the summer or winter offerings before choosing a session.",
+    "description": "Compare Glendale Community College degrees, transfer planning, costs, commuter logistics, accessibility support, career preparation and the Baja California field-studies option.",
+    "sections": {
+      "path": [
+        "Choose the credential before choosing electives",
+        "Glendale separates Associate Degrees for Transfer, local associate degrees, certificates, short-term skill awards and noncredit certificates. Start with the outcome you want: direct workforce preparation, a local degree or transfer. If transfer is the goal, compare the AA-T or AS-T with the receiving university’s major prerequisites; the transfer degree creates a CSU pathway, but it does not make every elective useful for every campus or major. The Baja field-studies option is a separate decision: confirm the term, course and special admission process before building it into a science plan.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Finish enrollment before planning a special program",
+        "The general application starts the college record, but a usable first term also requires the steps that match your student type. Glendale’s application guide directs incoming transfer students to send official transcripts, and it warns that prerequisites are not cleared automatically. Ask Counseling to review prior work before registration if a needed class has a prerequisite. For the Baja Program, do not treat ordinary GCC admission as a reserved place; follow that program’s special admission instructions and verify its current summer or winter course offering separately.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Budget the commute, books and field experience",
+        "Use Glendale’s official cost-of-attendance page rather than comparing enrollment fees alone. Its aid budget includes tuition and mandatory fees, housing and food, books and supplies, transportation and a personal-expense allowance. Build one budget for an ordinary Glendale semester and another for any off-campus field session, including travel and program-specific charges only after the Baja office confirms them. Then submit the FAFSA or California Dream Act application and compare grants and waivers with the amount your household must actually cover; a financial-aid budget is an estimate, not a bill.",
+        [
+          1,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Test a real commuter day on the Verdugo campus",
+        "Glendale’s Welcome Center can help with the application, registration, MyGCC, student email, Canvas and referrals, and it accepts requests for an in-person campus tour. Visit by the transportation you expect to use. Time the walk from your parking place or drop-off to a likely classroom, the Sierra Vista student-services offices and the library, then check the return trip after an evening class. A schedule that looks compact online can still leave long gaps, so identify a study place and a meal plan for the hours between classes.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Arrange access before the first exam",
+        "Glendale’s Disabled Students Programs and Services describes counseling, testing accommodations, specialized tutoring, assistive technology, alternate media, note-taking, interpreting and captioning among its services. New students use the DSPS application and submit disability documentation before an intake appointment determines appropriate accommodations. Start early rather than waiting for a difficult exam: the DSPS FAQ says alternative-testing requests have advance deadlines, and term-specific accommodations must be arranged. Transfer students should not assume a high-school plan or another college’s letter automatically activates services at GCC.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "Use work experience to test the program choice",
+        "Career Services offers career counseling, workshops, student-employment support and online or in-person appointments. Glendale’s internship guide also points students to on-campus work, team internships, its College Central job and internship portal, and work-experience course options whose availability and eligibility vary. Bring two possible program maps to a career appointment and ask which entry-level role or internship would expose you to the daily work in each field. If an internship must count for credit, confirm the current course and enrollment requirements before accepting the position.",
+        [
+          8,
+          9
+        ]
+      ],
+      "visit": [
+        "Leave with a transfer and field-study checklist",
+        "Ask the Transfer Center to mark which Glendale courses satisfy your associate degree, transfer general education and the major preparation at your intended university. Its services include transfer counseling, application help, workshops, university-representative visits, tours and fairs. Then ask the Baja Program which upcoming course fits your academic plan, what the special admission process requires, and what costs or travel dates fall outside a normal term. Finally, request a campus tour through the Welcome Center and locate the offices you would need before registration; that turns a visit into a plan rather than a walk-through.",
+        [
+          0,
+          2,
+          6,
+          10
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Glendale degree and certificate programs",
+        "https://www.glendale.edu/academics/degree-certificate-programs/"
+      ],
+      [
+        "Glendale Baja California Field Studies",
+        "https://www.glendale.edu/academics/baja-program/"
+      ],
+      [
+        "Glendale Transfer Center",
+        "https://www.glendale.edu/students/transfer-center/"
+      ],
+      [
+        "Apply to Glendale Community College",
+        "https://www.glendale.edu/apply"
+      ],
+      [
+        "Glendale cost of attendance",
+        "https://www.glendale.edu/financial-aid/apply-for-financial-aid/cost-of-attendance.html"
+      ],
+      [
+        "Glendale Financial Aid",
+        "https://www.glendale.edu/financial-aid/"
+      ],
+      [
+        "Glendale Welcome Center and campus tours",
+        "https://www.glendale.edu/students/sos-outreach/welcome-center/"
+      ],
+      [
+        "Glendale Disabled Students Programs and Services",
+        "https://www.glendale.edu/students/disabled-students-programs-services/"
+      ],
+      [
+        "Glendale Career Services",
+        "https://www.glendale.edu/students/career-services/"
+      ],
+      [
+        "Glendale career education internships and jobs",
+        "https://www.glendale.edu/academics/career-education-programs/internships-jobs.html"
+      ],
+      [
+        "Glendale transfer facts and planning",
+        "https://www.glendale.edu/students/transfer-center/transfer-facts-tips.html"
+      ]
+    ]
+  },
+  "115126": {
+    "name": "Golden West College",
+    "route": "/colleges/california/golden-west-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "How does a self-sponsored applicant start at Golden West College’s basic police academy?",
+    "answer": "Submit the Criminal Justice Training Center’s Academy Interest Form, then follow its orientation instructions. Self-sponsored recruits must pass CJ 054, and the form alone does not reserve a seat. Agencies sponsoring recruits have a separate route through the training center.",
+    "description": "Plan a Golden West College transfer, career certificate or police-academy route with current enrollment, cost, commuter, support, career and campus-visit guidance.",
+    "sections": {
+      "path": [
+        "Separate the college pathway from selective program entry",
+        "Golden West organizes programs into academic and career pathways, including business, career education, education, health sciences, languages and communication, social and behavioral sciences, STEM, and visual and performing arts. Use that framework to compare an associate degree, transfer degree or certificate. A program such as the Basic Police Academy adds its own process: the Criminal Justice Training Center distinguishes self-sponsored and agency-sponsored recruits, requires a self-sponsored applicant to follow academy orientation instructions and pass CJ 054, and makes clear that an interest form does not reserve a seat.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Complete the new-student sequence before registration",
+        "Golden West’s enrollment page starts with the college application, followed by account setup, financial-aid application, orientation and academic planning. The welcome email with a student ID and MyGWC access arrives after the application is processed, so build in time before registration. Complete the new-student checklist and meet with a counselor to map the credential or transfer goal. If the police academy is your target, treat its interest form, orientation, CJ 054 and any current academy screening as an additional process, not a substitute for becoming an enrolled Golden West student.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the bill with the full cost of attending",
+        "Golden West’s official cost-of-attendance page includes both direct charges and indirect expenses such as housing, food, supplies and transportation. Its tuition page lists the current California-resident per-unit charge but also warns that some college fees remain due even when aid covers tuition. Check the current schedule and MyGWC bill after registration, then use the financial-aid office and cost calculator to estimate grants, waivers, scholarships, work-study or loans. For academy or career programs, ask the department to identify uniforms, equipment, testing or other program expenses before you compare options.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Build the Huntington Beach commute around class times",
+        "Golden West is a commuter campus at 15744 Goldenwest Street. On a visit, arrive by your expected route and time the walk from parking or transit to a classroom, the Student Services Center and the library. Check the live class schedule rather than assuming every required course is offered at your preferred hour or online. If you plan to stay for tutoring, a club, a Transfer Center appointment or academy activity, test the return trip at that later time. The Student Resources page is a useful directory for academic support, enrollment, health, technology and campus-life services.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Register with DSPS before requesting accommodations",
+        "Golden West’s Disabled Students Programs and Services requires a GWC application, a separate DSPS application and disability-verification documentation before a counselor appointment determines eligibility and appropriate accommodations. The services page says accommodations are individualized and must be formally requested. Begin the process before classes start, especially if you may need testing arrangements, alternate media, interpreting, note-taking or assistive technology. Ask how accommodations work in labs, clinical settings or academy training; do not assume an accommodation used in a lecture course automatically applies in exactly the same way to every program activity.",
+        [
+          8,
+          9
+        ]
+      ],
+      "career": [
+        "Test the career before committing to the credential",
+        "The Career Center supports major and career exploration, assessments, internships, job searches, interview preparation and work-experience education. Bring a current job posting for the role you want and ask which Golden West program, license or transfer route matches its requirements. If you are comparing the academy with another criminal-justice pathway, ask the Criminal Justice Training Center which route prepares for sworn employment and which academic coursework transfers. Transfer-bound students can also use the Transfer Center’s workshops, fairs, university tours and representative appointments to check how their classes will be received.",
+        [
+          1,
+          10,
+          11
+        ]
+      ],
+      "visit": [
+        "Use the tour to verify your whole first term",
+        "Golden West offers reservation-based walking tours led by student ambassadors and staff. Before the tour, list the offices your plan depends on: Admissions, Counseling, Financial Aid, Transfer Center, DSPS, Career Center and, if relevant, the Criminal Justice Training Center. Ask where your likely classes meet and how long it takes to cross campus between them. A self-sponsored academy prospect should leave with the next orientation step, CJ 054 timing and an explicit answer about whether a future academy seat is actually available; a transfer student should leave with a draft education plan and receiving-campus questions.",
+        [
+          1,
+          2,
+          10,
+          11,
+          12
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Golden West academic and career pathways",
+        "https://www.goldenwestcollege.edu/pathways/"
+      ],
+      [
+        "Golden West Basic Police Academy",
+        "https://www.goldenwestcollege.edu/cjtc/rbc/index.html"
+      ],
+      [
+        "Apply and enroll at Golden West",
+        "https://www.goldenwestcollege.edu/enrollment/admissions/application/"
+      ],
+      [
+        "Golden West cost of attendance",
+        "https://www.goldenwestcollege.edu/gwcfao/cost-of-attendance/"
+      ],
+      [
+        "Golden West tuition and aid",
+        "https://www.goldenwestcollege.edu/enrollment/admissions/tuition/"
+      ],
+      [
+        "Golden West Financial Aid",
+        "https://www.goldenwestcollege.edu/gwcfao/"
+      ],
+      [
+        "Golden West student resources",
+        "https://www.goldenwestcollege.edu/student-resources/"
+      ],
+      [
+        "Golden West registration",
+        "https://www.goldenwestcollege.edu/register/"
+      ],
+      [
+        "Golden West DSPS getting started",
+        "https://www.goldenwestcollege.edu/dsps/getting-started/"
+      ],
+      [
+        "Golden West DSPS services and accommodations",
+        "https://www.goldenwestcollege.edu/dsps/services/"
+      ],
+      [
+        "Golden West Career Center",
+        "https://www.goldenwestcollege.edu/career-center/"
+      ],
+      [
+        "Golden West Transfer Center",
+        "https://www.goldenwestcollege.edu/transfer-center/"
+      ],
+      [
+        "Golden West campus tours",
+        "https://www.goldenwestcollege.edu/tours/"
+      ]
+    ]
+  },
+  "115393": {
+    "name": "Hartnell College",
+    "route": "/colleges/california/hartnell-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "Which Hartnell location should I visit for agricultural and industrial technology programs?",
+    "answer": "Head to the Alisal Campus in Salinas for agriculture, business and industries programs and the Center for Advanced Technology. The site combines science and computer labs with hands-on technical shops. Confirm the current program, class location and tour details before visiting.",
+    "description": "Compare Hartnell College programs, transfer and career routes, costs, five Salinas Valley locations, disability support and the Alisal Campus for technical study.",
+    "sections": {
+      "path": [
+        "Match the credential and location to the goal",
+        "Hartnell groups more than 60 majors into Agriculture, Business and Industries; Arts and Languages; Health Sciences; STEM; and Social Sciences. Its degree list distinguishes local associate degrees, associate degrees for transfer, certificates and noncredit options. Begin with the credential the next step requires, then open the program map and term schedule. For agriculture and industrial technology, inspect the Alisal Campus offerings and the Center for Advanced Technology rather than assuming the main campus is the right destination. A transfer student should also verify that the chosen courses satisfy the receiving major.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Application is the first step, not the last",
+        "Hartnell uses the OpenCCC application and describes it as free with open admission, but students still need to complete the steps that make registration possible. The next-steps guide directs new students to set up MyHartnell, complete orientation, determine English and math placement, meet with a counselor and register at the assigned appointment. Prior college, high-school or dual-enrollment work may require separate records or prerequisite review. Before choosing a technical or health program, ask whether it has an additional application, prerequisite sequence, capacity limit or start term beyond general college admission.",
+        [
+          3,
+          4
+        ]
+      ],
+      "cost": [
+        "Use the budget that matches where you live",
+        "Hartnell’s 2026–27 cost-of-attendance page separates tuition and fees from books, supplies, housing and food, transportation and personal expenses, and it shows different budgets for in-state students living with a parent or off campus. Use the category that matches your situation, then replace estimates with your own commute and household costs. Check the current fee table after selecting units and submit the FAFSA or California Dream Act application. If your program needs tools, protective equipment or travel to another Hartnell location, ask the department to identify those costs before registration.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "daily": [
+        "Plan around five Salinas Valley locations",
+        "Hartnell lists a Main Campus and Alisal Campus in Salinas plus education centers in King City, Soledad and Castroville. A convenient center can shorten the commute, but required courses and services may be attached to another location. Search the current class schedule by location and delivery method, then map a realistic week. For an Alisal lab followed by a Main Campus service appointment, time the trip rather than assuming the sites are interchangeable. Also check where evening tutoring, food, parking and transportation are available during the hours you expect to be on site.",
+        [
+          8,
+          9
+        ]
+      ],
+      "support": [
+        "Set up accommodations for every course location",
+        "Hartnell’s Department of Supportive Programs and Services supports students in online, in-person and off-site classes. New students complete the DSPS application and provide disability verification before services are determined; examples on the college’s accommodations page include extended testing time, reduced-distraction testing, breaks, screen-reader access, assistive listening and note-taking technology. Contact DSPS early and ask how approved accommodations are delivered at the campus or center where each class meets. An education plan and accommodation letter should be in place before a lab, clinical or internship creates an avoidable barrier.",
+        [
+          10,
+          11
+        ]
+      ],
+      "career": [
+        "Connect the meta-major to paid experience",
+        "Hartnell’s Career and Transfer Hub combines career exploration, resumes, interviews, jobs, internships, work-based learning and transfer planning. It also identifies service points by academic area: Main Campus locations serve several meta-majors, while the Alisal Campus has Career Hub support for Agriculture, Business and Industries and Health Sciences. Take a program map and one target job description to an appointment. Ask which course, certificate, internship or transfer step would close the largest gap, and whether an experience can count toward the credential before agreeing to its hours.",
+        [
+          0,
+          12
+        ]
+      ],
+      "visit": [
+        "Tour the site where the work happens",
+        "For agriculture, advanced automotive, diesel, manufacturing, welding and related industrial interests, begin with the Alisal Campus and confirm which facilities and programs are active in the term you plan to attend. Hartnell’s Welcome Center offers campus tours, while the maps page gives the address for each of the district’s five locations. During the visit, find the actual lab or shop, the Career Hub, student support and the route you would use at class time. Ask which required courses meet elsewhere and whether a full-time first term can be scheduled without repeated cross-campus travel.",
+        [
+          2,
+          8,
+          9,
+          13
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Hartnell meta-majors",
+        "https://www.hartnell.edu/academics/meta-majors/"
+      ],
+      [
+        "Hartnell degrees and certificates",
+        "https://www.hartnell.edu/academics/degrees-and-certificates.html"
+      ],
+      [
+        "Hartnell Alisal Campus",
+        "https://www.hartnell.edu/alisal/"
+      ],
+      [
+        "Apply to Hartnell",
+        "https://www.hartnell.edu/get-started/"
+      ],
+      [
+        "Hartnell next steps after applying",
+        "https://www.hartnell.edu/get-started/next-steps.html"
+      ],
+      [
+        "Hartnell 2026–27 cost of attendance",
+        "https://www.hartnell.edu/support/fa/cost-of-attendance.html"
+      ],
+      [
+        "Hartnell fees and refunds",
+        "https://www.hartnell.edu/support/admissions/fees-refunds/"
+      ],
+      [
+        "Hartnell Financial Aid",
+        "https://www.hartnell.edu/support/fa/"
+      ],
+      [
+        "Hartnell maps and locations",
+        "https://www.hartnell.edu/location/"
+      ],
+      [
+        "Hartnell registration and class planning",
+        "https://www.hartnell.edu/support/admissions/registration/"
+      ],
+      [
+        "Hartnell DSPS registration",
+        "https://www.hartnell.edu/support/dsps/registration.html"
+      ],
+      [
+        "Hartnell reasonable accommodations",
+        "https://www.hartnell.edu/support/dsps/accommodations.html"
+      ],
+      [
+        "Hartnell Career and Transfer Hub",
+        "https://www.hartnell.edu/support/cat/"
+      ],
+      [
+        "Hartnell Virtual Welcome Center and tours",
+        "https://www.hartnell.edu/support/welcome/"
+      ]
+    ]
+  },
+  "115409": {
+    "name": "Harvey Mudd College",
+    "route": "/colleges/california/harvey-mudd-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "question": "How closely do Harvey Mudd engineering Clinic teams work with their project sponsor?",
+    "answer": "A team of four or five students works with a faculty adviser and a liaison from the sponsoring organization from September to May. The liaison sets out the problem, approves the team’s proposed approach and receives weekly progress reports. Students usually visit the sponsor early in the project.",
+    "description": "Evaluate Harvey Mudd College’s interdisciplinary STEM curriculum, selective application, current cost and aid, residential life, accessibility, Career Services and sponsor-based Clinic work.",
+    "sections": {
+      "path": [
+        "Choose the curriculum before choosing the label",
+        "Harvey Mudd’s academic model combines a Common Core across its departments, substantial humanities, social sciences and arts study, a technical major and hands-on work. Students do not have to declare a major until the end of sophomore year, and cross-registration in the Claremont Consortium expands course choices. Compare that structure with a narrowly specialized STEM program: are you willing to complete the broad core and communicate about science’s social impact? If engineering interests you, also examine Clinic, where student teams work with a faculty adviser and sponsor liaison on a real organizational problem.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Read the preparation requirements literally",
+        "Harvey Mudd’s first-year application uses the Common Application, school report, transcript, one STEM teacher recommendation, one humanities, social sciences or arts teacher recommendation, and required additional writing. The college lists calculus, chemistry and physics as enrollment preparation requirements, with a conditional route described for an admitted student who cannot complete one before graduation. It also explains that Early Decision is binding except when the family determines the aid is insufficient. Before choosing that plan, compare the financial-aid estimate and confirm that the interdisciplinary curriculum—not only a single major—fits your goals.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Compare net price, not the published total alone",
+        "Harvey Mudd’s 2026–27 cost-of-attendance page includes tuition, the student-body fee, housing, food, books and supplies, personal expenses, orientation and a transportation allowance. It also explains that most families do not pay the full published amount. Use the college’s net-price calculator, then complete the FAFSA, CSS Profile and any requested documents if seeking need-based aid. The financial-aid office says it meets demonstrated need with institutional, federal and state grants, available loans and work; compare the grant, work and borrowing components separately before deciding what is affordable.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Treat residence life as part of the academic decision",
+        "Harvey Mudd describes itself as a residential campus and requires first-year students to live on campus; its current cost page says 98 percent of students choose campus housing across all four years. Residence life therefore matters to fit, not just convenience. On a visit, walk between a residence hall, dining, a likely first-year classroom and the Platt Campus Center, then imagine repeating the route during a demanding week. Ask how students use the other Claremont Colleges for courses, activities and services, and whether the collaborative residential environment feels restorative or crowded to you.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Start the accessibility process after admission",
+        "Harvey Mudd’s Office of Accessible Education works with admitted students and the 5C Student Disability Resource Center. The requesting-accommodations guidance explains that eligibility is based on an individual review, while documentation should describe the disability and access barriers. Contact the office early enough to discuss housing, dining, testing, classroom, laboratory and course-material needs before arrival. Because the curriculum is rigorous and fast-paced, ask how an approved accommodation is implemented in timed exams, lab work and collaborative projects; do not rely on a high-school plan transferring automatically without HMC’s registration process.",
+        [
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "Connect Clinic work to a broader career plan",
+        "In engineering Clinic, a team of four or five students works from September through May with a faculty adviser and sponsor liaison; the sponsor helps define the problem, reviews the proposed approach and receives weekly progress reports. That is sustained project work, not a one-day employer visit. Career Services separately supports exploration, career-readiness skills, employers, graduate schools and opportunities, with appointments available through Handshake. Ask how students document a confidential or sponsor-owned project for interviews, which earlier experiences prepare them for Clinic teamwork, and how graduate-school planning fits beside employer recruiting.",
+        [
+          1,
+          9,
+          10
+        ]
+      ],
+      "visit": [
+        "Test the pace in a real class",
+        "Harvey Mudd offers in-person and virtual visits, walking tours and student class visits during fall and spring when classes are available. Consult the academic calendar and check in with Admission before attending a class. Choose a first-year subject from the Common Core, not only an advanced class in your preferred major, and listen for the level of preparation, collaboration and help-seeking expected. Then tour a residence hall area and ask Admission how cross-registration, HSA study and major declaration work in practice. Leave with concrete questions about workload, support and net price.",
+        [
+          0,
+          4,
+          6,
+          11
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Harvey Mudd academic life and curriculum",
+        "https://www.hmc.edu/admission/discover/academic/"
+      ],
+      [
+        "Harvey Mudd engineering Clinic sponsor information",
+        "https://www.hmc.edu/engineering/clinic/sponsor-information/"
+      ],
+      [
+        "Harvey Mudd first-year application requirements",
+        "https://www.hmc.edu/admission/apply/first-year-students/"
+      ],
+      [
+        "Harvey Mudd admission and financial aid",
+        "https://www.hmc.edu/admission/"
+      ],
+      [
+        "Harvey Mudd 2026–27 cost of attendance",
+        "https://www.hmc.edu/admission/afford/cost-of-attendance/"
+      ],
+      [
+        "Harvey Mudd financial-aid eligibility",
+        "https://www.hmc.edu/admission/afford/determining-your-eligibility/"
+      ],
+      [
+        "Harvey Mudd housing and residential life",
+        "https://www.hmc.edu/residential/"
+      ],
+      [
+        "Harvey Mudd Office of Accessible Education",
+        "https://www.hmc.edu/student-success/accessible-education/"
+      ],
+      [
+        "Harvey Mudd requesting accessibility accommodations",
+        "https://www.hmc.edu/student-success/accessible-education/requesting-accommodations/"
+      ],
+      [
+        "Harvey Mudd Career Services",
+        "https://www.hmc.edu/career-services/"
+      ],
+      [
+        "Harvey Mudd Career Services for students",
+        "https://www.hmc.edu/career-services/students/"
+      ],
+      [
+        "Visiting Harvey Mudd College",
+        "https://www.hmc.edu/admission/connect/visiting-campus/"
+      ]
+    ]
+  },
+  "115755": {
+    "name": "California State Polytechnic University-Humboldt",
+    "route": "/colleges/california/california-state-polytechnic-university-humboldt/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal Poly Humboldt academic programs and polytechnic approach",
+        "https://www.humboldt.edu/academic-programs"
+      ],
+      [
+        "Cal Poly Humboldt undergraduate application guidance",
+        "https://www.humboldt.edu/admission-aid/how-to-apply"
+      ],
+      [
+        "Cal Poly Humboldt cost of attendance",
+        "https://www.humboldt.edu/financial-aid/costs/attendance-cost"
+      ],
+      [
+        "Cal Poly Humboldt housing application and residency guidance",
+        "https://www.humboldt.edu/housing-reslife/apply"
+      ],
+      [
+        "Cal Poly Humboldt Campus Disability Resource Center",
+        "https://www.humboldt.edu/cdrc"
+      ],
+      [
+        "Cal Poly Humboldt Career Development Center",
+        "https://www.humboldt.edu/career-development"
+      ],
+      [
+        "Cal Poly Humboldt guided and self-guided campus visits",
+        "https://www.humboldt.edu/admission-aid/visit/schedule-visit"
+      ],
+      [
+        "Cal Poly Humboldt Telonicher Marine Laboratory",
+        "https://www.humboldt.edu/marine-lab"
+      ]
+    ],
+    "question": "What does the polytechnic designation change at Cal Poly Humboldt?",
+    "answer": "Cal Poly Humboldt describes its polytechnic approach as hands-on, interdisciplinary learning connected to evolving career paths. That is a learning model, not a promise that every program has the same laboratory, fieldwork or internship sequence. Compare the exact major's curriculum, facilities and required experiences. For example, the university's marine laboratory is in Trinidad rather than on the main Arcata campus, so location matters when planning field-based work.",
+    "description": "Compare Cal Poly Humboldt as a residential public polytechnic through the exact major, CSU admission route, total Arcata-area cost, housing rules, support, career evidence and a terrain-aware visit.",
+    "sections": {
+      "path": [
+        "How should I test the fit of a Cal Poly Humboldt major?",
+        "Start with the curriculum for the exact bachelor's or graduate program, then identify where its promised hands-on work actually happens. Humboldt's polytechnic model emphasizes applied learning and interdisciplinary collaboration, but the mix of laboratories, studios, field courses and community projects differs by field. Ask which experiences are required, which are competitive electives and whether transportation is needed. A marine-focused student, for example, should account for the Telonicher Marine Laboratory in Trinidad rather than assuming all work occurs in Arcata.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Which Cal Poly Humboldt application path and deadlines apply to me?",
+        "Use the current Humboldt instructions for first-year, transfer, graduate, certificate or second-degree applicants, and submit through the route named for that category. Do not rely on a prior year's date: verify the term is open, the intended major is available and every transcript or supplemental item has its own deadline. Transfer students should compare lower- and upper-division requirements before choosing a term. After applying, monitor the applicant account and keep proof of every submitted record and enrollment step.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should a Cal Poly Humboldt budget include beyond tuition?",
+        "Choose the official cost-of-attendance column that matches living with parents, on campus or off campus, then separate billed tuition and campus fees from estimates for food, housing, books, transportation and personal expenses. Replace estimates with the actual housing-and-dining contract or Arcata-area lease being considered. Include travel home and any trip required for fieldwork. Compare aid against that complete scenario and ask Financial Aid how residency, nonresident charges, WUE eligibility or documented special expenses would change the net amount.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test in Arcata before enrolling?",
+        "Walk from a likely residence to the intended department, a general classroom, dining, library and an evening activity while timing the hills and stairs. Incoming first-year students from outside the local area should read the current university housing requirement, which covers the first and second years, and review exemption rules before signing elsewhere. If a major uses coastal, forest or marine sites, ask how often travel occurs, who provides transportation and whether field times conflict with work or dining schedules.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "How does a Cal Poly Humboldt student arrange access support?",
+        "The Campus Disability Resource Center coordinates disability-related access for students and is also the office referenced for disability-related housing accommodations. Contact it early with available documentation and ask how approval, instructor notification, testing and housing timelines differ. For academic questions, identify both the major adviser and the office that handles broader degree requirements. If a field course, laboratory or residence assignment creates an access concern, ask who coordinates the academic and housing pieces rather than assuming one request reaches every office.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can Humboldt's applied learning become credible career evidence?",
+        "Use the Career Development Center early, then pair its advising with the major department. Ask which laboratory, studio, field, community or internship experience would demonstrate the skills employers or graduate programs expect. Keep a record of methods, equipment, collaboration, written products and results so a hands-on project becomes a portfolio item rather than only a course title. Before each summer, review whether the next experience fills a genuine gap and whether travel, housing or prerequisite courses affect access to it.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Cal Poly Humboldt visit?",
+        "Reserve a guided tour or use the official self-guided option, and arrive prepared for a rugged campus with hills, stairs and changing North Coast weather. Pair the general route with the intended department, likely housing and a real first-year walk. Ask where required applied work occurs and how students reach it. A marine-science prospect should separately verify the Trinidad laboratory. Request a mobility-adjusted tour in advance if needed, and ask housing and disability questions directly of the responsible offices.",
+        [
+          4,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "115861": {
+    "name": "Imperial Valley College",
+    "route": "/colleges/california/imperial-valley-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Imperial Valley College academics and program overview",
+        "https://www.imperial.edu/academics/"
+      ],
+      [
+        "Imperial Valley College admissions and enrollment steps",
+        "https://www.imperial.edu/admissions/"
+      ],
+      [
+        "Imperial Valley College cost of attendance",
+        "https://imperial.edu/financial-aid-and-scholarships/costs-and-payments/index.html"
+      ],
+      [
+        "Imperial Valley College Transfer Center",
+        "https://www.imperial.edu/students/transfer-center/index.html"
+      ],
+      [
+        "Imperial Valley College Disability Support Program and Services",
+        "https://imperial.edu/students/dsps/"
+      ],
+      [
+        "Imperial Valley College Career Services Center",
+        "https://www.imperial.edu/student-support/career-services-center/index.html"
+      ],
+      [
+        "Imperial Valley College Plant Operator Technology FAQ",
+        "https://www.imperial.edu/academics/plant-operator-faq.html"
+      ]
+    ],
+    "question": "Is Imperial Valley College only a transfer starting point?",
+    "answer": "No. Imperial Valley College offers transfer degrees as well as additional degrees and certificates tied to employment or skill development. The right plan depends on the intended endpoint. A student considering Plant Operator Technology, for example, should compare the certificate's preparation for regional industrial work with a transfer pathway and ask how geothermal or lithium-sector opportunities are reflected in current courses and work experience.",
+    "description": "Compare Imperial Valley College through transfer and career pathways, enrollment steps, commuter costs, support, regional work preparation and a practical campus check.",
+    "sections": {
+      "path": [
+        "Should I choose an Imperial Valley College transfer degree or career credential?",
+        "Begin with the intended endpoint: transfer to a four-year institution, qualify for a specific occupation or build skills while working. IVC lists more than two dozen transfer degrees and many additional degree and certificate options, including online formats. Map the exact sequence with a counselor and identify courses that are offered only in certain terms. For a program such as Plant Operator Technology, ask how the curriculum connects to current regional geothermal and lithium activity and whether its courses also support a later degree.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should a new Imperial Valley College student complete before registration?",
+        "Follow the current admissions sequence from the college application through identity verification, orientation, placement or guided self-placement, counseling and registration. A returning, dual-enrollment, international or transfer-in student may have different records to provide, so use the category that actually applies. Submit prior transcripts early enough for counseling and prerequisite review, and build a comprehensive education plan before selecting unrelated classes. Keep the student ID and portal access secure, then confirm that registration and payment were completed rather than assuming an application reserved classes.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I budget for Imperial Valley College as a commuter?",
+        "Use the official cost-of-attendance page as a planning budget, not as a bill. Start with the current per-unit enrollment charge and add applicable nonresident tuition, health and representation fees. Then price books, food, personal expenses and the transportation routine you will actually use. Compare aid and the California College Promise Grant against registered units, not a hypothetical full-time load. If work hours limit enrollment, ask how a lighter schedule changes aid, time to completion and the sequence of courses offered once per year.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What weekly routine should I test before choosing classes at IVC?",
+        "Build a sample week around the Imperial campus, work and family responsibilities. IVC offers traditional online, real-time online and hybrid courses in addition to face-to-face classes, and those formats create different attendance and technology demands. Time the commute and parking for an in-person day, then check whether laboratory or career-technical courses require additional campus hours. Leave space for tutoring, counseling and transfer appointments. A compressed or mixed-format schedule is useful only if its meeting pattern and assignment pace are sustainable.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "How does an Imperial Valley College student arrange accommodations and planning support?",
+        "DSPS reviews disability-related needs and can provide approved services such as priority registration, counseling, alternate text, interpreting, mobility assistance and test proctoring. Apply before accommodations are needed and ask how to send notices to instructors each term. Separately, meet with general or program counseling to keep the education plan current. If transferring, connect with the Transfer Center for application review, university information and transfer advising. Ask which office owns each next step instead of expecting one intake to activate every service.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can IVC coursework lead to evidence an employer can evaluate?",
+        "The Career Services Center offers career exploration, job-search help and an internship and work-experience program. Bring a target role and the current program map, then ask which course project, campus job or regional internship could demonstrate relevant skills. Plant Operator Technology students should ask employers and faculty which safety, process, maintenance and documentation competencies matter for current geothermal or lithium-related work. Keep examples of problems solved and procedures followed, and clarify whether any experience earns credit or is offered on a noncredit basis.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify on an Imperial Valley College campus visit?",
+        "Use the admissions campus-tour material, then walk the route you would use from arrival to Admissions, counseling, the program department, library or tutoring, and DSPS if relevant. Check parking and travel time at the hour your likely classes meet. Ask the intended program where required laboratories or clinical, field or work-based experiences occur and how often. Transfer-focused students should locate the Transfer Center; career-focused students should locate Career Services and ask when employers or internship advisers are available.",
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "116439": {
+    "name": "Irvine Valley College",
+    "route": "/colleges/california/irvine-valley-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Irvine Valley College programs of study",
+        "https://www.ivc.edu/academics/programs"
+      ],
+      [
+        "Irvine Valley College new-student application steps",
+        "https://www.ivc.edu/admissions/apply"
+      ],
+      [
+        "Irvine Valley College cost of attendance",
+        "https://www.ivc.edu/financial-aid/cost/cost-attendance"
+      ],
+      [
+        "Irvine Valley College Transfer Center",
+        "https://www.ivc.edu/transfer-center"
+      ],
+      [
+        "Irvine Valley College Disability Support Programs for Students",
+        "https://www.ivc.edu/dsps"
+      ],
+      [
+        "Irvine Valley College Career and Job Placement Center",
+        "https://www.ivc.edu/career-center"
+      ],
+      [
+        "Irvine Valley College campus tours",
+        "https://www.ivc.edu/outreach/tour"
+      ],
+      [
+        "Irvine Valley College Laser Esports Arena",
+        "https://www.ivc.edu/esports/arena"
+      ]
+    ],
+    "question": "Can a prospective student visit Irvine Valley College's esports facility?",
+    "answer": "The Laser Esports Arena is a specific campus resource, not a substitute for evaluating the college as a whole. A recruit or prospective participant should ask the esports program about current visit access, team expectations and practice commitments, then pair that conversation with the intended academic program, transfer plan, cost and daily commute. Use the general campus-tour reservation for the broader student-services and classroom route.",
+    "description": "Compare Irvine Valley College through its transfer and career programs, enrollment sequence, living-and-commuting budget, support, work preparation and a main-campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose an IVC program with transfer or employment in mind?",
+        "Search the official program list by the exact field, then compare the associate degree, transfer degree and certificate requirements rather than choosing only by title. Build a term-by-term plan that includes prerequisites and general education, and ask which courses are offered at the Irvine campus or another instructional site. If transfer is the goal, check how the major preparation aligns with the intended university. If employment comes first, ask what portfolio, laboratory, licensure or work-based evidence graduates are expected to produce.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What steps turn an IVC application into an actual class schedule?",
+        "Use the new-student checklist for the correct entry type and complete the California Community Colleges application, account setup, orientation, assessment or placement process, education planning and registration. Submit prior college records early if they may satisfy prerequisites or degree requirements. Financial aid is a separate application, and an admissions application alone does not hold a seat. Before the term begins, verify registration, payment or aid status, class modality and required materials in the student portal and save confirmation of completed tasks.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare IVC's living-at-home and living-away budgets?",
+        "The official cost of attendance uses separate nine-month estimates for students living with parents and those living away with roommates or independently. Treat those figures as aid budgets, not promised prices. Add current enrollment and health fees, then substitute actual rent, food, books and commuting costs for your situation. Include nonresident tuition if applicable. If dependent care or uncovered medical expenses materially change the budget, ask Financial Aid whether a documented cost-of-attendance appeal is possible and how enrollment level affects aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test at Irvine Valley College?",
+        "Time the trip to 5500 Irvine Center Drive at the hour a likely class begins, then walk from parking or transit to the intended department, Student Services, library and a study space. Check whether a laboratory, performance, athletics or esports commitment adds evening hours. The Laser Esports Arena is a specialized facility, so participants should confirm current practice and event expectations directly. Build a schedule with travel, work and transfer appointments included; back-to-back classes are not efficient if the actual route or modality is mismatched.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "How does an IVC student activate disability and academic support?",
+        "DSPS determines eligibility and coordinates support services, auxiliary aids and academic accommodations for students with disabilities. Apply with available documentation before the term and ask how approved adjustments are communicated and renewed. Meet separately with an academic counselor to align major, general-education and graduation requirements. Transfer students should use the Transfer Center for workshops, application assistance, university representatives and transfer counseling. Ask who handles a problem that crosses a prerequisite, accommodation and transfer deadline so it does not stall between offices.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can an IVC student build career evidence while preparing to transfer?",
+        "The Career and Job Placement Center supports career and major exploration as well as job preparation. Start with a tentative role, then ask which class project, campus position, internship or volunteer experience could test it. Transfer students should coordinate that plan with the required university preparation so an experience does not delay a key course. Save work samples and descriptions of methods, teamwork and results. An esports role, for example, may support technical, production or team evidence only when the student can explain the actual responsibility performed.",
+        [
+          3,
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during an Irvine Valley College tour?",
+        "Reserve the official student-ambassador tour and then repeat the route your schedule would require. Visit the intended academic building, Student Services, Transfer Center or Career Center, library and a likely study area. Ask where each required course is taught and whether any program work occurs away from the main campus. If esports matters, request current information about the Laser Esports Arena rather than assuming a general tour includes it. Contact the college in advance for tour accommodations and verify parking or transit before arrival.",
+        [
+          0,
+          4,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "117195": {
+    "name": "Lake Tahoe Community College",
+    "route": "/colleges/california/lake-tahoe-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Lake Tahoe Community College degrees and certificates",
+        "https://www.ltcc.edu/academics/degrees_and_certificates/"
+      ],
+      [
+        "Lake Tahoe Community College admissions",
+        "https://www.ltcc.edu/admissions/"
+      ],
+      [
+        "Lake Tahoe Community College financial aid",
+        "https://www.ltcc.edu/admissions/financial-aid/"
+      ],
+      [
+        "Lake Tahoe Community College Transfer Center",
+        "https://www.ltcc.edu/campusresources/transfer-center/"
+      ],
+      [
+        "Lake Tahoe Community College counseling services",
+        "https://www.ltcc.edu/campusresources/counseling.php"
+      ],
+      [
+        "Lake Tahoe Community College Student Accessibility Services",
+        "https://www.ltcc.edu/campusresources/studentaccessibilityservices/index.php"
+      ],
+      [
+        "Lake Tahoe Community College Career Services Center",
+        "https://www.ltcc.edu/campusresources/careerservicescenter.php"
+      ],
+      [
+        "Lake Tahoe Community College campus tours",
+        "https://www.ltcc.edu/admissions/campustours.php"
+      ],
+      [
+        "Lake Tahoe Community College Wilderness Education and Outdoor Leadership",
+        "https://ltcc.edu/wilderness/"
+      ]
+    ],
+    "question": "Can I study outdoor leadership at Lake Tahoe Community College?",
+    "answer": "Yes. LTCC's Wilderness Education and Outdoor Leadership area offers credentials built around outdoor skills and leadership. Treat that as a structured academic and career pathway, not simply recreation. Review the exact certificate or degree, prerequisites, field schedule, equipment expectations and transferability. Ask how risk management, instruction, environmental conditions and work-based preparation are assessed before deciding that the Tahoe setting alone makes the program a fit.",
+    "description": "Compare Lake Tahoe Community College through transfer and workforce credentials, enrollment, Tahoe-area living costs, access, career preparation and a weather-aware South Lake Tahoe visit.",
+    "sections": {
+      "path": [
+        "Which LTCC degree, transfer pathway or certificate matches my endpoint?",
+        "Start with the official degrees-and-certificates list and identify whether the intended outcome is CSU transfer, another four-year destination, direct employment or skill advancement. An associate degree for transfer has a different purpose from a short employable-skills certificate. Build a course sequence with a counselor and verify residency requirements, minimum grades and whether every required course runs often enough for the timeline. Wilderness Education and Outdoor Leadership students should also examine field prerequisites, equipment and the progression from technical skills to leadership responsibility.",
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "admission": [
+        "What should a new LTCC student complete before choosing classes?",
+        "Use the current admissions process for the applicant type, establish the student account and complete orientation, placement or guided planning steps required for registration. Send prior college transcripts early when they may satisfy prerequisites or degree requirements, and ask counseling to build an education plan around the actual entry term. Admission, financial aid and course registration are separate tasks. Before classes begin, verify registration, payment or aid status, delivery format and any field, laboratory or equipment requirement in the student portal.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I budget for college in South Lake Tahoe?",
+        "Start with LTCC's financial-aid guidance and current aid application, then build a personal budget for enrollment charges, books, housing, food, transportation and seasonal travel. Do not treat an aid budget or net-price estimate as a guaranteed rent or award. Price the actual housing arrangement and lease period you are considering, including utilities and winter transportation. Ask Financial Aid how enrollment intensity, California residency, a short certificate or a break between terms affects eligibility before assuming the same package follows every academic plan.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test around LTCC?",
+        "Time the trip to the South Lake Tahoe campus in the season and weather conditions most relevant to attendance, then walk from arrival to the intended classroom, counseling, library and a study area. Build work, family and winter travel into the weekly plan. A wilderness pathway may add field days, equipment preparation and travel beyond a normal classroom schedule, so ask where activities begin, how conditions affect timing and which costs are personal. Compare that routine with a conventional transfer schedule before combining both.",
+        [
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where should an LTCC student go for planning and accessibility support?",
+        "Counselors help students select a major, plan degree or transfer requirements and address academic or career questions. Student Accessibility Services coordinates individualized accommodations for students with verifiable disabilities. Contact SAS early, especially when support may affect fieldwork, testing, equipment or a campus route, and ask how approved services are activated each term. Transfer-focused students should also use the Transfer Center. Bring the same education plan to each office so major preparation, access needs and application deadlines remain aligned.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can an LTCC credential become evidence for work or transfer?",
+        "Career Services provides exploration, resume and interview help, internship guidance and work-based learning support. Start with a target role or transfer major and ask which course project, field experience, internship or campus responsibility would demonstrate the needed skills. Keep records of methods, safety decisions, collaboration and outcomes. Wilderness students should be able to explain leadership and risk-management responsibilities, not only participation in outdoor activities. Certificate students should also confirm whether the credential prepares for an external license or requires additional employer training.",
+        [
+          0,
+          6,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Lake Tahoe Community College visit?",
+        "Schedule an official campus tour and, if possible, a counseling conversation before or after it. Walk the route from likely transportation to the intended program, Student Center, library and accessibility office. Ask where field, clinical or work-based requirements occur and how winter conditions affect attendance. A wilderness prospect should request program-specific information rather than assuming a general tour shows field operations. Contact the college in advance for accessibility arrangements, and compare the visit with the actual housing and commute plan under consideration.",
+        [
+          4,
+          5,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "117247": {
+    "name": "Laney College",
+    "route": "/colleges/california/laney-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Laney College certificates and degrees",
+        "https://laney.edu/certificates-and-degrees"
+      ],
+      [
+        "Laney College admissions and records",
+        "https://laney.edu/admission_records/"
+      ],
+      [
+        "Laney College student fees and cost of attendance",
+        "https://laney.edu/admission_records/student-fees-making-a-payment"
+      ],
+      [
+        "Laney College financial aid",
+        "https://laney.edu/financial-aid"
+      ],
+      [
+        "Laney College Transfer Center",
+        "https://laney.edu/transfer"
+      ],
+      [
+        "Laney College maps and parking",
+        "https://laney.edu/maps-and-parking"
+      ],
+      [
+        "Laney College Student Accessibility Services",
+        "https://laney.edu/student_accessibility_services"
+      ],
+      [
+        "Laney College career counseling",
+        "https://laney.edu/career"
+      ],
+      [
+        "Laney College Wood Technology",
+        "https://laney.edu/woodtechnology"
+      ]
+    ],
+    "question": "How should I choose between a Laney College career program and a transfer degree?",
+    "answer": "Start with the job or bachelor's program you want after Laney, then compare the current certificate, associate degree and transfer-degree requirements. A career program can emphasize direct technical preparation, while an AA-T or AS-T follows a transfer path; one plan does not automatically satisfy the other. Build a student educational plan with counseling and verify major preparation with the receiving university before registration.",
+    "description": "Compare Laney College certificates, associate and transfer degrees through an Oakland commuter plan, current costs, transfer advising, accessibility support and career preparation.",
+    "sections": {
+      "path": [
+        "Which Laney College credential fits my next step?",
+        "Use Laney's certificates-and-degrees list to identify the exact award, then read its current catalog requirements before choosing classes. A student considering Wood Technology, for example, should distinguish hands-on furniture, carpentry and digital-fabrication goals rather than treating every woodworking option as the same sequence. A transfer student should separately compare the intended major, Cal-GETC or other applicable general education, and university major preparation. Ask counseling to mark which courses serve both the Laney award and the target university, and which are useful only for one goal.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "What should I verify after applying to Laney?",
+        "Follow Admissions and Records for the current application, enrollment, residency, transcript and registration steps, and monitor the Peralta student account for unfinished items. If prior coursework might meet a prerequisite or degree requirement, request the required transcript review before the registration date rather than assuming the class will clear automatically. Confirm the selected major and home college in the record. A college admission does not by itself reserve a seat in a full class or complete a program-specific process, so ask the department whether orientation, tools, safety training or a separate entry step applies.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic Laney College budget?",
+        "Separate charges paid to the college from the broader cost-of-attendance estimates for books, housing, food, transportation and personal needs. Price the actual unit load, residency category, course materials and tools for the selected program. Then add the weekly cost of reaching Oakland and the hours that travel removes from paid work. Financial Aid explains FAFSA or California Dream Act processing and tells students to monitor their Peralta email and Student Center for requested documents. Compare the remaining cost only after grants and waivers are confirmed, not merely submitted.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should I test the daily trip to Laney?",
+        "Use the current campus and parking page rather than an old screenshot. It distinguishes the college buildings from the main parking lot at 510 Fallon Street and explains current permit and limited free-space arrangements. Travel at the time a real class would begin, then walk to Admissions in the A complex, the Transfer Center in the library, Student Accessibility Services in Building E and the relevant laboratory or shop. If an evening Wood Technology course is under consideration, repeat the route after dark and check the return trip instead of relying on a midday visit.",
+        [
+          4,
+          5,
+          8
+        ]
+      ],
+      "support": [
+        "Where should a Laney student start for accommodations or academic support?",
+        "Student Accessibility Services describes an application and individual review for academic accommodations such as testing adjustments, alternate media, assistive technology, interpreting, specialized counseling or tutoring when approved. Contact the office early enough to discuss how access will work in shops, laboratories, online classes and timed exams; previous school support does not activate college accommodations by itself. For transfer planning, use the Transfer Center's counseling, workshops and university-representative visits. Bring the same educational plan to both offices so access arrangements and transfer deadlines fit the actual course sequence.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether a Laney program leads toward the work I want?",
+        "Career Counseling offers major and career exploration resources, while the program department can explain the technical sequence and expected work products. For Wood Technology, ask to compare the beginning shop experience with certificate-level vocational and digital-fabrication work, and identify which projects could demonstrate skills to an employer. A transfer student should use the Transfer Center for university requirements rather than substituting a career assessment for an articulation check. Before choosing electives, ask what internship, campus job, portfolio piece or industry conversation would provide evidence about fit this term.",
+        [
+          4,
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask on a Laney College visit?",
+        "Bring one possible schedule and locate every building before discussing the program. Ask Admissions whether the record and residency file are complete, Financial Aid which documents remain, and counseling whether the plan covers the local award and transfer goal. At the department, ask to see the kind of workspace used in the first required course and whether materials, protective equipment or an evening sequence changes the budget. Finish at the Transfer Center or Career Counseling with a concrete next action, then time the full trip back to the parking area or transportation connection.",
+        [
+          1,
+          3,
+          4,
+          5,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "117645": {
+    "name": "Long Beach City College",
+    "route": "/colleges/california/long-beach-city-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Long Beach City College academic programs",
+        "https://www.lbcc.edu/academic-programs"
+      ],
+      [
+        "Long Beach City College admissions and aid",
+        "https://www.lbcc.edu/admissions-aid"
+      ],
+      [
+        "Long Beach City College 2026–27 cost of attendance",
+        "https://lbcc.edu/cost-attendance"
+      ],
+      [
+        "Long Beach City College financial aid",
+        "https://www.lbcc.edu/financial-aid"
+      ],
+      [
+        "Long Beach City College Transfer Center",
+        "https://www.lbcc.edu/transfer-center"
+      ],
+      [
+        "Long Beach City College shuttle and public transit",
+        "https://www.lbcc.edu/shuttle"
+      ],
+      [
+        "Long Beach City College campus maps",
+        "https://www.lbcc.edu/icon/view-our-campus-maps"
+      ],
+      [
+        "Long Beach City College core DSPS services",
+        "https://www.lbcc.edu/overview/core-dsps-services"
+      ],
+      [
+        "Long Beach City College Career Center",
+        "https://www.lbcc.edu/career-center"
+      ]
+    ],
+    "question": "How should I plan classes across Long Beach City College's two main campuses?",
+    "answer": "Check the location of every section before registering, because LBCC operates the Liberal Arts Campus and the Trades, Technology, and Community Learning Campus. Group same-campus classes when possible and test the real travel time before relying on the inter-campus shuttle. The shuttle is a useful current-student option during its posted terms and hours, but it does not replace a backup plan for Fridays, intersessions, evening classes or a missed connection.",
+    "description": "Plan an LBCC degree or transfer route around two Long Beach campuses, current costs, the inter-campus shuttle, career services, DSPS and university advising.",
+    "sections": {
+      "path": [
+        "How should I choose an LBCC program and course sequence?",
+        "Start with the official academic-program page and open the current degree or certificate requirements for the exact award. If transfer is the goal, compare the associate degree, transfer general education and the receiving university's major preparation; a course can count locally without meeting a particular university major requirement. Build the sequence with a pathway counselor and the Transfer Center, including prerequisites and courses offered only in certain terms. Also mark the campus for each section, because a sound academic plan can become unworkable when required classes are split across Long Beach locations.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "What should happen after an LBCC application?",
+        "Use Admissions and Aid for the correct applicant type, then complete the current onboarding and registration steps shown in the student system. Resolve residency questions before using a fee estimate. Students with prior college work should send official transcripts and request evaluation or prerequisite clearance with enough lead time for registration; simply listing prior courses on an application does not make them appear in an educational plan. Admission to the college also does not guarantee entry to every selective or cohort program, so verify any additional application, assessment, health, safety or orientation requirement directly with that department.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I interpret LBCC's 2026–27 cost of attendance?",
+        "Choose the table matching California residency and the living arrangement: at home, away from home or with dependents. The total combines estimated tuition and fees with books, food, housing, transportation and personal expenses, so it is a planning ceiling rather than a single LBCC bill. Replace the estimates with the real course materials, weekly campus trips and child-care or housing costs. Then compare net cost after confirmed aid. Ask Financial Aid which application or verification items remain and whether a fee waiver, grant or work-study option is actually reflected in the account.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can the Viking Voyager shuttle make a two-campus schedule work?",
+        "The current shuttle page describes free service for eligible current students and staff between the Liberal Arts Campus and the Trades, Technology, and Community Learning Campus during fall and spring terms. It also posts days, hours, a service pause and no-service periods, which must be checked again when building a schedule. Use the campus maps to find the actual stops, then ride the connection before committing to back-to-back classes. Keep a separate plan for Fridays, winter or summer sessions, early or late classes and any day the shuttle timing does not match attendance.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "How can an LBCC student arrange disability-related support?",
+        "Disabled Student Programs and Services lists specialized counseling, learning-disability assessment, registration help, assistive technology, alternate-format access, interpreting or captioning, and testing assistance among its core services for eligible students. Start the intake process before the semester and ask how an approved accommodation operates in laboratories, clinical or shop settings, online courses and exams. Use the campus map to locate the office tied to the student's schedule. If courses meet on both campuses, confirm where appointments and accommodated testing occur and leave enough travel time to use them.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect an LBCC program with work or transfer?",
+        "The Career Center supports major exploration, career counseling, resumes, interviews, job fairs and internship or job searches. The Transfer Center handles university planning, representative appointments, workshops, fairs and tours. Use both when the goal includes a bachelor's degree: bring the same proposed program and ask Career staff what experience would test the occupation, then ask Transfer staff whether the coursework protects the intended university path. Before adding an internship, verify its hours, campus or worksite location, eligibility and whether it produces academic credit or simply experience.",
+        [
+          4,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify during an LBCC campus visit?",
+        "Visit the campus where the first required courses actually meet, not just the location closest to home. Use the official maps to find Enrollment Services, counseling, Financial Aid, Career and Transfer Services, DSPS, the library and the program department. If the plan includes both LAC and TTC, travel between them at the relevant time and check the shuttle identification and service rules. Ask the department which classes require special equipment or meet at the other campus, then compare that answer with the schedule and a realistic weekly transportation budget before registering.",
+        [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "117706": {
+    "name": "Los Angeles Pierce College",
+    "route": "/colleges/california/los-angeles-pierce-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Los Angeles Pierce College career and academic pathways",
+        "https://www.lapc.edu/academics/pathways"
+      ],
+      [
+        "Los Angeles Pierce College admissions",
+        "https://www.lapc.edu/admissions/"
+      ],
+      [
+        "Los Angeles Pierce College financial aid",
+        "https://www.lapc.edu/financial-aid"
+      ],
+      [
+        "Los Angeles Pierce College Transfer Center",
+        "https://www.lapc.edu/student-services/transfer-center"
+      ],
+      [
+        "Los Angeles Pierce College counseling services",
+        "https://www.lapc.edu/student-services/counseling/services"
+      ],
+      [
+        "Los Angeles Pierce College campus maps",
+        "https://www.lapc.edu/about/campus-map"
+      ],
+      [
+        "Los Angeles Pierce College Academic Accommodations Center",
+        "https://www.lapc.edu/student-services/spr/dsps"
+      ],
+      [
+        "Los Angeles Pierce College Career Center",
+        "https://www.lapc.edu/student-services/career-center"
+      ],
+      [
+        "Los Angeles Pierce College Veterinary Technology",
+        "https://www.lapc.edu/academics/pathways/as/agriculture/veterinary-technology"
+      ]
+    ],
+    "question": "Is Pierce College's Veterinary Technology degree also a university transfer plan?",
+    "answer": "Not automatically. Pierce says its Veterinary Technology A.S. prepares students for the national and state board examinations, but also warns that completing the associate degree does not necessarily meet university admission requirements. A student who may transfer should build one plan that identifies the veterinary sequence and a second layer for the receiving university's general education and major preparation, then confirm both with counseling and the Transfer Center.",
+    "description": "Evaluate Pierce College through its veterinary technology sequence, transfer requirements, Woodland Hills commute, financial aid, accommodations and career planning.",
+    "sections": {
+      "path": [
+        "How should I map a Pierce College program?",
+        "Career and Academic Pathways group related programs, and the Program Mapper shows a recommended full-time sequence. Treat that map as a starting point, then confirm the current catalog and schedule with counseling. Veterinary Technology requires prerequisites, general education and advanced courses, with a separate approval step before advanced work; its page also notes sequencing and hands-on clinical experience. A student considering university transfer should add the receiving major's preparation and applicable general education because the occupational A.S. alone is not a transfer guarantee. Keep both outcomes visible on the educational plan.",
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "admission": [
+        "What should I verify after applying to Pierce?",
+        "Complete the current Admissions process and monitor the student portal for enrollment, residency, orientation, counseling and registration tasks. Students bringing outside coursework should submit official transcripts and separately request transcript evaluation or prerequisite clearance; Pierce Counseling states that clearance is not automatic merely because records were sent. Confirm that the major in the account matches the intended award. College admission also does not complete a selective program's process. For Veterinary Technology, review the department's prerequisite-verification and advanced-course approval instructions and dates directly with the program before planning a start term.",
+        [
+          1,
+          4,
+          8
+        ]
+      ],
+      "cost": [
+        "What should a Pierce College budget include?",
+        "Begin with enrollment charges for the correct residency and unit load, then add books, transportation, meals and any program-specific supplies. A Veterinary Technology student should ask the department about current equipment, clothing, health or clinical requirements before assigning a number; do not infer them from another college's program. Financial Aid provides the official route for aid applications, forms and account questions. Compare offers after requested verification is complete, and budget for the full length of a sequenced program because a missed or unavailable course can affect both time and living costs.",
+        [
+          2,
+          8
+        ]
+      ],
+      "daily": [
+        "How should I test the Woodland Hills campus day?",
+        "The official map places Pierce at 6201 Winnetka Avenue and includes a campus shuttle route map for travel around the grounds. Start from the transportation or parking point that would be used on class days and walk to the Student Services Building, library, first classroom and any agriculture or clinical facility. Time the route with ordinary foot traffic and repeat it for an evening class if relevant. The campus shuttle can assist movement on campus, but confirm its current stops and operating schedule rather than assuming it solves the trip to campus or every class transition.",
+        [
+          3,
+          5,
+          8
+        ]
+      ],
+      "support": [
+        "Where can a Pierce student begin for accommodations and academic planning?",
+        "Contact the Academic Accommodations Center for the current intake and documentation process, and discuss how approved support applies in lectures, laboratories, fieldwork, clinical experiences and testing. Start early; a prior IEP or accommodation letter does not by itself arrange college services. General counseling can build or revise the educational plan and address prerequisite or transcript questions. The Transfer Center then adds university-specific planning, application support and representative access. Students in a sequenced career program should coordinate all three so an accommodation, repeated prerequisite or transfer course does not quietly disrupt the program calendar.",
+        [
+          3,
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test a career direction at Pierce?",
+        "Use the Career Center for exploration, job-search preparation and internship resources, then ask the academic department what supervised experience belongs to the program. Veterinary Technology integrates lecture, laboratory and outside clinical work and says the degree can qualify a graduate to sit for national and state board examinations; students should still confirm current licensing steps with the relevant regulator. If a bachelor's degree remains possible, use the Transfer Center before choosing electives. Ask which first-term course, volunteer role or campus activity can test the daily work without delaying a required sequence.",
+        [
+          3,
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Pierce College visit?",
+        "Bring the proposed schedule and use the campus map to locate Admissions, Financial Aid, counseling, the Transfer and Career centers, the accommodations office and the program department. For Veterinary Technology, ask where introductory labs and advanced activities occur, when prerequisite verification is reviewed, how often sequenced courses are offered and what current clinical or kennel responsibilities mean for weekends and transportation. Verify each answer against the department page and current schedule. End by walking the route at the time a real class would meet and timing the complete trip home.",
+        [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "117733": {
+    "name": "Los Angeles Valley College",
+    "route": "/colleges/california/los-angeles-valley-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Los Angeles Valley College career and academic pathways",
+        "https://www.lavc.edu/academics/pathways"
+      ],
+      [
+        "Los Angeles Valley College admissions",
+        "https://www.lavc.edu/admissions"
+      ],
+      [
+        "Los Angeles Valley College financial aid",
+        "https://www.lavc.edu/financial-aid"
+      ],
+      [
+        "Los Angeles Valley College Career and Transfer Center",
+        "https://www.lavc.edu/student-services/transfer-center"
+      ],
+      [
+        "Los Angeles Valley College Student Services",
+        "https://www.lavc.edu/student-services"
+      ],
+      [
+        "Los Angeles Valley College campus map and parking",
+        "https://www.lavc.edu/about/map"
+      ],
+      [
+        "Los Angeles Valley College Services for Students with Disabilities",
+        "https://www.lavc.edu/student-services/spr/ssd"
+      ],
+      [
+        "Los Angeles Valley College Family Resource Center",
+        "https://www.lavc.edu/student-services/spr/frc"
+      ],
+      [
+        "Los Angeles Valley College Career and Technical Education",
+        "https://www.lavc.edu/academics/cte"
+      ]
+    ],
+    "question": "How should I use an LAVC program map if I plan to transfer?",
+    "answer": "Use the map as a recommended sequence for the LAVC award, then verify it against the intended university and major. Transfer admission, general education and major preparation can add or change courses, and requirements can differ by destination. Build a student educational plan with counseling and the Career and Transfer Center before registration, then revisit it when the target university or major changes.",
+    "description": "Plan an LAVC degree, certificate or transfer route with Career and Academic Pathways, a Valley Glen commute, current aid, student-parent support and career preparation.",
+    "sections": {
+      "path": [
+        "What can an LAVC Career and Academic Pathway tell me?",
+        "LAVC groups majors into Career and Academic Pathways and provides program maps with a recommended semester-by-semester sequence. Select the exact degree or certificate and compare its map with the current catalog and schedule. A transfer student should separately verify the receiving university's major preparation and applicable general education; the local program map is not a universal admission agreement. Meet with counseling and the Career and Transfer Center to mark courses that serve both plans, identify prerequisites and note any class that is offered only in a particular term or format.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should happen after an LAVC application is submitted?",
+        "Admissions and Records handles application, residency, enrollment and transcript functions from the Student Services Center. Follow the current steps in the student portal and resolve missing residency or identity documents before relying on a fee estimate. Prior college students should send official transcripts and ask counseling how evaluation or prerequisite clearance is requested. Confirm that the recorded major matches the intended program map. Admission to LAVC does not guarantee a place in every class or complete a program-specific process, so check the department for separate applications, orientations or eligibility rules.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I build an LAVC cost comparison?",
+        "Start with the charges for the correct residency, unit load and term, then add books, transportation, meals, housing and required program materials. A Career and Technical Education student should ask the department about current equipment, software, uniforms or worksite travel rather than copying another program's estimate. Use Financial Aid for official application, verification, satisfactory-progress and disbursement questions. Compare the amount still payable only after aid and waivers appear in the account, and include the cost of reducing paid work for laboratories, internships or a commute that extends the school day.",
+        [
+          2,
+          8
+        ]
+      ],
+      "daily": [
+        "What daily route should an LAVC commuter test?",
+        "The official map places LAVC at 5800 Fulton Avenue in Valley Glen and labels buildings, parking areas, accessible routes and surrounding streets. Travel by the same mode and at the same hour expected for class, then walk to the Student Services Center, Student Services Annex, library or tutoring, and the actual department building. Check where evening services are available instead of assuming daytime office hours. A student parent should also include the Family Resource Center location near the Child Development and Family Complex and the trip between that stop and class.",
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Which LAVC support office should I contact first?",
+        "The Student Services directory connects students to counseling, financial aid, health and psychological services, EOPS, veterans support, basic student-life resources and Services for Students with Disabilities. SSD is the starting point for an individual review of disability-related accommodations; contact it early to discuss testing, online courses, laboratories and fieldwork. Student parents can also ask the Family Resource Center about counseling, its kid-friendly computer lab and printing, supplies, workshops and referrals. Confirm eligibility and current availability with each program rather than treating a directory listing as automatic enrollment.",
+        [
+          4,
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can an LAVC student connect a major with work or transfer?",
+        "The combined Career and Transfer Center supports career exploration, planning, university information, representative visits, fairs and workshops. Use its career side to test interests and identify an experience that produces evidence of skill; use its transfer side to verify university requirements and application timing. Career and Technical Education students should ask the department whether cooperative education, an internship or a work-based project fits the program and what prerequisites apply. Before adding work hours, compare them with the required course sequence and confirm whether the experience carries credit, meets a requirement or is optional.",
+        [
+          3,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Los Angeles Valley College visit?",
+        "Bring a possible first-term schedule and locate Admissions, Financial Aid, counseling, the Career and Transfer Center, SSD, the library or tutoring and the academic department. Use the campus map to test the route from the likely parking or transportation point. If parenting responsibilities affect the schedule, visit the Family Resource Center and ask which services require an appointment, application or current student-parent coding. At the department, ask where every required class meets, how often sequenced courses run and whether an internship or off-campus activity changes transportation. Leave with a revised educational plan.",
+        [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "124113": {
+    "name": "Taft College",
+    "route": "/colleges/california/taft-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Academic divisions and program pathways",
+        "https://www.taftcollege.edu/academics/academic-divisions/"
+      ],
+      [
+        "Admissions and transfer pathways",
+        "https://www.taftcollege.edu/o/admissionsandrecords/page/admissions/"
+      ],
+      [
+        "Steps to success",
+        "https://www.taftcollege.edu/o/admissionsandrecords/page/steps-to-success/"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.taftcollege.edu/o/faid/page/financial-aid-and-scholarships/"
+      ],
+      [
+        "Residence halls",
+        "https://ct-test-web.taftcollege.edu/student-campus-life/housing/residence-halls/"
+      ],
+      [
+        "Student support services",
+        "https://ct-test-web.taftcollege.edu/student-campus-life/student-support/"
+      ],
+      [
+        "Disabled Student Programs and Services",
+        "https://ct-test-web.taftcollege.edu/student-campus-life/student-support/disability-services/"
+      ],
+      [
+        "Dental hygiene pre-admission observation form",
+        "https://www.taftcollege.edu/academics/academic-divisions/career-technical-education/program-areas/dental-hygiene/_files/Pre-Admission-Observation-Form.pdf#page=1"
+      ]
+    ],
+    "question": "Is Taft College a good fit for transfer, career training, or a residential community-college experience?",
+    "answer": "Taft College can fit students who want a small public college in Taft with transfer degrees, career-technical programs, and one of the less common community-college options to live in a residence hall. The right plan depends on whether the goal is university transfer, a workforce credential, or a selective program with extra prerequisites.",
+    "description": "A practical guide to Taft College covering academic routes, admission steps, aid, residence halls, support, career preparation, and questions to ask on a visit.",
+    "sections": {
+      "path": [
+        "Choose the destination before the first schedule",
+        "Taft College supports more than one kind of plan: local associate degrees and certificates, career-technical preparation, and transfer-oriented degrees. The academic-divisions page separates foundational study from career technical education and transfer options, while Admissions specifically points to Transfer Admission Guarantee opportunities involving California State University, selected University of California campuses and programs, the University of La Verne, and participating historically Black colleges and universities. That makes the first advising question concrete: is each course serving a named degree, certificate, or transfer agreement? A prospective dental hygiene student should also treat that program as a distinct route rather than a general enrollment choice; its official observation form calls for pre-admission observation at the Taft College Dental Hygiene Clinic. Confirm prerequisites, selection rules, and the current observation process before building a term around that goal.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "admission": [
+        "Complete general enrollment, then check program-level gates",
+        "The college's published steps begin with an application and the student-ID email, then move through prior-college transcripts and a request for transfer-credit evaluation when applicable, placement information, counseling or advising, and registration through MyTC. That sequence matters for students bringing credit: registration should not be mistaken for confirmation that previous coursework has been applied to the new program. General admission also does not guarantee entry to every specialized program. Ask Admissions and the relevant department which requirements apply to your exact start term, whether orientation or assessment actions are still outstanding, and when a selective or clinical program makes its own decision. Transfer-minded students should bring the intended university and major to the first counseling appointment so an agreement can be mapped course by course rather than assumed from the degree title.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Price the full plan, including housing and program expenses",
+        "Use the current tuition-and-fee schedule and the college's financial-aid process for the intended year; do not rely on an older per-unit figure. Taft's Financial Aid and Scholarships Office describes grants, scholarships, work-study and other assistance and emphasizes access to both college and career training. A useful budget should still separate direct college charges from books, supplies, transportation, and any program-specific equipment or clinical costs. Students considering the residence halls need a second budget line: the official hall page states that residents participate in the 19-meals-per-week food-service program. Compare a commuting budget with the complete residential charge, not tuition alone. Before committing, ask Financial Aid to explain the aid offer, remaining balance, refund timing, satisfactory-academic-progress rules, and how a change in units or housing choice could affect eligibility.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Decide whether the Taft routine will be residential or commuter-based",
+        "Taft is unusual among California community colleges in offering supervised residence halls. The college says resident assistants and staff support the halls, encourage participation, and enforce hall rules; the required meal plan covers 19 meals each week. That can reduce the logistics of a long commute, but it also means a prospective resident should read the current handbook, ask about opening and closing dates, room configuration, deposits, meal service during breaks, and weekend transportation before choosing it. Commuters should test the drive and parking routine at the actual hour their classes meet. In either case, build a sample week that includes labs, study time, meals, work, and advising. The campus visit should verify that the facilities for the intended program—not just the general campus—fit that schedule.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Connect with support before a difficult week",
+        "The college's support directory points students to the Learning Center, tutoring, math help, writing and language support, financial-aid resources, counseling, and other services. Disabled Student Programs and Services has a separate request process; its official page directs students to submit a Request for Services and contact DSPS, and its service information explains that documentation or assessment may be used to determine accommodations. Students who may need testing, classroom, technology, housing, or other access arrangements should start that conversation early and ask what documentation and lead time apply. Everyone should identify a tutor, advisor, and financial-aid contact before the term begins. Also ask which services are offered in person, remotely, or by appointment and whether hours change for summer, evenings, or final-exam periods.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Match the credential to either transfer or the first job",
+        "Taft's career-technical and transfer choices solve different problems. For a workforce credential, ask the department which laboratories, clinical experiences, licenses, background checks, or industry expectations come after the coursework and what recent completers typically do next. For a university path, use the named transfer agreement only after confirming the destination campus, major, grade expectations, and courses that will count. The dental hygiene observation requirement is a useful example of why program-level research matters: a hands-on health path can have steps not visible in the general application. Before registration, request a term-by-term education plan and mark every course as general education, major preparation, local graduation requirement, or elective. That exercise exposes excess credits early and creates better questions for both Taft counseling and the receiving university.",
+        [
+          0,
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "Test the exact program, residence, and support setup",
+        "Admissions encourages prospective students to visit. Make that trip decision-focused: meet at Admissions, locate counseling and financial aid, inspect the teaching space for the intended major, and walk the route between consecutive classes. A prospective resident should request current information about hall availability, room assignment, supervision, the 19-meal plan, and break periods. A dental hygiene applicant should ask how observation at the campus clinic is scheduled and documented; other career-program applicants should ask whether they have comparable pre-admission steps. Transfer students should bring a possible university and major and ask for the next advising action. Finish by testing parking or local transportation at a realistic time and confirming current office hours. The goal is to leave with named contacts, deadlines, and a verified first-term plan—not just a campus impression.",
+        [
+          1,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "126207": {
+    "name": "Aims Community College",
+    "route": "/colleges/colorado/aims-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Programs",
+        "https://www.aims.edu/programs"
+      ],
+      [
+        "Admissions and enrollment",
+        "https://www.aims.edu/admissions"
+      ],
+      [
+        "Admissions FAQ",
+        "https://www.aims.edu/admissions/admissions-faq"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.aims.edu/departments/cashiers-office/tuition-and-fees"
+      ],
+      [
+        "Locations",
+        "https://www.aims.edu/locations"
+      ],
+      [
+        "Greeley Campus",
+        "https://www.aims.edu/locations/greeley-campus"
+      ],
+      [
+        "Flight Training Center",
+        "https://www.aims.edu/locations/flight-training-center"
+      ],
+      [
+        "Transfer Services",
+        "https://www.aims.edu/departments/transfer-services"
+      ],
+      [
+        "Disability Access Services",
+        "https://www.aims.edu/departments/disability-access-services"
+      ],
+      [
+        "Visit Aims",
+        "https://www.aims.edu/visit"
+      ]
+    ],
+    "question": "How should a student choose an Aims Community College program and campus?",
+    "answer": "Start with the credential and delivery location, not Aims in the abstract. The college operates multiple northern Colorado locations, and specialized programs may use facilities such as the Flight Training Center at Northern Colorado Regional Airport. Confirm where required classes and labs meet, then price and plan that exact route.",
+    "description": "A campus-specific guide to Aims Community College covering programs, enrollment, tuition, transfer, student support, career preparation, and visits.",
+    "sections": {
+      "path": [
+        "Choose the credential and its teaching location together",
+        "Aims lists transfer-oriented study alongside career and technical degrees and certificates in fields that include business, agriculture, engineering science, health care, industrial technology, aviation, and criminal justice. The choice should begin with the desired next step: transfer to a bachelor's program, qualify for a specific occupation, or add a short credential. Then verify the campus filter for every required course. Greeley is the main and largest campus, while the college also operates Fort Lupton, Loveland, Windsor, and program-specific facilities. Aviation illustrates why location precision matters: the Flight Training Center is at Northern Colorado Regional Airport rather than on the central Greeley campus. Ask an academic advisor to produce a term-by-term plan that identifies the credential, course location, prerequisites, and whether the sequence begins only in certain terms.",
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ],
+      "admission": [
+        "Finish enrollment steps before assuming the schedule is settled",
+        "Aims' admissions page directs new students through application and enrollment with help from Enrollment Coaches. Its FAQ says degree- and certificate-seeking students complete a review of reading, English, and math background for course-level placement and tells students to contact Admissions and Records about in-district tuition qualification. The FAQ also currently states that Aims is not accepting applications for admission for F-1 and M-1 visas, an important limitation for prospective international students to confirm directly. Transfer students should submit prior records and ask when evaluation will be complete; a course appearing on a transcript is not the same as its being applied to a particular degree. Applicants to limited-entry or regulated programs should ask the department about additional deadlines, prerequisites, checks, or licensure conditions beyond general college admission.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Budget by residency, program, and location",
+        "Aims publishes current tuition and fee information through the Cashier's Office and notes that charges can change by action of the district's Board of Trustees. Residency classification matters: the admissions FAQ directs students to verify whether they qualify for in-district tuition. Build the budget from the current rate for the student's classification, then add course fees, books, tools, uniforms, testing or licensure expenses, and transportation to the actual teaching site. Aviation and technical programs may create a very different cost and travel pattern from general-education classes in Greeley. Financial-aid applicants should compare grants and scholarships with any remaining balance and ask how enrollment level, withdrawn courses, or a program change affects aid. Use the college's current net-price and aid information for planning, but obtain an individualized explanation before making a payment decision.",
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "Plan around a multi-location commuter college",
+        "Aims should not be treated as a single-building experience. Greeley includes the Welcome Center, Student Commons, Kiefer Library, Arty's Bistro, and the Physical Education and Recreation Center; Fort Lupton, Loveland, and Windsor offer different mixes of instruction and services. The college's location directory explains that some support is available remotely or through another campus. Students should map each required course before registration and avoid assuming that a tight timetable works across cities. There is no general residential-campus promise in these official location materials, so housing and commuting should be planned independently unless the college confirms a specific arrangement. Test the route at class time, check parking, and leave margin for weather. For flight training, map the Northern Colorado Regional Airport facility separately from Greeley and ask how ground instruction, flight slots, and travel fit together.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Confirm which support reaches the chosen campus",
+        "The college identifies advising, library, tutoring, testing, counseling, and disability-access resources across its locations, but the delivery pattern is not identical everywhere. Disability Access Services handles access and accommodation questions; a student who may need classroom, testing, technology, or other adjustments should contact that office early and ask what documentation and advance notice are required. The locations page notes, for example, that Fort Lupton has a peer writing coach while other academic support may be reached remotely or in person in Greeley. Before the term, identify the advisor, tutoring option, emergency financial or basic-needs contact, and disability-access process available for the exact campus and class format. Students in split-location programs should ask whether approved accommodations and testing arrangements are coordinated at every site they use.",
+        [
+          4,
+          8
+        ]
+      ],
+      "career": [
+        "Separate transfer preparation from occupational preparation",
+        "Transfer Services, based in the Transitions Center on the Greeley Campus, helps students identify a right-fit four-year college and stay on track for transfer. Use that service early: name a destination institution and major, verify which Aims courses apply, and recheck the plan if the target changes. Career and technical students need a different checklist—what credential employers expect, whether an external exam or license follows graduation, and how laboratories, clinical work, internships, or employer connections appear in the sequence. The program directory is a starting point, not proof that every course is offered at every location or term. Ask the department for the current completion map and the career office for help translating projects and hands-on work into a resume. For aviation, confirm which training occurs at the airport facility and which costs or requirements sit outside ordinary tuition.",
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Tour the campus or specialized facility you will actually use",
+        "Aims' visit page offers different experiences for Greeley, Windsor, and Fort Lupton and highlights program-specific tours. Greeley tours include central student spaces; Windsor tours can focus on the Public Safety Institute or Automotive and Technology Center. That makes a generic tour insufficient for many applicants. Book the location tied to the intended program, then ask where advising, tutoring, disability access, food, parking, and quiet study are available. Aviation students should request information for the Flight Training Center at Northern Colorado Regional Airport rather than assuming a Greeley tour covers flight operations. Bring a sample first-term schedule and test whether travel between locations is realistic. Before leaving, confirm the credential, next enrollment step, tuition classification, course-site plan, and the named person who can resolve a program-specific question.",
+        [
+          5,
+          6,
+          9
+        ]
+      ]
+    }
+  },
+  "126289": {
+    "name": "Arapahoe Community College",
+    "route": "/colleges/colorado/arapahoe-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Admissions",
+        "https://www.arapahoe.edu/admissions"
+      ],
+      [
+        "Admissions checklist",
+        "https://www.arapahoe.edu/admissions/admissions-checklist"
+      ],
+      [
+        "Paying for college",
+        "https://www.arapahoe.edu/admissions/paying-college"
+      ],
+      [
+        "ACC locations",
+        "https://www.arapahoe.edu/about-acc/locations"
+      ],
+      [
+        "Littleton Campus",
+        "https://www.arapahoe.edu/about-acc/locations/littleton"
+      ],
+      [
+        "Castle Rock Campus",
+        "https://www.arapahoe.edu/about-acc/locations/castle-rock"
+      ],
+      [
+        "Transfer Services",
+        "https://www.arapahoe.edu/advising-support/transfer-services"
+      ],
+      [
+        "Career Services",
+        "https://www.arapahoe.edu/advising-support/career-services"
+      ],
+      [
+        "Disability Access Services",
+        "https://www.arapahoe.edu/advising-support/disability-access-services"
+      ],
+      [
+        "Visit ACC",
+        "https://www.arapahoe.edu/visit"
+      ]
+    ],
+    "question": "Which Arapahoe Community College location and pathway best fit a student's goal?",
+    "answer": "ACC's main Littleton Campus, nearby Art and Design Center, Sturm Collaboration Campus in Castle Rock, and other instruction sites are not interchangeable. Choose the degree, certificate, transfer plan, or workforce goal first, then verify where every required class and student service is delivered.",
+    "description": "A location-aware guide to Arapahoe Community College covering academic routes, admission, costs, support, transfer, career services, and campus visits.",
+    "sections": {
+      "path": [
+        "Match the program to the right ACC site",
+        "ACC offers associate degrees, bachelor's degrees, and certificates, but the location is part of the academic decision. The college says its Littleton Campus offers all of its 100-plus degree and certificate programs. The Art and Design Center is a separate facility two blocks from the Littleton Main Building and houses fine art, photography, interior design, architectural engineering, construction management, multimedia, graphic design, and illustration activity. The Sturm Collaboration Campus in Castle Rock is designed around pathways that can move from an ACC associate degree into an ACC or Colorado State University Pueblo bachelor's degree at that site. Do not infer that every course or service is available in every place or every term. Ask advising for a completion map that names the credential, transfer destination if any, course location, prerequisites, and likely sequence.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "admission": [
+        "Complete college entry, then verify the program's own requirements",
+        "ACC Admissions offers application help, campus tours, and individual guidance. Its checklist distinguishes first-time and transfer students, calls for prior records where applicable, and routes students through orientation, advising, registration, and payment actions in myACC. Transfer students should confirm when official transcripts have been received and how each course applies to the chosen credential. General admission does not establish eligibility for every health, public-safety, or other selective program, so applicants should ask the department about prerequisites, separate applications, background or clinical requirements, and cohort start dates. Colorado residents should also complete the College Opportunity Fund steps when eligible, because failing to authorize the stipend can leave the student responsible for that portion of the bill. Confirm all requirements for the exact start term rather than relying on a prior year's checklist.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the current bill with the cost of reaching the right site",
+        "ACC's paying-for-college guidance explains that the College Opportunity Fund is the state contribution toward eligible resident tuition and points students to financial aid and Cashier resources. Start with the current tuition and fee schedule, residency status, COF authorization, and an individual aid offer. Then add books, program supplies, testing or licensure expenses, and transportation or parking for the actual campus. An art or design student may need to plan around the separate Art and Design Center, while a Castle Rock student should price the Sturm schedule rather than a Littleton-only routine. Ask Financial Aid how enrollment intensity, course withdrawal, repeated credits, and a program change affect eligibility. A payment plan can spread timing but does not lower the total; calculate the remaining balance before committing to a schedule.",
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Build a commuter schedule that respects campus boundaries",
+        "Littleton is ACC's largest campus and includes the Main Building and major student services. The Art and Design Center is close—two blocks away—but it is still a separate instructional site, so allow realistic walking, equipment, and weather time between classes. Castle Rock's Sturm Collaboration Campus has its own program mix and service pattern; its official page notes that some specialists, including financial-aid counselors and Disability Access Services staff, are on site on a limited schedule. ACC's public location descriptions do not present a general residence-hall system, so applicants should plan as commuters unless the college confirms otherwise. Map every required class, test the trip at the actual hour, find food and study options, and avoid building back-to-back courses at different locations without verified travel time.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Ask how support is delivered at the selected campus",
+        "ACC provides advising, tutoring, counseling, career and transfer help, financial aid, and disability access, but hours and on-site availability can vary by location. Disability Access Services partners with students who have disabilities or temporary impairments and lists its Littleton office in M2710. Students who may need classroom, testing, technology, or other access arrangements should contact DAS early, ask what documentation is required, and confirm how approved accommodations work at Littleton, the Art and Design Center, Castle Rock, or an online class. Castle Rock students should pay special attention to the published limited on-site schedule for some specialists. Before registration, identify a named advisor and a tutoring option, and save the contact routes for financial aid, basic-needs or counseling help, Career Services, and Transfer Services.",
+        [
+          5,
+          6,
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "Use the right office for transfer and employment decisions",
+        "Career Services helps with interest exploration, confidence, job and internship preparation, and next-step planning. Transfer Services focuses on the move to a four-year institution and describes supported pathways with participating colleges. Students should use both when appropriate but not confuse their functions. A transfer student should name the intended university and major, verify articulation course by course, and ask how financial aid and official transcript processing affect the transition. A career-program student should ask the academic department what employers expect, whether an external license or exam follows completion, and where hands-on work occurs. Castle Rock students considering the associate-to-bachelor structure should confirm which institution awards each stage and whether the full sequence is available at Sturm. Keep a portfolio of projects, clinical work, internships, and employer-facing experiences as the program progresses.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Tour every location that matters to the program",
+        "ACC offers tours for the Littleton Campus, Sturm Collaboration Campus at Castle Rock, and the Art and Design Center. Choose the tour based on the program, and book more than one if the schedule crosses sites. At Littleton, locate Admissions, Financial Aid, Career and Transfer Services, the library, and the exact department. Art and design prospects should walk the two-block route between the Main Building and Art and Design Center with a realistic class schedule in hand. At Sturm, ask which associate and bachelor's pathways can be completed there and on what schedule. Also confirm parking, transit, evening access, food, tutoring, disability-access coordination, and where a student goes when the needed specialist is not on site. Leave with a written next step, a current cost source, and a named program contact.",
+        [
+          4,
+          5,
+          9
+        ]
+      ]
+    }
+  },
+  "126775": {
+    "name": "Colorado School of Mines",
+    "route": "/colleges/colorado/colorado-school-of-mines/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate academics",
+        "https://www.mines.edu/academics/undergraduate-academics/"
+      ],
+      [
+        "First-year admission requirements",
+        "https://www.mines.edu/undergraduate-admissions/future-students/first-year-requirements/"
+      ],
+      [
+        "Undergraduate application",
+        "https://www.mines.edu/undergraduate-admissions/apply/"
+      ],
+      [
+        "Undergraduate cost of attendance",
+        "https://www.mines.edu/financial-aid/undergraduates/cost-of-attendance/"
+      ],
+      [
+        "First-year housing",
+        "https://www.mines.edu/residence-life/live-on-campus/first-year-housing/"
+      ],
+      [
+        "Academic support and tutoring",
+        "https://undergraduatestudies.mines.edu/tutoring/"
+      ],
+      [
+        "Disability Support Services",
+        "https://disabilitysupport.mines.edu/"
+      ],
+      [
+        "Career Center",
+        "https://careers.mines.edu/"
+      ],
+      [
+        "Career outcomes",
+        "https://careers.mines.edu/career-outcomes/"
+      ],
+      [
+        "Cornerstone design projects",
+        "https://cornerstone.mines.edu/design-projects/"
+      ],
+      [
+        "Connect and visit",
+        "https://www.mines.edu/undergraduate-admissions/connect/"
+      ]
+    ],
+    "question": "Who is Colorado School of Mines best suited for?",
+    "answer": "Mines is best suited to students who want an intensive, collaborative education centered on engineering, applied science, computing, and related quantitative fields. Fit depends on enjoying technical problem-solving and hands-on design—not simply wanting a university in Golden—and on planning for first-year housing and the full cost of attendance.",
+    "description": "A practical guide to Colorado School of Mines covering STEM academics, admission, cost and housing, academic support, career preparation, and campus visits.",
+    "sections": {
+      "path": [
+        "Choose Mines for the technical work, not the label",
+        "Mines describes its undergraduate education around engineering, applied science, computing, hands-on field and laboratory work, research, and collaboration with industry and public partners. Prospective students should compare actual degree requirements and upper-division courses rather than treating all engineering or science majors as interchangeable. The Cornerstone design sequence is a useful fit test: Cornerstone Design I asks first-year students from different majors to solve open-ended problems in teams, while Cornerstone Design II serves students further into the curriculum and focuses on more advanced projects. Ask how the possible major moves from shared foundational courses into laboratories, fieldwork, design, and electives. Students considering a transfer route should also ask which completed courses map to Mines requirements, because admission and degree progress are separate questions. The strongest fit is a student who wants sustained quantitative and collaborative problem-solving.",
+        [
+          0,
+          9
+        ]
+      ],
+      "admission": [
+        "Present readiness for a demanding quantitative curriculum",
+        "Mines' current first-year requirements page states that the university is test-optional and provides the academic preparation and application guidance for the active cycle. Its application page explains that applicants may use the Golden Application or Common App under the same requirements and review process. A student coming directly from high school remains a first-year applicant even with concurrent or dual-enrollment credit; someone with post-high-school college attendance should verify the transfer category. Because admission policies and dates can change by cycle, confirm the exact deadline, transcript requirements, short responses, and optional-material rules for the intended entry term. Applicants should use their record and writing to show preparation and interest in technical work, while avoiding assumptions that a particular score or activity guarantees admission. Admitted students should also confirm any conditions attached to the offer.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Use the complete cost of attendance, not tuition alone",
+        "Mines' financial-aid office publishes an undergraduate cost of attendance that separates direct university charges—such as tuition, mandatory fees, and on-campus housing and food when applicable—from estimated personal expenses. Use the current table for residency, enrollment, and living arrangement, then compare it with the individual aid offer. First-year, full-time students are generally required to live on campus, so room and meal costs are central to the first-year budget rather than optional commuting estimates; students who may qualify for an exception should follow Residence Life's current process instead of assuming one. Ask Financial Aid how grants, scholarships, work, and loans affect the net price and what renewal standards apply. Also budget for books, computing needs, travel, personal expenses, and major-specific equipment or field costs that may not appear on the tuition line.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Expect a residential first year built around collaborative STEM work",
+        "Mines requires first-year, full-time students to live on campus and presents the residential communities as an extension of the educational experience. That makes room selection, meal access, community expectations, and study habits part of academic planning. Daily work may include lectures, problem sets, laboratories, team design, field activities, and project meetings; the undergraduate academics page gives examples ranging from geologic mapping and civil-infrastructure surveying to environmental sampling and underground operations at the Edgar Experimental Mine. A prospective student should build a sample week and ask current students how they manage clustered exams, group schedules, office hours, exercise, and rest. Students with housing, dining, or access needs should begin the formal accommodation process early and coordinate Residence Life with Disability Support Services before deadlines.",
+        [
+          0,
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Use academic support before technical courses become emergencies",
+        "Mines' tutoring directory points students to course- and department-specific resources and to the Center for Academic Services and Advising for advising, tutoring, academic coaching, and related support. Faculty office hours, the math and writing resources, and structured academic help are most effective when used early and consistently. Disability Support Services works with qualified undergraduate, graduate, and professional students and addresses academic, housing, and dining accommodations. A student who may need access arrangements should register with DSS, confirm required documentation and lead times, and ask how accommodations operate in laboratories, field courses, design teams, testing, housing, and dining. Before the first term, identify the academic advisor, tutoring options for foundational math and science, health and counseling contacts, and the process for getting help after an unexpectedly difficult exam.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Build technical experience alongside the degree",
+        "The Mines Career Center describes itself as the bridge between students and employers and supports career-path planning. Its career-outcomes pages publish current outcome information and direct students to annual reports rather than leaving applicants to infer prospects from the school name. Use those resources by major and year, with attention to response rates and definitions, and ask the Career Center how internships, research, field experience, design projects, career fairs, and graduate study fit the intended path. Cornerstone projects can help a student begin documenting teamwork, communication, prototyping, and technical decision-making, but a course project is stronger when the student can explain their individual contribution and learning. Start a resume and project record in the first year, then seek progressively deeper experience rather than waiting until senior year for employer contact.",
+        [
+          7,
+          8,
+          9
+        ]
+      ],
+      "visit": [
+        "Use the Golden visit to test academic and residential fit",
+        "Mines Admissions offers ways to connect and visit. On campus, look beyond the general tour: inspect facilities for the likely major, ask where Cornerstone teams work, visit the academic-support and Career Center areas, and see a first-year residence and dining option if available. Bring the published degree map and ask how first-year courses lead into the major, laboratories, fieldwork, undergraduate research, and internships. Ask current students what collaboration feels like when several technical deadlines converge and how accessible faculty and tutoring are. Families should also review the current cost-of-attendance categories and residence requirement while on site. Students needing accommodations should ask Admissions how to coordinate the visit and then contact Disability Support Services about the formal enrollment process. Leave with evidence about the work, community, and cost—not just the campus view.",
+        [
+          3,
+          4,
+          5,
+          7,
+          9,
+          10
+        ]
+      ]
+    }
+  }
+}
