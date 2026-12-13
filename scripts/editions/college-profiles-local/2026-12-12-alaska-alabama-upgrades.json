@@ -1,0 +1,2473 @@
+{
+  "102553": {
+    "name": "University of Alaska Anchorage",
+    "route": "/colleges/alaska/university-of-alaska-anchorage/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Anchorage-campus academic programs and delivery filters",
+        "https://www.uaa.alaska.edu/admissions/academic-programs/index.cshtml"
+      ],
+      [
+        "First-year admission requirements, deadlines and transcript checklist",
+        "https://www.uaa.alaska.edu/admissions/apply/first-year.cshtml"
+      ],
+      [
+        "2026–27 tuition rates, fees and cost-of-attendance planning",
+        "https://www.uaa.alaska.edu/students/costs/index.cshtml"
+      ],
+      [
+        "2026–27 Anchorage campus housing and dining rates",
+        "https://www.uaa.alaska.edu/residence-life/explore/housing-rates"
+      ],
+      [
+        "Anchorage campus parking, public transit and Seawolf Shuttle information",
+        "https://www.uaa.alaska.edu/residence-life/explore/transportation.cshtml"
+      ],
+      [
+        "Advising, tutoring, disability and Indigenous student resources",
+        "https://www.uaa.alaska.edu/academics/advising/studentresources.cshtml"
+      ],
+      [
+        "Anchorage campus Career Services contact information",
+        "https://www.uaa.alaska.edu/students/career"
+      ],
+      [
+        "Anchorage campus tours and specialized-program visit instructions",
+        "https://www.uaa.alaska.edu/admissions/visit/"
+      ]
+    ],
+    "question": "Will UAA’s standard Green & Gold campus tour include the Aviation Complex?",
+    "answer": "No. UAA says its standard Green & Gold tour does not include the Aviation Complex. Schedule an Aviation Program tour separately if aviation is central to your decision. Standard tours check in at the Enrollment Services Center at 2901 Spirit Way and can add a residential-campus tour after booking.",
+    "description": "Compare UAA’s Anchorage programs, course-level pricing, housing choices, transit access and specialized facility tours before choosing a Seawolf path.",
+    "sections": {
+      "path": [
+        "How can I avoid choosing a program offered at a different UAA campus or only online?",
+        "Use the academic-program finder and filter specifically for Anchorage, delivery format, credential level and financial-aid eligibility. UAA’s listings distinguish Anchorage offerings from programs at Kenai Peninsula, Kodiak, Mat-Su and Prince William Sound campuses, and some credentials are online or are not federal-aid eligible. Save the exact program listing, then ask an advisor to map its required courses and location by term.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What does a first-year applicant need to complete?",
+        "For bachelor’s admission, UAA lists high school graduation or a GED and normally a minimum 2.5 high school GPA, with possible admission to certain bachelor’s programs for applicants in the 2.0–2.5 range. Certificate and associate programs require high school completion or a GED but list no minimum GPA. Submit the application by the regular deadline when possible and send every transcript shown on the application checklist; late applications carry a fee.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why should I price the actual course plan rather than use one tuition figure?",
+        "UAA tuition changes with course level, residency category and credit load, and some upper-division Engineering and Business and Public Policy courses carry a surcharge. Compare the written term schedule with the cost page, then add required fees, books, transportation and the selected housing and meal arrangement. Nonresident students considering the on-campus Live and Learn in Alaska benefit should confirm that Admissions has finalized their residency status before relying on the reduced rate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I manage the Anchorage campus without driving every day?",
+        "Possibly. Currently enrolled students can use a validated Wolfcard to ride People Mover and AnchorRIDES buses through U-Pass, and the Seawolf Shuttle links residential areas with campus locations. A car adds a semester parking-permit cost for residents. Test the public-transit trip at the time of your earliest and latest class, because the campus shuttle and city routes do not necessarily match every laboratory, work or evening schedule.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where should I turn if I need academic or culturally grounded support?",
+        "Start with your academic advisor and the Learning Commons resources listed through advising; support includes tutoring and coaching in areas such as writing, math, science, engineering and nursing, with in-person and distance options. Disability Support Services coordinates access needs. Alaska Native, Native American, Indigenous and rural students can also use the Indigenous and Rural Student Center for advising, academic support, community and cultural programming.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I make career planning specific to my UAA major?",
+        "Contact Anchorage Career Services early, then bring the exact academic-program listing and two real job descriptions to the conversation. Ask which internships, licenses, portfolios or applied experiences students in that program typically complete and whether the credential itself leads to certification. This is especially important because the program finder separately flags delivery location, financial-aid eligibility and licensure-related programs.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during an Anchorage campus visit?",
+        "Choose the enhanced tour if you want time with an academic college and specialized instructional spaces, and add the residential tour if housing is under consideration. Aviation and several Community and Technical College facilities require their own tour arrangements, so request the facility tied to your intended major instead of assuming a general walk-through covers it. Also locate the nearest transit stop and test the route between housing and the buildings you would use most.",
+        [
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "102632": {
+    "name": "University of Alaska Southeast",
+    "route": "/colleges/alaska/university-of-alaska-southeast/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "UAS degree, certificate, campus and online program finder",
+        "https://uas.alaska.edu/apply/programs/index.html"
+      ],
+      [
+        "First-year, transfer and other UAS admission pathways",
+        "https://uas.alaska.edu/apply/"
+      ],
+      [
+        "2026–27 tuition, campus fees and transportation benefits",
+        "https://uas.alaska.edu/student-accounts/tuition-fees.html"
+      ],
+      [
+        "Juneau housing eligibility, room options, meal plans and rates",
+        "https://uas.alaska.edu/juneau/housing/application/options.html"
+      ],
+      [
+        "Juneau campus shuttle route, tracker and operating schedule",
+        "https://uas.alaska.edu/juneau/shuttle.html"
+      ],
+      [
+        "Academic advising, tutoring, counseling and disability resources by campus",
+        "https://uas.alaska.edu/life/student-services.html"
+      ],
+      [
+        "UAS job, internship and Handshake guidance",
+        "https://career.uas.alaska.edu/channels/search-for-a-job-internship/"
+      ],
+      [
+        "Juneau, Ketchikan and Sitka campus tour distinctions",
+        "https://uas.alaska.edu/apply/tour-our-campuses.html"
+      ]
+    ],
+    "question": "Which UAS campus offers the residential college experience?",
+    "answer": "Juneau is UAS’s main residential campus, located on Auke Bay. It offers student housing and the broader campus-life experience. Ketchikan and Sitka have classrooms and specialized training facilities but are not presented as the main residential campus, so confirm the campus and delivery method attached to your program before applying.",
+    "description": "Choose among UAS’s Juneau residential experience, Southeast Alaska community campuses and online programs while comparing tuition, housing and career access.",
+    "sections": {
+      "path": [
+        "How should I choose among Juneau, Ketchikan, Sitka and online study?",
+        "Filter the UAS program list by both credential and campus rather than treating all UAS locations as interchangeable. Juneau is the main residential campus; Ketchikan and Sitka provide different classrooms and specialized facilities, and some programs are available online. Ask for a term-by-term plan showing where each required course is delivered and whether any laboratories, practica or intensives require travel.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Which application pathway should I use?",
+        "Use the first-year pathway if you are a high school senior, have never attended college or have completed less than one year of college-level work. UAS treats applicants with one year or more of college-level classes as transfers. Submit the correct application, then ask Admissions which transcripts and placement steps remain and have transfer work evaluated before relying on a graduation timeline.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic UAS cost comparison?",
+        "Start with the 2026–27 per-credit tuition schedule, then add the infrastructure fee, the fee for the campus where you will study and any course-specific laboratory or material charges. All UAS undergraduate students receive the in-state tuition rate under the current Alaska Unlocked schedule, but housing and meal costs still vary by room. Juneau residents must buy a meal plan, and private-room requests are not guaranteed.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How practical is getting around the Juneau campus?",
+        "The Juneau shuttle runs a loop among Student Housing, the Auke Lake main campus, the Anderson Building and the Recreation Center, with a live tracker for delays. UAS also states that students enrolled in at least one credit can receive a monthly Juneau-Douglas bus pass at no cost during the semester. Compare both services with your actual class and work times, especially for evenings, Fridays and university breaks.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "Are support services available outside Juneau?",
+        "Yes, but availability differs by location and service. UAS identifies advising, counseling, disability services, tutoring and other resources across Juneau, Ketchikan, Sitka and online study, with the campus matrix showing where each service operates. Ask how appointments are delivered for your location and meet an advisor before registration so the program, campus and course sequence stay aligned.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can an online or community-campus student use Career Services?",
+        "Use Handshake to review jobs and internships, then schedule a career appointment for help narrowing opportunities and preparing an application or interview. Students pursuing a for-credit internship should speak with both Career Services and Academic Advising because admission to a university program and sufficient academic preparation are required. Ask whether an opportunity can be supervised from your campus or online location before committing.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I compare on a UAS campus tour?",
+        "In Juneau, request a visit that includes the library, academic buildings and housing, then ride or trace the shuttle loop between Auke Lake, housing, Anderson and the Recreation Center. If your intended program is in Ketchikan or Sitka, contact that campus directly and tour its specialized facilities. Bring the program listing so staff can confirm that the courses and equipment you need are actually at the location you are visiting.",
+        [
+          0,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "102669": {
+    "name": "Alaska Pacific University",
+    "route": "/colleges/alaska/alaska-pacific-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current Alaska Pacific University academic program list",
+        "https://www.alaskapacific.edu/academics/"
+      ],
+      [
+        "Application documents and official transcript instructions",
+        "https://www.alaskapacific.edu/apply/"
+      ],
+      [
+        "2026–27 undergraduate cost of attendance and program-fee notes",
+        "https://www.alaskapacific.edu/admissions-aid/applying-to-apu/"
+      ],
+      [
+        "Current grants, scholarships and FAFSA-based aid guidance",
+        "https://www.alaskapacific.edu/admissions-aid/financial-aid-scholarships/"
+      ],
+      [
+        "Campus housing rates and first- and second-year residency expectations",
+        "https://www.alaskapacific.edu/student-life/housing/current-rates/"
+      ],
+      [
+        "Academic Support Center workspaces and tutoring resources",
+        "https://www.alaskapacific.edu/department/academic-support-center/"
+      ],
+      [
+        "Career advising, Handshake, résumé and interview support",
+        "https://www.alaskapacific.edu/student-life/student-services/career-connections/"
+      ],
+      [
+        "Campus tour check-in location and visit instructions",
+        "https://www.alaskapacific.edu/visit/schedule-a-tour/"
+      ]
+    ],
+    "question": "Where should I check in for an Alaska Pacific University campus tour?",
+    "answer": "APU tours begin at Student Enrollment Services in Suite 106 on the first floor of the Carr Gottstein Academic Center, 4225 University Drive. That is more specific than the university’s general 4101 University Drive mailing address, so use the tour confirmation and the 4225 address when navigating to check-in.",
+    "description": "Evaluate APU’s small, experiential Anchorage setting through its program mix, full cost, live-on expectations, academic support and career coaching.",
+    "sections": {
+      "path": [
+        "How can I tell whether APU’s hands-on approach fits my intended major?",
+        "Start with the current program list, which includes undergraduate options in writing, counseling psychology, Alaska Native governance, health fields, environmental and outdoor studies, business and other areas. Then ask the program for a sample two-year sequence identifying fieldwork, projects, practica, online courses and any professional prerequisites. A small experiential university can offer close faculty contact, but a narrower program list makes exact major fit especially important.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I confirm before sending application documents?",
+        "Use the application page for your exact student type and program, because requirements can differ and some programs request additional materials. Official transcripts must come through an accepted secure service or directly from the issuing institution, and official documents can be sent to Admissions. Ask for a written checklist after applying rather than assuming a general university application completes admission to a selective health or graduate program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Which APU cost figure should I compare with another college’s offer?",
+        "Compare the full 2026–27 cost of attendance for your living arrangement, not tuition alone. APU’s undergraduate estimate separates tuition, mandatory fees, housing, food, books, transportation and personal expenses, while actual costs vary with credits, housing and course fees. Nursing applicants should also account for the separately listed program fee. Complete the FAFSA and APU scholarship application, then compare the final grant and loan mix in writing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Will I be expected to live on campus?",
+        "APU’s current housing information says freshmen and sophomores generally live on campus, with an exception noted for students who have immediate family in the Anchorage area. Housing types, meal arrangements and semester prices differ. Before enrolling, confirm whether the requirement applies to your age, credits and circumstances, whether an exemption is available, and which room and meal-plan combination appears in your actual award and bill.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "What academic help is available between classes?",
+        "The Academic Support Center in Atwood Center provides computer workstations, quiet homework and group-project areas, printing and scanning, plus writing and math tutoring during the academic year. Ask for the current tutoring schedule at the start of the term because availability is measured in weekly hours rather than continuous drop-in coverage. Students who need disability-related access should contact the appropriate support office before fieldwork or housing deadlines.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect an experiential program to a concrete job search?",
+        "Career Services works with students and alumni on résumés, cover letters, interviews, networking, salary negotiation and career exploration. Handshake carries campus, Alaska and national opportunities as well as events and guides. Bring a project, field experience or senior-project idea to an appointment and ask how to translate it into employer-facing evidence; career support improves preparation but does not guarantee placement.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I inspect beyond the standard APU tour?",
+        "Check in at Carr Gottstein Academic Center, Suite 106, and use the visit to trace a realistic day among the academic building, Atwood Center, housing and the facilities tied to your major. Ask to meet a faculty member or see the field, laboratory or project space your program uses. If the live-on policy may apply, tour the specific housing type and ask which meal plan, deposit and annual-break arrangements accompany it.",
+        [
+          4,
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "434584": {
+    "name": "Ilisagvik College",
+    "route": "/colleges/alaska/ilisagvik-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Iḷisaġvik identity, eligibility, delivery formats and tuition-waiver overview",
+        "https://www.ilisagvik.edu/"
+      ],
+      [
+        "Degree, certificate and endorsement structure",
+        "https://catalog.ilisagvik.edu/instructional-programs"
+      ],
+      [
+        "Certificate and degree admission and transfer timing",
+        "https://catalog.ilisagvik.edu/admissions-into-a-certificate-or-degree-program"
+      ],
+      [
+        "Published tuition, fees, room, board and full-time cost budget",
+        "https://ilisagvik.edu/financial-aid/cost-of-attendance.html"
+      ],
+      [
+        "Utqiaġvik Residential Center eligibility and facilities",
+        "https://ilisagvik.edu/student-services/residential-center.html"
+      ],
+      [
+        "Online platforms, connectivity needs and village support",
+        "https://ilisagvik.edu/distance-education.html"
+      ],
+      [
+        "Learning Resource Center and distance tutoring",
+        "https://catalog.ilisagvik.edu/learning-resource-center"
+      ],
+      [
+        "Internship, job-shadowing, placement and work-study assistance",
+        "https://ilisagvik.edu/student-services/internships.html"
+      ],
+      [
+        "Utqiaġvik campus and virtual visit arrangements",
+        "https://ilisagvik.edu/visit.html"
+      ]
+    ],
+    "question": "Do I have to be Alaska Native to attend Iḷisaġvik College?",
+    "answer": "No. Iḷisaġvik describes itself as Alaska’s only tribal college and explicitly says it is open to all. Eligibility for its tuition waivers is narrower: the college lists Alaska Native and American Indian students, Elders and North Slope Borough residents among the eligible groups. Other students should use the published tuition and financial-aid process.",
+    "description": "Assess Iḷisaġvik’s Iñupiaq-centered Utqiaġvik or distance experience through its open admission, stackable credentials, housing and Arctic logistics.",
+    "sections": {
+      "path": [
+        "Should I choose a short credential, a degree or distance study?",
+        "Match the credential to the job or transfer goal before registering. Iḷisaġvik offers endorsements of fewer than 12 credits, Level I and II certificates that can serve as steps toward a related degree, and degree programs of 60 or more credits. It also offers online and in-person instruction. Ask an advisor which credits stack into the next credential and whether every required course can be completed from your location.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "When should I apply to a certificate or degree program?",
+        "Certificate and degree applicants generally demonstrate preparation with a high school diploma or GED. Although applications are accepted throughout the year, some vocational programs have limited enrollment; the college recommends applying at least one month before the term for priority consideration. Transfer applicants are advised to apply at least two months ahead so their credits can be evaluated. Check the academic calendar for the actual deadline.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How should I interpret Iḷisaġvik’s low published tuition?",
+        "Use the complete budget rather than multiplying tuition alone. The published full-time estimate includes registration and student-support fees, books, room, board and personal expenses, and the college charges the same tuition rate to in-state and out-of-state students. Eligible students should confirm a tuition waiver directly, while every applicant should request an aid estimate based on the actual program, credit load and housing arrangement.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "What are the biggest day-to-day tradeoffs between campus and distance study?",
+        "The Utqiaġvik Residential Center combines a cafeteria, student kitchen, lounge, recreation equipment and dormitory space, but housing is limited to eligible students and family housing is not available. Distance courses use tools including Zoom, Microsoft Teams and My Campus and require reliable internet plus basic file-management skills. Compare the independence and connectivity demands of home study with the travel, housing and Arctic-living demands of campus.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Can I receive tutoring if I am not in Utqiaġvik?",
+        "Yes. The Learning Resource Center provides help in English, math, computing and program-specific work, and academic assistants can tutor distance students through Zoom. Village teleconference centers can also help with enrollment, textbooks and basic computer troubleshooting. Contact the center before the first major assignment to confirm current hours, tutor availability and whether your course needs a local or online appointment.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What career help is available beyond coursework?",
+        "Student Services offers assistance with internships, job shadowing, on-the-job training and job placement. Internship participants must be degree-seeking, in good academic standing and able to demonstrate the needed proficiencies; placements for distance students in Alaska are considered case by case. Ask which North Slope or statewide partners align with your program and whether the opportunity is paid, for credit or tied to Federal Work-Study.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "How can I evaluate the college before traveling to Utqiaġvik?",
+        "Recruiting schedules campus visits while school is in session and can arrange a Zoom conversation for prospective students who are not in the area. Begin virtually to confirm the program format, housing eligibility, travel timing and services you need. If you visit in person, tour the Residential Center and learning spaces, discuss the realities of living above the Arctic Circle, and ask how airport arrival and campus transportation are coordinated.",
+        [
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "100690": {
+    "name": "Amridge University",
+    "route": "/colleges/alabama/amridge-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Online-only degree programs and distance-learning format",
+        "https://www.amridgeuniversity.edu/academics/programs/"
+      ],
+      [
+        "Admission steps, transfer review and residency requirements",
+        "https://www.amridgeuniversity.edu/admissions/"
+      ],
+      [
+        "Fall 2026 through Summer 2027 tuition and fee schedule",
+        "https://www.amridgeuniversity.edu/financialaid/tuition/"
+      ],
+      [
+        "Student Affairs offices and academic support services",
+        "https://www.amridgeuniversity.edu/studentservices/"
+      ],
+      [
+        "Career portal, résumé help, workshops and career fairs",
+        "https://www.amridgeuniversity.edu/studentservices/careerservices/"
+      ],
+      [
+        "Virtual library resources and off-campus borrowing",
+        "https://www.amridgeuniversity.edu/academics/library/"
+      ],
+      [
+        "Montgomery address, office hours and support contacts",
+        "https://www.amridgeuniversity.edu/contactus/"
+      ],
+      [
+        "Current catalog, calendar and continuous portal access",
+        "https://www.amridgeuniversity.edu/academics/academiccatalog/"
+      ]
+    ],
+    "question": "Does Amridge University’s Montgomery address mean I can attend classes there in person?",
+    "answer": "No. Amridge says all of its degree programs and courses are delivered through distance learning and that campus attendance is not an option. The 1200 Taylor Road address is still useful for university offices, records and support, but applicants who want a traditional classroom experience should compare another institution before enrolling.",
+    "description": "Evaluate Amridge as an online-only university, including transfer limits, technology demands, current tuition categories, remote support and career tools.",
+    "sections": {
+      "path": [
+        "How should I choose among Amridge’s online programs?",
+        "Begin with the current program list and confirm the degree level, required course sequence and expected completion time with an academic advisor. Amridge offers online study from associate through doctoral levels, but an online format does not make every degree interchangeable. If your goal involves professional licensure or certification, ask the program directly whether its curriculum satisfies the rules where you intend to work before registering.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should a new or transfer applicant prepare?",
+        "Complete the application, account for the nonrefundable application fee and arrange official transcripts from all prior institutions. Amridge offers an unofficial transfer evaluation, but final acceptance depends on course level, content, comparability and relevance to the chosen degree. Transfer students should also ask for a written completion estimate because bachelor’s students must earn at least 40 semester hours at Amridge and associate students at least 20.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why should I request a program-specific cost estimate?",
+        "Amridge’s 2026–27 schedule uses different per-credit rates and semester fees for first-time freshmen, transfer or returning undergraduates, graduate programs, doctoral programs and certain eligible groups. Ask Financial Aid or the business office to calculate tuition, the comprehensive fee, estimated textbooks and any program-specific expenses for your actual course load. A special rate or discount should not be assumed until the university confirms eligibility in writing.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "What does the online-only format require from me each week?",
+        "Plan around course deadlines rather than a commute. The distance-education portal generally remains available around the clock, while staff and technical-support hours are limited. Before the term begins, verify computer and software requirements, whether any class uses scheduled live sessions, the time zone for deadlines and whom to contact if access fails outside office hours.",
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a remote student get academic or access help?",
+        "Student Affairs includes advising, retention support, ADA services, appeals and network operations. The library provides electronic resources and a process for off-campus item requests. Contact the relevant office early, especially for disability accommodations or research-intensive work, and save the technical-support details somewhere accessible when the student portal is unavailable.",
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Can online students use career services?",
+        "Yes. Amridge’s career portal provides job and internship postings, career advice, résumé assistance, online workshops and career fairs for students and alumni. Use those tools to test a degree against real vacancies in your target market, and ask which internships or credentials are typical for that field. Career support can improve a search, but it is not an employment guarantee.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Should I travel to the Montgomery address before enrolling?",
+        "A campus trip will not let you sample an in-person class because Amridge is distance-learning only. Start with a phone or online appointment and ask an admissions representative to demonstrate the learning system, explain the weekly workload and review your transfer estimate. If you need an in-person meeting at 1200 Taylor Road, confirm the correct office and appointment time before traveling.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "100760": {
+    "name": "Central Alabama Community College",
+    "route": "/colleges/alabama/central-alabama-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Academic transfer degrees and Alabama Transfers guidance",
+        "https://catalog.cacc.edu/academic-transfer-programs"
+      ],
+      [
+        "2026–27 admission requirements and program-specific cautions",
+        "https://catalog.cacc.edu/admission-requirements-and-procedures"
+      ],
+      [
+        "Fall 2026 through Summer 2027 tuition, fees and book charge",
+        "https://www.cacc.edu/admissions-and-aid/tuition-fees"
+      ],
+      [
+        "FAFSA process, aid programs and student-portal notices",
+        "https://cacc.edu/admissions-and-aid/financial-aid"
+      ],
+      [
+        "Current addresses for all four CACC locations",
+        "https://catalog.cacc.edu/campus-contact-information"
+      ],
+      [
+        "Alexander City campus tours and campus maps",
+        "https://cacc.edu/admissions-and-aid/visit"
+      ],
+      [
+        "Tutoring and location-specific student-success contacts",
+        "https://cacc.edu/services/student-success"
+      ],
+      [
+        "Career-technical degree and certificate distinctions",
+        "https://catalog.cacc.edu/career-technical-programs"
+      ],
+      [
+        "Central Alabama FAME paid work experience and employer partnerships",
+        "https://www.cacc.edu/programs/central-fame"
+      ]
+    ],
+    "question": "Which Central Alabama Community College location should I visit?",
+    "answer": "CACC operates in Alexander City, Childersburg, Prattville and Talladega, and the program or service you need may determine the right location. The college’s regular campus-tour page currently describes tours at the Alexander City campus, including an admissions session and student-guided tour. Before booking, confirm where your intended program’s classes and labs are held; do not assume the Alexander City address on directory listings is your only option.",
+    "description": "Match a CACC transfer or workforce plan to the right location, admission process, current credit-hour price, support office and hands-on training option.",
+    "sections": {
+      "path": [
+        "Should I choose a transfer degree or a career-technical credential?",
+        "Choose the credential from the destination backward. The AA and AS are designed for transfer, and CACC directs students to Alabama Transfers for a major-specific guide and agreement. AAS and AOT programs emphasize occupational preparation, while certificates and short-term certificates provide narrower, stackable skills. Ask an advisor to show which credits apply to your next degree or target job before selecting courses.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "Is general college admission enough for every CACC program?",
+        "No. Submit the college application and all required transcripts, then monitor the application portal and email for outstanding items, placement information and deadlines. Health-science programs use separate applications and may have additional or selective requirements. Confirm both the college-admission checklist and the program checklist if you are considering nursing or another limited-entry field.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should I include in a 2026–27 CACC budget?",
+        "For Fall 2026 through Summer 2027, CACC lists $196 per credit hour for in-state students and $329 for out-of-state students, plus a $27-per-credit book-bundle charge. Multiply the correct rate by the planned credits, then ask about course or program expenses and compare the result with your aid offer. Registration is not complete until the balance is paid, so note the payment deadline as well as the class start date.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should the four-location setup affect my schedule?",
+        "Map every required course to Alexander City, Childersburg, Prattville or Talladega before accepting a schedule. A class, lab, support appointment and work-based component may not all occur at the location closest to home. Test the trip at the actual class time and ask whether later terms require travel to another CACC site.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Who can help if I begin struggling in a course?",
+        "CACC identifies academic-success staff for each location and offers tutoring assistance. Contact the person assigned to your site early with a specific assignment, grade concern or scheduling barrier. Eligible STEM and health-related students should also ask about TRIO Student Support Services, but that program has income, first-generation, disability and other eligibility conditions.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Where can I get practical experience before graduation?",
+        "Start with the career-technical program tied to your target occupation and ask what labs, credentials or work-based learning are included. CACC’s Central Alabama FAME pathway combines study with paid experience at manufacturing partners, while noting that full-time placement is not guaranteed. Compare the work schedule, travel requirement and selective criteria with a standard technical program before choosing it.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify on an Alexander City tour?",
+        "Use the admissions session to confirm your credential, assigned location, delivery format and next start term. On the guided tour, visit the building used by your program and locate advising, tutoring and financial aid. If your program is based in Childersburg, Prattville or Talladega, use the published campus maps and arrange a separate look at that location before committing.",
+        [
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "101028": {
+    "name": "Chattahoochee Valley Community College",
+    "route": "/colleges/alabama/chattahoochee-valley-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "AA and AS transfer pathways and Alabama Transfers guidance",
+        "https://www.cv.edu/programs/academic-transfer/"
+      ],
+      [
+        "Applied Technology options, certifications and paid internships",
+        "https://www.cv.edu/programs/applied-technology/"
+      ],
+      [
+        "Application, transcript and placement-assessment steps",
+        "https://www.cv.edu/apply/"
+      ],
+      [
+        "Current tuition, mandatory fees, book pack and cost of attendance",
+        "https://www.cv.edu/tuition/"
+      ],
+      [
+        "FAFSA and financial-aid application process",
+        "https://www.cv.edu/apply-for-financial-aid/"
+      ],
+      [
+        "In-person, virtual, email and 24/7 tutoring options",
+        "https://www.cv.edu/student-resources/tutoring-center/"
+      ],
+      [
+        "Career advising, Handshake, Career Coach and employer events",
+        "https://www.cv.edu/student-resources/career-services-center/"
+      ],
+      [
+        "Campus office locations and tour contact",
+        "https://catalog.cv.edu/contacts"
+      ],
+      [
+        "2026–27 programs, admission limits and student services",
+        "https://catalog.cv.edu/"
+      ]
+    ],
+    "question": "Can I use Chattahoochee Valley Community College as the first two years of a bachelor’s degree?",
+    "answer": "Yes, if you choose and plan a university-parallel pathway carefully. CVCC offers AA and AS transfer degrees and strongly encourages students to complete an official Alabama Transfers guide for the intended major and four-year institution. Career-focused AAS degrees and certificates have a different purpose, so do not assume every technical course will apply to a bachelor’s program.",
+    "description": "Compare CVCC’s transfer and workforce routes, Phenix City campus routine, full per-credit charges, tutoring formats and employment tools.",
+    "sections": {
+      "path": [
+        "How do CVCC’s transfer and workforce routes differ?",
+        "The AA and AS cover the first part of a bachelor’s pathway and should be planned with an Alabama Transfers guide. Applied Technology options such as welding, industrial maintenance, automotive manufacturing and HVAC emphasize hands-on preparation, industry certifications and paid internships. Decide whether transfer or near-term employment is the primary goal, then ask how each required course advances that goal.",
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "admission": [
+        "What documents are needed for a complete application?",
+        "Submit the online application, official transcripts from every high school and college attended and any required GED record. CVCC also directs applicants to an academic assessment session using ACCUPLACER when placement is needed. General admission does not guarantee entry to selective health programs, so nursing and medical-assisting applicants should review the additional program requirements in the current catalog.",
+        [
+          2,
+          8
+        ]
+      ],
+      "cost": [
+        "Why should I compare the total per-credit charge rather than tuition alone?",
+        "CVCC’s published table adds enhancement, facility, technology, building, bond-surety and Pirates Book Pack charges to base tuition. At the current one-credit level, the listed total is $225 in state and $358 out of state. Use the table for your exact credit load, then include transportation, food, housing and personal costs from the cost-of-attendance framework before comparing aid offers.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How can I make the Phenix City campus routine manageable?",
+        "Build the week around the offices and buildings you will actually use at 2602 College Drive. Admissions is listed in Wallace Hall, tutoring in Owen Hall and Student Development and Success in Wilson Hall. Visit at your expected arrival time, locate parking and ask about a hang tag, then check whether an evening class ends after the office you need has closed.",
+        [
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "What tutoring format works for a student with a changing schedule?",
+        "CVCC offers tutoring in person, by student email and virtually through Teams or Zoom, plus free Tutor.com access through Canvas around the clock. The campus center lists extended Monday-through-Thursday hours and Friday morning hours. Try the service with an early assignment so you know which channel and response time work before a high-stakes exam.",
+        [
+          5,
+          8
+        ]
+      ],
+      "career": [
+        "How can I test whether a program connects to local work?",
+        "Book career advising and compare Career Coach labor-market information with current Handshake jobs and internships. The center also offers assessments, résumé reviews, interview practice, workshops and employer events. Applied Technology students should ask which paid internships align with their option, how placements are selected and whether the work hours fit the class schedule.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I cover during a CVCC visit?",
+        "Contact the recruiter listed for campus tours, then build the visit around your goal. A transfer student should meet advising and bring the intended four-year major; a technical student should see the relevant lab and discuss internships. Also locate Admissions, Financial Aid, tutoring and Career Services so you leave knowing which office owns each next step.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "101116": {
+    "name": "South University-Montgomery",
+    "route": "/colleges/alabama/south-university-montgomery/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Montgomery campus programs, facilities, formats and contact details",
+        "https://www.southuniversity.edu/montgomery"
+      ],
+      [
+        "Application process, guided tours and format limitations",
+        "https://www.southuniversity.edu/admissions"
+      ],
+      [
+        "Current transfer-student admission requirements",
+        "https://catalog.southuniversity.edu/admissions-requirements/pdf"
+      ],
+      [
+        "Montgomery financial aid, net price, cost and transfer disclosures",
+        "https://www.southuniversity.edu/montgomery/montgomery-sci"
+      ],
+      [
+        "Montgomery undergraduate and graduate program cost sheet",
+        "https://www.southuniversity.edu/~/media/files/cost-sheets/montgomery-under-and-grad-program-cost-sheet.pdf"
+      ],
+      [
+        "Montgomery-specific Career Services resources",
+        "https://careercenter.southuniversity.edu/channels/south-university-montgomery/"
+      ],
+      [
+        "Montgomery campus tour and open-house information",
+        "https://www.southuniversity.edu/montgomery/open-house"
+      ],
+      [
+        "2026–27 Montgomery address and campus leadership contacts",
+        "https://catalog.southuniversity.edu/sites/default/files/pdf/pdf_generator/2026-2027-catalog-i.pdf#page=180"
+      ]
+    ],
+    "question": "Can a South University-Montgomery student complete every program entirely online?",
+    "answer": "No. The Montgomery campus offers programs in different formats, but South University states that clinical, practicum and externship components require field experience and may not be flexible. Ask for a term-by-term schedule for the exact Montgomery program so you can see which classes are online, which meet at 5355 Vaughn Road and where required clinical or field hours occur.",
+    "description": "Check South University-Montgomery program availability, fixed clinical commitments, transfer review, full program cost, campus support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I compare Montgomery programs and delivery formats?",
+        "Use the Montgomery campus list rather than South University’s systemwide catalog alone, then confirm the current credential and modality with admissions. The campus includes nursing, healthcare, business, technology, psychology, criminal justice and public-health options, but formats vary. For a clinical program, request the sequence of campus labs, clinical placements and fieldwork before deciding that the schedule is compatible with work or family responsibilities.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a transfer applicant verify before enrolling?",
+        "Submit the application and official transcripts from every college attended. The current catalog sets general transfer admission criteria based on prior credit and GPA, but admission does not decide how every course applies to the chosen Montgomery degree. Request a course-by-course transfer evaluation and remaining-program plan, and separately check whether nursing or another professional program has additional admission requirements.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What is the best number to use when comparing South University-Montgomery?",
+        "Use the Montgomery program cost sheet for tuition, technology, graduation, program and digital-textbook charges, then request a personalized financing plan for the exact program and accepted transfer credit. The net price calculator is only an early estimate for eligible first-time full-time students and is not intended for several other applicant groups. Ask about clinical, testing, certification, background-check, equipment and transportation expenses before signing an enrollment agreement.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What will an on-campus or clinical week require?",
+        "The Vaughn Road campus has classrooms, an Academic Success Center, a library and specialized nursing, physical therapist assistant and medical-assisting labs. Flexible or online coursework does not remove required in-person clinical, practicum or externship activity. Ask for a sample week showing class, lab and field-site times, then test the commute to campus and any likely placement site.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where can I get help with coursework or planning?",
+        "Montgomery students have access to the Academic Success Center, physical and virtual library resources, student services and financial-aid staff. Bring a real assignment or degree-plan question early in the term and learn how after-hours or online support works. For a professional program, ask who tracks prerequisites, clinical eligibility and satisfactory academic progress.",
+        [
+          0,
+          3,
+          7
+        ]
+      ],
+      "career": [
+        "How should I use Career Services before graduation?",
+        "Use the Montgomery Career Services channel for career-readiness resources and ask the campus team for help connecting coursework, field experience and application materials to a specific role. Compare internship or clinical opportunities with current job requirements, and review the campus-specific graduate employment information on the consumer page. South University states that it does not guarantee employment, licensure or salary.",
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Montgomery campus tour?",
+        "Schedule the tour through the Montgomery request or open-house page and use the current address, 5355 Vaughn Road. See the teaching lab for your intended program, the Academic Success Center, library and Career Services. Before leaving, obtain the exact delivery format, start date, transfer evaluation process, program cost sheet and a sample schedule that includes any clinical or externship commitments.",
+        [
+          0,
+          3,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101143": {
+    "name": "Enterprise State Community College",
+    "route": "/colleges/alabama/enterprise-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Ozark Campus technical and aviation focus",
+        "https://escc.edu/"
+      ],
+      [
+        "Freshman, transfer, transient and returning-student admission",
+        "https://escc.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition, fees and refund rules",
+        "https://escc.edu/paying-for-college/tuition-fees/"
+      ],
+      [
+        "Enterprise, Ozark, Andalusia and Geneva locations",
+        "https://escc.edu/about-escc/locations/"
+      ],
+      [
+        "Tutoring, accessibility, advising and Student Support Services",
+        "https://escc.edu/about-escc/escc-cares/academic-resources/"
+      ],
+      [
+        "Career planning, résumé and interview resources",
+        "https://escc.edu/about-escc/escc-cares/career-related-assistance/"
+      ],
+      [
+        "Enterprise and aviation-campus tour information",
+        "https://escc.edu/admissions/campus-tours/"
+      ],
+      [
+        "Current programs, credentials and campus availability",
+        "https://escc.edu/academics/programs/"
+      ]
+    ],
+    "question": "Should I visit the Enterprise campus or the Ozark campus if I am considering aviation maintenance?",
+    "answer": "Visit the Ozark campus at 3405 Highway 231 South. Enterprise State identifies Ozark as the home of its Aviation Technology Training Center and lists aviation maintenance, avionics, mechatronics and CDL among its specialized programs there. The main Enterprise campus is at 600 Plaza Drive, so request the Ozark or aviation-campus tour when you schedule.",
+    "description": "Compare Enterprise State’s transfer and workforce programs by campus, then plan admission, current fees, support and a visit around the location that teaches your program.",
+    "sections": {
+      "path": [
+        "How do I choose between a transfer pathway and a career program?",
+        "Start with the program directory and filter by credential and location. Enterprise State lists transfer degrees, associate degrees, certificates, short-term certificates and fast-track training, but the campuses are not interchangeable: many general and health programs are based in Enterprise, while aviation and several technical programs are based in Ozark or another instructional site. Ask an advisor to map the exact credential, campus and course sequence before registering.",
+        [
+          0,
+          3,
+          7
+        ]
+      ],
+      "admission": [
+        "What should I submit if I have attended another college?",
+        "Complete the admission application and arrange for official transcripts from each previous college or university. A first-time student should also follow the freshman steps, while a student taking a class for transfer back to another institution should use the transient-student process. Check your category with Admissions before assuming that an earlier application or an unofficial record is sufficient.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should I include in an Enterprise State cost estimate?",
+        "Use the 2026–27 tuition-and-fee table for your residency and credit load, then add charges that apply to the actual courses. Enterprise State lists separate per-credit fees and an aviation fee for designated airframe and powerplant classes; participating courses can also carry a textbook-rental charge. Ask for a term-specific account estimate and review the refund timetable before the first class day.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "How can I avoid registering at the wrong location?",
+        "Match every planned course to the location shown in the program directory and schedule. The college lists Enterprise, Ozark, Andalusia and Geneva locations, and some programs span more than one site or include online study. Test the trip to the actual teaching site at the hour you expect to attend, especially if your sequence combines general education in Enterprise with technical instruction elsewhere.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I go for tutoring, advising or accommodations?",
+        "Boll Weevil Central in Snuggs Hall on the Enterprise campus connects students with advising, counseling, transfer help and job-preparation support, and the college lists free in-person and appointment-based online tutoring. Students seeking disability-related accommodations should contact accessibility services and provide the requested documentation early enough for review. Eligible students can also ask whether Student Support Services fits their circumstances.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect a program choice to a specific job?",
+        "Use the free Career Coach tools for a career inventory and résumé work, then take the results to the Student Success and Counseling Center. The Career and Transfer Suite provides résumé and interview-preparation resources in Boll Weevil Central and through Canvas. Ask for local employer examples and the credential or certification expected for the exact occupation you are targeting.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I request when scheduling a campus tour?",
+        "Name both the program and the campus rather than requesting a generic visit. Enterprise State offers tours of the Enterprise and aviation campuses, and says prospective students can request a recruiter- or instructor-led visit. For an aviation or technical program, ask to see its teaching space at Ozark; contact Admissions in advance if anyone in your group needs a visit accommodation.",
+        [
+          0,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101161": {
+    "name": "Coastal Alabama Community College",
+    "route": "/colleges/alabama/coastal-alabama-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Application categories and Bay Minette admissions contact",
+        "https://www.coastalalabama.edu/admissions-aid/apply"
+      ],
+      [
+        "Admission documents, campus choice and OneACCS guidance",
+        "https://www.coastalalabama.edu/admissions-aid/admissions-faqs"
+      ],
+      [
+        "2026–27 tuition, payment plan and cost-of-attendance guidance",
+        "https://www.coastalalabama.edu/admissions-aid/financial-aid/tuition/"
+      ],
+      [
+        "College-wide campus and instructional-site directory",
+        "https://www.coastalalabama.edu/about/locations/"
+      ],
+      [
+        "Bay Minette address, map and program list",
+        "https://www.coastalalabama.edu/about/locations/bay-minette/"
+      ],
+      [
+        "Advising, tutoring, transfer and career-planning links",
+        "https://www.coastalalabama.edu/student-services/advising/"
+      ],
+      [
+        "Disability Services application and accommodation process",
+        "https://www.coastalalabama.edu/student-services/ada-online-services/"
+      ],
+      [
+        "Campus-specific walking-tour scheduling",
+        "https://www.coastalalabama.edu/about/locations/campus-tours/"
+      ]
+    ],
+    "question": "If I selected Bay Minette on my application, am I limited to taking classes there?",
+    "answer": "No. Coastal Alabama says students may take classes at any campus where their program is available, including online courses. Use the Bay Minette program list and the college-wide location directory to confirm where each required course is taught; Bay Minette is at 1900 Highway 31 South, but Coastal Alabama operates multiple campuses and instructional sites.",
+    "description": "Build a Coastal Alabama plan across Bay Minette, other locations and online study while checking program availability, documents, tuition, advising and campus logistics.",
+    "sections": {
+      "path": [
+        "How should I compare Coastal Alabama’s many locations?",
+        "Choose the credential first, then confirm its location course by course. Coastal Alabama maintains campuses and instructional sites across southwest Alabama, while the Bay Minette page lists the programs and pathways available at that campus. Because the college permits study at any campus where a program is offered, ask an advisor whether your sequence can stay in one location or will require travel or online sections.",
+        [
+          1,
+          3,
+          4,
+          5
+        ]
+      ],
+      "admission": [
+        "What documents should I expect to provide after applying?",
+        "In addition to the application, Coastal Alabama generally requires residency information, photo identification and the applicable official high school, GED or prior-college records. Use OneACCS to see which items remain outstanding, and remember that a student email account is not created until identification has been received and processed. Contact Admissions if the category or missing-document list does not match your history.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I estimate a term at Coastal Alabama?",
+        "Use the 2026–27 tuition calculator for the planned credit load, then add program-specific charges and the Coastal Books+ fee when it applies. The published cost of attendance is a planning estimate rather than a bill and includes indirect categories such as transportation, housing, food and personal expenses. If using the payment plan, account for its enrollment fee and required initial payment before relying on it.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What campus logistics should I settle before registering?",
+        "Check the location attached to every section and test the trip to that campus at the time class meets. Bay Minette is at 1900 Highway 31 South, but Coastal Alabama also lists Atmore, Brewton, Fairhope, Gulf Shores, Monroeville, Thomasville and specialized sites. Compare a cross-campus schedule with online availability and leave enough time for advising or laboratory requirements that occur outside the lecture period.",
+        [
+          1,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "How do advising and disability services fit into my plan?",
+        "An advisor can help with registration steps, holds, course recommendations and referrals to tutoring, the library, IT support or Disability Services. Disability registration is separate from admission: students submit an application and documentation for review, then approved students request accommodations for courses through the portal. Begin that process before classes rather than waiting until an assignment or test is affected.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether a pathway fits my career goal?",
+        "Bring a target occupation and the Bay Minette or other campus program list to an advising meeting. Coastal Alabama’s advising page links to Career Coach as well as transfer and tutoring resources, so use the career tool to explore options and then ask how the chosen credential, required practical work and possible transfer plan align with that occupation. Confirm that the full program is available at a location you can attend.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Bay Minette tour?",
+        "Schedule Bay Minette specifically and bring the program list for the credential you are considering. Coastal Alabama says its tours are walking tours and asks visitors who need accommodations to contact the desired campus before the visit. Verify the building for your program, advising and student-service locations, and whether any required courses or labs will take place at another campus.",
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "101189": {
+    "name": "Faulkner University",
+    "route": "/colleges/alabama/faulkner-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Traditional, adult, online and health-sciences study options",
+        "https://www.faulkner.edu/"
+      ],
+      [
+        "Montgomery undergraduate admissions and visit contact",
+        "https://www.faulkner.edu/admissions/"
+      ],
+      [
+        "Traditional undergraduate admission and transfer rules",
+        "https://www.faulkner.edu/wp-content/uploads/FaulknerUniversity25-26UndergraduateCatalog-1.pdf#page=49"
+      ],
+      [
+        "2026–27 tuition, fees, housing and meal-plan charges",
+        "https://www.faulkner.edu/student-resources/student-accounts/tuition-and-fees/"
+      ],
+      [
+        "FAFSA process and Montgomery financial-aid contact",
+        "https://www.faulkner.edu/financial-aid/"
+      ],
+      [
+        "Academic, personal, accessibility and career resources",
+        "https://www.faulkner.edu/student-resources/"
+      ],
+      [
+        "Career Services appointments and internship and job support",
+        "https://www.faulkner.edu/student-resources/career-services/"
+      ],
+      [
+        "Montgomery residence-hall eligibility and room information",
+        "https://www.faulkner.edu/housing/"
+      ],
+      [
+        "Accessibility registration, documentation and review",
+        "https://www.faulkner.edu/center-for-accessibility/"
+      ]
+    ],
+    "question": "Which Faulkner option should I contact if I want the traditional residential undergraduate experience?",
+    "answer": "Contact traditional Admissions at the Montgomery campus, 5345 Atlanta Highway, Montgomery, AL 36109. Faulkner distinguishes its on-campus traditional experience from adult and online study and from its Birmingham, Huntsville and Mobile centers. Ask specifically for a Montgomery traditional-program visit and, if housing matters, confirm residence-hall eligibility with Residence Life.",
+    "description": "Compare Faulkner’s Montgomery traditional experience with adult and online formats, including admission, housing, current charges, Christian campus life and career support.",
+    "sections": {
+      "path": [
+        "Should I choose traditional, adult or online study?",
+        "Start with the delivery model, not just the major name. Faulkner presents traditional study as the on-campus undergraduate experience and separately lists adult and online options, regional centers, law, graduate study and health sciences. Ask admissions to confirm the campus, format, calendar and services attached to the exact program before using one program’s tuition or housing assumptions for another.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a traditional undergraduate applicant prepare?",
+        "Complete the application and arrange for official academic records required for your applicant type. The undergraduate catalog describes regular admission for qualified high school graduates, the traditional-program review standards and separate transfer rules; transfer applicants must have official records sent from previously attended institutions. Ask Admissions which test scores are optional for admission but still needed for a scholarship or particular program.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Which Faulkner price should I compare?",
+        "Use the 2026–27 line for your actual population and format, since traditional, adult, online, nursing, graduate and law charges differ. A traditional residential budget should include the applicable credit or block tuition, course and online fees, housing and a permitted meal plan. Compare the final aid offer and student-account estimate rather than treating the published sticker price or a possible private loan as the amount you will pay.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should I understand about living on the Montgomery campus?",
+        "Faulkner says campus housing is for full-time, traditional, single students, with assignment and apartment rules that vary by class standing, age and other eligibility factors. Residence-hall rooms and apartments also have different layouts and charges. Confirm your eligibility, room type, meal-plan requirement and move-in calendar with Residence Life before assuming that an admission offer includes housing.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I seek academic, personal or access support?",
+        "Student Resources connects students with the Academic Center for Excellence, Student Success, counseling and the Center for Accessibility. Students requesting disability-related accommodations should contact the Center early, submit its intake and release forms, provide documentation and meet with the director; Faulkner states that accommodations are reviewed each semester and are not retroactive.",
+        [
+          5,
+          8
+        ]
+      ],
+      "career": [
+        "How can Career Services help me test a major?",
+        "Request an appointment with Career Services and bring a résumé draft, a target internship or job, and the degree plan you are considering. The office supports students and alumni with internship, job and longer-term career goals. Ask for opportunities and preparation resources tied to your field and Montgomery-area experience rather than relying on a general promise of career preparation.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What can I arrange during a Montgomery visit?",
+        "Ask traditional Admissions for a campus tour and request a class visit or conversation with a professor in the intended program. If you may live on campus, add a housing conversation and verify which residence options you could actually request. Use the visit to compare the traditional Montgomery experience with any adult or online format you are also considering.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "101240": {
+    "name": "Gadsden State Community College",
+    "route": "/colleges/alabama/gadsden-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Free application, transcripts and residency guidance",
+        "https://gadsdenstate.edu/admissions-aid/apply"
+      ],
+      [
+        "Freshman, transfer, transient and readmission requirements",
+        "https://catalog.gadsdenstate.edu/admission-to-the-college"
+      ],
+      [
+        "2026–27 tuition and fee schedule",
+        "https://www.gadsdenstate.edu/admissions-aid/tuition_fees"
+      ],
+      [
+        "2026–27 cost-of-attendance budgets",
+        "https://catalog.gadsdenstate.edu/cost-of-attendance"
+      ],
+      [
+        "Ayers, East Broad, Cherokee, Valley Street and Wallace Drive locations",
+        "https://www.gadsdenstate.edu/about-us/campuses"
+      ],
+      [
+        "Current campus tutoring locations and hours",
+        "https://gadsdenstate.edu/student-life/cardinal-tutoring-center"
+      ],
+      [
+        "Campus disability contacts and available accommodations",
+        "https://www.gadsdenstate.edu/about-us/ada"
+      ],
+      [
+        "Résumé, interview, employment and career-event assistance",
+        "https://catalog.gadsdenstate.edu/career-services"
+      ],
+      [
+        "Campus-specific tour schedules and program lists",
+        "https://www.gadsdenstate.edu/admissions-aid/campus-tours"
+      ]
+    ],
+    "question": "Which Gadsden campus should I tour for general studies, and which one for diagnostic medical sonography?",
+    "answer": "Tour Wallace Drive at 1001 George Wallace Drive for General Studies/Liberal Arts, and Valley Street at 600 Valley Street for Diagnostic Medical Sonography. Gadsden State’s tour page assigns programs to specific campuses, so select the location that teaches your intended program rather than booking whichever Gadsden address appears first.",
+    "description": "Navigate Gadsden State’s five locations by matching each program to its campus, then compare admission, 2026–27 costs, tutoring, access support and career services.",
+    "sections": {
+      "path": [
+        "How do I choose among Gadsden State’s campuses?",
+        "Choose the program first and then use the campus-specific tour list to identify its teaching location. Gadsden State operates Ayers, East Broad, Cherokee, Valley Street and Wallace Drive, and specialized health or technical programs may be based somewhere different from general education. Ask an advisor whether prerequisites, laboratories and the final program sequence stay on one campus.",
+        [
+          4,
+          8
+        ]
+      ],
+      "admission": [
+        "What records should I submit with the application?",
+        "The application is free. First-time freshmen submit an official graduated high school transcript or GED record, while transfer applicants submit official transcripts from all prior colleges as well. The catalog notes that transfer students who already hold an associate or bachelor’s degree are exempt from the high school-transcript requirement; use the application portal to monitor outstanding items.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What is the best way to compare Gadsden State costs?",
+        "Start with the 2026–27 tuition table for your residency and credit load, then use the cost-of-attendance budget to add books, supplies, transportation, food, housing and personal expenses. The published in-state and out-of-state rates differ, and some nearby Georgia-county residents may qualify for the in-state rate. Confirm residency and any program-specific expenses before accepting an aid plan.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should a multi-campus student plan the week?",
+        "Check the campus on every course section before registering and test each trip at the actual class time. The five locations span Gadsden, Centre and Anniston, so two courses bearing the Gadsden State name may not be close enough for an immediate connection. Build in time for labs, advising and support appointments, and avoid assuming the Wallace Drive mailing address identifies every program location.",
+        [
+          4,
+          8
+        ]
+      ],
+      "support": [
+        "Where can I get tutoring or disability-related support?",
+        "The Cardinal Tutoring Center provides no-cost tutoring to Gadsden State students, but its published hours and availability vary by campus and term. Disability Services lists separate contacts for Ayers, Cherokee and the Gadsden campuses and coordinates testing accommodations, alternate formats, note-taking support, interpreting and adaptive technology. Contact the appropriate office before the term begins.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "What practical help is available for a job search?",
+        "Career Services assists with résumés, cover letters, career exploration, interview skills, job listings, direct applications, employment fairs and other career events. Bring a target posting and your program plan to a meeting so the advice is specific. If you are comparing a transfer pathway with a workforce credential, ask how each route changes the experience or qualifications employers expect.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "How do I make a Gadsden State tour useful?",
+        "Book the campus that hosts your program. Individual visits are by appointment, generally last 45 minutes to an hour and can be personalized; group tours of ten or more should be requested at least two weeks ahead. Ask to see the relevant classroom or lab and student services, and verify whether prerequisites will be taught at the same location.",
+        [
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "101286": {
+    "name": "George C Wallace Community College-Dothan",
+    "route": "/colleges/alabama/george-c-wallace-community-college-dothan/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Dothan campus address, tour scheduling and campus distinction",
+        "https://wallace.edu/future-students/visit-us/"
+      ],
+      [
+        "Academic, health science, career technical and workforce pathways",
+        "https://wallace.edu/programs-training/"
+      ],
+      [
+        "New-student application, transcript, FAFSA and registration steps",
+        "https://wallace.edu/new-student-admission/"
+      ],
+      [
+        "2026–27 tuition and mandatory fee schedule",
+        "https://wallace.edu/admissions/tuition-and-fees/"
+      ],
+      [
+        "FAFSA, scholarships and cost-planning resources",
+        "https://wallace.edu/financial-aid/"
+      ],
+      [
+        "Alabama transfer-planning guidance",
+        "https://wallace.edu/campus-life-resources/advising-services/transfer-services/"
+      ],
+      [
+        "Dothan disability support services",
+        "https://wallace.edu/campus-life-resources/disability-support-services/"
+      ],
+      [
+        "Dothan career exploration and employment resources",
+        "https://wallace.edu/campus-life-resources/career-services/"
+      ],
+      [
+        "Dothan building, parking and service locations",
+        "https://wallace.edu/future-students/visit-us/wallace-campus-map/"
+      ]
+    ],
+    "question": "Which Wallace Community College location should I visit for the Dothan campus?",
+    "answer": "Use the Wallace Campus at 1141 Wallace Drive, Dothan, AL 36303. The college separately operates the Sparks Campus in Eufaula, so select the Dothan tour option and confirm that your intended program and required laboratories are offered on the Wallace Campus.",
+    "description": "Plan a Wallace Community College Dothan path around transfer guides, technical or health programs, current per-credit charges, campus services and the correct Wallace Campus location.",
+    "sections": {
+      "path": [
+        "Should I choose a transfer pathway or a career-focused program?",
+        "Begin with the intended outcome. Academic pathways can be planned for transfer through Alabama Transfers, while health science and career-technical options may lead directly to a credential and can include separate admission or practical requirements. Ask an advisor to identify the exact credential, the Dothan course sequence and any courses that must be completed at another location before registering.",
+        [
+          1,
+          5
+        ]
+      ],
+      "admission": [
+        "What should a first-time applicant complete before registration?",
+        "Submit the online admission application and required official high school or GED record, then complete any placement and advising steps assigned to you. Wallace directs students seeking aid to file the FAFSA using school code 001018. Do not treat an application confirmation as proof that every health science or other selective program requirement has been satisfied.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How should I calculate the price of a Dothan schedule?",
+        "Use the current tuition table by registered credit hour rather than multiplying tuition alone. The 2026–27 schedule combines tuition with bond, facility, special-building, technology and ACCS enhancement fees, and the college warns that rates can change. Add books, supplies, transportation and any program-specific clinical or equipment charge, then compare that total with the aid shown in your student account.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Where are the main student-service offices on the Dothan campus?",
+        "The campus map places Admissions and Records, advising, financial aid, the Business Office, registrar and testing functions in Grimsley Hall, while the bookstore is in Cunningham Hall. Review the map before the first visit, identify the nearest appropriate parking area and allow time to walk between service offices and the building used by your program.",
+        [
+          2,
+          8
+        ]
+      ],
+      "support": [
+        "What should I do if I need advising or disability-related access?",
+        "Contact advising early enough to review placement, course sequence and transfer goals before registration. For a disability-related accommodation, work directly with Disability Support Services at the Dothan campus and ask which documentation and lead time apply. Arrange access before a laboratory, testing appointment or clinical activity rather than waiting until the first assignment.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I connect a Wallace credential with a job or transfer goal?",
+        "Use Career Services for occupational information, career searches and program-to-career exploration, and use Alabama Transfers separately if the goal is a bachelor’s degree. Bring a target occupation or university major to the appointment so staff can help compare the relevant course plan, credential and next step instead of offering only general career information.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Dothan campus tour?",
+        "Select the Dothan tour rather than the Eufaula option and bring the name of the exact credential you are considering. Locate Grimsley Hall, the program’s classrooms or laboratories, the library, bookstore and parking you would use. Ask whether required courses are offered in Dothan, online or at another site and request a sample first-term schedule before leaving.",
+        [
+          0,
+          1,
+          8
+        ]
+      ]
+    }
+  },
+  "101295": {
+    "name": "George C Wallace State Community College-Hanceville",
+    "route": "/colleges/alabama/george-c-wallace-state-community-college-hanceville/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Hanceville program-of-study listings",
+        "https://www.wallacestate.edu/programs/index.html"
+      ],
+      [
+        "Application, transcript, placement and registration steps",
+        "https://www.wallacestate.edu/register-now/index.html"
+      ],
+      [
+        "Current Wallace State tuition and fee table",
+        "https://www2.wallacestate.edu/financial-aid/tuition-and-fees.html"
+      ],
+      [
+        "Estimated student cost-of-attendance budgets",
+        "https://wallacestate.edu/financial-aid/ecoa.html"
+      ],
+      [
+        "Payment methods, payment plan and refund guidance",
+        "https://www.wallacestate.edu/cashier/index.html"
+      ],
+      [
+        "Hanceville campus residence halls",
+        "https://wallacestate.edu/residence-halls.html"
+      ],
+      [
+        "Tutoring, basic-needs, mental-health and student resources",
+        "https://online.wallacestate.edu/student-resources.html"
+      ],
+      [
+        "Career coaching, work-based learning and workforce services",
+        "https://wallacestate.edu/careerdevelopment/index.html"
+      ],
+      [
+        "Hanceville address, office contacts and campus-tour information",
+        "https://www.wallacestate.edu/about-wscc/campus-directory/index.html"
+      ]
+    ],
+    "question": "Can a Wallace State student live on the Hanceville campus?",
+    "answer": "Yes. Wallace State operates residence halls at its Hanceville main campus, within walking distance of classrooms, the library and other facilities. Housing requires its own planning, so check current availability, residence-hall charges, meal-plan terms and application deadlines separately from admission to the college.",
+    "description": "Compare Wallace State’s Hanceville programs, residence halls, current fee components, tutoring, career preparation and application steps before choosing a schedule.",
+    "sections": {
+      "path": [
+        "How broad is the program choice at Hanceville?",
+        "Wallace State lists transfer-oriented general studies alongside applied technology, health science and specialized options such as aviation, culinary arts, computer science and advanced manufacturing fields. Some programs have limited cohorts or additional admission steps. Confirm that the exact credential, delivery format and required sequence are available at Hanceville rather than Oneonta or only online.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What records must a new applicant submit?",
+        "Complete the online application, provide an official high school transcript or passing GED record, and send official transcripts from every college previously attended. Placement testing may be required before English or mathematics registration unless an exemption applies. Health science and other limited-entry programs can require a second application after general college admission.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which charges should I include in a Wallace State budget?",
+        "Use the term-specific table, which separates tuition from reserve, building, facility-renewal, technology and enhancement fees and may also show the Paw Pack charge. Compare that bill with the college’s cost-of-attendance allowances for books, transportation, housing and personal expenses. If paying over time, review the Cashier’s payment-plan enrollment fee, deadlines and possible late charges before registering.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How does living on campus change the daily plan?",
+        "The Hanceville residence halls are within walking distance of academic and student facilities, but housing is a separate commitment from course registration. Compare room and meal-plan terms with commuting costs, then map evening laboratories, tutoring and work hours against dining and campus-service schedules. Commuters should also confirm parking-decal requirements before the first class.",
+        [
+          1,
+          5,
+          8
+        ]
+      ],
+      "support": [
+        "Where can I get help before a course becomes unmanageable?",
+        "Wallace State provides free tutoring, including an open lab in the Bailey Center and online tutoring, along with success advising and other student resources. The college also identifies food assistance, mental-health support and emergency-resource referrals. Contact the appropriate service early and bring a current assignment or specific barrier so staff can direct the help effectively.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "What can Career and Workforce Development do for me?",
+        "The center offers career coaching, work-based learning, short-term training, professional testing and connections with employer partners. Ask which internships, apprenticeships or job-board opportunities fit the exact Hanceville program you are considering, and request help translating classroom or laboratory work into résumé evidence. Career assistance supports a search but does not guarantee employment.",
+        [
+          7,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I see during a Hanceville visit?",
+        "Schedule through Recruiting and start at the 801 Main Street NW main campus. Tour the department for your intended program, Lion Central, the tutoring area and the Career and Workforce Development center. If housing matters, request residence-hall information and compare walking routes to classrooms, dining and parking rather than assuming every service is in one building.",
+        [
+          0,
+          5,
+          8
+        ]
+      ]
+    }
+  },
+  "101301": {
+    "name": "George C Wallace State Community College-Selma",
+    "route": "/colleges/alabama/george-c-wallace-state-community-college-selma/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Selma academic, allied-health and technical programs",
+        "https://www.wccs.edu/programs"
+      ],
+      [
+        "Transfer and career credential types",
+        "https://catalog.wccs.edu/types-of-awards"
+      ],
+      [
+        "Admission application and open-door policy",
+        "https://www.wccs.edu/admissions/admission-application"
+      ],
+      [
+        "Transfer-applicant records and credit evaluation",
+        "https://catalog.wccs.edu/transfer-students"
+      ],
+      [
+        "2026–27 tuition and mandatory fee schedule",
+        "https://www.wccs.edu/admissions/fees--charges"
+      ],
+      [
+        "Grants, work-study and federal-loan participation",
+        "https://www.wccs.edu/financial-aid"
+      ],
+      [
+        "TRIO tutoring, advising, counseling and transfer assistance",
+        "https://www.wccs.edu/programs/trio-programs/student-support-services"
+      ],
+      [
+        "Selma student-service and career contacts",
+        "https://www.wccs.edu/wallace-community-college-directory/staffs-directory"
+      ],
+      [
+        "Selma campus tour information",
+        "https://www.wccs.edu/tour"
+      ]
+    ],
+    "question": "Does Wallace Community College Selma offer federal student loans?",
+    "answer": "No. WCCS states that its Financial Aid Office does not participate in the Federal Direct Loan Program. Eligible students may still be considered for Pell Grants, campus-based aid, scholarships and work-study, so build the budget from the actual award notice and ask the Cashier about non-loan payment options before classes begin.",
+    "description": "Evaluate Wallace Community College Selma through its transfer and technical credentials, open-door admission, no-federal-loan policy, tutoring and campus-based career support.",
+    "sections": {
+      "path": [
+        "Which WCCS credential matches my goal?",
+        "Choose an Associate in Arts or Associate in Science pathway if the primary goal is transfer, and use the Associate in Applied Science or certificate options for a defined occupational objective. WCCS also lists nursing, business, computer, office and multiple technical programs. Ask an advisor to identify the exact award and course sequence because similarly named programs can serve different transfer or employment purposes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does open-door admission mean every program is automatically available?",
+        "No. The college’s open-door policy covers general admission for several student types, but an applicant still must submit the required records and satisfy the requirements of the selected program. Transfer applicants need official transcripts from previously attended postsecondary institutions, and selective allied-health programs can have an additional application and capacity limits.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "How should I plan costs without federal student loans?",
+        "Start with the 2026–27 table, which combines tuition with enhancement, technology, facility-renewal and reserve fees by credit hour, then include the listed Backpack materials charge unless the applicable opt-out is completed on time. File the FAFSA for grant and work-study consideration, but do not put an expected federal loan into the plan because WCCS does not participate in that program.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Where should I go when I need help between classes?",
+        "Student Support Services is located in the Student Center and offers advising, tutoring, counseling and transfer assistance to eligible participants. Save the admissions, financial aid and Student Services contacts before the term begins, then confirm office hours around your class schedule. Students in shop, laboratory or clinical programs should also ask where required equipment and practical sessions are located.",
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Who qualifies for TRIO Student Support Services?",
+        "WCCS identifies enrolled or accepted students who are first-generation, low-income or have a documented disability and academic need as potential participants. Services include professional and peer tutoring, academic and transfer advising, personal and career counseling, workshops and cultural enrichment. Apply through the Student Support Services office rather than assuming participation is automatic.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether a technical program fits local work?",
+        "Bring the technical program plan and a target occupation to the Workforce Development Coordinator or Career Coach listed by the college. Ask about current employer expectations, work-based learning, required credentials and the equipment used in training. For transfer degrees, pair the career conversation with a transfer plan so elective choices support the eventual bachelor’s major.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Selma campus tour?",
+        "Arrange the tour through the college’s Selma tour page and tell the recruiter which program you want to see. Visit the relevant classroom, shop or laboratory, the Student Center, Admissions, Financial Aid and the library. Ask for a sample first-term schedule and confirm whether any required course, clinical placement or training activity occurs away from the main Selma campus.",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "101365": {
+    "name": "Herzing University-Birmingham",
+    "route": "/colleges/alabama/herzing-university-birmingham/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Birmingham campus address, programs, schedules and housing FAQ",
+        "https://www.herzing.edu/birmingham"
+      ],
+      [
+        "Undergraduate admission process and official transcripts",
+        "https://www.herzing.edu/admissions/undergraduate"
+      ],
+      [
+        "Transfer-credit review",
+        "https://www.herzing.edu/admissions/undergraduate/transfer-students"
+      ],
+      [
+        "Tuition Wizard and financial planning",
+        "https://www.herzing.edu/tuition-cost"
+      ],
+      [
+        "Enrollment, learner-resource and program fees",
+        "https://www.herzing.edu/fee-schedule"
+      ],
+      [
+        "Advising, scheduling and student support services",
+        "https://www.herzing.edu/about/our-support-services"
+      ],
+      [
+        "Disability accommodation process",
+        "https://www.herzing.edu/services-disabled-students"
+      ],
+      [
+        "Career development services and employment disclaimer",
+        "https://www.herzing.edu/career-development-services"
+      ]
+    ],
+    "question": "Does Herzing University’s Birmingham campus provide student housing?",
+    "answer": "No. Herzing says the Birmingham campus has no dormitories and recommends housing near campus with reliable transportation. The campus is at 280 West Valley Avenue in the Homewood area, so test the commute at the hours your on-campus classes, laboratories or meetings would occur.",
+    "description": "Compare Herzing Birmingham’s campus and online options, rolling starts, program-specific costs, transfer review, commuter setup and lifelong career support.",
+    "sections": {
+      "path": [
+        "Are all programs listed on the Birmingham page taught on campus?",
+        "No. The Birmingham page combines campus offerings with programs delivered online through Herzing’s main campus, and individual programs can use different formats. Ask admissions for a written program plan showing which courses, laboratories, clinical experiences or examinations require presence at 280 West Valley Avenue and which are online before choosing a start date.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How should I handle admission and transfer credit?",
+        "Meet with an admissions advisor, submit the application and provide official transcripts. If you have prior college, military, training or work-based learning, request the transfer evaluation before accepting a projected completion date. Program admission can add GPA, testing, prerequisite, background or clinical requirements beyond general university admission.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Why is one published tuition number not enough?",
+        "Herzing’s tuition varies by program and credit load, while the fee schedule separately lists enrollment, learner-resource and program fees. Use the Tuition Wizard with Birmingham, the exact credential and estimated transfer credit, then request a written estimate that identifies tuition, fees, books or materials and clinical or examination costs. Compare that estimate with the final aid offer rather than treating the wizard as a bill.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should a Birmingham commuter plan around?",
+        "The campus does not operate dormitories, and Herzing uses 16-week semesters with multiple start dates during the year. Test the trip to 280 West Valley Avenue during the actual class period and ask how often the selected program requires campus laboratories, advising, simulations or clinical preparation. Confirm the start date because limited-entry programs may not begin on every general start.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Who helps when coursework, scheduling or access becomes difficult?",
+        "Herzing assigns student-advising support for academic guidance, faculty communication, time management and schedule questions. Students requesting disability-related accommodations should begin the confidential documentation process early through the designated accommodation channel. Approval is individualized, so do not assume a previous school’s arrangement transfers automatically.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Does career support continue after graduation?",
+        "Herzing describes career-development assistance for students and alumni, including goal setting, résumé and profile development, interview preparation, employer research and job-search coaching. Bring a target Birmingham-area role and ask which clinical, project or internship experience in the exact program demonstrates the employer’s requirements. Herzing explicitly states that career services do not guarantee a job, promotion or salary increase.",
+        [
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Birmingham campus tour?",
+        "Call the Birmingham admissions team to arrange a personal tour at 280 West Valley Avenue. Ask to see the room or laboratory used by your program, meet student and career services, and verify the on-campus portion of the schedule. Also confirm parking, clinical-travel expectations, the next eligible program start and every fee attached to the proposed enrollment plan.",
+        [
+          0,
+          4,
+          5
+        ]
+      ]
+    }
+  },
+  "101435": {
+    "name": "Huntingdon College",
+    "route": "/colleges/alabama/huntingdon-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current majors, professional tracks and programs of study",
+        "https://www.huntingdon.edu/academics/academic-programs/programs-of-study/"
+      ],
+      [
+        "Freshman and transfer admission requirements",
+        "https://www.huntingdon.edu/traditional-admission/"
+      ],
+      [
+        "Cost-of-attendance components and residential estimates",
+        "https://www.huntingdon.edu/admission-aid/student-financial-services/cost-of-attendance/"
+      ],
+      [
+        "Flexible Fridays, Book Plan and real-world learning",
+        "https://www.huntingdon.edu/about-huntingdon-college/huntingdon-highlights/"
+      ],
+      [
+        "Staton Center academic mentoring, advising and writing support",
+        "https://www.huntingdon.edu/academics/academic-programs/staton-center-for-learning-enrichment/"
+      ],
+      [
+        "Residence halls and Huntingdon Village living options",
+        "https://www.huntingdon.edu/campus-life/residence-life/"
+      ],
+      [
+        "Center for Career and Vocation services",
+        "https://www.huntingdon.edu/ccv/"
+      ],
+      [
+        "Personal visit scheduling, check-in and tour expectations",
+        "https://www.huntingdon.edu/admission-aid/learn-more/plan-your-visit/"
+      ]
+    ],
+    "question": "Do Huntingdon students normally have classes on Fridays?",
+    "answer": "Huntingdon describes its Flexible Fridays model as a Monday-through-Thursday class schedule. Fridays are left open for activities such as internships or work, reflection on coursework, leadership, music, athletics and time with friends. Ask how laboratories, practices, clinical work or other requirements in your intended program use Fridays before building a work schedule around them.",
+    "description": "Explore Huntingdon’s Monday-through-Thursday classes, residential setting, Book Plan, admission review, academic coaching and career preparation.",
+    "sections": {
+      "path": [
+        "How should I compare a major with a professional preparation track?",
+        "Start with Huntingdon’s current program list and separate degree majors from preparation tracks such as medicine, engineering, law, nursing or physical therapy. Then ask an adviser to map the major, prerequisites and experiential requirements across four years. Use Flexible Fridays to investigate an internship, shadowing experience or other real-world learning opportunity tied to that plan.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Can a freshman apply without an ACT or SAT score?",
+        "Yes. Huntingdon says standardized scores are not required for admission, although they may help with merit-scholarship consideration. Freshman review uses the official high-school transcript through eleventh grade, followed by a final transcript after graduation, and admission is rolling for fall and spring. Transfer applicants should follow the separate credit-hour and college-GPA rules on the same page.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic Huntingdon budget?",
+        "Compare the published cost of attendance for the living arrangement you expect, including tuition, fees, books and supplies, housing, food and other living expenses. Huntingdon says books and information resources are covered through its student-fee-supported Book Plan, so confirm which materials are included before buying anything separately. Request an individualized aid offer rather than treating the general cost estimate as a bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How might the weekly rhythm differ from another residential college?",
+        "Classes are scheduled Monday through Thursday under Flexible Fridays, while Residence Life offers traditional halls and independent living spaces in Huntingdon Village. Ask how your intended major, athletic team or campus job uses Fridays and whether a particular housing option has eligibility rules. A Friday without a regular class can still contain practices, meetings, internships or study.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get help before a difficult course becomes a crisis?",
+        "Visit the Staton Center on the library’s second floor. It offers academic mentoring, student-success advising and writing assistance, including help with ideas, research, organization, revision and citation. Bring a syllabus, draft or degree plan so staff can connect the immediate problem with the right resource.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I turn Flexible Fridays into career preparation?",
+        "Meet the Center for Career and Vocation early, not only before graduation. Its services include vocational and career planning, internship searches, résumé and interview preparation, graduate-school planning, and help finding part-time or full-time work. Take a target occupation or internship description to the appointment and ask which Friday experiences would build relevant evidence for it.",
+        [
+          3,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I arrange before a personal campus visit?",
+        "Huntingdon asks visitors to check in at Flowers Hall, 3022 Huntingdon College Drive, and to allow at least 90 minutes for the tour and admission conversation. Personal visits are available on weekdays, and the college can coordinate a class visit if contacted in advance. Ask to see the academic department, Staton Center and residence option most relevant to your plan.",
+        [
+          0,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "101453": {
+    "name": "Heritage Christian University",
+    "route": "/colleges/alabama/heritage-christian-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate curriculum areas and online availability",
+        "https://www.hcu.edu/academics/undergraduate/"
+      ],
+      [
+        "Distance-learning formats, technology and campus expectations",
+        "https://www.hcu.edu/academics/distance-learning/prospective-dl-students/"
+      ],
+      [
+        "Undergraduate application steps and deadlines",
+        "https://www.hcu.edu/admissions/undergraduate/"
+      ],
+      [
+        "2026–27 undergraduate tuition, fees and housing charges",
+        "https://www.hcu.edu/admissions/financial-aid/undergraduate-financial-aid/"
+      ],
+      [
+        "Student Affairs, career counseling and campus-life services",
+        "https://www.hcu.edu/student-life/"
+      ],
+      [
+        "Apartment-style on-campus housing",
+        "https://www.hcu.edu/student-life/housing/"
+      ],
+      [
+        "Field Education and missions-practicum requirements",
+        "https://www.hcu.edu/resources/community-resources/field-education-report/"
+      ],
+      [
+        "Disability accommodations and consumer information",
+        "https://www.hcu.edu/consumer-information/"
+      ],
+      [
+        "Florence campus address, telephone and office hours",
+        "https://www.hcu.edu/about/contact-us/"
+      ]
+    ],
+    "question": "Can I complete a Heritage Christian University undergraduate degree online without relocating to Florence?",
+    "answer": "Yes. HCU says all of its degrees are available online and that distance learners are required to come to campus only for graduation. Courses may be synchronous or asynchronous and use Populi and Zoom. Online undergraduates still complete the applicable ministry field experiences, so confirm with an adviser how those will be supervised in your own community.",
+    "description": "Plan an HCU biblical-studies degree around online delivery, ministry fieldwork, Florence housing, per-credit costs and faith-centered student support.",
+    "sections": {
+      "path": [
+        "What makes HCU’s undergraduate path distinctive?",
+        "HCU offers Associate of Arts and Bachelor of Arts study organized across general education, biblical and theological studies, professional studies and field education. The academic plan intentionally combines classroom or online study with supervised ministry experience. Ask an adviser to show how prior credit, field education and missions practica fit the exact degree you want.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What does an undergraduate applicant need to submit?",
+        "HCU’s published process calls for an online application, references, transcripts and ACT or SAT scores. Its undergraduate page lists separate fall, spring and summer deadlines and notes that extensions may be considered case by case. Confirm the applicable requirements with Enrollment Services if you are a transfer, distance learner or returning adult before ordering records.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Does online study use a different tuition rate?",
+        "No. HCU says tuition and fees are the same for in-person and online study, and tuition is charged per credit hour regardless of residency or delivery method. Use the current undergraduate charge table to price the credit load, then add technology, books and any local travel connected to supervised ministry. Students considering Florence housing should price that separately.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "What does the online format require day to day?",
+        "Distance courses can be synchronous or asynchronous and are delivered through Populi and Zoom. HCU says students need their own computer, working microphone and webcam, and that Chromebooks do not meet its coursework requirements. Ask for the live-meeting schedule before registration so employment and ministry commitments do not conflict with synchronous sessions.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Who can help with academic, personal or access needs?",
+        "Student Affairs coordinates services intended to support students’ spiritual, intellectual, emotional, social and physical well-being, including career counseling and learning resources. HCU also provides a process for requesting reasonable disability accommodations, including testing or facility modifications. Contact Student Services early enough for an accommodation request to be reviewed before a course or event begins.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How does ministry experience connect to the degree?",
+        "Bachelor’s students complete four one-credit Field Education units and four one-credit missions practica. Each Field Education unit includes at least 30 hours of supervised ministry combined with academic work and reflection; transfer and associate students are told to seek an individualized requirement review. Use career counseling and the field-education director to choose placements that test the kind of service you may pursue after graduation.",
+        [
+          4,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Florence campus visit?",
+        "Contact HCU before traveling to 3625 Helton Drive and ask to meet Admissions, Student Affairs and someone from the academic program. If housing matters, request a look at the apartment-style facility, which has four-bedroom units and a total stated capacity of 32 students. Online prospects should also ask for a demonstration of Populi and Zoom so they can compare campus and distance study directly.",
+        [
+          1,
+          5,
+          8
+        ]
+      ]
+    }
+  },
+  "101462": {
+    "name": "J. F. Drake State Community and Technical College",
+    "route": "/colleges/alabama/j-f-drake-state-community-and-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Credit programs, career pathways and training options",
+        "https://drakestate.edu/career-pathways-programs/"
+      ],
+      [
+        "Admission timing, document requirements and contacts",
+        "https://drakestate.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition, mandatory fees and residency rules",
+        "https://drakestate.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Huntsville Tech FAME work-and-class schedule",
+        "https://drakestate.edu/fame/"
+      ],
+      [
+        "Personal, academic and vocational counseling",
+        "https://drakestate.edu/student-services/counseling-services/"
+      ],
+      [
+        "Disability-support request process",
+        "https://drakestate.edu/student-services/disability-support-services/"
+      ],
+      [
+        "Career planning, résumé, interview and job-search services",
+        "https://drakestate.edu/student-services/career-services/"
+      ],
+      [
+        "Campus buildings and tour-request instructions",
+        "https://drakestate.edu/admissions/campus-maps-tours/"
+      ]
+    ],
+    "question": "How is a week divided between school and work in Drake State’s Huntsville Tech FAME program?",
+    "answer": "FAME students receive formal classroom training two days per week and work on site at their sponsoring company three days per week while completing a two-year associate degree. Plan for reliable transportation to both Drake State and the employer, and ask the FAME coordinator about the selection process, work shifts and participating companies before treating the schedule as fixed.",
+    "description": "Compare Drake State’s technical pathways, per-credit charges, FAME employer schedule, first-come admission, student support and program-focused tours.",
+    "sections": {
+      "path": [
+        "Should I choose a standard program or an employer-linked pathway?",
+        "Begin with Drake State’s career-pathway inventory and identify the credential required for your target occupation. Then compare the standard sequence with any apprenticeship, internship or employer-linked option. FAME, for example, combines an associate degree with two classroom days and three company workdays each week, a commitment that differs sharply from a classroom-only schedule.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "When should I complete the Drake State admission file?",
+        "Drake State admits qualified students on a first-come, first-served basis at the beginning of fall, spring and summer terms. Submit every required document to Admissions and Enrollment Services and check the academic calendar rather than assuming the general application is the final step. A selective health or employer-linked program may have additional requirements beyond college admission.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I calculate tuition for 2026–27?",
+        "The published in-state total is $204 per credit hour after tuition and listed mandatory fees are combined. Out-of-state tuition is twice the in-state tuition component while the other fees remain the same; residents of Tennessee counties bordering Madison County may receive the in-state rate. Add books, tools, uniforms, certification exams and travel to any work or clinical site for a program-level estimate.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Could a technical program require travel beyond the Meridian Street campus?",
+        "Yes. FAME students travel to a sponsoring company three days each week in addition to two classroom days. Other programs may use specialized campus buildings, so review the building map before registration and ask where every laboratory or applied experience occurs. A campus tour can be tailored to named programs if that information is provided in the request.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I turn if stress, access needs or academics interfere?",
+        "Counseling Services helps with personal and academic issues, college adjustment, stress, vocational decisions and supplemental advising, with community referrals when appropriate. Disability Support Services publishes required forms for requesting accommodations. Contact the appropriate office early and provide requested documentation before a testing, laboratory or clinical deadline.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "What practical career help is available outside the classroom?",
+        "Career Services offers career planning and assessments, résumé reviews, interview coaching and job-search assistance. Use these services to translate technical coursework into employer-ready evidence. FAME applicants should separately ask how sponsoring-company placement works and remember that participation is preparation for employment, not a promise of a permanent job.",
+        [
+          3,
+          6
+        ]
+      ],
+      "visit": [
+        "How do I request a tour that reaches the right technical lab?",
+        "Contact Drake State’s enrollment adviser in advance, allow at least 24 hours for a response and name the programs you want to see. Tours take about 60 minutes, and the request should include participants’ ages and group size. Use the campus map to note the program building, then ask whether equipment, laboratories or construction will limit what can be viewed.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "101480": {
+    "name": "Jacksonville State University",
+    "route": "/colleges/alabama/jacksonville-state-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current undergraduate degrees and majors",
+        "https://www.jsu.edu/degrees/undergraduate/index.html"
+      ],
+      [
+        "First-time freshman admission and placement steps",
+        "https://www.jsu.edu/admissions/freshmen/ad.html"
+      ],
+      [
+        "Transfer admission, credit evaluation and orientation",
+        "https://www.jsu.edu/admissions/transfer/"
+      ],
+      [
+        "2026–27 undergraduate tuition and estimated attendance costs",
+        "https://www.jsu.edu/bursar/fees/index.html"
+      ],
+      [
+        "Tutoring, success coaching, advising and disability resources",
+        "https://www.jsu.edu/studentsuccess/"
+      ],
+      [
+        "College to Career advising, internships and recruiting services",
+        "https://www.jsu.edu/collegecareer/our-services.html"
+      ],
+      [
+        "Campus tours and visit expectations",
+        "https://www.jsu.edu/visit/tours/index.html"
+      ],
+      [
+        "Online Emergency Management degree delivery",
+        "https://www.jsu.edu/emergency-management/"
+      ],
+      [
+        "Emergency Management residency, pacing and transfer FAQs",
+        "https://www.jsu.edu/emergency-management/emergency-management-faqs.html"
+      ]
+    ],
+    "question": "Can I complete Jacksonville State’s bachelor’s degree in Emergency Management without commuting to campus every week?",
+    "answer": "Yes. Jax State says its Emergency Management degrees can be earned online, with all Emergency Management and Public Safety Telecommunications courses online and most general-education and elective courses also offered online. The courses are not self-paced: they follow the university semester calendar and have assignment and exam deadlines, so confirm that every remaining requirement in your personal degree audit has an online section.",
+    "description": "Compare Jax State’s online Emergency Management pathway with campus programs, transfer review, block-rate tuition, academic support and career advising.",
+    "sections": {
+      "path": [
+        "How should I decide between an online specialty and a campus program?",
+        "Search the current undergraduate inventory for the exact major, then compare its delivery format and degree map. Emergency Management is a distinct online option, but online does not mean self-paced: its courses follow the university calendar. Ask the department and an adviser to identify any general-education or elective requirement that may constrain an all-online plan.",
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "admission": [
+        "What changes between freshman and transfer admission?",
+        "Freshman applicants are currently evaluated without a required ACT or SAT score, using the high-school record, although scores can matter for placement, scholarships or particular programs. Transfer applicants generally need a 2.00 cumulative GPA, 24 transferable hours and eligibility to return to prior institutions; applicants below 24 hours usually also meet freshman requirements unless they hold an associate degree. Send official records from every required source.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How does the undergraduate block rate affect planning?",
+        "For 2026–27, Jax State publishes flat semester tuition for 12–18 undergraduate hours, with different in-state and out-of-state rates; students below 12 hours pay by the hour and those above 18 add a per-hour charge. The estimated cost of attendance also includes fees, books, housing, food, transportation and personal expenses and is not a bill. Price the intended delivery format and check for program or course fees.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What does a week in online Emergency Management look like?",
+        "Courses take place in virtual classrooms and allow students to work from different locations, but instructors set deadlines for assignments and exams. The FAQ says students may encounter discussions, virtual class sessions, papers, exams and group projects. Review each syllabus on the first day and reserve regular weekly time rather than treating the program as open-ended independent study.",
+        [
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where can I get help with a difficult course or an academic setback?",
+        "The Student Success Center brings together tutoring and peer learning, Tutor.com, supplemental instruction, success coaching, academic advising, academic recovery, disability resources and transfer or adult-student support. Contact it early with a specific course, assignment or obstacle. Online students should ask which appointments are virtual and how to schedule them through university systems.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect the degree to an internship or first job?",
+        "College to Career Initiatives offers one-to-one career advising, major and career alignment resources, Handshake opportunities, internship and co-op guidance, résumé and cover-letter reviews, mock interviews, fairs and employer events. Emergency Management students can use those services alongside the department’s field-specific network. Bring a target role to advising so the conversation produces concrete skills and experience goals.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What can an in-person tour clarify that an online search cannot?",
+        "A registered campus tour includes an information session covering admission, housing, financial aid and scholarships and can show how the Jacksonville campus feels in practice. Ask to see the Student Success Center and the home department for a campus-based major. If Emergency Management is your focus, use the visit to meet the department and compare online support rather than assuming the tour route demonstrates the virtual experience.",
+        [
+          4,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101505": {
+    "name": "Jefferson State Community College",
+    "route": "/colleges/alabama/jefferson-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Four-campus footprint and location-specific offerings",
+        "https://www.jeffersonstate.edu/about-jscc/locations/locations-overview/"
+      ],
+      [
+        "Transfer application documents and transcript process",
+        "https://www.jeffersonstate.edu/admissions/application-types/transfer-student-application-process/"
+      ],
+      [
+        "Current tuition, required fees and Pioneer Pack charge",
+        "https://www.jeffersonstate.edu/financial-services/tuition-fees/tuition-fees/"
+      ],
+      [
+        "Pioneer Pack coverage, exclusions and opt-out process",
+        "https://www.jeffersonstate.edu/student-hub/student-services/pioneer-pack/"
+      ],
+      [
+        "Alabama Transfers planning and transfer-advisor help",
+        "https://www.jeffersonstate.edu/admissions/transfer-information/transfer-advisors/"
+      ],
+      [
+        "Tutoring, Student Success Center and career resources",
+        "https://catalog.jeffersonstate.edu/support-services"
+      ],
+      [
+        "Financial aid process, office locations and school code",
+        "https://www.jeffersonstate.edu/financial-services/financial-aid/about-financial-aid/"
+      ],
+      [
+        "Individual and group campus-tour arrangements",
+        "https://www.jeffersonstate.edu/about-jscc/locations/campus-tours/"
+      ]
+    ],
+    "question": "Can I choose any Jefferson State campus and assume my entire program will be offered there?",
+    "answer": "No. Jefferson State operates the Jefferson, Shelby-Hoover, St. Clair-Pell City and Chilton-Clanton campuses, but offerings differ by location. Shelby-Hoover and St. Clair-Pell City emphasize access to general education, while Chilton-Clanton lists general education subjects and nursing. Confirm every required course and its expected campus before choosing a home location or commute.",
+    "description": "Compare Jefferson State’s four campuses, Alabama transfer planning, current per-credit charges, Pioneer Pack materials and location-specific support.",
+    "sections": {
+      "path": [
+        "Should I follow a transfer plan or a career-program sequence?",
+        "Choose that direction before registering. A student planning a bachelor’s degree should work with a transfer advisor to create an official Alabama Transfers Guide for the intended major and public Alabama university. A career-program student should instead confirm prerequisite, laboratory, clinical and campus requirements with the program advisor. In either case, request a term-by-term plan rather than selecting disconnected general courses.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "What should a transfer applicant submit?",
+        "Complete the transfer application and arrange official high school or GED documentation plus official transcripts from the colleges required for your situation. Transcripts must come directly from the institution or a secure service; faxed or hand-delivered copies are not official. Jefferson State also assesses math and English placement, and programs with separate admission may require additional transcript review.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What should I include beyond base tuition?",
+        "For 2026–27, Jefferson State lists total in-state tuition and required fees of $196 per credit hour and out-of-state tuition and required fees of $329 per credit hour. Pioneer Pack adds $27 per credit hour for participating students. It covers required textbooks, lab manuals, access codes and digital textbook versions for most credit courses, but not items such as goggles, dissection kits, nursing kits, testing charges or some software. Compare participation with buying materials independently before the term’s opt-out deadline.",
+        [
+          2,
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "How should campus location affect my schedule?",
+        "Map each required class rather than assuming one campus can supply the entire sequence. The Jefferson Campus is in northeast Birmingham, while Shelby-Hoover, St. Clair-Pell City and Chilton-Clanton serve different parts of the college’s four-county footprint. Check the section location and meeting format for every course, then test any between-campus or evening commute before registration.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get help before coursework becomes a crisis?",
+        "The Learning Success Center provides computer access, academic reinforcement and free 24/7 Tutor.com tutoring. Its main physical centers are at Jefferson and Shelby-Hoover, with services also available through the other locations. The Jefferson Campus Student Success Center adds peer support, mental-health resources, financial literacy, a food pantry, community referrals and emergency-grant assistance.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can Jefferson State help with employment preparation?",
+        "Take a draft résumé and a target job description to the Career and Job Resource Center on the Jefferson Campus. It assists with résumés, cover letters, career guidance, job information and referrals, while the associated One-Stop Career Center connects students with workforce programs. Ask the academic program separately about employer projects, licensure preparation and work-based experience because career-center support does not guarantee placement.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Which campus should I tour?",
+        "Tour the location expected to host most of your required courses, and tour a second site if your sequence crosses campuses. Jefferson State offers appointment-based individual tours at all four campuses; tours generally last 45 minutes to an hour, include classrooms and administrative offices, and end at Enrollment Services. Bring your intended major and ask staff to mark its required locations on a sample schedule.",
+        [
+          0,
+          7
+        ]
+      ]
+    }
+  },
+  "101514": {
+    "name": "John C Calhoun State Community College",
+    "route": "/colleges/alabama/john-c-calhoun-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Decatur, Huntsville and Alabama Center for the Arts tours and program locations",
+        "https://calhoun.edu/about/campus-tours-maps/"
+      ],
+      [
+        "Admission documentation and program-specific requirements",
+        "https://calhoun.edu/admissions/apply/application-policies-forms/"
+      ],
+      [
+        "Current tuition, college fees and course-specific fees",
+        "https://catalog.calhoun.edu/tuition-and-fees"
+      ],
+      [
+        "Academic advising appointments and transfer planning",
+        "https://calhoun.edu/student-resources/advising/"
+      ],
+      [
+        "Free STAR Institute tutoring on campus and online",
+        "https://calhoun.edu/student-resources/tutoring/"
+      ],
+      [
+        "Disability, counseling, emergency and career resources",
+        "https://calhoun.edu/student-resources/"
+      ],
+      [
+        "Career exploration, cooperative learning and hireCalhoun",
+        "https://calhoun.edu/student-resources/career-services/"
+      ],
+      [
+        "Financial aid programs, eligibility and application guidance",
+        "https://catalog.calhoun.edu/financial-aid"
+      ],
+      [
+        "Alabama Center for the Arts location and transferable art curriculum",
+        "https://calhoun.edu/programs-training/explore-academic-programs/fine-arts/art/"
+      ]
+    ],
+    "question": "Which Calhoun location should I visit for health sciences, technology or fine arts?",
+    "answer": "Start with the Decatur main campus for all health programs and most technology programs. Visit the Alabama Center for the Arts in downtown Decatur for Calhoun’s visual and performing arts environment. Huntsville-Cummings Research Park is a separate Calhoun site, so confirm the location of each required course before deciding where to commute.",
+    "description": "Plan a Calhoun program across Decatur, Huntsville and the Alabama Center for the Arts while comparing fees, advising, tutoring and work-based learning.",
+    "sections": {
+      "path": [
+        "How should I choose among transfer, technical and fine-arts study?",
+        "Begin with the intended end point. Transfer students should ask advising to align an associate plan with the receiving university. Technical and health students should confirm the exact cohort, laboratory and selective-admission sequence, while art students should review the transferable foundation courses based at the Alabama Center for the Arts. Do not treat admission to Calhoun as automatic admission to a selective program.",
+        [
+          0,
+          1,
+          3,
+          8
+        ]
+      ],
+      "admission": [
+        "What documents complete a first-time application?",
+        "Submit Calhoun’s admission application and an official final high school transcript showing graduation or an official GED record. Send official college transcripts when applicable. Calhoun may admit a student conditionally while awaiting final documentation, but missing records can block registration after the first semester, and health or other selective programs can impose additional requirements.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which charges should I add to tuition?",
+        "The current schedule lists in-state tuition of $133 per credit hour and out-of-state tuition of $266, plus per-credit technology, facility-renewal, special-building, ACCS-enhancement, reserve and Warhawk Book Pack fees. There is also a per-student access and wellness fee, and courses such as dental assisting or dental hygiene can carry substantial exam, insurance or lab-kit charges. Price the actual course sequence rather than multiplying tuition alone.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "How can I avoid an impractical cross-campus week?",
+        "Build the schedule by location before choosing sections. Decatur houses all health programs and most technology programs, Huntsville serves students in Cummings Research Park, and the Alabama Center for the Arts is in downtown Decatur. Test the trip during the hours you expect to attend and leave extra time when a laboratory, tutoring appointment or advising visit is at a different site.",
+        [
+          0,
+          3,
+          8
+        ]
+      ],
+      "support": [
+        "What support is available in person and remotely?",
+        "The STAR Institute offers free one-to-one tutoring in all subject areas, with both campus and online appointments. Calhoun also lists disability services, free counseling, emergency financial assistance, community-resource referrals and a professional-attire closet. Contact the relevant office early if an accommodation, transportation problem or financial emergency could affect attendance.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I turn a Calhoun program into work experience?",
+        "Use Career Services for career assessment, employer connections, internships and cooperative learning. Through hireCalhoun, students and alumni can search local postings, publish a résumé, use a résumé builder and find workshops or events. Ask whether the intended program includes a structured co-op or application-based work-learning cohort and what eligibility or schedule commitments it carries.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Calhoun tour?",
+        "Select Decatur, Huntsville or the Alabama Center for the Arts based on the intended program. Calhoun’s small-group, staff-guided tours are by appointment, generally limited to six people and last about an hour; virtual tours are also available. Ask to see the actual teaching space, advising location and tutoring access, then confirm whether later semesters move to another site.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "101569": {
+    "name": "Lawson State Community College",
+    "route": "/colleges/alabama/lawson-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "General application, transcripts and admission-status steps",
+        "https://www.lawsonstate.edu/how_to_apply/"
+      ],
+      [
+        "Current tuition, mandatory fees and optional room and board",
+        "https://www.lawsonstate.edu/paying_for_college/tuition_and_fees/default.aspx"
+      ],
+      [
+        "Birmingham and Bessemer locations and directions",
+        "https://www.lawsonstate.edu/about_us/maps_hours_and_locations.aspx"
+      ],
+      [
+        "Residence-hall eligibility, charges and application process",
+        "https://www.lawsonstate.edu/campus_life/housing_and_residential.aspx"
+      ],
+      [
+        "Tutoring, disability, counseling and basic-needs support",
+        "https://www.lawsonstate.edu/campus_life/student_support/academic_support/default.aspx"
+      ],
+      [
+        "Career, internship, job-search and transfer assistance",
+        "https://www.lawsonstate.edu/campus_life/student_support/career_transfer_support.aspx"
+      ],
+      [
+        "Birmingham and Bessemer campus-tour process",
+        "https://www.lawsonstate.edu/about_us/campus_visit.aspx"
+      ],
+      [
+        "Programs and campus filters",
+        "https://www.lawsonstate.edu/learn_at_lawson/programs_and_divisions/default.aspx"
+      ],
+      [
+        "Birmingham residence-hall address and campus context",
+        "https://www.lawsonstate.edu/_resources/assets/student_services_pdfs/Housing%20Handbook%20for%20Residential%20Living%20Students%20Revision12192023.pdf#page=5"
+      ]
+    ],
+    "question": "Does Lawson State offer on-campus housing even though it is a community college?",
+    "answer": "Yes. Lawson State operates two residential buildings on its Birmingham campus at 3060 Wilson Road. A prospective resident must complete general admission, be unconditionally admitted, register full time for at least 12 credit hours with no more than three of those hours online, submit the housing materials and confirm space. Housing is assigned on a first-paid, first-served basis.",
+    "description": "Compare Lawson State’s Birmingham and Bessemer campuses, uncommon residential option, 2026–27 charges, transfer help and student support.",
+    "sections": {
+      "path": [
+        "How do I determine whether a program is based in Birmingham or Bessemer?",
+        "Use Lawson State’s program filters as a starting point, then ask the program advisor to identify the campus for every required lecture, laboratory, clinical or shop course. Transfer programs and career programs can follow different sequences, and admission to the college does not replace a separate application for a selective health program. Get the expected location and start term in writing before arranging transportation or housing.",
+        [
+          2,
+          7
+        ]
+      ],
+      "admission": [
+        "What makes an application complete?",
+        "The general application is free. After submitting it, return to the application portal to review the personalized document checklist, send the final high school transcript or GED record and, when applicable, official transcripts from every previously attended college. Conditional admission allows missing documents temporarily, but failure to complete the file by the end of the first semester prevents future registration and release of an official transcript.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "What should I budget for 2026–27?",
+        "Lawson State lists in-state tuition of $133 per semester hour and out-of-state tuition of $266 for campus and online courses, with additional per-hour facility, technology, special-building, ACCS-enhancement and bond fees plus student insurance each term. Selected online courses can add a virtual-testing fee. Housing and meals are optional and listed separately, so compare a commuter budget with the full residential charge and confirm available aid before committing.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I treat Birmingham and Bessemer as one interchangeable campus?",
+        "No. The two campuses are about nine miles apart: Birmingham is at 3060 Wilson Road SW and Bessemer is at 1100 Ninth Avenue SW. Build the week around the actual section locations and test the drive at class time. Students considering residence halls should note that the housing office and residential buildings are on the Birmingham campus, not Bessemer.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "support": [
+        "Where can I turn for academic or personal help?",
+        "Lawson State makes academic and student support available to campus, online and off-campus students. Resources include Tutor.com, counseling, disability accommodations, testing, a food pantry and clothing support. Counseling offices are available at both Birmingham and Bessemer; request accommodations before enrollment when possible so documentation and arrangements are complete before the first major assignment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Can the same office help with employment and university transfer?",
+        "Yes. Career and College Transfer Services assists with career assessment, résumé building, interview preparation, job and internship searches, transfer applications and scholarship searches. Students and alumni can use College Central to search opportunities and display résumés or portfolios. Ask for an appointment tied to a specific occupation or receiving university rather than relying only on a general workshop.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Should I tour one Lawson State campus or both?",
+        "Tour the campus hosting the intended program, and schedule both if required courses or services cross locations. Tuesday and Thursday tours are by appointment, may last up to two hours and begin at Building A’s Student Services lobby in Bessemer or the first-floor Enrollment Services office in Birmingham’s Academic Success Center. Contact specialized departments separately because the tour form does not schedule faculty or advising appointments.",
+        [
+          2,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101587": {
+    "name": "University of West Alabama",
+    "route": "/colleges/alabama/university-of-west-alabama/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Freshman admission thresholds and application requirements",
+        "https://www.uwa.edu/admissions/undergraduate-students/"
+      ],
+      [
+        "Undergraduate transfer admission requirements",
+        "https://www.uwa.edu/admissions/transfer-students/"
+      ],
+      [
+        "On-campus and online program finder",
+        "https://www.uwa.edu/programs/"
+      ],
+      [
+        "2026–27 tuition, housing, meal-plan and fee information",
+        "https://www.uwa.edu/tuition-expenses/"
+      ],
+      [
+        "Freshman on-campus residency requirement and exemptions",
+        "https://www.uwa.edu/residence-life/incoming-freshman-students/freshman-residency-requirements/"
+      ],
+      [
+        "Advising, tutoring, accommodations, library and TRIO support",
+        "https://www.uwa.edu/academic-support/"
+      ],
+      [
+        "Career-development appointments, Handshake and job-search help",
+        "https://www.uwa.edu/university-departments/career-development/"
+      ],
+      [
+        "Weekday, Saturday, group and Preview Day visits",
+        "https://www.uwa.edu/visit/"
+      ],
+      [
+        "Housing rates and required meal plans for campus residents",
+        "https://www.uwa.edu/residence-life/housing/housing-rates/"
+      ]
+    ],
+    "question": "Do first-time freshmen at the University of West Alabama have to live on campus?",
+    "answer": "Generally, yes. UWA requires freshmen to live on campus for up to one academic year unless an exemption is approved. Students covered by the rule who do not comply can be charged each semester an amount equal to a shared Gilbert Hall room and a Tiger Access meal plan. Campus residents must select a meal plan, so include both housing and dining when comparing costs.",
+    "description": "Evaluate UWA’s Livingston residential experience, freshman residency rule, admission routes, 2026–27 costs, academic support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I compare a Livingston program with UWA Online?",
+        "Use the program finder to filter by level and delivery format, then compare the complete curriculum rather than assuming an on-campus major has an identical online version. Ask whether laboratories, internships, field placements, licensure preparation or campus activities are central to the intended degree. Students seeking the residential experience should also account for the freshman housing rule before comparing formats.",
+        [
+          2,
+          4
+        ]
+      ],
+      "admission": [
+        "What academic record does UWA expect from a new undergraduate?",
+        "A first-time freshman can meet the published minimum through a 17 ACT composite, a 920 SAT or a 2.5 cumulative high school GPA, together with an eligible diploma or GED. The application also requires the $30 fee, an official high school transcript and immunization records. Transfer applicants generally need 24 transferable hours, including at least 12 in the declared degree program, or must meet the freshman requirements; send transcripts from every college attended.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What does the published 2026–27 price include?",
+        "For an on-campus undergraduate taking 15 hours, UWA lists semester tuition of $4,875 for an Alabama resident and $9,750 for an out-of-state or international student. Housing ranges from $2,110 to $3,645 per semester and meal plans from $1,709 to $2,119, before personal and indirect expenses. Also review the Tiger One Fee and one-time admission or enrollment charges, then use the aid offer rather than sticker price alone.",
+        [
+          3,
+          8
+        ]
+      ],
+      "daily": [
+        "What should I plan for if I live on campus?",
+        "Campus residents must carry a meal plan, and first-time freshmen are generally subject to the residency rule. Compare residence-hall layouts and rates, ask when dining access begins, and locate the classrooms and services used by the intended major on UWA’s 600-acre Livingston campus. A visit is the best time to test whether the walking distances and residential setting fit the student’s routine.",
+        [
+          4,
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Who can help with coursework, research or accommodations?",
+        "UWA offers advising, free tutoring resources and research help through Julia Tutwiler Library. Students requesting disability accommodations should contact the ADA Coordinator, submit the request forms and provide current documentation. Eligible first-generation, limited-income and disabled students can also explore the TRIO SSS Scholars Program for academic guidance, tutoring, financial information and career-readiness support.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I begin career preparation before senior year?",
+        "Use Career Development early for résumé and cover-letter review, internship and job-search assistance, career exploration and interview preparation. Handshake lists jobs, internships, career events and employer connections for UWA students. Bring a target role to an appointment and ask which coursework, field experience, job shadowing or campus activity would produce evidence of the skills that employer expects.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Which UWA visit format is most useful?",
+        "A free weekday tour can include lunch when requested during the lunch hour, while monthly Saturday tours accommodate families who cannot visit on a weekday. Preview Day adds faculty contact and a broader look at student life, and group tours include a presentation, questions and a guided tour. Ask to see a residence hall, dining location, academic building and support office rather than limiting the visit to central campus.",
+        [
+          7
+        ]
+      ]
+    }
+  }
+}
