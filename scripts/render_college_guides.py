@@ -134,7 +134,7 @@ def render_guide(output, row, profile, original, *, namesake=False):
                          ('property="og:title"', title)]:
         output = re.sub(r'<meta\b(?=[^>]*'+field+r')[^>]*>',
                         lambda _: f'<meta {field} content="{value}">', output, count=1)
-    if '<meta name="viewport"' not in output:
+    if not re.search(r'<meta\b(?=[^>]*\bname=["\']viewport["\'])[^>]*>', output, re.I):
         output = output.replace(
             '</head>',
             '<meta name="viewport" content="width=device-width, initial-scale=1"></head>',
