@@ -1,3 +1,12 @@
+# Nationwide reconciliation fix · December 13, 2026
+
+[Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [failed nationwide run 49076916431](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49076916431)
+
+- The 1,024-guide checkpoint rendered all college, state, city and School Commons pages and passed directory verification, but its nationwide workflow stopped during editorial reconciliation because California College of the Arts 110370 has both a preserved sourced short answer and a future-closure status overlay.
+- Reconciliation now permits that narrow, evidence-backed overlap only for `closure_announced` records. Other status-review overlaps still fail closed. This preserves valid current-campus guidance while keeping a campus that is not admitting future cohorts out of the active full-guide queue.
+- This repair adds no new guide and changes no college copy, route, canonical, Blueprint control, Rori control or School Commons embed. Generated: 0. Validated at commit construction: exact one-block code change and preserved registry/checkpoint content. Committed: pending this checkpoint. Merged: 0. Production-deployed: 0. Confirmed indexed: unknown.
+- The next invocation must verify the resulting nationwide run and its exact artifacts before any new content write. The next content queue and all prior holds remain those recorded in the 1,024-guide checkpoint below.
+
 # 1,024 full college guides · December 13, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [1,000 nationwide verification](https://github.com/elitemediagroup1/schoolsinmycity1/actions/runs/49071890571) · [24-guide multistate upgrade batch](scripts/editions/college-profiles-local/2026-12-13-arkansas-arizona-california-upgrades.json)

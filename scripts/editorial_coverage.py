@@ -164,8 +164,13 @@ def load_status_reviews(root, entity, inventory, notes):
     reviews = json.loads(path.read_text(encoding='utf-8'), object_pairs_hook=unique_keys)
     if not isinstance(reviews, dict):
         raise ValueError(f'Expected reviews keyed by inventory ID in {path}')
-    if overlap := reviews.keys() & notes.keys():
-        raise ValueError(f'{entity} status reviews overlap completed notes: {sorted(overlap)}')
+    # A campus with an announced future closure can retain its current sourced
+    # answer while the status overlay removes it from the active recruitment queue.
+    overlap = reviews.keys() & notes.keys()
+    unsupported_overlap = {ident for ident in overlap
+                           if reviews[ident].get('status') != 'closure_announced'}
+    if unsupported_overlap:
+        raise ValueError(f'{entity} status reviews overlap completed notes: {sorted(unsupported_overlap)}')
     for ident, review in reviews.items():
         if ident not in inventory or not isinstance(review, dict) or review.get('name') != inventory[ident]['name']:
             raise ValueError(f'{path}: inventory ID/name mismatch for {ident}')
