@@ -12,9 +12,10 @@ import json
 import re
 import unicodedata
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
+from render_college_guides import load_profiles, render_guide, verify_guide
 from school_status import attach_status_reviews, status_label, status_section
 
 ORIGIN = "https://schoolsinmycity.com"
@@ -144,6 +145,21 @@ def import_directory(archive, existing=()):
         })
     return sorted(records, key=lambda r:(r["state"],r["city"].casefold(),r["name"].casefold(),r["unitid"]))
 
+def load_inventory(path):
+    """Load the last verified HD2024 normalization when NCES is unavailable."""
+    records = json.loads(Path(path).read_text(encoding="utf-8"))
+    required = {"unitid","name","city","state","stateCode","stateSlug","path","canonical",
+                "source","vintage","street","zip","county","control","level","setting","size",
+                "resources"}
+    if (not isinstance(records,list) or len(records) != 3947
+            or {r.get("stateCode") for r in records} != set(STATES)
+            or any(required - set(r) or r.get("vintage") != "IPEDS HD2024 (2024–25)"
+                   for r in records)
+            or len({r["unitid"] for r in records}) != len(records)
+            or len({r["path"] for r in records}) != len(records)):
+        raise ValueError("Invalid frozen HD2024 college inventory")
+    return records
+
 esc = html.escape
 
 def link(url, label):
@@ -177,16 +193,21 @@ def college_schema(r):
         schema["sameAs"] = r["resources"]["website"]
     return metadata(schema)
 
-# Keep the existing public page for campuses awaiting status updates in PR #3.
-# These records should not gain shortlist actions or new visit prompts.
-LAYOUT_HOLDS = {
-    "110370", "133997", "148876", "177418", "178439", "180258",
-    "198978", "213446", "214564", "214625", "214634", "214643",
-    "214740", "214759", "214795", "214829", "453215", "486433",
-    "486488", "487393", "487409", "487418", "487445", "487454",
-}
+def campus_location(record, guide):
+    """Use a cited same-state move for visits and schema, keeping IPEDS keys intact."""
+    if "visit_address" not in guide:
+        return record
+    addr = guide["visit_address"]
+    if (not isinstance(addr, dict) or set(addr) != {"street", "city", "zip", "source"}
+            or not all(isinstance(v, str) and v.strip() for v in addr.values())
+            or not re.fullmatch(r"[0-9]{5}(?:-[0-9]{4})?", addr["zip"])
+            or addr["source"] not in {url for _, url in guide["sources"]}):
+        raise ValueError(f'Invalid campus address or citation for {record["unitid"]}')
+    return {**record, **{key: addr[key] for key in ("city","street","zip")},
+            "location_source": addr["source"]}
 
-def render_profile(r, distinguish=False, *, question=None):
+
+def render_profile(r, distinguish=False, *, guide=False, question=None):
     name, city, state, code = (r[k] for k in ("name","city","state","stateCode"))
     address = ", ".join(x for x in (r["street"], city, (code+" "+r["zip"]).strip()) if x)
     state_url = "/colleges/"+r["stateSlug"]+"/"
@@ -209,7 +230,7 @@ def render_profile(r, distinguish=False, *, question=None):
     intro = f'{name} is in {city}, {state}.'
     if r["control"]:
         intro = f'{name} is a {r["control"]} institution in {city}, {state}.'
-    if r["size"] and r["street"]:
+    if r["size"] and r["street"] and not r.get("location_source"):
         intro += f' The 2024–25 IPEDS directory lists {" ".join(r["street"].split())} and reports enrollment of {r["size"]} students.'
     description = intro
     title = f"{name} in {city}, {code}"
@@ -217,29 +238,17 @@ def render_profile(r, distinguish=False, *, question=None):
         location = " ".join((r["street"] or "").split()) or "IPEDS " + r["unitid"]
         title = f"{name} | {location}, {city}, {code}"
         description = f"The 2024–25 IPEDS record for {name} lists {address}. Confirm the teaching location before visiting."
-        intro = f"{name} has a separate federal directory record at {address} (IPEDS {r['unitid']})."
-    if r["unitid"] in LAYOUT_HOLDS:
-        body = f'<nav class="breadcrumb" aria-label="Breadcrumb">{link("/college.html","College")} / {link(state_url,state)} / {esc(name)}</nav><h1>{esc(name)}</h1><p class="advisor-lede">{esc(intro)}</p>'
-        body += f'<section><h2>Where is {esc(name)}?</h2><p>The address listed in the 2024–25 federal directory is <strong>{esc(address)}</strong>.'
-        if r["county"]:
-            body += f' The directory places it in {esc(r["county"])}.'
-        body += ' For a visit, confirm your building and entrance with the school before using this address for directions.</p></section>'
-        body += '<section><h2>Campus at a glance</h2>' + fact_list + '</section>'
-        body += '<section><h2>Plan your next step</h2><ul>'
-        for k,url in r["resources"].items():
-            body += f'<li>{link(url,LABELS[k])}</li>'
-        body += f'<li>{link(r["source"],"NCES College Navigator profile")}</li></ul></section>'
-        body += f'<p>Source: <a href="{DIRECTORY}">NCES IPEDS 2024–25 institutional directory</a>, institution {esc(r["unitid"])}. Confirm current programs and deadlines directly with the institution.</p>'
-        return page(title,description,r["canonical"],body,college_schema(r))
-
     words = [w for w in name.split() if w.lower() not in ("the", "of", "at", "and", "&")]
     initials = "".join(w[0] for w in words[:2]).upper() or name[:1]
     tags = [r["setting"], r["size"] + " students" if r["size"] else ""]
     if distinguish:
         tags.append("IPEDS " + r["unitid"])
+    jump = '<a class="profile-jump" href="#school-story">Read the college guide ↓</a>' if guide else ""
+    # Surface the campus editor's question ahead of the generic visit tip.
     if question:
+        target = "#school-story" if guide else "#campus-answer"
         teaser = (f'<span class="pill">Campus question</span><p>{esc(question)}</p>'
-                  '<a href="#campus-answer">Read the answer ↓</a>')
+                  f'<a href="{target}">Read the answer ↓</a>')
     else:
         teaser = ('<span class="pill">Rori’s visit tip</span>'
                   f'<p>Ask for a first-term schedule in your major. Could you get to the earliest class in {esc(city)} '
@@ -256,6 +265,7 @@ def render_profile(r, distinguish=False, *, question=None):
           </div>
           <h1>{esc(name)}</h1>
           <div class="school-meta-row">{chips}</div>
+          {jump}
           <div class="school-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>
             <a class="btn alt" href="/rori.html">Ask Rori</a></div>
         </div>
@@ -268,6 +278,10 @@ def render_profile(r, distinguish=False, *, question=None):
     </section>'''
     county = f' · {esc(r["county"])}' if r["county"] else ""
     label = f'<span class="pill">2024–25 IPEDS{county}</span>'
+    if "location_source" in r:
+        label = '<span class="pill">Campus visit</span>'
+        label += f'<p>{link(r["location_source"], "Current campus directions")}</p>'
+        fact_list = f'<p>2024–25 IPEDS data</p>{fact_list}'
     body += (f'<section class="wrap" id="campus-facts">{label}'
              f'<h2>Where is {esc(name)}?</h2><p><strong>{esc(address)}</strong></p>'
              '<p>Confirm the building and entrance with the school before you visit.</p>'
@@ -298,12 +312,11 @@ def visit_questions(record):
     items = []
     resources = record["resources"]
     if record["street"]:
-        street = esc(" ".join(record["street"].split()))
-        items.append(f"Will my first required classes meet at {street}? Ask for a sample weekly schedule with building names before testing the commute.")
+        items.append(f"Will my first required classes meet at the listed address? Ask for a sample weekly schedule with building names before testing the commute.")
     if resources.get("calculator"):
         calc = link(resources["calculator"], "net price calculator for "+record["name"])
         items.append(f"Which costs will I pay outside the tuition bill? Use the {calc} and mark any housing, travel or supply estimates that differ from your plans.")
-    if resources.get("access"):
+    if resources.get("access") and resources["access"] != resources.get("website"):
         office = link(resources["access"], "accessibility services at "+record["name"])
         items.append(f"How do I arrange a visit that follows my actual class route? Contact {office} with your planned buildings and the time between classes.")
     if record["level"] == LEVEL["2"]:
@@ -386,13 +399,17 @@ def remove_medaille_recruitment_card(content):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--archive",type=Path,required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--archive",type=Path)
+    source.add_argument("--inventory-json",type=Path)
     parser.add_argument("--root",type=Path,required=True)
     parser.add_argument("--out",type=Path,required=True)
     args = parser.parse_args()
     existing = json.loads((args.root/"content/college_inventory_three_state.json").read_text())
-    records = import_directory(args.archive, existing)
+    records = (import_directory(args.archive, existing) if args.archive
+               else load_inventory(args.inventory_json))
     attach_status_reviews(records, args.root/"content/college-status-review.json", lambda r: r["unitid"])
+    profiles = load_profiles(args.root, records, args.out)
     notes_file = args.root / "content/college-local.json"
     editorial = json.loads(notes_file.read_text(encoding="utf-8")) if notes_file.exists() else {}
     unknown = editorial.keys() - {r["unitid"] for r in records}
@@ -402,8 +419,10 @@ def main():
         raise ValueError("Incomplete state coverage in IPEDS directory")
     groups = defaultdict(list)
     cities = defaultdict(list)
+    campus_names = Counter(r["name"].casefold() for r in records)
     for record in records:
-        cities[(record["stateCode"],record["city"].casefold())].append(record)
+        location = campus_location(record, profiles.get(record["unitid"], {}))
+        cities[(location["stateCode"],location["city"].casefold())].append(location)
     for r in records:
         p = args.out/r["path"]
         p.parent.mkdir(parents=True,exist_ok=True)
@@ -417,8 +436,18 @@ def main():
             peers = cities[(r["stateCode"],r["city"].casefold())]
             namesake = any(peer["unitid"] != r["unitid"] and peer["name"].casefold() == r["name"].casefold()
                            for peer in peers)
-            question = editorial.get(r["unitid"], {}).get("heading")
-            output = render_profile(r, namesake, question=question)
+            guide = profiles.get(r["unitid"], {})
+            has_guide = isinstance(guide.get("sections"), dict)
+            question = guide["question"] if has_guide else editorial.get(r["unitid"], {}).get("heading")
+            location = campus_location(r, guide)
+            output = render_profile(location, namesake, guide=has_guide, question=question)
+        profile = profiles.get(r["unitid"])
+        original_guide = profile and isinstance(profile["sections"], list)
+        if original_guide and r["unitid"] not in editorial:
+            raise ValueError("Original college guides require a sourced lead answer")
+        if profile and not original_guide:
+            output = render_guide(output, r, profile, original,
+                                  namesake=campus_names[r["name"].casefold()] > 1)
         if r["unitid"] in editorial:
             note = editorial[r["unitid"]]
             if not all(isinstance(note.get(k),str) and note[k].strip()
@@ -427,21 +456,36 @@ def main():
             source = urlsplit(note["source_url"])
             if source.scheme != "https" or not source.hostname or source.username or source.password:
                 raise ValueError(f"Invalid college editorial source for {r['unitid']}")
-            anchor = ' id="campus-answer"' if '<main class="campus-profile">' in output else ""
-            section = (f'<section class="wrap"{anchor}><h2>{esc(note["heading"])}</h2>'
+            section = (f'<section class="wrap"><h2>{esc(note["heading"])}</h2>'
                        f'<p>{esc(note["text"])}</p><p>{link(note["source_url"],note["source_label"])}</p></section>')
-            output = insert_college_section(output, section, after_lede=True)
-        elif not r.get("status_review"):
+            if not original.exists() and (not profile or original_guide):
+                section = section.replace('<section class="wrap">', '<section class="wrap" id="campus-answer">', 1)
+            if original_guide:
+                for item in profile["sections"]:
+                    ref = urlsplit(item["source_url"])
+                    if ref.scheme != "https" or not ref.hostname or ref.username or ref.password:
+                        raise ValueError(f"Invalid profile citation at {route}")
+                    section += (f'<section><h2>{esc(item["heading"])}</h2><p>{esc(item["text"])}</p>'
+                                f'<p>{link(item["source_url"], item["source_label"])}</p></section>')
+                section = (f'<div class="college-advice">{section}'
+                           f'<p>Sources checked {esc(profile["checked"])}</p>'
+                           '<div class="row-actions"><a class="btn" href="/blueprint.html">Build My Shortlist</a>'
+                           '<a class="btn alt" href="/rori.html">Ask Rori</a></div></div>')
+            output = insert_college_section(output, section, after_lede=not profile or original_guide)
+        elif not profile and not r.get("status_review"):
             questions = visit_questions(r)
             if questions:
                 output = insert_college_section(output, questions)
-        peers = nearby_section(r, cities[(r["stateCode"],r["city"].casefold())])
+        local = campus_location(r, profile or {})
+        peers = nearby_section(local, cities[(local["stateCode"],local["city"].casefold())])
         if peers:
             output = insert_college_section(output, peers)
-        if not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):
+        if not profile and not original.is_file() and r["unitid"] not in editorial and not r.get("status_review"):
             output = re.sub(r'<meta\b[^>]*\bname=["\']robots["\'][^>]*>', '', output, flags=re.I)
             output = output.replace('</head>', '<meta name="robots" content="noindex,follow"></head>', 1)
         r["indexable"] = not re.search(r'<meta\b[^>]*noindex[^>]*>', output, re.I)
+        if profile:
+            verify_guide(output, r["unitid"], profile)
         p.write_text(output,encoding="utf-8")
         groups[r["state"]].append(r)
     for state,group in groups.items():
@@ -495,3 +539,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

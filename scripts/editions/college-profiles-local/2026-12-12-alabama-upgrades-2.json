@@ -1,0 +1,2499 @@
+{
+  "101602": {
+    "name": "Lurleen B Wallace Community College",
+    "route": "/colleges/alabama/lurleen-b-wallace-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "LBW credit and noncredit program directory",
+        "https://www.lbwcc.edu/programs"
+      ],
+      [
+        "LBW admission requirements by applicant type",
+        "https://www.lbwcc.edu/future-students/admissions/admission-requirements"
+      ],
+      [
+        "LBW financial aid, cost of attendance and program-cost information",
+        "https://www.lbwcc.edu/future-students/financial-aid"
+      ],
+      [
+        "LBW student housing information",
+        "https://www.lbwcc.edu/future-students/student-housing"
+      ],
+      [
+        "LBW disability accommodation process",
+        "https://www.lbwcc.edu/current-students/disability-accommodations"
+      ],
+      [
+        "LBW career exploration and employment preparation services",
+        "https://www.lbwcc.edu/current-students/career-services"
+      ],
+      [
+        "LBW transfer planning assistance",
+        "https://www.lbwcc.edu/current-students/transfer-assistance"
+      ],
+      [
+        "LBW campus-visit request information",
+        "https://www.lbwcc.edu/future-students/visit-us"
+      ]
+    ],
+    "question": "Does every LBW program run at the Andalusia campus?",
+    "answer": "No. LBW operates in Andalusia, Greenville and Opp, and its program disclosures distinguish where at least half of a program is available. Confirm the instructional location and whether required courses are in person or online before building a commute, housing or transfer plan around the Andalusia listing.",
+    "description": "Compare LBW's transfer and career programs, location-specific delivery, aid timing, housing, support and career services before choosing a Saints pathway.",
+    "sections": {
+      "path": [
+        "Should I choose a university-transfer degree or a career credential at LBW?",
+        "Begin with the destination. The Associate in Arts and Associate in Science pathways are designed for transfer, while career-technical and health programs prepare students for specific employment fields and may include selective requirements. LBW also lists concurrent-enrollment and short-term workforce options. Save the exact award and campus, then compare every course with the receiving university or the credential requirements for the job you want; a program title alone does not guarantee seamless transfer or licensure.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should I verify before treating general admission as program admission?",
+        "Use LBW's applicant-type page to complete the college application and transcript requirements that fit your situation. Then check the selected health or technical program separately because limited-enrollment programs may impose additional prerequisites, testing or deadlines. Students who may need placement testing should resolve that before registration. Ask Admissions to confirm in writing that both the college file and any separate program file are complete.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I build a realistic LBW budget?",
+        "Use the current cost-of-attendance table, then add the published program costs for the specific technical or health pathway. Books, tools, uniforms, clinical requirements, travel and living expenses can change the comparison between programs. If Pell Grant funds are needed for registration, LBW says the admission and aid files should be complete at least two weeks before registration. Compare the aid offer with billed charges rather than assuming the full cost-of-attendance budget will be paid to the college.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Is LBW a commuting-only decision?",
+        "Not necessarily. LBW publishes a student-housing option near the Andalusia campus, while many students will commute to Andalusia, Greenville or Opp. Confirm that the required sequence is offered at the location you can reach, including early labs, clinicals or evening classes. If considering housing, ask about availability, the application timeline, meal and transportation arrangements, and total semester charges before comparing it with a commute.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "How do I arrange academic or disability support?",
+        "Register accommodation needs with the Compliance Office and provide the requested documentation; accommodations are not created automatically by an application notation. Pair that process with advising and student-success services before the term starts. Ask each instructor how an approved accommodation works in laboratories, clinical settings or online courses, and use transfer assistance early if the plan ends at a four-year institution.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "What can LBW Career Services do before graduation?",
+        "The Career Coordinator supports career exploration, résumé and cover-letter development, interview preparation and industry-tour opportunities. Bring the exact credential plan and two current job postings so the conversation can identify missing licenses, experience or technical skills. Transfer students should use Career Services alongside transfer advising because the next useful step may be an internship, immediate employment or a carefully articulated bachelor's pathway.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on an LBW visit?",
+        "Ask for the campus where your required courses are actually taught and request time with the program staff or an academic advisor. Inspect the labs, equipment or clinical-preparation spaces tied to the credential, then test the trip at a realistic class time. If housing is part of the decision, request current availability and costs rather than assuming a general tour includes Saints Hall.",
+        [
+          0,
+          3,
+          7
+        ]
+      ]
+    }
+  },
+  "101648": {
+    "name": "Marion Military Institute",
+    "route": "/colleges/alabama/marion-military-institute/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "MMI academic degrees, resources and program overview",
+        "https://marionmilitary.edu/academics/"
+      ],
+      [
+        "MMI admissions requirements and required documents",
+        "https://marionmilitary.edu/admissions-requirements/"
+      ],
+      [
+        "MMI tuition, fees and additional-cost guidance",
+        "https://marionmilitary.edu/admissions/tuition-and-fees/"
+      ],
+      [
+        "MMI scholarship opportunities and selection criteria",
+        "https://marionmilitary.edu/admissions/scholarships/"
+      ],
+      [
+        "MMI 2025–26 Cadet Manual and daily operating schedule",
+        "https://marionmilitary.edu/core/uploads/2026/01/MMI-Cadet-Manual-SY2025-26v3.pdf"
+      ],
+      [
+        "MMI Academic Success Center tutoring and workshops",
+        "https://marionmilitary.edu/academics/academic-success-center/"
+      ],
+      [
+        "MMI Career Center and transfer-college planning",
+        "https://marionmilitary.edu/cadets/career-center/"
+      ],
+      [
+        "MMI campus visit information",
+        "https://marionmilitary.edu/admissions/visit-us-2/"
+      ],
+      [
+        "MMI Early Commissioning Program explanation",
+        "https://marionmilitary.edu/admissions/ecp/"
+      ]
+    ],
+    "question": "Does enrolling at Marion Military Institute automatically create an Army service obligation?",
+    "answer": "No. MMI offers civilian and military pathways, and its Early Commissioning Program page says ROTC cadets are not in the Army merely by participating; a service obligation follows from contracting. Ask Admissions and ROTC staff to identify every document that would create an obligation before signing it.",
+    "description": "Evaluate MMI's associate-degree pathways, cadet routine, civilian-versus-military commitments, complete cost, academic support and transfer planning.",
+    "sections": {
+      "path": [
+        "How do I choose between MMI's civilian and military pathways?",
+        "Start with the intended outcome after the two-year associate degree. MMI lists civilian leadership and military-preparation routes, including the Early Commissioning Program, and the academic core must still support transfer to a four-year institution. Ask for a term-by-term course map, the required cadet training attached to the chosen route, and the receiving institution's written transfer evaluation. Do not treat participation in military-style campus life as the same thing as signing a military contract.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "What belongs in a complete MMI admission file?",
+        "MMI publishes minimum academic thresholds and asks applicants for the application, identity and citizenship documentation, immunization record, transcripts and test scores. Specialized military pathways add their own medical, physical, age and academic requirements. Confirm whether you are applying only to the college or also to a military program, and obtain a checklist for both so a general admission decision is not mistaken for program eligibility.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "Why is MMI's total price more than a tuition comparison?",
+        "Build the semester budget from tuition and fees, room and board, uniforms, books, travel and pathway-specific requirements. MMI notes that costs outside the institutional bill can vary by cadet, and scholarship rules differ among institutional, band, drill-team, athletic and ROTC awards. Ask Financial Aid for a personalized breakdown after aid and identify whether an award covers tuition, housing, uniforms or another component before committing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What is the practical tradeoff of MMI's cadet routine?",
+        "The cadet manual shows a structured week with early physical training for applicable programs, accountability formations, classes, meals, military instruction and supervised activities. That structure can build habits and leadership, but it leaves less unplanned time than a conventional commuter college. Compare the published schedule with your sleep, health, study and athletic needs, and ask how weekend duties, leave, transportation and required events work for your specific pathway.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can a cadet get academic help?",
+        "The Academic Success Center provides tutoring, workshops and early-alert support in the library, including help in writing, mathematics and other core subjects. Use it before grades slip, especially because transfer and military pathways can carry GPA or progression requirements. Students needing accommodations should complete the college's documentation process and also ask how approved support applies during formations, physical training and field activities.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "How should I plan the step after MMI?",
+        "Use the Career Center to connect the associate degree with a transfer college, civilian opportunity or military path. Bring the intended bachelor's major and target institution to advising, then verify course equivalencies and scholarship deadlines in writing. ECP participants should separately map the obligation to finish a bachelor's degree and serve in the appropriate component; civilian-path students should ask how leadership training, internships and the associate degree translate to specific employers.",
+        [
+          6,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I observe during an MMI visit?",
+        "Visit on an operating day and ask to see the barracks, dining, classrooms, Academic Success Center and the facilities used by your pathway. Speak with a cadet in that route about the real weekday and weekend schedule. Ask Admissions, Financial Aid and ROTC staff separately about costs and contracts, and request copies of any document that could create a service obligation before leaving.",
+        [
+          4,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "101675": {
+    "name": "Miles College",
+    "route": "/colleges/alabama/miles-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Miles freshman and transfer application process",
+        "https://www.miles.edu/admissions-aid/how-apply"
+      ],
+      [
+        "Miles 2025–26 semester tuition, fees and expenses",
+        "https://www.miles.edu/sites/default/files/2025-06/Miles%20College%20Semester%20Tutition%2C%20Fees%20and%20Expenses%202025-2026.pdf"
+      ],
+      [
+        "Miles academic catalog and curriculum directory",
+        "https://www.miles.edu/college-catalogue"
+      ],
+      [
+        "Miles admitted-student enrollment, placement and housing steps",
+        "https://www.miles.edu/admissions-aid-how-apply/admitted-students"
+      ],
+      [
+        "Miles Abascal Student Success Center services",
+        "https://www.miles.edu/abascal-student-success-center"
+      ],
+      [
+        "Miles Student Affairs, activities and residence life",
+        "https://www.miles.edu/place-belong/student-affairs"
+      ],
+      [
+        "Miles Career Services internships, Handshake and job preparation",
+        "https://www.miles.edu/office-career-services"
+      ],
+      [
+        "Miles campus tour information",
+        "https://www.miles.edu/office-admissions-and-enrollment/tour-our-campus"
+      ],
+      [
+        "Miles scholarships and renewal requirements",
+        "https://www.miles.edu/scholarships"
+      ]
+    ],
+    "question": "Can a first-year Miles applicant apply without ACT or SAT scores?",
+    "answer": "Yes. Miles lists ACT and SAT scores as optional for freshman admission, but an applicant without scores must arrange the Accuplacer placement test, and test scores are required for institutional scholarship consideration. The admission and scholarship choices therefore need separate review.",
+    "description": "Compare Miles College majors, admission and placement steps, HBCU campus life, housing, current charges, support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I compare Miles majors beyond the program name?",
+        "Use the current catalog to trace the full curriculum, prerequisites and any fieldwork for the intended major. Miles has added interdisciplinary and online options, so confirm the delivery format and whether the credential leads to the license, graduate program or job you expect. Ask the department for a four-year sequence and compare it with Career Services opportunities before changing majors or assuming credits will apply in the same way.",
+        [
+          2,
+          6
+        ]
+      ],
+      "admission": [
+        "What must a freshman complete after submitting the Miles application?",
+        "Miles requires the application and official high school transcript; test scores are optional for admission, but students without ACT or SAT scores need placement testing. Admitted students must complete final documents, confirm enrollment, attend the orientation process and address housing and financial aid. Scholarship applicants should submit scores because the institutional scholarship page requires them. Track admission, placement and scholarship requirements as three separate checklists.",
+        [
+          0,
+          3,
+          8
+        ]
+      ],
+      "cost": [
+        "How do I compare Miles' resident and commuter price?",
+        "Use the current semester expense sheet rather than tuition alone. It separates full-time tuition from comprehensive, technology, book, insurance and other fees and shows room and meal charges for residential students. Then subtract only confirmed grants and scholarships. Ask whether each award renews automatically and note the credit-load and GPA rules; Miles' scholarship page ties renewals to continuous enrollment and specified academic standards.",
+        [
+          1,
+          8
+        ]
+      ],
+      "daily": [
+        "What changes if I live on campus?",
+        "Residence life places students near activities, dining and academic resources, while commuters must plan parking, meals and travel around their schedule. Housing is capacity-limited and the admitted-student process calls for an enrollment deposit and housing application, so do not assume admission guarantees a room. During a visit, compare the residence hall, dining route and earliest class location with the cost difference shown on the expense sheet.",
+        [
+          3,
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "What academic support is available at Miles?",
+        "The Abascal Student Success Center brings together writing support, tutoring and testing, TRIO Student Support Services, McNair preparation and Career Services. Eligible students can receive additional advising, mentoring and financial-literacy support through TRIO. Use the center in the first weeks, and ask how an academic success coach, disability accommodation or tutoring plan connects to your particular major rather than waiting for a progress warning.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I turn a Miles major into work experience?",
+        "Career Services supports career exploration, résumé and cover-letter development, mock interviews, employer events and access to Handshake for jobs and internships. Create a profile early and bring a degree audit plus current postings to an appointment. Ask the department which internships, portfolios, certifications or graduate-school prerequisites are typical for the major and whether opportunities can fit around athletics, work or campus responsibilities.",
+        [
+          6,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Miles campus tour?",
+        "Tour the academic building for your major, the Abascal Student Success Center, dining and the residence hall you could actually receive—not only public landmarks and athletic spaces. Ask Admissions how placement testing affects first-semester courses, ask Financial Aid for a net-cost worksheet, and ask a current student how advising and campus activities fit into an ordinary week. Reserve through the published tour process and confirm whether classes are in session.",
+        [
+          7,
+          4,
+          3
+        ]
+      ]
+    }
+  },
+  "101693": {
+    "name": "University of Mobile",
+    "route": "/colleges/alabama/university-of-mobile/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "University of Mobile programs and majors directory",
+        "https://umobile.edu/programs-majors/"
+      ],
+      [
+        "University of Mobile application and admitted-student checklist",
+        "https://umobile.edu/apply/"
+      ],
+      [
+        "University of Mobile 2026–27 tuition, fees, room and meal charges",
+        "https://umobile.edu/wp-content/uploads/2026/08/26-27-Tuition-and-Fees-Doc.pdf"
+      ],
+      [
+        "University of Mobile scholarships and grants",
+        "https://umobile.edu/financial-aid/scholarships-grants/"
+      ],
+      [
+        "University of Mobile residential living and meal-plan information",
+        "https://umobile.edu/residential-living/"
+      ],
+      [
+        "University of Mobile Student Success Center",
+        "https://umobile.edu/student-success-center/"
+      ],
+      [
+        "University of Mobile Career Services",
+        "https://umobile.edu/student-success-center/career-services/"
+      ],
+      [
+        "University of Mobile personalized visit information",
+        "https://umobile.edu/visit/"
+      ],
+      [
+        "University of Mobile admission and financial-aid FAQ",
+        "https://umobile.edu/more-info/"
+      ]
+    ],
+    "question": "Does the University of Mobile charge a separate out-of-state tuition rate?",
+    "answer": "No. UM's admissions FAQ says tuition is the same for in-state and out-of-state students. The actual comparison should still include the current comprehensive fee, commuter meal component or housing and meal plan, program-specific charges, travel and confirmed aid.",
+    "description": "Compare University of Mobile programs, Christ-centered campus fit, admission, 2026–27 costs, housing, support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I choose among UM's undergraduate pathways?",
+        "Filter the programs directory by credential and study area, then open the exact major rather than relying on the broad school name. Teacher preparation, nursing, arts and other professional routes can carry certification, clinical, audition or progression requirements beyond general admission. Ask for a four-year plan and identify every practicum, internship or licensure step. Because UM integrates Christian mission into campus life, also decide whether that learning environment fits your expectations.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What happens between applying and registering at UM?",
+        "Complete the appropriate undergraduate application and send the requested academic records, health records and financial-aid information. After admission, UM directs students to RamReady registration, where they make the applicable down payment, choose housing, take an ID photo and meet an academic advisor. Test scores are optional but recommended. Applicants to arts or other selective programs should confirm any separate audition, interview or program admission step.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "Which UM charges belong in a full-year comparison?",
+        "Start with the 2026–27 traditional undergraduate tuition band, comprehensive fee and orientation charge, then add the actual room and meal plan or the commuter arrangement. Include books, transportation, personal costs and any program fees. UM automatically considers completed applicants for academic awards and offers separate talent and need-based opportunities, but renewal rules vary. Use the aid offer and current fee sheet together, not a scholarship headline by itself.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How different are the residential and commuter routines?",
+        "Residential students choose among halls with different semester prices and use a class-year-dependent meal plan; full-time commuters have a meal component in the comprehensive fee. A car is permitted with valid registration and insurance, but commuters should test the drive and time between parking, dining and their earliest class. Residents should verify the room assignment, account clearance and meal-plan selection deadlines before move-in.",
+        [
+          4,
+          2,
+          8
+        ]
+      ],
+      "support": [
+        "Where should I start if I need academic direction?",
+        "The Student Success Center aligns academic planning with career goals and connects students with professional support. Begin with the academic advisor assigned through registration, then ask the center about tutoring, coaching or accommodations appropriate to the program. Students in clinical, performance or teacher-preparation pathways should clarify how approved support works in placements, auditions, laboratories and other settings outside a standard classroom.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How early should I use UM Career Services?",
+        "Use Career Services in the first year to explore calling and career direction, build a résumé and Handshake presence, and learn about employer events, internships and graduate-school preparation. The office notes that some departments require internships, practica or student teaching, so coordinate career planning with the major's sequence. Bring two job descriptions to an appointment and ask which experiences, licenses and professional contacts students usually develop before graduation.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask for in a personalized UM visit?",
+        "Request the academic area, faculty conversation and facilities tied to your intended major, not only a general campus walk. Compare a residence hall and meal plan if living on campus, or test parking and the commuter route if not. Ask Enrollment Services to separate general admission, scholarship and any program-specific requirements, and request a written net-cost estimate using the current tuition-and-fee sheet.",
+        [
+          7,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  "101709": {
+    "name": "University of Montevallo",
+    "route": "/colleges/alabama/university-of-montevallo/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "2026–27 undergraduate programs and degree plans",
+        "https://www.montevallo.edu/about-um/administration/registrars-office/program-degree-resources/undergraduate-academic-programs-and-degree-plans/"
+      ],
+      [
+        "Undergraduate admission overview and test-optional information",
+        "https://www.montevallo.edu/admissions-aid/undergraduate-admissions/"
+      ],
+      [
+        "2026–27 undergraduate tuition and fee schedule",
+        "https://www.montevallo.edu/about-um/administration/business-affairs/studentaccounts/tuition-fees/undergraduate-tuition/"
+      ],
+      [
+        "Housing and Residence Life",
+        "https://www.montevallo.edu/campus-life/housing-residence-life/"
+      ],
+      [
+        "Student services directory",
+        "https://www.montevallo.edu/campus-life/student-services/"
+      ],
+      [
+        "Career Development Center services",
+        "https://www.montevallo.edu/campus-life/student-services/career-development-center/"
+      ],
+      [
+        "Individual campus visits and access-request guidance",
+        "https://www.montevallo.edu/admissions-aid/undergraduate-admissions/campus-visits/"
+      ],
+      [
+        "Admissions guidance on scholarships, deposit and next steps",
+        "https://www.montevallo.edu/admissions-aid/undergraduate-admissions/for-guidance-counselors/"
+      ]
+    ],
+    "question": "Can a University of Montevallo visit include the academic area or residence hall that matters to me?",
+    "answer": "Ask before booking. Montevallo’s visit information describes academic-building tours, while its broader visit guidance says prospective students may be able to see a classroom or residence-hall room and speak with students or professors. Tell Admissions which major, facility, housing option and accessibility accommodation matter; the university asks for access requests at least a week ahead when possible.",
+    "description": "Compare Montevallo’s exact degree plan, test-optional admission path, 2026–27 charges, residential setting, student support and career-building options before committing.",
+    "sections": {
+      "path": [
+        "How should I compare Montevallo majors beyond the program name?",
+        "Open the current undergraduate program and degree-plan page for the exact major and catalog year, then map required sequences, electives and any concentration against your goals. Montevallo’s small public-university setting can make faculty access attractive, but fit still depends on whether the curriculum has the studios, fieldwork, practica or preparation you need. Bring the plan to an academic visit and ask which requirements are offered every term.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant verify about admission and scholarships?",
+        "Use the undergraduate-admission checklist for required records and deadlines. Montevallo says ACT or SAT scores are waived for admission and some scholarships, but applicants should not assume every award uses the same review. The guidance-counselor page identifies March 1 as the academic-scholarship admission deadline and explains that some involvement-based awards can require a résumé or interview. Confirm the rule for the year you enter before deciding whether to submit scores.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic Montevallo cost comparison?",
+        "Price the intended credit load from the current undergraduate tuition page, including the per-credit general university fee and any course-specific charges. Then add the actual housing and food selection, books, transportation and personal expenses. Ask Student Aid to separate grants and scholarships from loans and work-study, and check renewal terms. The enrollment deposit is credited to the student account but is described as nonrefundable, so understand the commitment before paying it.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What is daily life likely to feel like in Montevallo?",
+        "Residence halls are described as a short walk from classrooms, recreation, food service, administrative offices and the library, making a walkable routine plausible for residential students. That convenience is a different tradeoff from a large urban campus: test the walk from a likely hall to your major’s buildings, dining and evening activities, and separately plan transportation for work, internships, health care and trips beyond the city.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Where can I turn if I need help staying on track?",
+        "The student-services directory connects students with academic, personal, health, disability and career support. Identify the offices you may use before classes begin, including Disability Support Services when accommodations are needed, and ask how appointments, documentation and referrals work. If you are first-generation, low-income or otherwise eligible for TRIO support, verify eligibility and capacity early rather than waiting for a difficult semester.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect a Montevallo major to work before senior year?",
+        "The Career Development Center supports career exploration and points students toward campus projects, organizations, internships and extracurricular experience. In the first year, take the current degree plan and two possible job descriptions to a career appointment. Ask which employers recruit the major, what portfolio or field experience students build, and how alumni outcomes differ among concentrations. Then schedule experiential work early enough that it does not delay required courses.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Montevallo visit?",
+        "Tour the academic buildings tied to your intended program, locate the student-support and career offices, and walk between a realistic residence hall, dining and your earliest class location. Ask whether you can see a classroom, studio, lab or residence-hall room rather than relying on the general route. If anyone in your party needs an accommodation, request it at least one week ahead when possible because the university cannot guarantee late requests.",
+        [
+          3,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "101736": {
+    "name": "Northwest Shoals Community College",
+    "route": "/colleges/alabama/northwest-shoals-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "All academic and career-technical programs",
+        "https://nwscc.edu/explore-programs/all-programs/"
+      ],
+      [
+        "Admissions steps and selective-program warning",
+        "https://nwscc.edu/admissions/"
+      ],
+      [
+        "2025–26 and 2026–27 tuition and fee schedules",
+        "https://nwscc.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Two-campus catalog and institutional overview",
+        "https://catalog.nwscc.edu/"
+      ],
+      [
+        "Advising and Student Success Center",
+        "https://nwscc.edu/admissions/advising/"
+      ],
+      [
+        "Student Support Services",
+        "https://nwscc.edu/patriot-central/student-services/sss/"
+      ],
+      [
+        "Career Center",
+        "https://nwscc.edu/patriot-central/student-services/career-center/"
+      ],
+      [
+        "Student services directory",
+        "https://nwscc.edu/patriot-central/student-services/"
+      ]
+    ],
+    "question": "Does admission to Northwest Shoals automatically place me in nursing or another health program?",
+    "answer": "No. NWSCC explicitly says college admission is not the same as admission to selective health programs, including Nursing, Practical Nursing, Emergency Medical Services, Medical Assisting Technology, Radiology and Sonography. Complete general admission, then follow the separate program’s prerequisites, application, testing and deadline instructions.",
+    "description": "Compare NWSCC’s Shoals and Phil Campbell locations, transfer and workforce programs, selective admissions, current charges, advising and career support.",
+    "sections": {
+      "path": [
+        "Should I choose a transfer path or a career-technical program at NWSCC?",
+        "Start with the all-programs list and open the exact credential, not just the subject label. Transfer students should map every course to the intended bachelor’s program before registration; career-technical students should verify the award level, campus, equipment expectations and any license or certification steps. NWSCC also lists FAME and health programs whose schedules and selection rules can differ from a general associate pathway.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "What can delay my start after the general application?",
+        "Follow the admissions sequence through identity and residency documentation, official transcripts, placement or advising requirements, financial-aid steps and registration. Acceptance to the college does not guarantee a seat in selective health programs. If your goal is nursing, EMS, medical assisting, radiology or sonography, obtain that program’s separate checklist and deadline before choosing prerequisite courses, and keep copies of every submitted item.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I calculate a term at Northwest Shoals?",
+        "Use the current 2025–26 or 2026–27 schedule for your entry term and multiply the applicable tuition and fees by the planned credits, then add program, books, supplies and travel. Online and hybrid courses use equivalent tuition and fees, but remote students may incur proctoring equipment or site charges. Residents of out-of-state counties within 50 miles of either campus may qualify for the in-state rate; confirm eligibility in writing before budgeting.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Why does campus location matter at NWSCC?",
+        "NWSCC operates the Shoals campus in Colbert County and the Phil Campbell campus in Franklin County. Confirm where every required class, lab and student service is actually delivered, especially if your schedule mixes general education with a technical program. Build a weekly travel plan before registering; a lower tuition figure can be offset by long drives, missed work time or a sequence offered at a different campus.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "What help is available if I need structure beyond ordinary advising?",
+        "Begin with the Advising or Student Success Center, which helps students understand policies and connect with campus resources. Eligible students can apply separately to Student Support Services for tutoring, academic advising, transfer help, financial-aid planning, career planning and possible grant aid. Because SSS participation requires a complete application and space is not automatic, ask about eligibility and availability early.",
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How do I turn an NWSCC credential into a job or transfer?",
+        "Use the Career Center before the final term to explore strengths, prepare application materials and identify employment or job-shadowing opportunities. Bring the exact program plan and ask which employers, licenses, clinical requirements or technical competencies align with it. Transfer students should use advising to protect course applicability, while workforce students should ask employers whether they prefer the certificate, short certificate or associate credential.",
+        [
+          0,
+          4,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I check before enrolling at either NWSCC campus?",
+        "Visit the campus that will deliver your core program and, if the schedule may cross locations, inspect both. Locate Admissions, advising, financial aid, the Career Center and the program’s laboratories or shops. Ask for a sample first-term schedule and which services require travel to the other campus. For a selective health program, use the visit to confirm the separate application timeline and clinical travel expectations.",
+        [
+          1,
+          3,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101879": {
+    "name": "University of North Alabama",
+    "route": "/colleges/alabama/university-of-north-alabama/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate admissions and application resources",
+        "https://www.una.edu/admissions/index.html"
+      ],
+      [
+        "Tuition, fees, housing and meal-plan charges",
+        "https://www.una.edu/tuition/tuition-and-fees/index.html"
+      ],
+      [
+        "Costs, expenses and monthly payment plan",
+        "https://www.una.edu/admissions/costs-expenses.html"
+      ],
+      [
+        "Housing application and accommodation process",
+        "https://www.una.edu/housing/apply-for-housing/housing-application.html"
+      ],
+      [
+        "Student success, tutoring, advising, wellness and career resources",
+        "https://www.una.edu/student-success/"
+      ],
+      [
+        "Current student handbook and CARE/support directory",
+        "https://www.una.edu/student-handbook/current.html"
+      ],
+      [
+        "Campus tours, Preview Day and admitted-student events",
+        "https://www.una.edu/visit/"
+      ],
+      [
+        "Freshman scholarships and Honors/PMA information",
+        "https://www.una.edu/admissions/new-freshmen/scholarships.html"
+      ]
+    ],
+    "question": "Is a standard UNA campus tour the same as Preview Day or Admitted Student Day?",
+    "answer": "No. UNA’s regular visit includes an admissions presentation and walking tour, while Preview Day adds academic and department exploration and Admitted Student Day is designed for accepted students with college-specific activities and optional sessions. Choose the format that answers your decision, and ask separately about a residence-hall view.",
+    "description": "Compare UNA’s academic fit, admission and scholarship steps, itemized charges, Florence housing, student-success resources and visit formats.",
+    "sections": {
+      "path": [
+        "How should I test whether a UNA program fits my goal?",
+        "Start from the current academic-program information linked through Admissions and the university’s consumer-information resources, then obtain the exact degree plan for your entry year. Compare required courses, concentration choices, experiential work and any licensure sequence. Ask the department when upper-level requirements are offered and whether internships, clinicals or performances affect transportation and work schedules before treating the major title as enough.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should I complete after submitting a UNA application?",
+        "Use the MyUNA account to track missing materials and the admission decision, then review scholarship and housing deadlines rather than waiting for a general acceptance notice. UNA states that applicants are not required to submit a standardized test score for admission, but scholarship reviews can have their own criteria. Compare awards by renewable value and conditions, and complete housing or exemption steps on the university’s timeline.",
+        [
+          0,
+          7
+        ]
+      ],
+      "cost": [
+        "Why is the published tuition line not my full UNA price?",
+        "The Student Accounts schedule separates tuition by enrollment and delivery and lists program, course, housing, meal and one-time charges. Build a term-specific worksheet from your actual credits and major, then add books, transportation and personal costs. Compare grants and renewable scholarships separately from loans. UNA also describes a monthly payment plan; verify its service fee and due dates before using it to solve a cash-flow gap.",
+        [
+          1,
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What should I clarify about living on campus?",
+        "UNA’s housing application controls room selection and requires a cancellation form if plans change. First-time full-time freshmen may be subject to a residence requirement, so read the current contract and exemption process rather than assuming commuting is allowed. If accommodations are needed, work through Disability Support Services as directed. Compare each hall’s location, meal arrangement and contract length with your class and work routine.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I get help if academic or personal issues start affecting progress?",
+        "UNA’s Student Success hub brings together tutoring, advising, career counseling and wellness resources. The student handbook also identifies counseling, academic success, housing, police, conduct and disability-support representatives in the CARE structure. Contact the relevant office early, learn appointment and documentation rules, and ask whether TRIO Student Support Services fits your eligibility if you are first-generation, low-income or have a documented disability.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I make career preparation part of the degree?",
+        "The Career Center supports students and alumni from major choice through internships, jobs and career changes. Start before junior year with the exact degree plan, a draft résumé and examples of roles you might pursue. Ask which employers recruit in Florence and beyond, what experiences distinguish candidates in the major, and whether an internship, portfolio, clinical or certification should be scheduled before the final year.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "Which UNA visit should I choose?",
+        "Use a regular tour for the admissions overview and campus walk, Preview Day to compare academic colleges and programs, or Admitted Student Day for a deeper accepted-student experience with college activities and support drop-ins. Confirm whether your date includes housing, then walk from a likely residence hall or parking area to the buildings for your major. Ask about accessibility and guest parking before arrival.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "101897": {
+    "name": "Northeast Alabama Community College",
+    "route": "/colleges/alabama/northeast-alabama-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Admissions requirements and open-door policy",
+        "https://www.nacc.edu/admission-financial-aid/admissions"
+      ],
+      [
+        "Admission-requirement timing and applicant categories",
+        "https://catalog.nacc.edu/admission-requirements"
+      ],
+      [
+        "Fees, cost and tuition policies",
+        "https://catalog.nacc.edu/fees-cost-and-tuition"
+      ],
+      [
+        "Financial aid programs and disbursement information",
+        "https://www.nacc.edu/admission-financial-aid/financial-aid"
+      ],
+      [
+        "Academic advising and orientation",
+        "https://catalog.nacc.edu/academic-advising"
+      ],
+      [
+        "Center for College Success tutoring and academic support",
+        "https://catalog.nacc.edu/center-for-college-success"
+      ],
+      [
+        "College and Career Planning Center",
+        "https://catalog.nacc.edu/college-and-career-planning-center"
+      ],
+      [
+        "Campus buildings, program locations and student-service offices",
+        "https://catalog.nacc.edu/campus"
+      ]
+    ],
+    "question": "Can NACC help me plan a transfer instead of leaving me to choose courses alone?",
+    "answer": "Yes. NACC’s College and Career Planning Center provides one-on-one transfer advising on institutions, majors, articulation and scholarship steps. Students planning to transfer to an Alabama public university should also obtain the applicable Alabama Transfers guide and review it with an advisor before registration.",
+    "description": "Compare NACC’s career and transfer routes, open-door admission, term costs, advising, tutoring and campus program locations before registering.",
+    "sections": {
+      "path": [
+        "How do I choose between a transfer and workforce credential at NACC?",
+        "Identify the exact degree or certificate and work backward from the destination. Transfer students should use Alabama Transfers and the College and Career Planning Center to map courses to a specific university and major. Career-technical and health students should ask which credential, clinical or certification steps employers require. Do not assume that every course in a broad program label applies to your intended next institution or occupation.",
+        [
+          6,
+          7
+        ]
+      ],
+      "admission": [
+        "What does NACC’s open-door admission policy mean in practice?",
+        "NACC says first-time degree admission is open to applicants with an Alabama high school diploma or equivalent and the documentation required by state policy. You still need a complete file, and the catalog recommends completing requirements at least two weeks before the term. Returning students absent for a year must update their application and submit transcripts for later college work. Selective programs may add separate requirements.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I build a complete NACC budget?",
+        "Use the current catalog’s tuition and fee policy for the planned credits, then add course or program fees, books, tools, commuting and testing or licensing expenses. Submit the FAFSA and ask Financial Aid which grants, work-study, scholarships or loans are actually in the award. Aid refunds are not upfront spending money; NACC explains that remaining funds are released after aid posts, so plan for early-term costs and verify dates.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a commuter check before the first day?",
+        "Use the campus map to locate the building for each class and the offices you may need. The campus directory places Financial Aid and the College and Career Planning Center in Wallace Administration, while health-related programs are housed in the Health Education/Workforce Technology Building. Time the drive and parking for your earliest class, and check whether any clinical, workforce or evening component meets away from the main classroom route.",
+        [
+          7
+        ]
+      ],
+      "support": [
+        "Where can I find academic help beyond my assigned advisor?",
+        "New students attend orientation and receive an advisor familiar with the stated program. The Center for College Success serves all NACC students with skill building, advising and on-campus or online tutoring. Use both: ask the program advisor to protect the degree sequence, and use the center when a course, study routine or college process becomes difficult. Request disability accommodations through the designated admissions service before they are needed.",
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Who can help connect my NACC coursework to a career or transfer?",
+        "The College and Career Planning Center serves current, dual-enrollment and adult-education students, displaced workers, former students and community residents. It provides career planning as well as one-on-one transfer advising. Bring an intended job or university program, the current NACC plan and any prior credit. Ask the advisor to identify transferable courses, scholarship steps, employer expectations and the next deadline you must meet.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a NACC campus visit?",
+        "Locate the academic building for the intended program, the advisor, Center for College Success, Financial Aid and College and Career Planning Center. If you are considering health or technical training, ask to see the relevant lab and confirm any off-campus clinical or work-based learning. Request a sample first-term schedule, then compare it with commute and employment obligations before registering.",
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "101912": {
+    "name": "Oakwood University",
+    "route": "/colleges/alabama/oakwood-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate degree inventory",
+        "https://catalog.oakwood.edu/undergraduate-degrees"
+      ],
+      [
+        "Undergraduate admission requirements",
+        "https://catalog.oakwood.edu/admission-of-new-undergraduate-students"
+      ],
+      [
+        "2025–27 tuition, fees and other expenses",
+        "https://catalog.oakwood.edu/tuition-fees-and-other-expenses"
+      ],
+      [
+        "Residential housing and meal-plan policy",
+        "https://catalog.oakwood.edu/residential-housing"
+      ],
+      [
+        "Center for Student Success services",
+        "https://catalog.oakwood.edu/center-for-student-success"
+      ],
+      [
+        "Disability Support Services process",
+        "https://oakwood.edu/life-at-oakwood/disability-support-services/"
+      ],
+      [
+        "Career Services and appointment resources",
+        "https://oakwood.edu/life-at-oakwood/career-services/"
+      ],
+      [
+        "Oakwood LIVE 2026 visit program",
+        "https://apply.oakwood.edu/portal/oul_2026"
+      ]
+    ],
+    "question": "Does living in an Oakwood residence hall mean I also need a meal plan?",
+    "answer": "Yes. Oakwood describes itself as a residential campus and says residence-hall students must participate in one of its meal programs, except eligible residents in non-traditional housing who may opt out. Compare the residence category and meal-plan requirement together before estimating your bill.",
+    "description": "Compare Oakwood’s degree paths, admission documents, residential expectations, support resources and career preparation before committing to this Huntsville campus.",
+    "sections": {
+      "path": [
+        "How should I narrow Oakwood’s degree choices to a workable academic plan?",
+        "Start with the official degree inventory, which separates programs across areas such as arts and sciences, business, education, nursing, religion and social work and identifies the actual credential attached to each path. Shortlist two programs, then compare their required courses and any professional sequence rather than choosing from the major title alone. Ask the department when fieldwork, clinical work, student teaching or another sequenced experience begins and whether changing majors would add terms.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant prepare beyond the online application?",
+        "Oakwood’s catalog calls for the application and fee, final official high-school or equivalent records and ACT or SAT results for students entering for the first time. The university says test results support placement, scholarships and advising, and its regular-status standards list a 17 ACT composite or 920 SAT total for placement into courses counted toward graduation. Applicants who do not meet regular criteria may face additional essay, reference and probation requirements, so ask Admissions to confirm your status in writing before planning registration.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in an Oakwood cost comparison besides tuition?",
+        "Use the current 2025–27 schedule of charges rather than an older summary. The catalog lists tuition by credit hour and separate matriculation and technology charges, then identifies possible books, health insurance, testing, registration and graduation expenses. Housing and meal costs depend on the selected arrangement. Build a term estimate from the intended credit load, actual residence and meal option, aid offer and personal travel costs; do not treat the published tuition line as the full price.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily-life rule matters most if I expect a residential college experience?",
+        "Oakwood identifies itself as a residential campus, and residence-hall students normally participate in a meal program. Confirm which housing category applies to you, what the room and meal contract covers and whether you qualify for any off-campus or non-traditional exception before signing. During a visit, walk from the likely residence to the academic building, dining location, worship spaces and student services at the hours you would actually use them.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Where can I go for academic help or disability accommodations?",
+        "The Center for Student Success, located on the second floor of Cunningham Hall, supports learning and degree completion for Oakwood students. Disability Support Services uses a student-initiated process: submit the registration form and documentation, complete an interview, then use the approved accommodation letter with professors. Start that process before classes rather than waiting for an exam or assignment, and ask the Success Center which tutoring, advising or transition support best fits your first schedule.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect an Oakwood major to internships and employment?",
+        "Career Services offers individual help with self-assessment, resumes, mock interviews, job-search strategy and career counseling, plus internship information, workshops and on-campus recruiting. Bring the degree plan and two job descriptions to an early appointment. Ask which experiences employers in that field expect, when students usually pursue them and whether the program leads to a license or certification that requires steps beyond graduation.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during an Oakwood visit?",
+        "Use a campus visit to test the complete academic and residential routine, not just the main walk. Oakwood LIVE’s published format includes campus tours, department showcases, enrollment workshops, residence-hall hosting, worship, music and student activities, showing the kinds of questions a serious visit can cover. Request time with the department for your intended major, see the residence and dining option you would price, locate Cunningham Hall support offices and ask how Oakwood’s Adventist identity shapes the weekly student schedule.",
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "101994": {
+    "name": "Reid State Technical College",
+    "route": "/colleges/alabama/reid-state-technical-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current program inventory",
+        "https://www.reidstate.edu/programs"
+      ],
+      [
+        "Application and admission requirements",
+        "https://www.reidstate.edu/apply"
+      ],
+      [
+        "Fall 2026 tuition and fee schedule",
+        "https://www.reidstate.edu/tuitionandfees"
+      ],
+      [
+        "Financial aid process and federal-loan participation",
+        "https://www.reidstate.edu/financialaid"
+      ],
+      [
+        "Counseling, academic and career-planning services",
+        "https://www.reidstate.edu/servicesprovided"
+      ],
+      [
+        "Disability Support Services",
+        "https://www.reidstate.edu/disabilitysupportservice"
+      ],
+      [
+        "Current campus and training locations",
+        "https://www.reidstate.edu/sys/content/blogpost/6c6e6a326d1247079f2b119ef1643d71"
+      ],
+      [
+        "Professional-licensure disclosures",
+        "https://www.reidstate.edu/professionallicensuredisclosure"
+      ]
+    ],
+    "question": "Can I use federal student loans at Reid State?",
+    "answer": "No. Reid State’s financial-aid page says the college does not participate in the federal student loan program. File the FAFSA with school code 005692 to be considered for aid it does administer, then compare the award and remaining balance without assuming a federal loan will fill the gap.",
+    "description": "Evaluate Reid State’s transfer and technical credentials, campus locations, aid limits and career preparation before selecting an Evergreen-area training plan.",
+    "sections": {
+      "path": [
+        "Should I choose a transfer degree or a career-technical credential at Reid State?",
+        "Use the official program inventory to separate the Associate of Science general-studies transfer route from applied options such as practical nursing, industrial electricity and electronics, welding and shorter workforce credentials. Then open the exact curriculum and ask which courses transfer, which prepare for a license or industry credential and which are offered at your location and term. A short certificate, long certificate and degree in a similar field can lead to different time and employment outcomes.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What must I complete before I can register for an associate-degree path?",
+        "Reid State describes an open-door admission policy, but applicants still need a valid email account, an application dashboard and official high-school and every prior college transcript. For courses leading to an associate degree, the college requires a high-school diploma or GED; applicants without one should contact Admissions for their available route. Monitor the application checklist, then confirm placement, orientation and advisor steps before assuming acceptance alone makes a schedule final.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I build a realistic Reid State budget?",
+        "Start with the Fall 2026 tuition and fee schedule and multiply the resident or nonresident rate by the actual registered credits, then add course, laboratory, testing, tools, uniforms, books and transportation costs tied to the chosen program. File the FAFSA using Reid State code 005692, but remember that the college says it does not participate in federal student loans. Ask Financial Aid for the confirmed grant, scholarship and work-study amount and the payment deadline before registering.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Why does the exact training location matter at Reid State?",
+        "Reid State serves students through its Evergreen main campus and additional locations that include practical-nursing and adult-education activity in Georgiana and truck-driving training in Monroeville. Program availability, lab time and commuting can therefore differ even when two options appear under the same college. Verify the building and city for every course in the planned term, then test the trip at the time of the earliest class or clinical shift.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "What help is available if academics, finances or access needs threaten progress?",
+        "The college’s counseling office offers academic, personal and career counseling, including help with program choice, study habits and test anxiety. Its services page also directs students with financial problems to Financial Aid, while Disability Support Services handles access needs. Meet the counselor before dropping a course, and begin any accommodation process early enough for documentation and classroom arrangements to be in place.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I test whether a Reid State credential matches local work?",
+        "Reid State provides Lightcast Digital Career Coach for career and education planning and offers counseling around program and employment choices. Compare the curriculum with current job postings, then ask faculty which credentials, clinical hours, tools or portfolio evidence employers expect. For regulated occupations, use the college’s professional-licensure disclosure and confirm the requirements in the state where you expect to work rather than assuming a program automatically qualifies everywhere.",
+        [
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I inspect before enrolling in a hands-on program?",
+        "Arrange a visit to the specific site where your program is taught. Ask to see the laboratory, shop, clinical-simulation or vehicle-training environment; confirm the weekly schedule, required equipment and safety expectations; and locate advising, financial aid and disability support. Because Reid State operates beyond the Evergreen main campus, verify whether any course, clinical placement or training block requires travel to Georgiana, Monroeville or another partner location.",
+        [
+          0,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "102030": {
+    "name": "Bishop State Community College",
+    "route": "/colleges/alabama/bishop-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Programs of study",
+        "https://www.bishop.edu/programs"
+      ],
+      [
+        "General admission and residency requirements",
+        "https://www.bishop.edu/new-students/admissions-requirements"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.bishop.edu/financial-affairs/tuition-fees"
+      ],
+      [
+        "Office of Financial Aid",
+        "https://www.bishop.edu/financial-affairs/office-of-financial-aid/"
+      ],
+      [
+        "Academic Advising Center",
+        "https://www.bishop.edu/student-services/academic-advising-center"
+      ],
+      [
+        "Student support and TRIO services",
+        "https://www.bishop.edu/student-services/student-support"
+      ],
+      [
+        "Transfer and career counseling",
+        "https://www.bishop.edu/student-services/transfer-and-career-counseling"
+      ],
+      [
+        "ADA accommodations",
+        "https://www.bishop.edu/student-services/ada-accommodations"
+      ],
+      [
+        "Individual and group campus tours",
+        "https://www.bishop.edu/new-students/campus-tour"
+      ]
+    ],
+    "question": "Does Bishop State’s downtown campus have dining available during a tour?",
+    "answer": "Do not assume it does. Bishop State’s tour page specifically warns that dining options are not available on the downtown campus or instructional sites. Plan food and transportation separately, and use the visit to confirm where your intended program’s classes and student services are located.",
+    "description": "Compare Bishop State’s transfer, health and technical programs, residency-based tuition, multi-site routine and student support before building a Mobile-area plan.",
+    "sections": {
+      "path": [
+        "Which Bishop State route fits my next step?",
+        "Begin by separating academic-transfer programs from Health Sciences, Career and Technical Education, Workforce Development and Adult Education. Open the exact program page and identify the award, course sequence, campus location and any separate admission or clinical requirements. If transfer is the goal, bring the intended four-year degree to advising and get a course-by-course plan; if employment is the goal, ask which license, certification or portfolio the credential prepares you to pursue.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "What does a first-time student need before registration?",
+        "Bishop State requires the admission application, high-school transcript or GED and any supplemental documents. First-time college students must complete new-student orientation and take ORI 105, Orientation and Student Success. Specialized programs such as nursing or Physical Therapist Assistant can impose their own requirements, so general college admission is not the same as admission to every competitive or clinical program.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why should I confirm residency before comparing Bishop State costs?",
+        "Tuition classification depends on Alabama residency rules and documented exceptions, and out-of-state students who do not qualify for an exception are charged a higher rate. Bishop State also identifies neighboring counties in Florida and Mississippi whose residents may qualify for in-state tuition under the published policy. Ask the college to confirm your classification, then combine the official tuition-and-fee schedule with program charges, books, supplies, transportation and the actual aid award.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should I plan for classes across Bishop State locations?",
+        "Do not assume every program and service sits on the downtown campus. Confirm the campus or instructional site for each course, laboratory and support appointment before registering, and test the travel time between locations if a schedule uses more than one. The college’s own tour guidance notes that dining is not available at the downtown campus or instructional sites, so commuting students should also plan meals around class and lab blocks.",
+        [
+          0,
+          8
+        ]
+      ],
+      "support": [
+        "Where can I get help building and staying on an academic plan?",
+        "The Academic Advising Center helps with goals, campus engagement and course planning. Student-support resources include TRIO for eligible students, while ADA Accommodations coordinates reasonable access for qualified students with disabilities. Meet advising before registration, ask whether you qualify for TRIO and begin the accommodation process before classes so documentation and instructor communication are not delayed.",
+        [
+          4,
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect a Bishop State credential to transfer or work?",
+        "Use transfer and career counseling before the final semester. For a transfer path, bring the target university and major and ask which Bishop State courses apply there. For a technical or health path, bring current local job postings and ask what employers expect beyond the award, including licensure, certification, clinical experience or a portfolio. The college also links students to a Career Coach resource for exploring occupations and training matches.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on a Bishop State tour?",
+        "Schedule an individual tour or follow the published group-tour process; Bishop State asks for group requests at least three weeks ahead and normally holds them Tuesday and Thursday mornings. Tell Recruitment your intended program so the visit reaches the correct campus and instructional space. See the lab or classroom, locate advising and financial aid, ask about parking and transit and plan meals separately because downtown and instructional sites do not provide dining.",
+        [
+          0,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "102049": {
+    "name": "Samford University",
+    "route": "/colleges/alabama/samford-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Undergraduate majors and accelerated programs",
+        "https://www.samford.edu/programs/undergraduate/majors"
+      ],
+      [
+        "2026–27 undergraduate application options",
+        "https://www.samford.edu/admission/undergraduate/apply-options"
+      ],
+      [
+        "2026–27 anticipated tuition, fees, housing and meal costs",
+        "https://www.samford.edu/admission/tuition-and-fees"
+      ],
+      [
+        "Admission, scholarship, housing and campus-life FAQs",
+        "https://www.samford.edu/admission/faqs"
+      ],
+      [
+        "Residence Life information for new students",
+        "https://www.samford.edu/residence-life/new-students"
+      ],
+      [
+        "Academic and student-support resources",
+        "https://www.samford.edu/departments/academic-affairs/default"
+      ],
+      [
+        "Disability Resources for prospective students",
+        "https://www.samford.edu/departments/disability-resources/prospective-students-and-families"
+      ],
+      [
+        "Career Development Center services",
+        "https://www.samford.edu/departments/career-development-center/"
+      ],
+      [
+        "Daily campus visit options and logistics",
+        "https://www.samford.edu/admission/visit"
+      ]
+    ],
+    "question": "May an unmarried Samford undergraduate under 21 live off campus?",
+    "answer": "Samford says unmarried undergraduates under age 21 are required to live in university housing unless they live at home with a family member. Confirm your own eligibility and any exception with Residence Life before signing an off-campus lease or building a commuting budget.",
+    "description": "Evaluate Samford’s major and accelerated pathways, holistic admission, residential expectations, Birmingham access and career support before choosing this Homewood campus.",
+    "sections": {
+      "path": [
+        "How should I compare Samford’s standard and accelerated programs?",
+        "Use the undergraduate program finder to distinguish a conventional bachelor’s major from an accelerated bachelor’s-to-graduate pathway. Options span arts and sciences, business, education, health, nursing, pharmacy preparation and the arts, but an accelerated label can change prerequisites and sequencing. Ask the department for a term-by-term map, the point at which progression becomes competitive and what happens if you return to the standard bachelor’s route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "How will Samford evaluate a 2026–27 first-year application?",
+        "Samford describes holistic review that considers academic preparation and potential, personal integrity, leadership, extracurricular and community involvement and likely use of university opportunities. The 2026–27 cycle offers a test-optional evaluation route, so decide whether a score strengthens the record instead of assuming it is always required. Compare Early Action and rolling options, submit every required item and track the separate scholarship deadlines rather than treating the application date as the only deadline.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "What is included in Samford’s published undergraduate cost?",
+        "The 2026–27 anticipated direct-cost page prices full-time undergraduate tuition for 12–18 credits, university fees, a specified double-occupancy residence option and a meal plan. Different halls, single rooms, more than 18 credits, books, travel and personal expenses can change the total. Run the net-price calculator and compare the final grant and scholarship offer, then price the exact housing and meal assignment before accepting.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What residential expectations could shape my daily Samford routine?",
+        "Unmarried undergraduates under 21 generally live in university housing unless they live at home with a family member, and entering first-year residents have a defined meal-plan expectation. The University Center brings together dining, the HUB, bookstore, post office, Career Development Center and student-life offices. During a weekday visit, walk from a likely first-year hall to your academic school and the University Center, then test access to Homewood and Birmingham around the class schedule.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I turn if I need academic, personal or disability-related help?",
+        "Samford’s academic-affairs resources connect students with the Academic Success Center, counseling, Disability Resources, Residence Life, Public Safety, spiritual life and the CARE Team for students of concern. Prospective students with disabilities should contact Disability Resources to understand the transition from high-school accommodations and the university’s documentation process. Begin those conversations after admission but before housing and course deadlines, especially when an accommodation affects room assignment or access.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "When should I begin using Samford’s Career Development Center?",
+        "Use it early, including before the major is final. The center recommends major-choice counseling, department conversations, career-related experience through internships, campus groups, volunteer work or summer jobs and regular use of Hire Samford. Bring two possible majors and sample job descriptions to the first meeting, then build a semester-by-semester plan for experience, networking, application materials and any graduate or licensure requirements.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "How can I turn a Samford tour into a real fit test?",
+        "A standard visit combines an information session with a student-led walking and golf-cart tour. Juniors and seniors may request a class visit or faculty appointment, but Samford asks for advance notice for special arrangements. Visit while classes are in session, request the school tied to your intended major, see a first-year residence and dining option, locate the Career Development Center and ask students how faith, service and Birmingham-area opportunities show up in an ordinary week.",
+        [
+          0,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "102058": {
+    "name": "Selma University",
+    "route": "/colleges/alabama/selma-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Degree programs and program-specific course information",
+        "https://www.selmau.edu/degree-programs"
+      ],
+      [
+        "Undergraduate admissions process and transcript requirements",
+        "https://www.selmau.edu/admissions"
+      ],
+      [
+        "Published tuition and fee guidance",
+        "https://www.selmau.edu/tuition-and-fees"
+      ],
+      [
+        "Current financial-aid participation notice and student financial services",
+        "https://www.selmau.edu/copy-of-financial-aid"
+      ],
+      [
+        "Institutional and outside scholarship information",
+        "https://www.selmau.edu/scholarships"
+      ],
+      [
+        "Student Affairs, student government and student services",
+        "https://www.selmau.edu/student-affairs"
+      ],
+      [
+        "Campus directory, including residence life and academic contacts",
+        "https://www.selmau.edu/campus-directory"
+      ],
+      [
+        "University contact information",
+        "https://www.selmau.edu/contact-us"
+      ]
+    ],
+    "question": "Can a Selma University student currently use federal financial aid?",
+    "answer": "Selma University's current financial-aid page says the university is not eligible to participate in the Federal Financial Aid Program. Do not build a payment plan around Pell Grants or federal loans unless the university gives you updated written confirmation. Ask Student Financial Services for the exact grants, scholarships, private options and payment deadlines available for your program and start term.",
+    "description": "Compare Selma University's faith-centered degree paths, current aid limitation, campus support and questions to resolve before committing to a program.",
+    "sections": {
+      "path": [
+        "Which Selma University credential best matches my next step?",
+        "Begin with the exact program list rather than the broad subject label. Selma publishes religion credentials from a certificate through master's study, business bachelor's and master's options, an associate health-science path in patient care technology, and a biology bachelor's with listed concentrations. Compare the courses, credential level and any certification component with the job or graduate program you want. Ask Academic Affairs for a term-by-term map and whether every required course will run in your intended format and sequence.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should I send before expecting an admission decision?",
+        "Complete the university application and arrange for official prior-school records to arrive. Selma specifically tells applicants who attended college to send academic and financial-aid transcripts from each college. Because different credentials can have different preparation needs, ask Admissions in writing whether your selected program requires additional documents, placement work or prior coursework and when your file will be considered complete.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I build a realistic Selma University budget while federal aid is unavailable?",
+        "Use the published tuition-and-fee page as a starting point, then request a written, program-specific account estimate that includes tuition, institutional and course charges, books, housing if applicable and the payment calendar. The university says rates may change and its current aid page says it is not eligible for the federal program. Review institutional scholarship terms and outside opportunities, but treat an award as available only after you receive a written offer showing the amount and renewal conditions.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What living arrangement should I verify before enrolling?",
+        "The campus directory identifies a Residence Life Coordinator, but a directory listing does not establish room availability, pricing or eligibility. Ask Residence Life for the current housing agreement, room and meal charges, move-in calendar, break policy and transportation expectations. If you plan to commute, test the trip to the buildings used by your program and ask whether required classes or campus commitments extend into evenings or weekends.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I confirm the academic and personal support I will actually use?",
+        "Start with Student Affairs and the academic contact for your program. Ask for named contacts and current hours for advising, tutoring, accessibility accommodations, counseling, technology help and student activities rather than assuming each service is offered in the same way every term. Student Affairs also presents student government and cohort leadership, which can help you ask current students how academic, faith and community expectations fit together in daily campus life.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether the credential leads toward my intended work?",
+        "Bring two real job postings or a graduate-school prerequisite list to the program chair and compare each requirement with the published curriculum. For patient care technology and its certifications, ask which clinical, exam and employer requirements are included. For religion, business and biology, ask which internships, ministry placements, research, portfolios or capstones students complete and where recent graduates have continued. Request specifics tied to your exact credential, not a general promise about career preparation.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I resolve during a Selma University visit?",
+        "Arrange the visit through Admissions or the university contact channel and ask to meet a faculty member in your intended program, Student Financial Services and Residence Life if housing matters. See the classrooms or laboratories used by that credential, request the current course rotation and written account estimate, and ask how students reach advising and support. Before leaving, confirm the source and due date for every amount you would need to pay without federal aid.",
+        [
+          1,
+          2,
+          3,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "102067": {
+    "name": "Shelton State Community College",
+    "route": "/colleges/alabama/shelton-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Academic transfer programs and degree planning",
+        "https://www.sheltonstate.edu/instruction-workforce-development/academic-programs/"
+      ],
+      [
+        "Technical programs and employer-linked training options",
+        "https://www.sheltonstate.edu/instruction-workforce-development/technical-programs/"
+      ],
+      [
+        "Health Services programs and required information sessions",
+        "https://www.sheltonstate.edu/instruction-workforce-development/health-services-programs/"
+      ],
+      [
+        "First-time admission and official transcript requirements",
+        "https://www.sheltonstate.edu/admissions-financial-aid/becoming-a-student/admissions-information/"
+      ],
+      [
+        "Tuition, required fees and refund guidance",
+        "https://www.sheltonstate.edu/admissions-financial-aid/tuition/"
+      ],
+      [
+        "Individual advising and program planning",
+        "https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/advising/"
+      ],
+      [
+        "Free tutoring, computer access and online tutoring",
+        "https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/tutoring/"
+      ],
+      [
+        "Disability Services and accommodation timing",
+        "https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/disability-services/"
+      ],
+      [
+        "Career exploration, job-search preparation and employer connections",
+        "https://www.sheltonstate.edu/instruction-workforce-development/instruction-services-resources/career-services/"
+      ],
+      [
+        "Individual campus tours",
+        "https://www.sheltonstate.edu/admissions-financial-aid/recruiting-and-outreach/visit-us/"
+      ],
+      [
+        "Instructional locations",
+        "https://www.sheltonstate.edu/about-us/instructional-locations/"
+      ]
+    ],
+    "question": "Should I apply to a Shelton State health program as soon as I am admitted to the college?",
+    "answer": "College admission and selective health-program admission are separate decisions. Shelton State says prospective applicants to its Health Services programs must attend a program information session within one year before applying. Confirm the session, prerequisite, testing and application deadlines for your exact program before arranging your general-education schedule.",
+    "description": "Plan a Shelton State transfer, technical or health-services route with the right admission steps, campus, costs and career preparation.",
+    "sections": {
+      "path": [
+        "Am I choosing a transfer degree, technical credential or selective health route?",
+        "Use the intended destination to choose the path. Shelton State directs students planning to transfer or complete general studies toward its Associate in Arts or Associate in Science plans. Technical programs are designed for workforce entry and include employer-connected options, while health programs have their own competitive steps. Ask an advisor to identify the exact award, campus, course sequence and whether credits are intended for transfer, direct employment or both.",
+        [
+          0,
+          1,
+          2,
+          5
+        ]
+      ],
+      "admission": [
+        "What must a first-time student complete beyond the online application?",
+        "Shelton State tells first-time students to have an official high-school transcript showing the graduation date sent directly to Enrollment Services after graduation; applicants without a diploma or GED are not eligible for credit courses. Then separate general college admission from program admission. Health applicants should complete the required information session and verify prerequisites and deadlines, while technical partnership or apprenticeship options may have their own selection process.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "What belongs in a Shelton State term budget?",
+        "Calculate tuition by the planned credit load and add the required term charges shown on the tuition page. Then ask the program for course, laboratory, equipment, testing, uniform or clinical expenses, because Shelton State notes that some classes and programs have additional fees. Review withdrawal and refund dates before registering, and compare the resulting total with confirmed grants and scholarships rather than relying on tuition alone.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "How do I know which Shelton State location fits my schedule?",
+        "Confirm the location of every required course before registration. Shelton State lists a main campus and multiple instructional sites, and program pages show that specialized offerings may be tied to a particular setting. Build a sample week with travel, work and study time, and verify whether laboratories, clinical work, tutoring or advising require a different site. An online lecture does not necessarily make every program requirement remote.",
+        [
+          1,
+          2,
+          10
+        ]
+      ],
+      "support": [
+        "What support should I arrange before the semester starts?",
+        "Meet with your assigned advisor to map the program and transfer or completion goal. Currently enrolled students can use free tutoring through SOAR or CORE, including online Brainfuse help, computers and skill workshops. Students seeking accommodations should contact Disability Services as early as possible before enrollment because the college warns that late requests can delay access. Save the correct office, location and hours for the campus you use.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect the program to a job or four-year transfer?",
+        "For transfer, show the academic plan to the receiving university and get a course-by-course comparison before accumulating credits. For workforce programs, ask which industry credential, apprenticeship, co-op or required work experience is built into the program. Career Services offers assessments, career action planning, résumé and cover-letter review, mock interviews and job opportunities; use those services early enough to adjust electives and gain relevant experience.",
+        [
+          0,
+          1,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I ask on a Shelton State campus tour?",
+        "Schedule an individual visit and request the location used by your program, not only a general walk-through. Meet an advisor or program representative, see the relevant laboratories or shops, and ask where tutoring, Career Services and Disability Services are located. For health programs, confirm the required information-session process; for technical programs, ask how employer partnerships work. Test the commute at your likely class time and verify parking and building access.",
+        [
+          1,
+          2,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      ]
+    }
+  },
+  "102076": {
+    "name": "Snead State Community College",
+    "route": "/colleges/alabama/snead-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Admissions office responsibilities and student next steps",
+        "https://snead.edu/admissions/"
+      ],
+      [
+        "First-time student admission, transcript and placement guidance",
+        "https://snead.edu/admissions/first-time/"
+      ],
+      [
+        "Published tuition, required fees and BooksPlus explanation",
+        "https://snead.edu/tuition-aid/tuition/"
+      ],
+      [
+        "Career Technical Education programs and training locations",
+        "https://snead.edu/career-technical-education/"
+      ],
+      [
+        "Housing eligibility and residence-hall information",
+        "https://snead.edu/student-life/housing/"
+      ],
+      [
+        "Student life and campus-service directory",
+        "https://snead.edu/student-life/"
+      ],
+      [
+        "Tutoring, TRIO and academic-success workshops",
+        "https://snead.edu/student-life/tutoring/"
+      ],
+      [
+        "Accessibility Services and site contacts",
+        "https://snead.edu/student-life/accessibility-services/"
+      ],
+      [
+        "Career advising and appointment instructions",
+        "https://snead.edu/student-life/advising/career_advising/"
+      ],
+      [
+        "Career Services for current and prospective students",
+        "https://snead.edu/student-life/career_services/"
+      ],
+      [
+        "Campus tour scheduling and group-tour guidance",
+        "https://snead.edu/admissions/campustours/"
+      ]
+    ],
+    "question": "Does Snead State offer on-campus housing to every admitted student?",
+    "answer": "No. Snead State says a housing applicant must be at least 18 during the move-in semester and enrolled full time, and space still depends on the current housing process. Ask Housing for availability, room-and-board charges, deposit and cancellation terms before treating a residence-hall place as secured.",
+    "description": "Compare Snead State transfer and career programs, housing eligibility, multi-site routines, student support and visit questions.",
+    "sections": {
+      "path": [
+        "Which Snead State location and credential belong in my plan?",
+        "Start with the exact award and its teaching site. Snead State's career-technical page places programs such as welding, industrial systems, machine tool, HVAC/R and additive manufacturing through the Workforce and Career Institute, while aviation study is connected to the Alabama Aviation College. Ask Admissions or advising to map every course by term and location and to distinguish an Associate in Applied Science, certificate, transfer-oriented study and short-term workforce training.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What does a first-time student need after submitting the application?",
+        "Snead State describes an open-door admission policy for eligible applicants, but a first-time freshman still needs an official transcript documenting high-school or GED graduation. Ask Student Services whether placement information or an Accuplacer assessment is appropriate before choosing the first math and English courses. Applicants to programs with additional technical, clinical or licensure requirements should obtain the separate program checklist and deadline.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How do I calculate a Snead State semester beyond base tuition?",
+        "Price the exact credit load and required fees, then add program tools, laboratory or testing costs and room and board if you will live on campus. Snead State says Parson BooksPlus course materials appear as a per-credit charge but students can opt out, so compare that bundle with sourcing every required item independently before the deadline. Use the written schedule and current account estimate rather than multiplying an old advertised rate.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "What daily routine should a commuter or resident test?",
+        "A resident should confirm full-time enrollment and the age requirement, then ask Housing about room availability, meal arrangements, breaks and transportation. A commuter should identify whether classes meet in Boaz, Arab, Albertville or Guntersville and test the trip at the actual hour. Because tutoring, advising and specialized laboratories may be at particular sites, build a full weekly route rather than checking only the address attached to the college name.",
+        [
+          3,
+          4,
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Which Snead State services can help me stay on track?",
+        "Student Life lists advising, counseling, mental-health resources, accessibility, tutoring, TRIO, veteran services and technology help. Tutoring includes one-on-one options, math support, online Brainfuse, study-skills workshops and TRIO Student Support Services for eligible students. Students seeking accommodations should contact the ADA office to discuss documentation and coordination. Ask about eligibility and hours before the semester so support is ready when coursework begins.",
+        [
+          5,
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can I make career planning specific to my Snead State credential?",
+        "Career Services is available to current and prospective students, and Career Advisors help students explore paths, including adults returning to work. Bring the program map and two local job descriptions to an appointment. Ask which credential, certification, internship or work-based experience the program includes and whether employers require anything beyond graduation. Transfer-minded students should also obtain a receiving-school course comparison before finalizing electives.",
+        [
+          3,
+          8,
+          9
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Snead State tour?",
+        "Schedule a campus tour and tell Admissions your intended program so the visit reaches the correct instructional site and specialized space. Ask to see a classroom or laboratory, the advising and tutoring locations, Career Services and housing if relevant. Confirm where each first-term course meets, test the commute between sites, and request written cost and housing terms. Groups of ten or more should use Snead State's appointment process for customized tours.",
+        [
+          3,
+          4,
+          6,
+          8,
+          10
+        ]
+      ]
+    }
+  },
+  "102094": {
+    "name": "University of South Alabama",
+    "route": "/colleges/alabama/university-of-south-alabama/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "University colleges, schools and academic-program directory",
+        "https://www.southalabama.edu/colleges/"
+      ],
+      [
+        "First-year admission guidance and review threshold",
+        "https://www.southalabama.edu/departments/admissions/freshmen.html"
+      ],
+      [
+        "Financial-aid cost-of-attendance components",
+        "https://www.southalabama.edu/departments/finaid/costofattendance.html"
+      ],
+      [
+        "Current tuition and fee schedules",
+        "https://www.southalabama.edu/departments/financialaffairs/studentaccounting/tuition.html"
+      ],
+      [
+        "First-year on-campus residency policy and exemptions",
+        "https://www.southalabama.edu/departments/housing/residencypolicy.html"
+      ],
+      [
+        "Residence-hall room rates",
+        "https://www.southalabama.edu/departments/housing/rates.html"
+      ],
+      [
+        "Student services, academic resources, wellness and campus life",
+        "https://www.southalabama.edu/studentservices/"
+      ],
+      [
+        "Center for Academic Excellence tutoring and writing support",
+        "https://www.southalabama.edu/departments/academicsuccess/cae/"
+      ],
+      [
+        "Career Development Center",
+        "https://www.southalabama.edu/departments/careerdevelopment/"
+      ],
+      [
+        "Campus tours and visit contents",
+        "https://www.southalabama.edu/departments/admissions/visitourcampus.html"
+      ]
+    ],
+    "question": "Can a first-time, full-time University of South Alabama student simply choose to live off campus?",
+    "answer": "Usually not without an approved exemption. South Alabama requires first-time, full-time students to live on campus for their first academic year. Its policy lists exemption categories, including being at least 21, attending below full time, graduating more than a year earlier, living within 60 miles with specified relatives or a guardian, marriage, dependent children or veteran status. Submit and confirm the exemption through the housing portal before relying on a commuter budget.",
+    "description": "Compare South Alabama majors, admission review, full college costs, first-year housing rules, support and career preparation in Mobile.",
+    "sections": {
+      "path": [
+        "How do I compare South Alabama programs that lead to different professional outcomes?",
+        "Use the university's college and program directory to identify the exact major, then open its bulletin requirements and accreditation or licensure information. Health, engineering, education, business, computing and arts-and-sciences paths can differ in sequencing, admission to the major and field experience. Ask an academic advisor to map prerequisites and progression checkpoints by term and confirm whether changing majors would extend time or affect access to clinical, internship or laboratory courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What happens if my first-year academic record is below the published direct threshold?",
+        "South Alabama's first-year page says applicants with a GPA below 3.4 enter an admission review process. Submit the complete application and required academic record, then ask Admissions what documentation is considered in review and whether your intended program has a later, separate progression standard. General university admission does not by itself guarantee entry to every selective or professionally regulated major.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Why are tuition and cost of attendance different numbers?",
+        "Student Accounting publishes assessed tuition and fees, while Financial Aid's cost of attendance adds planning allowances such as housing and meals, books, transportation and personal expenses. Build the budget from your residency, course level and program, then add the chosen room and meal plan and any major-specific charges. Compare that total with confirmed grants and scholarships, and use the net price and payment schedule rather than a single headline figure.",
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Should I plan as a resident or commuter for the first year?",
+        "Start with the residency policy, not preference alone. First-time, full-time students are generally required to live on campus for the first academic year unless an exemption is approved. If you qualify, submit the housing-portal request and wait for confirmation before signing an off-campus arrangement. Residents should compare actual hall rates and meal choices; commuters should test parking and travel time around their earliest and latest required classes.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Where can I get help before a difficult course becomes a crisis?",
+        "South Alabama's Student Services directory connects students to advising, accessibility resources, counseling, health care, military services and academic success. The Center for Academic Excellence offers writing consultations and subject tutoring. Identify the advisor and tutoring option tied to your first demanding courses, and arrange accessibility accommodations early. Save after-hours wellness and safety contacts as well as the daytime office information.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How can I build experience alongside my major?",
+        "Meet Career Development early with the exact major map and two target job descriptions. Ask which internships, clinical placements, research, portfolios, certifications or employer events fit your field and when recruiting begins. Then check the academic department's progression and field-experience rules so the experience supports graduation rather than competing with required courses. Revisit the plan annually as your interests and employer requirements become more specific.",
+        [
+          0,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I add to a standard South Alabama tour?",
+        "The standard tour includes academic and residential areas, a residence-hall look, recreation, dining and student-support spaces. Ask the tour office for a program-specific connection if you need to see a laboratory, clinical setting, studio or specialized facility. Also locate the academic-support and career offices, compare housing options and test the route between the likely residence or parking area and your major's buildings before deciding.",
+        [
+          0,
+          5,
+          6,
+          8,
+          9
+        ]
+      ]
+    }
+  },
+  "102234": {
+    "name": "Spring Hill College",
+    "route": "/colleges/alabama/spring-hill-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Academic programs and program filters",
+        "https://www.shc.edu/academics/"
+      ],
+      [
+        "Undergraduate application and rolling-admission information",
+        "https://www.shc.edu/admissions-aid/admissions/apply/undergraduate-application/"
+      ],
+      [
+        "Admissions FAQs, test-optional policy and transfer guidance",
+        "https://www.shc.edu/admissions-aid/admissions/admissions-faqs/"
+      ],
+      [
+        "2026–27 undergraduate tuition, fees, housing and meal charges",
+        "https://www.shc.edu/admissions-aid/undergraduate-tuition-and-fees-2026-2027/"
+      ],
+      [
+        "Financial-aid process and FAFSA guidance",
+        "https://www.shc.edu/admissions-aid/tuition-financial-aid/financial-aid-overview/"
+      ],
+      [
+        "Living on campus and four-year residency information",
+        "https://www.shc.edu/student-life/campus-life/living-on-campus/"
+      ],
+      [
+        "Career and Academic Success and Advising resources",
+        "https://www.shc.edu/academics/academic-information-resources/casa/"
+      ],
+      [
+        "Career Services offerings for students and alumni",
+        "https://www.shc.edu/student-life/student-services/career-development-office/"
+      ],
+      [
+        "Official campus-visit options and visit-grant terms",
+        "https://www.shc.edu/admissions-aid/admissions/visit-campus/"
+      ]
+    ],
+    "question": "Does a Spring Hill campus visit affect financial aid?",
+    "answer": "Spring Hill says a qualifying official campus visit can add a $500-per-year grant to a student's financial-aid package, up to $2,000 over four years. Confirm eligibility and documentation with Admissions before treating that amount as part of the final award.",
+    "description": "Compare Spring Hill College programs, rolling admission, 2026–27 charges, residency expectations, student support and career preparation before choosing this Mobile Jesuit college.",
+    "sections": {
+      "path": [
+        "How should I compare Spring Hill programs before choosing a major?",
+        "Use Spring Hill's program directory to separate undergraduate, graduate and adult offerings, then open the checklist for the exact undergraduate major you want. The Jesuit liberal-arts core is part of the experience, but course sequencing, clinical work, accreditation and graduate-school preparation differ by program. Bring the checklist to a faculty or CASA conversation and ask which first-year courses preserve the most options if you are still deciding.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant know about Spring Hill's process?",
+        "Spring Hill accepts undergraduate applications on a rolling basis and does not charge an application fee. Its admissions FAQ describes the college as test optional, so applicants can choose whether ACT or SAT results strengthen the file. Submit the requested school record and any recommended supporting material early enough to leave time for the financial-aid process; transfer applicants should request a credit review rather than assuming every prior course applies to the intended major.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic Spring Hill cost comparison?",
+        "Start with the published 2026–27 tuition and mandatory fees, then add the actual residence hall, meal plan, books, transportation and any program-specific charge. The housing deposit is separate from billed room charges. File the FAFSA with Spring Hill listed, compare grants and scholarships before loans or work expectations, and use the final aid notice and student-account estimate—not the advertised tuition figure—to calculate the family's remaining annual amount.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How much does residential life shape the Spring Hill experience?",
+        "Spring Hill says most students live on campus and describes a four-year residency requirement, with stated exceptions. That makes the chosen hall, meal plan and campus routine important parts of the decision rather than afterthoughts. Ask Residential Life whether you qualify for an exception, tour a room and common space, and map the walk from housing to your likely classrooms, dining, parking and the Barter Student Center.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Where can a student get help with academics, accessibility or choosing a major?",
+        "CASA coordinates advising resources, tutoring, academic-success support, major exploration and student accessibility resources. Spring Hill assigns students a faculty advisor in their discipline and requires advising clearance before registration. Contact accessibility staff before arrival if accommodations matter, and ask how documentation, testing arrangements and housing requests are handled; those steps should be settled before the first demanding term.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can a Spring Hill student turn a major into a career plan?",
+        "Career Services supports major and career exploration, resumes and cover letters, networking, interviews, internship and job searches, graduate-school planning and offer evaluation. Begin before senior year: take two possible job descriptions to an appointment, identify the skills or credentials they require, and ask which internship, research, service or experiential-learning options in Mobile fit the major. Alumni can continue using professional-development services after graduation.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Spring Hill visit?",
+        "Use the official visit process so Admissions can record the appointment and explain whether the visit grant applies. Beyond the general tour, ask to see the building and equipment used by your intended major, a residence hall, dining, CASA and the student center. Confirm the current residency rule, sample the walk between those locations and ask a program representative which courses or experiences most often surprise first-year students.",
+        [
+          5,
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  "102270": {
+    "name": "Stillman College",
+    "route": "/colleges/alabama/stillman-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Current undergraduate program directory and catalog links",
+        "https://stillman.edu/academics/programs"
+      ],
+      [
+        "Admissions pathways and current applicant milestones",
+        "https://stillman.edu/admissions/"
+      ],
+      [
+        "2026–27 Stillman College course catalog",
+        "https://catalog.stillman.edu/sites/default/files/pdf/pdf_generator/stillman-college-20262027-course-catalog.pdf?1788970883="
+      ],
+      [
+        "Financial aid process and verification guidance",
+        "https://stillman.edu/admissions/financial-aid/"
+      ],
+      [
+        "Housing and residential-life requirements",
+        "https://stillman.edu/student-life/housing-residential-life/"
+      ],
+      [
+        "Housing rates, reservation fees and assignment conditions",
+        "https://stillman.edu/student-life/housing-quick-facts/"
+      ],
+      [
+        "Academic Success Center and student-support services",
+        "https://catalog.stillman.edu/student-support-services"
+      ],
+      [
+        "Career and Professional Development Center services",
+        "https://stillman.edu/administration/division-of-strategic-initiatives/career-services/"
+      ],
+      [
+        "Official Tiger Tour expectations and scheduling",
+        "https://futuretiger.stillman.edu/tourpicker.asp"
+      ]
+    ],
+    "question": "Can a newly admitted Stillman student receive a housing assignment immediately?",
+    "answer": "Not necessarily. Stillman says a student must have a complete admission file and satisfy requirements that include FAFSA completion and required payments before an assignment can be created. Verify the current checklist and room availability with Admissions and Housing.",
+    "description": "Evaluate Stillman College through its current catalog, admission and aid milestones, housing conditions, academic support, career preparation and personalized Tiger Tours.",
+    "sections": {
+      "path": [
+        "How do I confirm that a Stillman major is currently available?",
+        "Start with Stillman's program directory, but use the official 2026–27 catalog as the source for current requirements, prerequisites, course descriptions and graduation rules. The directory lists Bachelor of Arts and Bachelor of Science options and flags specialized educator-preparation pathways. Compare the full sequence, not just the title, and ask the department which upper-level courses will run during your expected years and whether fieldwork, certification or a portfolio is required.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "What should an applicant track after submitting a Stillman application?",
+        "Use the pathway for your student type and keep a written checklist for transcripts, admission decision, scholarship deadlines, FAFSA, enrollment deposit, orientation and housing. Stillman's admissions page publishes milestone dates, while housing will not create an assignment until admission and other requirements are complete. Ask an admissions specialist to confirm which items remain outstanding rather than assuming an application submission alone reserves a place.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I build a Stillman budget?",
+        "Use the current catalog's basic charges and special charges, then add the exact housing choice, meal plan, books, transportation, supplies and personal expenses. The catalog notes extra tuition above 18 credits and some course or program charges. Complete the FAFSA and any requested verification through Stillman's secure process, then compare the final aid package with the student-account bill and ask which scholarships renew automatically and which require a GPA, credit load or campus commitment.",
+        [
+          2,
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "What should I understand about living at Stillman?",
+        "Stillman offers multiple residence halls and an off-campus leased option, with rates and reservation fees varying by placement. A room is not assigned until required admission, aid and payment steps are satisfied, and institutional scholarship rules may affect where a recipient must live. Ask which building is available to your class and gender, what the meal arrangement covers, how breaks are handled and whether the leased option changes transportation or campus access.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can a Stillman student seek academic help?",
+        "The Academic Success Center provides academic guidance, a place to complete work and additional support intended to help students persist. Pair that support with regular faculty advising: bring the catalog sequence and a current degree audit to each meeting. Students needing accommodations should ask Admissions or Student Services for the current accessibility process and documentation timeline before classes, because tutoring and disability accommodations solve different needs.",
+        [
+          2,
+          6
+        ]
+      ],
+      "career": [
+        "How can students connect Stillman coursework to employment?",
+        "The Career and Professional Development Center offers career exploration, resume review, interview preparation, internship and job support, Handshake access and employer-facing events. Use its Discover, Explore and Start framework early. Ask the center to review a job target against your major, then identify one experience—internship, campus role, research, teaching placement or service—that demonstrates the skill employers will expect before graduation.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What does an official Stillman Tiger Tour include?",
+        "Stillman's scheduled Tiger Tours include a welcome session, a student-ambassador walking tour and an optional meal; the college says visits can be personalized from the request form. Tours involve substantial walking and late arrival can shorten the experience. In the request, name your intended major and housing interest, then ask to see the relevant academic building, a residence option, the Academic Success Center and Career Center rather than relying only on the general route.",
+        [
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "102298": {
+    "name": "Talladega College",
+    "route": "/colleges/alabama/talladega-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Academic programs and Academic Affairs contacts",
+        "https://www.talladega.edu/academic-programs/"
+      ],
+      [
+        "2026–27 admissions policy and applicant categories",
+        "https://catalog.talladega.edu/catalog/admissions-policy-2026-2027/"
+      ],
+      [
+        "Admissions, FAFSA, housing and tour overview",
+        "https://www.talladega.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition and fee schedule",
+        "https://talladega.edu/wp-content/uploads/2026/08/Annual-Cost-of-Attendance-2026-2027-2.pdf"
+      ],
+      [
+        "Financial-aid process and satisfactory-progress guidance",
+        "https://www.talladega.edu/financial-aid/"
+      ],
+      [
+        "Residential Life and Housing",
+        "https://talladega.edu/residential-life-and-housing/"
+      ],
+      [
+        "Student Success Center academic and career support",
+        "https://talladega.edu/student-success-center/"
+      ],
+      [
+        "Official campus-tour request system and group-visit rules",
+        "https://futuredegan.talladega.edu/tourpicker.asp"
+      ]
+    ],
+    "question": "Can a group simply arrive at Talladega College for a campus tour?",
+    "answer": "No. Talladega's official tour system says groups must submit a Group Visit Request and receive written approval from the Office of Admissions. Families and individuals should also book through Admissions so the visit is scheduled and appropriately staffed.",
+    "description": "Compare Talladega College programs, 2026–27 admission and cost information, residential life, student-success support and official visit requirements.",
+    "sections": {
+      "path": [
+        "How should I evaluate a Talladega academic program?",
+        "Begin with the academic-program directory, then verify the major's current requirements in the college catalog and with Academic Affairs. Ask for a semester-by-semester map, the frequency of upper-level courses and any internship, research, licensure or graduate-school prerequisites. Students considering the Jewel Plummer Cobb Honors Program should separately ask about eligibility, enriched coursework, mentorship, research, leadership and service expectations.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which admission policy applies to my situation?",
+        "Talladega's catalog separates first-year, transfer, provisional and other applicant categories, so use the policy matching your history. Submit the requested school or college records and confirm that you are eligible to return to the last college attended if applying as a transfer. The admissions page also connects the application, FAFSA, housing and tour steps; keep those as separate checklist items rather than assuming one submission completes all four.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What should I compare beyond Talladega's tuition line?",
+        "Use the 2026–27 schedule to add tuition, mandatory fees, the selected housing and meal arrangement, health coverage requirements, books, transportation and personal expenses. File the FAFSA with Talladega listed and review grants, scholarships, loans and work-study individually. Ask Financial Aid how the package changes with housing status or credit load and what satisfactory academic progress is required to keep aid in later terms.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "How can I decide whether Talladega residential life fits me?",
+        "Residential Life describes housing as part of the college's community, leadership and belonging experience. On a visit, compare the available hall and room type, dining access, study spaces, laundry, security, break policies and the walk to your likely classes. Ask which students must live on campus, when assignments are released and what deposit or health-document deadlines must be met before moving in.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "What help is available when coursework becomes difficult?",
+        "The Student Success Center supports persistence through tutoring, skill development, academic guidance and connections to other campus resources. Use it before a course reaches crisis: bring the syllabus and a specific assignment to tutoring, ask for study-planning help and connect with the faculty advisor. If accommodations are needed, request Talladega's current accessibility procedure and documentation requirements early because that process is distinct from ordinary tutoring.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "How can I make a Talladega degree career-ready?",
+        "Talladega frames its programs around academic excellence, professional development, community service and preparation for a global community. The Student Success Center also connects academic and career goals. Ask the career or Academic Affairs contact which internships, employer projects, research, service or graduate-school preparation fit your major, then build a four-year plan that produces evidence of skills—not only completed credits.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request in a Talladega visit?",
+        "Book through the official system; groups need written Admissions approval. Tell the visit staff your intended major, housing interest and whether you want to discuss aid. Ask to see the relevant instructional space, a residence hall, dining and the Student Success Center, and bring the current cost sheet. Before leaving, verify the next admission, FAFSA, housing and scholarship dates that apply to your entry term.",
+        [
+          2,
+          3,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "102313": {
+    "name": "H Councill Trenholm State Community College",
+    "route": "/colleges/alabama/h-councill-trenholm-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Programs and training overview",
+        "https://www.trenholmstate.edu/programs-training/"
+      ],
+      [
+        "Recruitment, campus visits and program-by-location guide",
+        "https://www.trenholmstate.edu/future-students/recruitment/"
+      ],
+      [
+        "Career and technical education pathways",
+        "https://www.trenholmstate.edu/programs/career-technical-education/"
+      ],
+      [
+        "Financial-aid programs and federal-loan participation notice",
+        "https://www.trenholmstate.edu/financial-aid/"
+      ],
+      [
+        "Student Resources and Support",
+        "https://www.trenholmstate.edu/student-resources/student-resources-support/"
+      ],
+      [
+        "Office of Disability Services and documentation guidance",
+        "https://www.trenholmstate.edu/about-tscc/administration/office-of-disability-services/"
+      ],
+      [
+        "Career Services and Career Coach",
+        "https://www.trenholmstate.edu/student-resources/career-services/"
+      ],
+      [
+        "2025–26 college catalog and selective-program notes",
+        "https://www.trenholmstate.edu/wp-content/uploads/2025/07/20252026-college-catalog.pdf"
+      ]
+    ],
+    "question": "Are all Trenholm State programs taught at the same Montgomery location?",
+    "answer": "No. Trenholm's recruitment guide assigns different programs to the Trenholm Campus, Patterson Site and off-site locations. Confirm the exact teaching location and schedule for your credential before planning transportation or registering.",
+    "description": "Plan a Trenholm State path by matching the credential to its Montgomery location, selective-admission rules, aid options, student support, career services and visit process.",
+    "sections": {
+      "path": [
+        "How do I choose between a transfer and workforce pathway at Trenholm State?",
+        "Use the programs-and-training directory to separate general-education transfer degrees, career and technical credentials, workforce training and adult education. Then confirm the program's exact credential, campus and sequence in the catalog. For a transfer goal, ask the receiving university to review the course plan; for a technical goal, ask Trenholm which industry credential, clinical placement, tool requirement or employer partnership is built into the program.",
+        [
+          0,
+          1,
+          2,
+          7
+        ]
+      ],
+      "admission": [
+        "Does general college admission guarantee entry to every Trenholm program?",
+        "No. The catalog flags selective programs with additional requirements, and several health pathways can have their own deadlines, prerequisites, testing or documentation. Complete the general application and transcript steps, then request the separate checklist for the exact program. Do not register for general courses assuming they guarantee a later clinical or cohort seat; ask how applicants are ranked and when decisions are released.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "How should I price a Trenholm technical program?",
+        "Add tuition and standard fees to the program's books, tools, uniforms, exams, background checks, immunizations, transportation and certification costs. Complete the FAFSA and ask which grants or scholarships apply to the actual credential. Trenholm states that it does not participate in federal student loan programs, so build the remaining-cost plan without assuming a federal loan will be available through the college.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Why does the program location matter at Trenholm State?",
+        "The Patterson Site hosts many manufacturing, skilled-trade, automotive, business and computing pathways, while the Trenholm Campus lists general education, child and human development and health programs; other instruction may use off-site locations. Confirm where laboratories and clinical or work-based experiences occur, then test travel at class time. A Montgomery mailing address does not mean every required activity is in one building.",
+        [
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "Where can a Trenholm student get academic, practical or accessibility help?",
+        "Student Resources and the Student Success Center connect students with tutoring, academic help, career counseling and assistance with practical needs. The Office of Disability Services separately coordinates academic accommodations and requires documentation from a qualified professional; an IEP or 504 plan alone is not sufficient under its published guidance. Submit documentation and the requested class information early enough for staff and instructors to arrange access.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I test whether a Trenholm credential matches local work?",
+        "Career Services points students to Career Coach for program descriptions, career options and conversations with academic or career advisors. Compare the curriculum with several current job postings and ask which credential, license, internship or work-based experience employers expect. For a technical program, also ask about equipment used in training and whether certifications are included in tuition or require separate testing and payment.",
+        [
+          0,
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I arrange before visiting Trenholm State?",
+        "Individuals should email Admissions for a college visit, while schools and organizations use the group-tour request. Because programs are split by location, identify the credential first and ask to visit the correct instructional site rather than only the general campus. During the visit, see the actual lab or shop, meet a program representative, confirm transportation and schedule demands, and request the selective-admission and total-cost checklists.",
+        [
+          1,
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "102368": {
+    "name": "Troy University",
+    "route": "/colleges/alabama/troy-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "TROY academic-program finder with campus and delivery filters",
+        "https://www.troy.edu/academics/academic-programs/"
+      ],
+      [
+        "Troy University tuition, fees and cost-planning page",
+        "https://www.troy.edu/scholarships-costs-aid/costs/index.html/tuition-fees.html"
+      ],
+      [
+        "Troy Campus housing information and application guidance",
+        "https://www.troy.edu/student-life-resources/housing/"
+      ],
+      [
+        "John W. Schmidt Center for Student Success services",
+        "https://www.troy.edu/academics/academic-resources/center-student-success/"
+      ],
+      [
+        "TROY Career Services resources for students",
+        "https://www.troy.edu/student-life-resources/career-services/"
+      ],
+      [
+        "Troy Campus tour schedule, coverage and check-in details",
+        "https://www.troy.edu/applications-admissions/visit.html"
+      ],
+      [
+        "TROY freshman admission steps and requirements",
+        "https://www.troy.edu/applications-admissions/admissions-process-requirements/undergraduate/freshmen.html"
+      ]
+    ],
+    "question": "Will a standard TROY tour let me see a residence hall and academic facilities?",
+    "answer": "Yes. TROY says its walking tour of the Troy, Alabama campus includes academic facilities, student-life areas and residence halls after an admissions presentation. Tours are normally offered on most weekdays, but register for the exact date and arrive early at the Admissions Office because the walk proceeds rain or shine.",
+    "description": "Compare Troy University’s Troy-campus programs, admission steps, full direct costs, housing timing, academic support and career preparation before committing.",
+    "sections": {
+      "path": [
+        "How do I make sure the program I want is actually available on the Troy campus?",
+        "Use TROY’s program finder and filter by both the Troy campus and your intended delivery format before comparing majors. The university operates several Alabama campuses and online programs, so a university-wide program name does not by itself establish where every required course is taught. Save the program page and ask the department for a term-by-term map that identifies any online, laboratory, internship or off-site requirements.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant verify before relying on an admission decision?",
+        "Follow the freshman checklist for the application, transcript and any test-score or placement items that apply to your record. Ask Admissions whether your file is complete and whether the decision is for the Troy campus and intended start term. After admission, complete the orientation and advising steps rather than assuming an acceptance alone reserves classes or housing.",
+        [
+          6
+        ]
+      ],
+      "cost": [
+        "Why is the published tuition figure not the whole Troy budget?",
+        "TROY separates tuition and fees from other direct costs such as the course-material program, housing and meal plan. Price the credit load and program-specific fees for each term, then add the exact residence hall, meal option, books or course materials, transportation and personal costs. Compare that written budget with the financial-aid offer and confirm which charges are billed directly by the university.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "What should I compare if I am deciding between living on campus and commuting?",
+        "Start with the housing eligibility, application timing and residence-hall choices, then compare the total housing-and-meal cost with a realistic commute. A commuter should test parking, the walk from the likely lot and the trip after an evening class. A resident should inspect room style, bathroom arrangement, meal access and the distance to the buildings used by the intended major.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Where can a Troy-campus student get help before a difficult course becomes a crisis?",
+        "The Schmidt Center for Student Success brings together services that include the Learning Center’s free tutoring, study groups and peer academic-skills coaching, along with advising and other success programs. Contact disability services separately if accommodations are needed. Ask early which services cover the specific course and whether help is offered in person, online or by appointment.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "How can I connect the major to work experience before graduation?",
+        "Use Career Services early for career exploration, résumé and interview preparation, employer connections and internship planning. Bring the department’s course map and two real job postings so the conversation can identify the most useful electives, applied experiences and credentials. Ask the academic department whether an internship is required, optional for credit or arranged independently.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Troy campus tour?",
+        "Use the standard tour to see academic, student-life and residential spaces, but request a department conversation or specialized facility access when the major depends on laboratories, studios or clinical preparation. Locate the likely first-year classroom buildings, tutoring, dining and a realistic parking or housing route. Confirm the Admissions Office check-in instructions and plan for a walking tour in the weather.",
+        [
+          5
+        ]
+      ]
+    }
+  },
+  "102377": {
+    "name": "Tuskegee University",
+    "route": "/colleges/alabama/tuskegee-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Tuskegee undergraduate degree-program inventory",
+        "https://www.tuskegee.edu/academics/degree-programs.html"
+      ],
+      [
+        "Tuskegee first-year admission criteria and document guidance",
+        "https://www.tuskegee.edu/admissions/criteria-for-freshmen.html"
+      ],
+      [
+        "Tuskegee Bursar tuition, fee and payment resources",
+        "https://www.tuskegee.edu/bursar/index.html"
+      ],
+      [
+        "Housing and Residence Life eligibility and residency guidance",
+        "https://www.tuskegee.edu/student-affairs/housing-and-residence-life/index.html"
+      ],
+      [
+        "REACH Student First academic, advising and career-readiness support",
+        "https://www.tuskegee.edu/student-affairs/reach.html"
+      ],
+      [
+        "Career Education and Leadership Development Center services",
+        "https://www.tuskegee.edu/career-center/index.html"
+      ],
+      [
+        "Tuskegee campus-tour scheduling and historic-site context",
+        "https://www.tuskegee.edu/tours/index.html"
+      ],
+      [
+        "Tuskegee 2025–26 Student Handbook and accessibility guidance",
+        "https://www.tuskegee.edu/student-affairs/TU_Student_Handbook_2025-2026.pdf"
+      ]
+    ],
+    "question": "Can I arrive at Tuskegee and join a campus tour without advance registration?",
+    "answer": "Do not count on it. Tuskegee says tour bookings must be made at least three days in advance and remain subject to availability and the university calendar. Register first, then ask whether the visit includes the academic department and specialized facilities central to your intended program.",
+    "description": "Evaluate Tuskegee’s degree path, application requirements, residential expectations, whole-student support, career preparation and historically significant campus in one practical guide.",
+    "sections": {
+      "path": [
+        "How should I compare Tuskegee programs that lead to very different professional paths?",
+        "Begin with the official degree list and open the department requirements for the exact credential. Architecture, engineering, aviation, nursing, veterinary preparation and other professionally oriented paths can differ in sequence, prerequisites and external expectations. Ask the department for the current course map, admission-to-major checkpoints and experiential requirements before comparing Tuskegee with a superficially similar major elsewhere.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant know about Tuskegee’s review?",
+        "Submit the official high school transcript and follow the current freshman-criteria page for the academic and testing information required for your chosen review pathway. Tuskegee describes both standard review and a holistic route for some applicants, but still requires score reporting for institutional uses. Confirm directly that the file is complete and separately review scholarship conditions rather than treating an admission threshold as an award guarantee.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How do I turn Tuskegee’s fee information into a family budget?",
+        "Use the Bursar’s current complete fee listing for the intended academic year, then match tuition and mandatory fees with the selected housing and meal arrangement. Add books, transportation, personal expenses and any program-specific materials. Compare the full result with the aid offer, noting whether each award renews and whether work-study earnings are paid to the student rather than automatically reducing the bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Does living on campus need to be part of my Tuskegee plan?",
+        "Tuskegee’s housing guidance says freshmen, sophomores and first-year transfer students with fewer than 60 cumulative hours generally must live in a residence hall and participate in the central dining program. Verify how that rule applies to your circumstances and file the housing steps on time. During a visit, compare room options, dining access and the route from housing to the department used most often.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "What support is available when coursework or college navigation becomes difficult?",
+        "REACH Student First lists tutoring, academic coaching, workshops, faculty recitations, holistic advising and connections for financial wellness and career guidance. Students needing accommodations should follow the university’s documentation and registration process rather than waiting for an exam. Ask REACH which service fits the specific course and how often recurring support can be scheduled.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can I test whether a Tuskegee major leads toward the work I want?",
+        "The Career Center supports career assessment, résumés, interviews, employer events, internships, cooperative education and graduate or professional-school planning. Start before the final year and bring the major’s course map to an appointment. Ask which internships can earn credit, what preparation employers expect and how students in that department document their applied experience.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I add to a general Tuskegee tour?",
+        "Reserve the tour at least three days ahead, then request time with the academic unit tied to your intended major. Because the campus is also part of the Tuskegee Institute National Historic Site, leave time to understand the setting as well as current student life. Verify classrooms or laboratories, housing, dining, REACH and the Career Center instead of relying only on the general campus walk.",
+        [
+          6
+        ]
+      ]
+    }
+  },
+  "102395": {
+    "name": "United States Sports University",
+    "route": "/colleges/alabama/united-states-sports-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "United States Sports University 2024–25 undergraduate catalog",
+        "https://ussa.edu/wp-content/uploads/2024/07/Undergrad-Catalog-Final-2024-2025.pdf"
+      ],
+      [
+        "United States Sports University 2024–25 student handbook",
+        "https://ussa.edu/wp-content/uploads/2024/08/United-States-Sports-Academy-Student-Handbook-2024-2025.pdf"
+      ],
+      [
+        "USSU Student Services complaint and resolution portal",
+        "https://ticket.ussa.edu/"
+      ],
+      [
+        "USSU professional and continuing-education course catalog",
+        "https://prostudies.ussa.edu/browse/courses"
+      ],
+      [
+        "USSU professional certificate catalog",
+        "https://prostudies.ussa.edu/browse/certificate-programs"
+      ],
+      [
+        "USSU official institutional overview and Daphne contact information",
+        "https://india.ussa.edu/about/"
+      ]
+    ],
+    "question": "Should I assume a United States Sports University degree is a residential campus experience in Daphne?",
+    "answer": "No. Treat delivery format as a first-order question. The university’s materials emphasize sport-focused degree study and extensive online delivery, while its Daphne address also supports institutional services and facilities. Ask Student Services to identify every online, synchronous, in-person, internship and residency requirement for the exact program before enrolling.",
+    "description": "Clarify United States Sports University’s sport-focused credential, delivery model, admission file, complete price and career application before choosing the Daphne-based institution.",
+    "sections": {
+      "path": [
+        "How do I distinguish a degree from a professional certificate at USSU?",
+        "Start with the current academic catalog for the bachelor’s degree and use the separate professional-studies catalog for non-degree courses and certificates. Write down the exact credential title, required credits, delivery format and graduation requirements. Ask Student Services whether a certificate can later apply toward a degree and obtain that answer in writing before assuming the two catalogs are interchangeable.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "What should an undergraduate applicant confirm in the admission file?",
+        "The undergraduate catalog describes the application, official high-school or GED and college transcripts, academic preparation and personal-statement expectations for bachelor’s applicants. Because policies and the institution’s public name have evolved, ask Admissions which current catalog governs the intended start term and request a written transfer-credit evaluation before registering.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "How should I price an online or sport-focused USSU program?",
+        "Use the catalog governing the start term to list tuition, fees and the number of credits still required after transfer evaluation. Add technology, books, travel, proctoring and any internship or in-person expense that applies. Professional certificates and degree courses may use different pricing, so compare the complete credential cost rather than a single course price and confirm federal-aid eligibility for the exact program.",
+        [
+          0,
+          4
+        ]
+      ],
+      "daily": [
+        "What does the weekly student routine look like if the program is online?",
+        "Ask for a sample course schedule showing whether meetings are asynchronous, live or deadline-based and how group work, examinations and faculty contact operate. The handbook describes student policies and library access, while the catalog controls academic requirements. Test the learning platform and build a realistic schedule around work, coaching or team obligations before committing to a full load.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Where does a USSU student go for academic or access help?",
+        "Begin with the Division of Student Services identified in the catalog and handbook, and use the registrar process for disability-related academic access. The institution also maintains a formal ticket system for unresolved service complaints, but routine advising questions should start with the assigned academic contact. Ask how tutoring, library research help and instructor office hours work for distance students.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "career": [
+        "How can I test whether the sport credential fits a specific job?",
+        "Bring three current job postings from the sport role you want to an academic advising conversation. Map each posting’s degree, experience, software, certification and licensing expectations against the exact curriculum. Ask how internships or applied projects are arranged for online students and whether you must secure your own placement in your local market.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I verify before traveling to the Daphne address?",
+        "Contact Student Services first and ask whether prospective-student appointments or facility visits are available on your date. A physical institutional address does not establish a residential undergraduate experience. Use the conversation to confirm delivery format, access to library or study space, internship expectations and which services are available locally versus entirely online.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "102429": {
+    "name": "Bevill State Community College",
+    "route": "/colleges/alabama/bevill-state-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Bevill State 2026–27 catalog and programs of study",
+        "https://catalog.bscc.edu/"
+      ],
+      [
+        "Bevill State admissions information and selective-program warning",
+        "https://catalog.bscc.edu/admissions-information"
+      ],
+      [
+        "Bevill State tuition and fee guidance",
+        "https://bscc.edu/students/financial-aid/tuition-fees"
+      ],
+      [
+        "Bevill State student FAQ covering documents, tours and disability services",
+        "https://www.bscc.edu/about/faq"
+      ],
+      [
+        "Bevill State Student Support Services by campus",
+        "https://www.bscc.edu/students/student-resources/student-support-services"
+      ],
+      [
+        "Bevill State health-sciences programs and additional admissions requirements",
+        "https://bscc.edu/programs/health-sciences"
+      ],
+      [
+        "Bevill State student-services campus contacts and advising guidance",
+        "https://bscc.edu/students"
+      ]
+    ],
+    "question": "Does admission to Bevill State guarantee a place in nursing or another health-science program?",
+    "answer": "No. Bevill State states that admission to the college does not guarantee admission to selective health-science programs such as nursing or surgical technology. Check the program’s separate standards, deadlines and campus availability before counting it as your pathway.",
+    "description": "Choose the right Bevill State campus and credential by checking program location, selective admission, per-credit costs, student support and transfer or workforce outcomes.",
+    "sections": {
+      "path": [
+        "How do I know which Bevill State campus offers my program?",
+        "Use the current catalog to identify the credential, then confirm its campus and term schedule with Student Services. Bevill State serves multiple locations, and a college-wide program listing does not guarantee every course is available at Jasper or another preferred campus each term. Ask for a written degree plan that also identifies transfer courses, clinical placements or work-based learning.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What documents complete a general Bevill State admission file?",
+        "The college directs applicants to submit approved identification, an official high-school or GED record and official transcripts from every college attended, with placement testing when needed. General admission is only the first gate: health-science and some other programs may have separate prerequisites, applications and selection standards. Confirm both the college file and the program file are complete.",
+        [
+          1,
+          3,
+          5
+        ]
+      ],
+      "cost": [
+        "How should I estimate a term at Bevill State?",
+        "Multiply the current tuition-and-fee rate by the planned credits, then add course, laboratory, clinical, equipment and book costs shown for the exact program. Include transportation to the correct campus and any off-site training location. Compare that full term budget with grants, scholarships and workforce funding, and ask Student Services which rate applies to your residency and program.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "What is the practical difference between Bevill State locations?",
+        "Program availability, class times, student services and travel can differ by campus. Test the commute to the building used for your earliest and latest class, not just the campus mailing address. If the program includes labs or clinical work, identify every site and likely schedule. Ask whether required courses rotate between day, evening, online or different locations.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "What help is available to eligible students who need more than advising?",
+        "Bevill State’s Student Support Services projects offer academic tutoring, financial-aid assistance and career exploration for eligible limited-income, first-generation students and students with disabilities who have academic need; service coverage is identified by campus. Disability Services Coordinators handle accommodation needs more broadly. Apply early and ask which office serves your location and program.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can I compare a transfer program with a workforce credential?",
+        "Start with the catalog’s credential type and intended outcome. For transfer, compare the full course map with the receiving university before registration. For a technical or health path, ask about required licensure, accreditation, clinical or work-based learning and local employer connections. Do not assume a short certificate and an associate degree lead to the same advancement options.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "How do I schedule a useful Bevill State visit?",
+        "The college’s FAQ directs prospective students to contact the Office of Student Services at the campus of interest for a private tour. Specify the program before booking so the visit can focus on the correct location. Ask to see the program’s classrooms or labs, advising, tutoring and parking, and verify whether any required instruction occurs at another campus or off-site.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  }
+}

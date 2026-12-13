@@ -1,0 +1,2381 @@
+{
+  "110413": {
+    "name": "California Lutheran University",
+    "route": "/colleges/california/california-lutheran-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal Lutheran undergraduate majors and minors",
+        "https://catalog.callutheran.edu/undergraduate/programs"
+      ],
+      [
+        "Cal Lutheran undergraduate admission",
+        "https://www.callutheran.edu/admission/undergraduate/"
+      ],
+      [
+        "Cal Lutheran traditional undergraduate tuition and fees",
+        "https://www.callutheran.edu/financial-aid/undergraduate/tuition-fees.html"
+      ],
+      [
+        "Cal Lutheran undergraduate student life",
+        "https://catalog.callutheran.edu/undergraduate/student-life"
+      ],
+      [
+        "Cal Lutheran Career Services",
+        "https://www.callutheran.edu/students/career-services/"
+      ],
+      [
+        "Cal Lutheran Disability Support Services",
+        "https://www.callutheran.edu/students/disability-services/"
+      ],
+      [
+        "Cal Lutheran undergraduate campus visits",
+        "https://www.callutheran.edu/admission/undergraduate/visit/"
+      ]
+    ],
+    "question": "Can a Cal Lutheran undergraduate build a path across more than one field?",
+    "answer": "Yes, but the workable combination depends on the requirements and scheduling of the specific major, minor or interdisciplinary option. Cal Lutheran lists programs across six schools and gives examples of students combining related fields. Compare the required courses in the catalog, then ask an advisor which requirements can overlap and whether laboratories, performances, internships or student teaching create sequencing constraints.",
+    "description": "Compare Cal Lutheran through its cross-school academic choices, application process, private-college cost, residential routine, disability and academic support, internships and a focused Thousand Oaks visit.",
+    "sections": {
+      "path": [
+        "How should I compare majors at Cal Lutheran?",
+        "Start with the catalog rather than a broad subject label. Compare required courses, concentrations, minors and experiential requirements across the six schools, then mark which courses must be taken in sequence. If you are considering pre-health, education, media, business or another professionally oriented path, ask how the major requirements fit the external prerequisites or field experience. Bring two possible plans to advising and test whether either leaves room for a second interest without delaying graduation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I verify before applying to Cal Lutheran?",
+        "Use the current undergraduate admission page to identify the application route, deadlines and supporting materials for your applicant type. Confirm whether you are applying as a first-year, transfer, international or returning student, and do not assume materials sent for one route satisfy another. After submitting, monitor the applicant account and ask your admission counselor to confirm receipt of transcripts and any program-specific material before the deadline.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I read Cal Lutheran's private-college price?",
+        "Separate billed tuition, mandatory fees, housing and meal charges from estimates for books, transportation and personal expenses. The cost of attendance is a planning budget, not the same as the semester bill. Compare the net amount after grants and scholarships, note any renewal conditions, and include borrowing and work expectations. If your documented education or living costs differ materially from the standard budget, ask Financial Aid whether a cost-of-attendance appeal is appropriate.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What should I test about daily life in Thousand Oaks?",
+        "Decide whether your likely routine is residential or commuter before comparing the experience. For residence life, review the room, meal-plan and community rules and build a sample week around classes, meals, activities and work. For commuting, time the trip at the hours you would actually travel and identify where you would study between classes. Ask whether a laboratory, rehearsal, internship or evening event would regularly extend the day beyond your transportation plan.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "How does a student arrange support or accommodations?",
+        "Disability-related accommodations begin with registration through Disability Support Services; telling an admission counselor or instructor does not by itself activate them. Contact DSS early about documentation, testing, course access, housing or meal-plan needs because some arrangements have separate timelines. Also identify the academic advising, tutoring, counseling and student-success contacts you would use. Ask how an approved accommodation works in laboratories, performances, internships and other settings outside a standard classroom.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "How can a Cal Lutheran student turn a major into work experience?",
+        "Use Career Services early for career exploration, internship and job searches, application materials and graduate-school planning. Ask the department which experiences can earn academic credit and who must approve an internship before it starts. Compare opportunities by supervision, projects and evidence you can carry forward, not only by employer name. Keep examples of writing, analysis, design, research or client work and schedule a career appointment to translate them into a resume or portfolio.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I do on a Cal Lutheran visit?",
+        "Choose a guided tour and admission-counselor meeting when possible; use the self-guided or live virtual option if the schedule does not fit. Before arriving, list the buildings tied to your likely major, residence or commuter routine, dining and support needs. Ask whether you can speak with the academic department or see a specialized facility. Walk the actual route between those stops and leave with names for the financial-aid, advising and disability questions the general tour cannot resolve.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110422": {
+    "name": "California Polytechnic State University-San Luis Obispo",
+    "route": "/colleges/california/california-polytechnic-state-university-san-luis-obispo/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal Poly undergraduate admissions",
+        "https://www.calpoly.edu/admissions"
+      ],
+      [
+        "Cal Poly majors",
+        "https://www.calpoly.edu/academics/majors"
+      ],
+      [
+        "Cal Poly undergraduate costs of attendance for 2026-27",
+        "https://www.calpoly.edu/financial-aid/costs-and-affordability/undergraduate-costs-attendance-2026-2027"
+      ],
+      [
+        "Cal Poly two-year residential program",
+        "https://housing.calpoly.edu/two-year-residential-program"
+      ],
+      [
+        "Cal Poly new-student resources",
+        "https://orientation.calpoly.edu/resources"
+      ],
+      [
+        "Cal Poly Career Services",
+        "https://careerservices.calpoly.edu/"
+      ],
+      [
+        "Cal Poly campus visit registration",
+        "https://connect.calpoly.edu/portal/tours"
+      ],
+      [
+        "Cal Poly Learn by Doing",
+        "https://www.calpoly.edu/learn-by-doing"
+      ]
+    ],
+    "question": "Does a Cal Poly San Luis Obispo applicant choose a major?",
+    "answer": "Yes. Cal Poly asks applicants to select a major, and its admissions guidance warns students to explore that choice carefully because changing majors may be possible but is not guaranteed. Compare the curriculum and hands-on expectations of the exact major before applying. Ask how first-year courses differ among your possible choices and what formal process would apply if your interests later change.",
+    "description": "Evaluate Cal Poly San Luis Obispo through major-level admission, Learn by Doing requirements, full cost, the two-year residential program, support, career preparation and a route-tested campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cal Poly majors?",
+        "Read the curriculum for the exact major, not only the college overview. Cal Poly's Learn by Doing approach can mean laboratories, studios, projects, fieldwork or production courses that shape both the schedule and the skills you build. Compare first-year sequences, prerequisites and flexibility for electives. Ask the department when students begin hands-on work, how teams are formed, what equipment or materials are required and whether an undergraduate can join research or industry-sponsored projects.",
+        [
+          1,
+          7
+        ]
+      ],
+      "admission": [
+        "What matters about Cal Poly's major-based application?",
+        "Select the major only after reviewing its courses and career directions. Follow the current first-year or transfer instructions and submit every required item through the stated process; do not assume a general university admission means later access to another major. If you are transferring, compare completed courses with the program's preparation requirements. Ask Admissions how alternate-major consideration works for the current cycle and what evidence, if any, the application accepts beyond the required academic record.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a Cal Poly cost comparison?",
+        "Use the current undergraduate budget and separate tuition and campus fees from housing, food, books, materials, transportation and personal expenses. Course supplies and equipment can vary by major, while off-campus housing in San Luis Obispo can materially change the total. Compare the published estimate with the actual housing and dining option you would choose. Subtract grants and scholarships, then identify the remaining family payment, work expectation and borrowing for each year.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How does the residential requirement affect the first two years?",
+        "Cal Poly's published residential program requires first-year students and second-year students to live on campus, subject to its exemption process. Include two years of housing and dining in the financial plan rather than pricing only the first year. Compare communities by location and routine, and ask what applies to your cohort and major. Build a sample week that includes project time, meals, study, activities and the walk between housing and your likely academic buildings.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Where can a Cal Poly student seek academic or disability support?",
+        "The Mustang Success Center supports first-year academic navigation, while college and major advisors handle program-specific planning. The Disability Resource Center coordinates access for permanent and temporary disabilities, including academic and some housing, meal-plan or transportation accommodations. Contact the appropriate office early and ask what documentation and lead time apply. Confirm how an approved accommodation works in laboratories, field settings, studios, team projects and timed examinations.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How should I connect Learn by Doing with a career plan?",
+        "Treat a class project, internship, research role and campus job as different forms of evidence. Career Services can help with exploration, resumes, interviews, job and internship searches and employer events. Ask faculty which projects involve external partners and what a student may show publicly after completion. Keep a record of your role, tools, decisions and results so the experience demonstrates skills rather than becoming only a course title or employer name.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I inspect during a Cal Poly visit?",
+        "Register for the current admission presentation and student-led tour, and add a housing or college-specific option when available. The general visit cannot show every laboratory, studio or project space, so contact the academic college in advance if one facility is central to your decision. Walk from likely first-year housing to the major's main buildings, dining and support offices. Ask current students when project work happens outside scheduled class and how that affects evenings and weekends.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110486": {
+    "name": "California State University-Bakersfield",
+    "route": "/colleges/california/california-state-university-bakersfield/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CSU Bakersfield majors and degree programs",
+        "https://www.csub.edu/academics/degrees.shtml"
+      ],
+      [
+        "CSU Bakersfield undergraduate admissions",
+        "https://www.csub.edu/admissions/"
+      ],
+      [
+        "CSU Bakersfield undergraduate admission policies",
+        "https://catalog.csub.edu/policies-procedures/admissions-requirements-procedures-policies/undergraduate/"
+      ],
+      [
+        "CSU Bakersfield cost-of-attendance budgets",
+        "https://www.csub.edu/financial-aid/costs/budgets.shtml"
+      ],
+      [
+        "CSU Bakersfield housing FAQ",
+        "https://www.csub.edu/housing/housing-faq.shtml"
+      ],
+      [
+        "CSU Bakersfield academic advising resources",
+        "https://www.csub.edu/advising/academic-resources.shtml"
+      ],
+      [
+        "CSU Bakersfield student resources",
+        "https://www.csub.edu/sse/student-resources.shtml"
+      ],
+      [
+        "CSU Bakersfield new-student orientation",
+        "https://www.csub.edu/nsfp/new-student-orientation.shtml"
+      ],
+      [
+        "CSU Bakersfield future-student campus information",
+        "https://www.csub.edu/future-students.shtml"
+      ]
+    ],
+    "question": "Does admission to CSU Bakersfield guarantee a place in a particular major?",
+    "answer": "No. CSUB's undergraduate admission policy states that university admission does not guarantee admission to a particular major or to the courses required for it. Compare the status and prerequisites of your intended program before enrolling. Ask Admissions and the department whether the major has an additional process, clinical or field placement limits, and when a new student can formally enter the program.",
+    "description": "Compare CSU Bakersfield through exact-major access, first-year or transfer requirements, commuter and housing costs, advising and disability support, career experience and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare CSUB academic paths?",
+        "Start with the university's major list, then open the catalog requirements for the exact degree, concentration and campus you intend to use. Mark prerequisite sequences, upper-division admission rules, laboratories, clinical or field placements and the terms when required courses are normally offered. Transfer students should compare their evaluated credit with the remaining major and general-education requirements. Take that draft plan to the appropriate advising center before registering.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What should a CSUB applicant verify after applying?",
+        "Follow the current first-year or transfer checklist and monitor myCSUB for document requests, admission conditions and deadlines. Final transcripts can affect the offer if the record does not match the application. Because university admission does not ensure access to every major, ask whether your intended program is impacted or has a separate review. Transfer applicants should confirm how required preparation was evaluated rather than assuming that total transferable units satisfy the major.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I use CSUB's commuter, on-campus and off-campus budgets?",
+        "Compare the three published living arrangements line by line. Tuition and fees are billed, while books, transportation, food, housing and personal expenses may be estimates. Replace those estimates with your own commute, lease, meal and program-supply costs. If you are considering the Western Undergraduate Exchange, verify that your major and residency situation qualify before using the reduced rate. Compare net cost after grants and scholarships, not the budget's headline total alone.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What should I test about housing or commuting in Bakersfield?",
+        "If you plan to live on campus, read the current application, room, meal and cancellation terms and ask whether a residency requirement applies to you. If you will commute, drive the route at class time, identify parking and calculate the gaps a schedule may create. In either case, build a sample week with laboratories, advising, work and activities. A cheaper living option can become harder to sustain if required courses or placements begin early or end late.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can a CSUB student get advising or disability support?",
+        "Use the advising contact for your college or program to plan major sequencing and graduation requirements. Services for Students with Disabilities coordinates access and accommodations; contact the office early about documentation and how approved support operates in laboratories, field placements, clinical settings or timed exams. Also identify tutoring, counseling, basic-needs and veteran resources that fit your situation. Ask which office owns each issue so you do not lose time between referrals.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can a CSUB student build career evidence?",
+        "The Center for Career Education and Community Engagement connects career preparation with internships, employment and community-engaged opportunities. Ask the academic department which internships can count toward the degree and what approval must happen before work begins. Compare roles by supervision, responsibilities and work products. Record the problems you addressed, tools you used and results you can discuss, then use career advising to convert that evidence into a resume, interview example or graduate-school statement.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I do during a CSUB visit?",
+        "Use the official campus-tour option and, if you are admitted, the orientation or Runner Rundown programming to compare the campus with your actual plan. Ask to locate the department, advising center, library, disability office, career center and likely housing or commuter parking. Walk the route at the pace you would use between classes. If you are considering CSUB Antelope Valley or another location, confirm where each required course in your intended program will meet before using the Bakersfield tour as your model.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "110495": {
+    "name": "California State University-Stanislaus",
+    "route": "/colleges/california/california-state-university-stanislaus/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Stanislaus State majors and programs",
+        "https://www.csustan.edu/majors-programs"
+      ],
+      [
+        "Stanislaus State undergraduate admissions",
+        "https://www.csustan.edu/undergrad"
+      ],
+      [
+        "Stanislaus State cost of attendance and net price",
+        "https://www.csustan.edu/financial-aid-scholarship/cost-attendance-net-price"
+      ],
+      [
+        "Stanislaus State housing rates and dining",
+        "https://www.csustan.edu/housing/rates-and-dining"
+      ],
+      [
+        "Stanislaus State undergraduate advising",
+        "https://www.csustan.edu/undergraduate-advising/about-us"
+      ],
+      [
+        "Stanislaus State Career and Professional Development Center",
+        "https://www.csustan.edu/career"
+      ],
+      [
+        "Stanislaus State student services",
+        "https://www.csustan.edu/student-services"
+      ],
+      [
+        "Stanislaus State campus tours",
+        "https://www.csustan.edu/undergrad/campus-tours"
+      ],
+      [
+        "Stanislaus State Stockton Campus programs",
+        "https://www.csustan.edu/stockton-campus/majors-programs"
+      ]
+    ],
+    "question": "Should a Stockton student assume every Stanislaus State major is offered there?",
+    "answer": "No. Stanislaus State maintains a separate Stockton Campus program list, including selected undergraduate paths and accelerated or flexible completion options. Check the exact program, format and course location before applying or registering. Ask whether every required course can be completed in Stockton, online or through the listed format, and identify any Turlock travel, internship or field-placement requirement.",
+    "description": "Evaluate Stanislaus State through exact Turlock or Stockton program delivery, admission and advising, full living cost, student support, career preparation and a location-specific visit.",
+    "sections": {
+      "path": [
+        "How should I build a Stan State degree plan?",
+        "Choose the exact major, concentration and delivery location, then use the catalog roadmap as a starting point rather than a promise. Compare prerequisites, upper-division requirements and the terms when key courses are offered. Stockton students should use the Stockton program list and ask whether a required class, internship or student service involves Turlock. Bring evaluated transfer credit and two possible schedules to advising so an advisor can identify gaps before registration.",
+        [
+          0,
+          4,
+          8
+        ]
+      ],
+      "admission": [
+        "What should I track after applying to Stanislaus State?",
+        "Use the current first-year or transfer instructions and monitor myStanState and university email for admission conditions, document deadlines, orientation and advising steps. Confirm that final transcripts and any residency information were received. If you are entering a completion, credential or other specialized program, ask whether the general university application is only one part of the process. Do not use a sample roadmap until the university has evaluated your prior credit and program eligibility.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "How should I compare living arrangements at Stan State?",
+        "Separate direct charges from estimated books, transportation, food, housing and personal costs. Replace the off-campus estimate with the lease, utilities and roommate plan you could actually obtain, or use the current housing and dining option you would select. Commuters should price fuel, parking and the number of weekly trips. Subtract grants and scholarships, then compare the remaining payment and borrowing. Ask Financial Aid about documented additional education-related expenses if the standard budget does not fit your circumstances.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test in Turlock or Stockton?",
+        "Build the week around the campus where your required courses actually meet. Turlock students considering housing should compare room, dining, contract and calendar details; commuters should test the trip and time between classes. Stockton students should identify the services available locally and any reason to travel to Turlock. Add employment, advising and field placement to the schedule. Ask whether evening, hybrid or accelerated courses change the number and timing of campus visits.",
+        [
+          3,
+          8
+        ]
+      ],
+      "support": [
+        "Where can a Stan State student get planning or accessibility help?",
+        "Undergraduate Advising helps students interpret degree requirements, explore or change majors and stay on track. Disability Resource Services coordinates accommodations, while the wider student-services directory points to counseling, health, basic-needs, housing and financial-aid contacts. Register early for disability support and ask how an approved accommodation applies in laboratories, internships, placements or online courses. Stockton students should confirm which service is local, hybrid or handled through Turlock.",
+        [
+          4,
+          6,
+          8
+        ]
+      ],
+      "career": [
+        "How can a Stan State student prepare for work or graduate school?",
+        "Use the Career and Professional Development Center for exploration, resumes, interviewing, job searches and employer connections, then pair that support with the experiences available through your department. Ask whether an internship can earn credit and who must approve it. Compare opportunities by mentorship, actual responsibilities and work products. Keep evidence of analysis, communication, technical work and collaboration so you can explain what you did rather than relying only on a position title.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "Which Stan State campus should I visit?",
+        "Visit the location tied to your program. The Turlock tour is a one-hour guided visit with an optional admissions overview, while Stockton offers its own campus visit path. Before registering, confirm the campus and ask whether a housing tour or department conversation must be scheduled separately. Walk between likely classrooms, advising, library and support offices, then test parking or transit. Leave with a written answer about any required travel between locations.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "110510": {
+    "name": "California State University-San Bernardino",
+    "route": "/colleges/california/california-state-university-san-bernardino/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CSUSB new-student academic advising and degree-roadmap guidance",
+        "https://www.csusb.edu/advising/programs/new-student-advising"
+      ],
+      [
+        "CSUSB first-year admission requirements",
+        "https://www.csusb.edu/join-the-pack/future-students/apply/freshmen-admissions-requirements"
+      ],
+      [
+        "CSUSB cost of attendance",
+        "https://www.csusb.edu/financial-aid/cost-attendance"
+      ],
+      [
+        "CSUSB Housing and Residential Education",
+        "https://www.csusb.edu/housing"
+      ],
+      [
+        "CSUSB Services to Students with Disabilities",
+        "https://www.csusb.edu/ssd"
+      ],
+      [
+        "CSUSB Career Center",
+        "https://www.csusb.edu/career-center"
+      ],
+      [
+        "CSUSB campus tours",
+        "https://www.csusb.edu/join-the-pack/future-students/explore-csusb/campus-tours"
+      ]
+    ],
+    "question": "How should I test whether a CSUSB major works as a four-year plan?",
+    "answer": "Open the undergraduate roadmap for the exact major and concentration, then take it to a new-student advisor. Mark courses that must be taken in sequence, prerequisites that could delay the next term and any requirements that may be met with transfer or exam credit. A roadmap is a planning tool, not a promise that every class will fit your schedule, so ask how often required courses run and where your first-semester plan appears in PAWS.",
+    "description": "Evaluate CSUSB through its major roadmaps, current admission steps, complete attendance budget, San Bernardino routine, accessibility process, career preparation and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How can I compare CSUSB majors before registering?",
+        "Compare the catalog requirements and undergraduate roadmap for each major, not only the program title. New Student Advising uses roadmaps and PAWS to help students see general education, major requirements and electives together. Ask which lower-division courses unlock later work, whether a concentration changes the sequence and which advisor handles major-specific questions. Build a term-by-term draft, but leave room to revise it after placement, transfer-credit and course-availability reviews.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant verify before applying to CSUSB?",
+        "Use the current first-year page to check the A–G course pattern, grade expectations, application period and any program-specific review. Report courses and grades accurately in Cal State Apply, then monitor the applicant portal and email for transcript or verification requests. If you are considering an impacted or otherwise selective program, ask Admissions whether admission to the university also places you directly in that major and what alternate-major rules apply.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I turn CSUSB's cost of attendance into my budget?",
+        "Separate billed tuition and campus fees from estimated housing, food, books, transportation and personal expenses. Then choose the housing category that matches your real plan; an off-campus estimate can differ sharply depending on rent, roommates and driving. Compare the financial-aid offer with that personalized total, not with tuition alone. Ask Financial Aid how a change in living arrangement or an unusual education expense should be reported.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test at the San Bernardino campus?",
+        "Build a sample weekday around likely first-year classrooms, the library, meals and any work or family obligation. If you may live on campus, compare residence options and meal arrangements with the walk to your academic buildings. If you will commute, price parking and fuel, test the trip at class time and leave a plan for long gaps between courses. A workable schedule should include advising, study and campus involvement without assuming every course will meet back-to-back.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "How do I arrange disability support at CSUSB?",
+        "Contact Services to Students with Disabilities directly and early enough to learn its documentation and intake process. Admission information does not automatically create classroom accommodations. Ask how approved adjustments are communicated to instructors and how they work in laboratories, fieldwork, placements or timed exams. Also identify your academic advisor before the term starts so accommodation planning and course sequencing can be discussed together.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "How can a CSUSB student connect a major with work experience?",
+        "Use the Career Center for major exploration, career advising, resume and cover-letter review, internship or job searching and graduate-school planning. Start before senior year: bring a roadmap and ask which experiences demonstrate skills from your intended field. When comparing internships, confirm supervision, hours, location and whether academic credit is optional or required. Keep examples of projects, presentations and collaboration so a resume shows evidence rather than only course titles.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I check during a CSUSB visit?",
+        "Register for the official tour and use the virtual housing tour if residence halls are part of the decision. Walk from a likely first-year academic building to advising, the library, dining and the student union, then test the route to parking or housing. Ask where classes for your intended major usually meet, whether the general tour enters those spaces and how to arrange a department conversation. Families comparing the Palm Desert option should confirm which program and campus each course belongs to rather than assuming the experiences are interchangeable.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110529": {
+    "name": "California State Polytechnic University-Pomona",
+    "route": "/colleges/california/california-state-polytechnic-university-pomona/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal Poly Pomona academic programs and Learn by Doing overview",
+        "https://www.cpp.edu/academics/index.shtml"
+      ],
+      [
+        "Cal Poly Pomona first-year admission requirements",
+        "https://www.cpp.edu/admissions/freshmen/requirements.shtml"
+      ],
+      [
+        "Cal Poly Pomona impacted-major information",
+        "https://www.cpp.edu/admissions/freshmen/impacted-majors.shtml"
+      ],
+      [
+        "Cal Poly Pomona prospective undergraduate cost of attendance",
+        "https://www.cpp.edu/financial-aid/undergraduate/prospective/cost.shtml"
+      ],
+      [
+        "Cal Poly Pomona student support directory",
+        "https://www.cpp.edu/studentsuccess/directories/index.shtml"
+      ],
+      [
+        "Cal Poly Pomona Career Center",
+        "https://www.cpp.edu/career/"
+      ],
+      [
+        "Cal Poly Pomona campus tours",
+        "https://engage.cpp.edu/portal/campustour?cppshorturl=virtual-tour"
+      ]
+    ],
+    "question": "Does meeting CSU minimum requirements guarantee my Cal Poly Pomona major?",
+    "answer": "Not for an impacted program. Cal Poly Pomona explains that impacted majors receive more qualified applicants than they can accommodate and may use higher or major-specific criteria. Check the current list for your entry term, report an alternate major when the application permits it and compare both curricula. Do not treat admission to the university, an alternate-major offer and admission to your first-choice program as the same result.",
+    "description": "Compare Cal Poly Pomona through major-level Learn by Doing opportunities, impacted admission, full cost, housing or commuting, support, career evidence and a route-focused visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cal Poly Pomona programs?",
+        "Begin with the curriculum for the exact major and option, then identify where Learn by Doing appears as laboratories, studios, projects, fieldwork or client-facing work. Ask the department which experiences are required and which depend on competitive selection, scheduling or extra costs. Compare prerequisites and course sequences between your first and alternate majors so you know whether changing later would extend the degree. A campus-wide philosophy is useful only when you can see how it operates in your program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant know about CPP admission?",
+        "Complete the CSU A–G requirements and review CPP's current first-year criteria, but check impaction separately. An impacted major may require stronger preparation or supplemental criteria, and meeting the CSU minimum does not guarantee a seat. Enter coursework accurately, watch the applicant portal for document requests and use an alternate major strategically. Before accepting an alternate offer, compare that program's curriculum and ask whether a later major change is possible and competitive.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a Cal Poly Pomona budget?",
+        "Use the official cost of attendance as categories rather than a single price. Separate tuition and required fees from estimates for food, housing, books, supplies, transportation and personal costs. Add program-specific equipment, studio materials or travel after asking the department. For a commuter, price parking, fuel and time; for a resident, compare the housing and meal-plan contract. Reconcile the aid offer with your own scenario and ask whether documented childcare or disability-related education expenses can change the aid budget.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Should I plan to live at CPP or commute?",
+        "Map the buildings used by your likely first-year courses before choosing. A commuter should test the drive at class time, locate approved parking and leave room for the walk to class and long gaps. A resident should compare housing and meal costs with the value of easier access to laboratories, studios, teams and evening activities. In either case, build a realistic week that includes project meetings and hands-on work, not only scheduled lecture hours.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can a CPP student start when several offices are involved?",
+        "Use the campus support directory to identify the Bronco Advising Center, academic-college advising, Disability Resource Center, learning support and basic-needs services. General advising can help with records and university requirements, while a department or college advisor should confirm major sequencing. Contact disability services early for its documentation process and ask how accommodations work in laboratories, studios and field settings. Keep written notes when an issue crosses offices so responsibilities and deadlines stay clear.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can CPP's hands-on work become career evidence?",
+        "Choose projects that produce something you can explain: a design, analysis, performance, operation plan or documented result. The Career Center offers Handshake, advising and preparation for jobs and internships. Ask an advisor how to translate course and team work into resume bullets, a portfolio or interview examples. For an internship, verify duties, supervision, schedule and whether academic credit has a separate approval process before assuming any posted opportunity fulfills a program requirement.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I test on a Cal Poly Pomona tour?",
+        "Register for the general campus tour and request an accommodation on the form if needed. Because the campus is spread across many buildings, walk the likely route among your academic college, library, advising, dining, parking and housing. Ask whether the general tour enters facilities used by your intended major and how to arrange a program visit. Time the walk and the drive at a realistic hour; the answer can change whether a schedule with short passing periods or evening project work is practical.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110538": {
+    "name": "California State University-Chico",
+    "route": "/colleges/california/california-state-university-chico/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Chico State academic advising",
+        "https://www.csuchico.edu/academics/advising/"
+      ],
+      [
+        "Chico State first-time undergraduate admission requirements",
+        "https://www.csuchico.edu/admissions/first-time/requirements.shtml"
+      ],
+      [
+        "Chico State undergraduate dates and deadlines",
+        "https://www.csuchico.edu/admissions/resources/undergraduate-deadlines.shtml"
+      ],
+      [
+        "Chico State cost of attendance",
+        "https://www.csuchico.edu/fa/cost/"
+      ],
+      [
+        "Chico State University Housing application guidance",
+        "https://www.csuchico.edu/student-life/housing-dining/university/apply.shtml"
+      ],
+      [
+        "Chico State Career Center and Student Employment",
+        "https://careercenter.csuchico.edu/"
+      ],
+      [
+        "Chico State visits and academic tours",
+        "https://www.csuchico.edu/visit/"
+      ]
+    ],
+    "question": "Can I start at Chico State without declaring a major?",
+    "answer": "Yes. Chico State says first-time students are not required to choose a major before arriving. Use that flexibility deliberately: meet Academic Advising about general education and major exploration, then talk with college or program advisors about prerequisites and course sequences. Compare two plausible paths early so exploratory coursework moves you toward a degree instead of filling a schedule without testing a direction.",
+    "description": "Evaluate Chico State through exploratory and major advising, current admission milestones, total cost, housing and downtown routine, support, career experience and an academic tour.",
+    "sections": {
+      "path": [
+        "How should I plan a Chico State academic path?",
+        "All undergraduates complete general education, but major requirements and sequencing vary. Academic Advising can help with GE, policies and major exploration, while each college's student-success or program advisors handle major-specific planning. Compare prerequisites, upper-division entry points and any field or laboratory requirements. If you are undecided, choose first-term courses that test genuine interests and keep more than one path open, then revisit the plan before registration each term.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year Chico State applicant track?",
+        "Check the current A–G coursework, grade and English-proficiency requirements, then report the application record accurately. Chico State does not require SAT or ACT scores or a supplemental essay for admission, though scores may be used for course placement when submitted. After an offer, follow the Student Center To Do list, complete any grade verification, send final official records by the stated deadline and attend the orientation scheduled for your major.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I compare Chico State's attendance budget with my likely costs?",
+        "The official cost of attendance covers a nine-month academic year and combines direct charges with estimated food, housing, books, transportation and personal expenses. Your major, residency and living arrangement can change the result. Replace the estimates with your own housing contract or rent, travel and supply costs, then compare the remaining amount after grants and scholarships. Ask Financial Aid which expenses are estimates and whether a documented change can be reviewed.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What should I understand about living in Chico?",
+        "Campus, residence halls and downtown are close enough that the daily routine deserves an in-person test. If you want university housing, follow the current application and priority process rather than assuming admission reserves a room. Walk from a likely residence to your academic college, dining, library and recreation center. If living off campus, compare the full lease, utilities and route with university housing and consider how late classes, project meetings or work shifts affect the trip.",
+        [
+          2,
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "How do advising and disability support fit together at Chico State?",
+        "Start with Academic Advising for GE, academic standing and major exploration, then use the advising center tied to your college for program sequencing. A student seeking housing or academic accommodations should contact the Accessibility Resource Center early; the housing page specifically directs students with disability or health-related housing needs to begin that process after applying. Ask how approved support works in laboratories, field placements and timed assessments, not only standard classrooms.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "When should I use Chico State's Career Center?",
+        "Begin while you still have time to test more than one direction. The Career Center supports job and internship searching through Handshake, employer events and career advising. Bring a draft resume and ask which campus, research, service or internship experiences demonstrate skills for your goal. Confirm whether an internship is paid, supervised and approved for academic credit before enrolling in a related course, and keep examples of completed work for interviews or a portfolio.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I include in a Chico State visit?",
+        "Combine the admissions presentation and general walking tour with an academic tour when one is offered for your field. The general tour includes student-life spaces, while academic tours can show classrooms, laboratories or workspaces. Ask where first-year courses in your intended major meet and who provides major advising. Walk to downtown or prospective housing and test the route at the time you would actually use it; a compact map does not answer how your own schedule will feel.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110547": {
+    "name": "California State University-Dominguez Hills",
+    "route": "/colleges/california/california-state-university-dominguez-hills/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CSUDH undergraduate admissions and academic overview",
+        "https://www.csudh.edu/future-students/explore/"
+      ],
+      [
+        "CSUDH first-time first-year admission requirements",
+        "https://www.csudh.edu/future-students/first-time-first-year/admissions-requirements"
+      ],
+      [
+        "CSUDH cost of attendance",
+        "https://www.csudh.edu/financial-aid/cost/"
+      ],
+      [
+        "CSUDH student support services",
+        "https://www.csudh.edu/student-support/"
+      ],
+      [
+        "CSUDH Career Center internships",
+        "https://www.csudh.edu/career-center/gain-experience/internships"
+      ],
+      [
+        "CSUDH campus and housing tours",
+        "https://www.csudh.edu/future-students/outreach/schedule-a-tour/"
+      ],
+      [
+        "CSUDH University Housing",
+        "https://www.csudh.edu/housing/"
+      ]
+    ],
+    "question": "If I am admitted to CSUDH, can I enroll in the major I selected?",
+    "answer": "CSUDH's current prospective-student overview says admitted students can enroll in the major of their choice. Still, verify the exact program and entry term before relying on that statement: some professional or upper-division pathways can have prerequisites, progression standards or separate applications. Compare the university admission result with the department's curriculum and ask an advisor what must be completed before advanced courses, clinical work or field placement.",
+    "description": "Compare CSUDH through major access and advising, current admission verification, full Carson-area cost, commuter or housing routine, support, career experience and a campus-plus-housing tour.",
+    "sections": {
+      "path": [
+        "How should I compare academic paths at CSUDH?",
+        "Use the undergraduate program list to identify the exact degree and concentration, then open the curriculum and advising information for that program. Mark prerequisites, required sequences and any internship, clinical, credential or field component. Ask whether university admission places you directly in the major and whether later progression has additional standards. Undeclared students can begin with university advising, but major faculty or a college student-success center should confirm program-specific choices.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a first-year CSUDH applicant verify?",
+        "Review the current A–G preparation and GPA-based requirements, including the multi-factor review described for applicants in the published GPA range. CSU undergraduate admission does not use SAT or ACT scores as an admission requirement. Report coursework accurately, watch email and MyCSUDH for decisions or requests, and submit official final records when instructed. If you complete college work after high-school graduation, confirm whether CSUDH will classify you as a transfer applicant.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I personalize CSUDH's cost of attendance?",
+        "Separate tuition and campus fees from estimated books, transportation, food, housing and personal expenses. The off-campus housing estimate reflects a typical budget, not your actual Carson-area rent, and roommates can change the result. Compare a commuting plan, an off-campus lease and university housing using the same academic-year period. Then subtract grants and scholarships from each scenario and ask Financial Aid which costs are billed, which are estimates and how a documented change is handled.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "What should a commuter or resident test at CSUDH?",
+        "Build a week around the times your required courses are likely to meet. A commuter should test traffic, parking and the walk to class, then decide whether long gaps can be used in the library, student centers or career appointments. A resident should compare housing and meal costs with the convenience of evening activities and group work. In both cases, include work, family duties and internship travel before deciding that a compact class schedule is realistic.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Where should a CSUDH student seek coordinated support?",
+        "The student-support directory connects students with advising, tutoring, basic-needs help, counseling, veterans services and the Student disAbility Resource Center. Start with the office that owns the immediate issue, but involve a program advisor when support affects course sequencing or field requirements. Contact disability services early to learn the documentation and accommodation process; admission disclosure alone does not arrange support. Ask how approved accommodations operate in laboratories, internships or clinical settings.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "How can I evaluate a CSUDH internship?",
+        "The Career Center explains internship preparation and directs students to Handshake opportunities and career coaches. Compare roles by actual duties, supervision, schedule, location and the skills or work samples you could produce. If your major requires an internship or you want academic credit, obtain department approval before assuming a job posting qualifies. Use career coaching to revise a resume, practice interviews and connect classroom projects with the experience an employer is requesting.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I inspect on a CSUDH campus visit?",
+        "Choose the campus-plus-housing tour when housing is part of your decision, and use the virtual option if travel is difficult. Walk between likely first-year classrooms, program advising, the library, dining, career services and parking or housing. Ask whether the general tour enters spaces used by your intended major and how to meet a department representative. Test the trip to Carson at a realistic time, especially if work or family commitments make arrival and departure times nonnegotiable.",
+        [
+          0,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "110556": {
+    "name": "California State University-Fresno",
+    "route": "/colleges/california/california-state-university-fresno/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Fresno State undergraduate majors and unit requirements",
+        "https://academics.fresnostate.edu/documents/2526undergradmajorminorunits.html"
+      ],
+      [
+        "Fresno State future freshman admissions",
+        "https://studentaffairs.fresnostate.edu/are/futurestudent/freshmen/"
+      ],
+      [
+        "Fresno State 2026–27 undergraduate standard budgets",
+        "https://studentaffairs.fresnostate.edu/financialaid/documents/26-27/coa/2027undergraduatestandardbudge.html"
+      ],
+      [
+        "Fresno State advising and campus resources",
+        "https://academics.fresnostate.edu/offices/undergraduate/advising/documents/campusresources.html"
+      ],
+      [
+        "Fresno State jobs and internships",
+        "https://careercenter.fresnostate.edu/channels/search-for-jobs-and-internships/"
+      ],
+      [
+        "Fresno State disability and career resources",
+        "https://careercenter.fresnostate.edu/channels/students-with-disabilities/"
+      ],
+      [
+        "Fresno State campus tours",
+        "https://studentaffairs.fresnostate.edu/recruitment/services/"
+      ],
+      [
+        "Fresno State 2026–27 housing update",
+        "https://today.fresnostate.edu/fresno-state-welcomes-students-back-with-new-dorm-programs/"
+      ]
+    ],
+    "question": "How should a student compare Fresno State majors before applying?",
+    "answer": "Start with the current major list, then compare the courses and additional requirements rather than choosing from the title alone. Fresno State identifies impacted programs and publishes different availability by applicant type and term. Ask admissions whether your intended major is accepting your applicant category, and ask the college advisor which first-year courses control progress into later laboratories, studios, clinical work or field experience.",
+    "description": "Compare Fresno State through major sequencing, applicant-specific admission, real net cost, housing and commuting, disability and academic support, internships and a college-focused campus visit.",
+    "sections": {
+      "path": [
+        "Which Fresno State academic path fits the work I want to do?",
+        "Compare the major requirements beside the department’s facilities and applied work. Agriculture, engineering, health, education, business and the arts can require very different laboratory, field, studio or clinical schedules. The university’s major list separates required major units from additional requirements, which helps reveal how much room remains for electives or a minor. Take two possible four-year plans to an advisor and ask which courses are offered only once a year, which require a minimum grade and when a student can begin research, production work or supervised practice.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a Fresno State applicant verify for the intended term and major?",
+        "Use the page for your applicant type and term, not a general CSU summary. Fresno State posts whether a cycle is open and links applicants to CSU requirements and impacted-major information. Confirm that the major accepts first-year or transfer applicants for your term and identify any supplemental criteria before submitting Cal State Apply. If college courses, AP or IB work may affect placement, arrange official records and ask how they will be evaluated. Keep checking the applicant portal after submission because admission remains provisional until final coursework and records are verified.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should a family turn Fresno State's published budget into a personal price?",
+        "The standard budget separates tuition and campus fees from books, transportation, personal costs, and different housing-and-food assumptions. Choose the living arrangement that resembles your plan, then replace estimates with actual commuting, rent, meal and program-supply costs. Compare that total with grants and scholarships rather than subtracting aid from tuition alone. If housing plans change, ask Financial Aid whether the cost-of-attendance category should be updated and what documentation is needed. A larger aid offer can still leave a larger balance if the underlying housing or travel budget is higher.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What would an ordinary Fresno State week look like for a commuter or resident?",
+        "Build the week around the actual college, not just the campus address. Put required lectures, laboratories or field hours on a sample calendar and then add parking or transit time, meals, study blocks and work. A resident should compare the current housing options, meal routine and distance to the likely academic buildings; a commuter should test the earliest and latest trip and find a dependable place to study between classes. During a visit, walk from the college to the library, advising, food and student-support locations and decide whether long gaps are usable.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a Fresno State student ask for help before a problem grows?",
+        "The campus resource guide connects students with advising, tutoring, writing help, health and counseling, student involvement, financial aid and Services for Students with Disabilities. Match the office to the barrier: an advisor for degree sequencing, the Learning Center or Writing Center for coursework, and disability services for an access conversation. Students seeking accommodations should start the university’s process early and ask how approved support works in laboratories, field placements, testing and housing. Save office locations and contact methods before the term begins so a difficult week does not become a search for help.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "How can a Fresno State student connect a major to paid experience?",
+        "Use HireFresnoState to compare internships, on-campus jobs, part-time work and career positions, but involve the academic department before assuming an internship carries credit. Ask which experiences fit the major, who approves academic credit and what learning record or supervision is required. The Career Cafe can help with a résumé, cover letter and job-board account, while a faculty advisor can identify prerequisites for research or professional placements. Track the skills and deliverables from each role so the experience becomes evidence for a later application rather than only a line on a résumé.",
+        [
+          3,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Fresno State campus visit?",
+        "Reserve the appropriate individual, family or college-focused tour and confirm the schedule before traveling. A general student-led tour can introduce the eight academic colleges, but a major decision needs a second layer. Ask whether you can see the college building, advising location and a representative lab, studio or field site. Walk the route between those places and the library, food, parking or housing. Bring questions about impacted-major rules, first-term course availability, accommodations and internships, and record which office gave each answer so you can follow up.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110565": {
+    "name": "California State University-Fullerton",
+    "route": "/colleges/california/california-state-university-fullerton/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal State Fullerton academics",
+        "https://www.fullerton.edu/academics/"
+      ],
+      [
+        "Cal State Fullerton first-year admission checklist",
+        "https://admissions.fullerton.edu/newly-admitted-students/first-year-checklist.html"
+      ],
+      [
+        "Cal State Fullerton undergraduate cost of attendance",
+        "https://www.fullerton.edu/financialaid/understanding-aid/cost-of-attendance/undergrad-coa.html"
+      ],
+      [
+        "Cal State Fullerton housing communities",
+        "https://www.fullerton.edu/housing/"
+      ],
+      [
+        "Cal State Fullerton Disability Support Services",
+        "https://www.fullerton.edu/dss/"
+      ],
+      [
+        "Cal State Fullerton Career Center jobs and internships",
+        "https://www.fullerton.edu/career/students/jobs-internships/"
+      ],
+      [
+        "Cal State Fullerton daily campus tours",
+        "https://www.fullerton.edu/oro/campus-tours/daily-tours.html"
+      ],
+      [
+        "Cal State Fullerton campus-tour overview",
+        "https://www.fullerton.edu/oro/campus-tours/"
+      ]
+    ],
+    "question": "Should a Cal State Fullerton applicant assume on-campus housing is available?",
+    "answer": "No. Cal State Fullerton’s admitted-student guidance says on-campus housing is limited and not guaranteed. Treat the housing application as separate from accepting admission, watch its deadlines and keep a workable commuter or off-campus alternative. Compare the complete cost and weekly travel time for each plan before using residence-hall availability as the deciding factor.",
+    "description": "Evaluate Cal State Fullerton through its academic colleges, provisional admission steps, housing uncertainty, complete cost, support, internships and a visit built around the student's likely routine.",
+    "sections": {
+      "path": [
+        "How should I compare academic options at Cal State Fullerton?",
+        "Start with the university’s academic colleges and the current catalog, then compare the lower-division sequence for two likely majors. Ask whether admission places you directly in the major, whether a later declaration or portfolio is required and which courses are prerequisites for upper-division work. A large campus can offer many directions, but changing direction may add time if the new sequence begins differently. Take a sample degree plan to an advisor and mark general education, major courses, internships and any credential or graduate-school prerequisites before deciding that two majors are interchangeable.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What does provisional admission mean at Cal State Fullerton?",
+        "The first-year checklist explains that an offer depends on continuing to meet admission requirements and completing enrollment tasks on time. Accept the offer, submit required records and monitor the student portal rather than treating the first letter as the final step. Keep grades and course completion aligned with what was reported, and ask Admissions before changing a senior-year class. Because housing is separate and limited, complete that process on its own timeline. Transfer applicants should likewise verify major preparation and final transcript requirements for their applicant category.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "How should I compare CSUF cost scenarios?",
+        "Use the undergraduate cost-of-attendance table for the current year and select the living arrangement that matches your actual plan: with family, on campus or off campus. Separate tuition and mandatory fees from estimated books, transportation, housing, food, loan fees and personal expenses. Then replace estimates with your parking or transit cost, rent, meal plan and major-specific supplies. Compare the resulting amount with grants and scholarships, not the headline tuition alone. If actual education-related costs are unusually high, ask Financial Aid whether a budget review is available and what evidence it requires.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a commuter or resident test before choosing CSUF?",
+        "Housing is not guaranteed, so model both routines. For a commuter, test the trip at class time, identify parking or transit, and find where you would study or eat during a long gap. For a resident, compare room type, meal plan, application timing and walking distance to likely classes. Put the earliest and latest required course for the intended major on a sample week, then add work, advising and student activities. A plan that looks affordable can become difficult if travel makes office hours, group projects or evening events inaccessible.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "How should a CSUF student arrange disability or academic support?",
+        "Contact Disability Support Services directly to learn the registration and documentation process; disclosing a disability in an application does not establish classroom accommodations. Ask how approved support works in laboratories, fieldwork, performance courses, testing and housing. For academic questions, identify the advising office for the major and ask where tutoring or writing support fits. Start before the term if possible, keep copies of approvals and tell the appropriate course contact early when an accommodation must be implemented in a setting that requires scheduling or equipment.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "How can a CSUF student turn an internship into academic and career progress?",
+        "The Career Center provides job and internship search resources, while academic departments and the Center for Internships and Community Engagement may control whether an experience earns course credit. Search opportunities with a clear target, then ask who must approve the site and what course, hours, supervision or reflection work is required. Before accepting, compare the commute and schedule with required classes. Use career advising to strengthen application materials and keep samples or a skills log that shows what you produced, solved or learned during the experience.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I look for during a Cal State Fullerton tour?",
+        "Reserve a daily or Saturday tour and read what it includes. CSUF notes that the daily tour does not include housing, so arrange a separate housing look if residence life matters. The general tour covers academic colleges, resources and student life; add a walk to the likely college, advising office, library, food, parking and Disability Support Services if relevant. Ask about first-term course access, housing uncertainty, commuter gaps and internship approval. A student needing a tour accommodation should contact the tour office in advance using the published process.",
+        [
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "110574": {
+    "name": "California State University-East Bay",
+    "route": "/colleges/california/california-state-university-east-bay/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal State East Bay undergraduate majors",
+        "https://www.csueastbay.edu/futurestudents/majors/"
+      ],
+      [
+        "Cal State East Bay freshman applicants",
+        "https://www.csueastbay.edu/admissions/freshmen-apply.html"
+      ],
+      [
+        "Cal State East Bay transfer applicants",
+        "https://www.csueastbay.edu/admissions/transfer-admission-reqs/transfer-apply.html"
+      ],
+      [
+        "Cal State East Bay estimated cost of attendance",
+        "https://www.csueastbay.edu/financialaid/prospective-students1/cost-of-attendance.html"
+      ],
+      [
+        "Cal State East Bay housing rates and tours",
+        "https://www.csueastbay.edu/housing/prospective-residents/rates-tours.html"
+      ],
+      [
+        "Cal State East Bay Accessibility Services getting started",
+        "https://www.csueastbay.edu/accessibility/getting-started-with-accessibility-services/index.html"
+      ],
+      [
+        "Cal State East Bay internships",
+        "https://www.csueastbay.edu/internships/"
+      ],
+      [
+        "Cal State East Bay future-student visits",
+        "https://www.csueastbay.edu/futurestudents/"
+      ],
+      [
+        "Cal State East Bay driving directions",
+        "https://www.csueastbay.edu/about/visitor-information/driving-directions.html"
+      ]
+    ],
+    "question": "Which Cal State East Bay location or course format fits my program?",
+    "answer": "Begin with the exact major and its delivery information. Cal State East Bay’s undergraduate list includes campus-based programs and fully online transfer degree-completion options, while some university activities and services also operate through Hayward or Concord. Confirm where required classes, laboratories and advising meet before comparing commute, housing or job schedules; the university name alone does not identify the weekly location.",
+    "description": "Compare Cal State East Bay by exact program location and format, freshman or transfer requirements, complete cost, Hayward routine, accessibility, internships and a route-tested visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cal State East Bay majors and formats?",
+        "Use the undergraduate-major directory to distinguish the degree, concentration and delivery format. An online transfer-completion program answers a different need from a campus-based first-year path, and professional majors may have separate sequencing or application steps. Open the catalog plan for two possible majors and mark lower-division preparation, required laboratories, internships and courses offered in a fixed order. Ask the department where each required component meets and whether the published format can change by term. That check matters before building a work schedule around Hayward, Concord or online study.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should freshman and transfer applicants verify at Cal State East Bay?",
+        "Follow the page for the correct applicant type. First-year applicants should compare the current CSU subject and GPA rules with East Bay’s campus criteria, while transfer applicants should verify unit, general-education, good-standing and major-preparation requirements. Submit the application for the intended term and use the Future Pioneers portal to track outstanding items. Arrange official transcripts and test-credit records through approved channels. If an associate degree for transfer or international coursework is involved, ask Admissions how it will be reviewed rather than assuming every credit or admission benefit is automatic.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I read Cal State East Bay's cost of attendance?",
+        "The university presents cost estimates by student level and living arrangement and cautions that individual costs vary. Separate tuition and fees from housing, food, books, transportation and personal expenses. Replace the housing estimate with the actual residence option, shared lease or family arrangement you expect, and price the climb or transit to the Hayward campus at the times you would travel. Compare the personalized total with grants and scholarships. Ask Financial Aid which budget applies to your enrollment and whether documented unusual education costs can be reviewed.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should I test about the Hayward campus routine?",
+        "The Hayward campus sits above the city, so test the complete trip instead of measuring distance on a map. Follow the university’s directions or transit plan at the time of the earliest likely class, then walk to the major building, library, food and student services. A resident should compare current room and meal configurations; an off-campus student should model rent, roommates and the last trip home. Add time for advising, internships and group work to a sample week. If some courses meet online or in Concord, confirm how often travel between formats is actually required.",
+        [
+          4,
+          8
+        ]
+      ],
+      "support": [
+        "How does a Cal State East Bay student begin the accommodation process?",
+        "Accessibility Services says students begin with a required Welcome Meeting before accommodations can be considered. Start early, submit the requested information and explain the barriers in the actual program, including laboratories, field placements, online platforms or temporary conditions. Ask how approved accommodations reach instructors and how assistive technology is arranged. Academic concerns may need a separate advisor, tutoring or faculty conversation, so do not treat the accessibility office as the only support point. Keep the counselor’s instructions and follow up before a time-sensitive exam or placement.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I evaluate an internship through Cal State East Bay?",
+        "Use the university’s internship resources to identify opportunities, but define the learning goal before applying. Ask the major whether an internship is required or eligible for credit, who approves the site and what supervision or course enrollment is necessary. Compare paid and unpaid options by hours, transportation and the skills or work products you can document. International students should contact the appropriate university office before beginning off-campus work. Career advising and job tools can support the search, while the academic department should confirm how an experience fits degree progress.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Cal State East Bay visit?",
+        "Use the future-student visit options for an overview, then test the route your program would require. Walk from parking or transit to the likely classrooms and note the grade, travel time and evening conditions. Ask the department whether required courses meet in Hayward, Concord or online, and ask housing or financial aid questions using the living plan you are considering. Locate advising, Accessibility Services, food and the Career Empowerment Center. A virtual tour can orient you, but it cannot replace testing the commute or confirming a program’s exact delivery pattern.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "110583": {
+    "name": "California State University-Long Beach",
+    "route": "/colleges/california/california-state-university-long-beach/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CSULB first-time first-year application process",
+        "https://www.csulb.edu/admissions/first-time-first-year-student-application-process"
+      ],
+      [
+        "CSULB transfer major-specific requirements",
+        "https://www.csulb.edu/admissions/major-specific-degree-requirements-for-transfer-students"
+      ],
+      [
+        "CSULB undergraduate costs",
+        "https://www.csulb.edu/financial-aid-and-scholarships/undergraduate-costs-0"
+      ],
+      [
+        "CSULB housing application and availability",
+        "https://www.csulb.edu/student-affairs/student-housing/apply-for-housing"
+      ],
+      [
+        "CSULB student support resources",
+        "https://www.csulb.edu/academic-advising-at-csulb/student-support-resources"
+      ],
+      [
+        "CSULB Career Development Center student resources",
+        "https://www.csulb.edu/career-development-center/students"
+      ],
+      [
+        "CSULB family and individual tours",
+        "https://www.csulb.edu/student-affairs/university-outreach-school-relations/familyindividual-tours"
+      ],
+      [
+        "CSULB change-of-major policy",
+        "https://www.csulb.edu/student-records/change-of-major-undergraduates"
+      ],
+      [
+        "CSULB internship resources and scholarships",
+        "https://www.csulb.edu/career-development-center/students/internship-resources-scholarships"
+      ]
+    ],
+    "question": "How important is the intended major on a CSULB application?",
+    "answer": "It is central. CSULB says first-time first-year admission decisions are based on the intended major, and transfer applicants must meet the requirements for their primary major. A later change is not assured because programs have capacity and timely-graduation rules. Compare the curriculum and entry requirements before applying instead of choosing a temporary major with plans to switch after enrollment.",
+    "description": "Evaluate CSULB through major-specific admission, pre-major progression, commuter and housing costs, student support, internships and a visit that tests the actual Long Beach routine.",
+    "sections": {
+      "path": [
+        "Does admission to CSULB mean admission to the finished major?",
+        "Not always. CSULB explains that some students begin in a pre-major and must complete major-specific degree requirements before full declaration. Compare the requirements for the intended college, including lower-division courses, grades, portfolios or other milestones. Build a semester-by-semester path and ask an advisor when students are evaluated for the major. Because changing majors is limited by eligibility, capacity and timely-graduation policy, do not rely on a later switch. Transfer applicants should complete both required and recommended preparation wherever possible before enrollment.",
+        [
+          1,
+          7
+        ]
+      ],
+      "admission": [
+        "What should an undergraduate applicant verify before applying to CSULB?",
+        "First-year applicants select a major that affects admission review, while transfers must meet CSU eligibility and the major-specific preparation for their primary choice. Read the requirements for the exact admission term because course and GPA criteria can change. Report coursework accurately, arrange final transcripts and test-credit records, and monitor the applicant portal. After an offer, meet the acceptance, deposit and document deadlines. If an associate degree for transfer is part of the plan, follow the verification instructions through the community college rather than assuming the degree will be recognized automatically.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare CSULB's commuter, on-campus and off-campus budgets?",
+        "The undergraduate cost page separates tuition and mandatory fees from housing, food, books, transportation and personal expenses for each living plan. Select the closest scenario, then replace estimates with actual rent or housing charges, meal plan, parking or transit, and program supplies. Non-California residents should also account for nonresident tuition. Subtract grants and scholarships from the full personalized cost rather than from tuition alone. If actual education expenses differ substantially from the standard budget, ask Financial Aid whether a cost-of-attendance adjustment is possible and what documentation is required.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a CSULB commuter or resident test before enrolling?",
+        "Housing can strengthen access to campus life, but it is not guaranteed, so maintain a workable alternative. A commuter should test the trip and parking or transit at class time, then identify where to study and eat during long gaps. A resident should compare communities, room arrangements, meal requirements and the walk to likely courses. Put the intended major’s earliest class, latest laboratory, advising, work and activities into a sample week. The practical question is whether you can reach the opportunities you value without the daily routine overwhelming study time or budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "Where can a CSULB student get academic, personal or disability support?",
+        "The student-support directory connects students with academic advising, tutoring, health and wellness, basic-needs resources, cultural and identity centers, the Career Development Center and the Bob Murphy Access Center. Match the office to the barrier and begin early. A student seeking disability accommodations should register with BMAC and ask how approved support works in laboratories, internships, performances, housing or testing. An advisor can address degree progress, but tutoring or counseling may be the right next step for a different concern. Save contact information before the semester becomes urgent.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can a CSULB student use internships without delaying the degree?",
+        "Start with the Career Development Center’s job and internship tools, then ask the academic department whether an experience can or must carry course credit. Confirm site approval, prerequisites, required hours and supervision before accepting. Compare the work schedule and travel with major courses, especially if a sequence is offered only once a year. CSULB also lists internship resources and scholarship opportunities, but eligibility varies. Keep a record of projects, methods, feedback and measurable results so the experience supports future applications and clarifies what kind of work actually fits.",
+        [
+          5,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify on a CSULB campus tour?",
+        "The family and individual tour gives a one-hour overview of academic programs, support, campus life and facilities, but housing is not included in the general tour. Reserve ahead, arrange a separate housing look if needed and contact BMAC in advance for a disability-related tour accommodation. Walk from the likely parking, transit or residence area to the intended college and advising office. Ask about pre-major progression, first-term course access, changing majors, internship approval and commuter gaps. Time the route rather than relying on a campus map alone.",
+        [
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "110592": {
+    "name": "California State University-Los Angeles",
+    "route": "/colleges/california/california-state-university-los-angeles/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cal State LA undergraduate programs",
+        "https://www.calstatela.edu/admissions/undergraduate-programs"
+      ],
+      [
+        "Cal State LA transfer admissions",
+        "https://www.calstatela.edu/admissions/transfer"
+      ],
+      [
+        "Cal State LA cost of attendance",
+        "https://www.calstatela.edu/financialaid/cost-attendance"
+      ],
+      [
+        "Cal State LA housing tours",
+        "https://www.calstatela.edu/housing/housing-tours"
+      ],
+      [
+        "Cal State LA Office for Students with Disabilities services",
+        "https://www.calstatela.edu/osd/osd-services"
+      ],
+      [
+        "Cal State LA student support services",
+        "https://www.calstatela.edu/academic-success/student-support-services"
+      ],
+      [
+        "Cal State LA campus tours",
+        "https://www.calstatela.edu/students-families/campus-tours"
+      ]
+    ],
+    "question": "How should a transfer applicant check a Cal State LA major before applying?",
+    "answer": "Start with the university’s undergraduate-program list, then read the transfer page and the current major-specific criteria for the intended program. An Associate Degree for Transfer can support the CSU pathway, but it does not by itself guarantee this campus or every major. Put required preparation, supplemental steps and transcript deadlines on one checklist before submitting Cal State Apply.",
+    "description": "Compare Cal State LA through major-specific transfer preparation, total cost, housing and commute choices, disability and academic support, career preparation, and a focused Los Angeles visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic paths at Cal State LA?",
+        "Use the undergraduate-program directory to identify the degree, college and any concentration rather than comparing only broad subject names. Then open the catalog requirements and build a term-by-term path that includes prerequisites, general education and courses that must be taken in sequence. Transfer students should compare that map with completed community-college work and ask the department which courses still control time to graduation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a transfer applicant verify before submitting Cal State Apply?",
+        "Confirm that you meet the current CSU transfer requirements and then check whether your intended major has additional preparation or selection criteria. Cal State LA explains that the Transfer Success Pathway and an Associate Degree for Transfer do not guarantee a particular campus or major. Keep copies of the application, planned coursework and transcript requests, and monitor the applicant portal for deadlines or missing items.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I turn Cal State LA’s cost of attendance into a family budget?",
+        "Separate charges paid to the university from allowances for housing, food, books, transportation and personal expenses. Choose the living arrangement that actually matches your plan and replace the standard estimates with a realistic commute, rent and meal budget. The financial-aid office notes that documented disability-related expenses may be considered, so ask what adjustment process and evidence apply before assuming the published estimate is fixed.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Should I compare commuting with living on campus?",
+        "Yes. Price both routines for a full week, not just the distance from home. A housing tour can show South Village’s traditional residence-hall setting and apartment-style options with kitchens. A commuter should test the trip during likely class hours and include parking or transit, meals between classes and late activities. Compare which plan leaves enough time for advising, study groups and campus work.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "How does a student arrange disability or academic support?",
+        "Contact the Office for Students with Disabilities after admission instead of assuming an IEP or prior college plan transfers automatically. Cal State LA requires students to request accommodations for each class and offers disability-related counseling, assistive technology and support with adjustment and self-advocacy. Also identify the academic advising, tutoring, health and basic-needs offices you might use before the semester becomes difficult.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect a Cal State LA major with work experience?",
+        "Start with the Career Development Center’s exploration, job, internship and placement support, then ask the academic department which experiences fit the major and may earn credit. Build a plan for one concrete result—a portfolio item, supervised project, presentation or employer reference—rather than treating any internship title as equally useful. Confirm the hours and transportation before committing during a heavy course term.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I test during a Cal State LA visit?",
+        "Request the official campus tour, then add the stops a general route may not cover: the department for your intended major, its advising location, the Career Development Center, the disability office if relevant and the library or tutoring space. If housing is under consideration, arrange its separate tour. Walk your likely route and test the commute at a realistic time before deciding the daily routine works.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "110608": {
+    "name": "California State University-Northridge",
+    "route": "/colleges/california/california-state-university-northridge/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CSUN transfer student requirements",
+        "https://www.csun.edu/admissions-financial-aid/how-to-apply/transfer-admissions/transfer-student-requirements"
+      ],
+      [
+        "CSUN transfer impaction",
+        "https://www.csun.edu/admissions-financial-aid/how-to-apply/impaction/transfer-impaction"
+      ],
+      [
+        "CSUN 2026–27 cost of attendance",
+        "https://www.csun.edu/financialaid/financial-aid-basics/cost-attendance/2026-2027-fall-and-spring-cost-attendance"
+      ],
+      [
+        "CSUN living in student housing",
+        "https://www.csun.edu/housing/current-residents/living-housing"
+      ],
+      [
+        "CSUN DRES registration for services",
+        "https://www.csun.edu/dres/student-disability-services/register-services"
+      ],
+      [
+        "CSUN Career Center job and internship preparation",
+        "https://www.csun.edu/career/services/job-internship-preparation"
+      ],
+      [
+        "CSUN campus tours",
+        "https://catalog.csun.edu/groups/campus-tours/"
+      ]
+    ],
+    "question": "Does meeting the CSU transfer minimum guarantee entry to every CSUN major?",
+    "answer": "No. CSUN tells California transfer applicants to check whether their chosen major is impacted and, if so, meet that program’s supplementary criteria in addition to university transfer requirements. Compare the approved Associate Degree for Transfer pathway, required preparation and transcript timeline for the exact major before using a general CSU eligibility result as an admission plan.",
+    "description": "Evaluate CSUN through major-level transfer rules, realistic Northridge costs and housing, disability and academic support, career preparation, and an itinerary-based campus visit.",
+    "sections": {
+      "path": [
+        "How should a transfer student map a CSUN degree?",
+        "Begin with the exact CSUN major and option, then compare its lower-division preparation with your community-college record. CSUN points students to approved Associate Degrees for Transfer that are considered similar, but the degree audit still needs to show what applies to the major. Ask an advisor to separate transferable units, general education, major prerequisites and courses that must be completed after arrival.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What changes when a CSUN major is impacted?",
+        "An impacted major can require supplementary criteria beyond the CSU transfer minimum, such as stronger preparation or a program-specific requirement. Read the current impaction page for your applicant type and major, complete every listed course by the stated term, and make sure official transcripts verify the work. Do not assume admission to the university automatically means admission to the preferred major.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare CSUN’s living-at-home, on-campus and off-campus budgets?",
+        "Use the cost-of-attendance table for the correct academic year and student category, then replace allowances with your actual plan. A student living at home should price commuting, parking and meals; an off-campus student should price a full lease and utilities; a resident should use the selected housing and meal plan. Compare net cost after grants and scholarships, not the published total alone.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I ask about living and studying at CSUN?",
+        "Compare the residence type, meal routine and walking route to your likely academic buildings. Student Housing describes residential academic support, including tutoring through The SPOT, and coordinates some disability-related needs with DRES and NCOD. Ask what services are offered in your specific community and whether your parking, meal and quiet-study expectations match the actual license and daily schedule.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "How does a CSUN student request disability accommodations?",
+        "An admitted student must register with Disability Resources and Educational Services or, when appropriate, NCOD rather than relying on prior documentation alone. Submit the requested materials early and discuss how accommodations would work in classrooms, laboratories, housing and campus activities. Also identify tutoring, counseling and departmental advising before registration so the support plan covers both access and academic progress.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can a CSUN student move from career exploration to an internship?",
+        "Use the Career Center to clarify interests, prepare application materials and search Handshake or CareerLink, then bring a specific posting to a counselor. Ask the department whether the experience can earn credit and what approval is required before work begins. Evaluate the supervision, learning goals, schedule and final work product; a convenient title without meaningful duties may add less value than a smaller structured project.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I include in a CSUN campus visit?",
+        "Choose an in-person tour or the university’s virtual option, then add a department stop for the intended major. Walk between the likely classroom area, library or tutoring space, Career Center and housing if relevant. Ask about impaction and first-term advising, and time the trip from your planned residence during a normal weekday so a pleasant tour does not hide an impractical commute.",
+        [
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "110617": {
+    "name": "California State University-Sacramento",
+    "route": "/colleges/california/california-state-university-sacramento/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Sacramento State impaction guidance",
+        "https://www.csus.edu/apply/admissions/application-process/impaction.html"
+      ],
+      [
+        "Sacramento State transfer admission process",
+        "https://www.csus.edu/apply/admissions/application-process/transfer-process.html"
+      ],
+      [
+        "Sacramento State tuition, fees and living costs",
+        "https://www.csus.edu/administration-business-affairs/bursar/tuition-living-costs.html"
+      ],
+      [
+        "Sacramento State live-on requirement",
+        "https://www.csus.edu/student-life/housing/spotlights/live-on-requirement.html"
+      ],
+      [
+        "Sacramento State Disability Access Center student resources",
+        "https://www.csus.edu/student-affairs/centers-programs/disability-access-center/student-resources.html"
+      ],
+      [
+        "Sacramento State internships",
+        "https://www.csus.edu/student-life/internships/about.html"
+      ],
+      [
+        "Sacramento State prospective student campus tours",
+        "https://www.csus.edu/experience/visit/campus-tours/prospective-students.html"
+      ]
+    ],
+    "question": "Does admission to Sacramento State automatically place a student in every major?",
+    "answer": "No. Sacramento State uses supplementary criteria for impacted majors, and some programs require additional preparation or a supplemental application. A transfer applicant should check the exact major page, complete the university and program requirements, send official records on schedule and follow the Student Center checklist rather than treating general CSU eligibility as final entry to the program.",
+    "description": "Compare Sacramento State through impacted-major planning, transfer verification, total living cost, current housing requirements, disability support, internships and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How should I build a Sacramento State degree plan?",
+        "Start with the exact major and concentration, then mark every prerequisite and course sequence that affects entry to upper-division work. Transfer students should compare their Associate Degree for Transfer and articulation record with the campus major—not just the CSU system label. Ask the college’s advising center to identify outstanding general education, major preparation and any supplemental application before the first registration appointment.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a transfer applicant track after applying to Sacramento State?",
+        "Monitor the Student Center for the intent-to-enroll deadline, official transcript requests and any impacted-major supplement. Sacramento State warns that missed conditions or deadlines can lead to a withdrawn or rescinded offer. Keep a copy of in-progress coursework and confirm that the final record matches the application, especially when admission depends on an Associate Degree for Transfer or a specific prerequisite.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare Sacramento State’s published budgets?",
+        "Choose the living-with-parents, on-campus or off-campus column that matches the actual plan, then separate tuition and campus fees from estimated housing, food, books, transportation and personal costs. Replace estimates with a full-year lease or commute budget and add any program supplies. Compare the remaining amount after grants and scholarships, and ask financial aid how a housing change would affect the aid calculation.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I verify about living on campus?",
+        "Read the current university housing requirement and exemption information for your entry year instead of relying on an older assumption. Compare North Village room, meal and transportation routines with off-campus or family options. If a medical or disability-related room feature is needed, coordinate with the Disability Access Center as well as Housing, and ask about the documentation timeline before room assignments are made.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "How can a student arrange disability access at Sacramento State?",
+        "Contact the Disability Access Center after admission to discuss barriers in courses, housing or campus programs. Prior school accommodations do not automatically establish the university plan, so submit the requested documentation and ask how approved access works in laboratories, field placements, testing and employment. Pair that conversation with major advising and tutoring so the student has both an access plan and an academic plan.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How should I evaluate a Sacramento State internship?",
+        "Use the Career Center and Handshake to find opportunities and prepare applications, but evaluate each role by supervision, learning objectives, weekly hours and the work you can show afterward. If academic credit matters, ask the department about approval before accepting. Sacramento State notes that internships are competitive, so begin with counseling, résumé preparation and interview practice before the term in which you need the experience.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I test during a Sacramento State tour?",
+        "The prospective-student tour begins and ends at the Welcome Center and does not substitute for a housing tour. Add a visit to the intended department or advising center, then walk to the library, Career Center and likely first-year buildings. If commuting, test parking or transit on a regular weekday. If living on campus, arrange the separate housing tour and compare that route with dining and evening activities.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "110635": {
+    "name": "University of California-Berkeley",
+    "route": "/colleges/california/university-of-california-berkeley/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Berkeley undergraduate majors",
+        "https://admissions.berkeley.edu/academics/academic-programs-majors-uc-berkeley-minors/"
+      ],
+      [
+        "UC Berkeley first-year applicants",
+        "https://www.admissions.berkeley.edu/apply-to-berkeley/first-year-applicants-uc-berkeley/"
+      ],
+      [
+        "UC Berkeley student budgets",
+        "https://financialaid.berkeley.edu/how-aid-works/student-budgets-cost-of-attendance/"
+      ],
+      [
+        "UC Berkeley undergraduate housing application",
+        "https://housing.berkeley.edu/apply/how-to-apply-for-undergraduate-housing/"
+      ],
+      [
+        "UC Berkeley Disabled Students’ Program",
+        "https://dsp.berkeley.edu/"
+      ],
+      [
+        "UC Berkeley Career Engagement internships",
+        "https://career.berkeley.edu/find-opportunities/internships/"
+      ],
+      [
+        "UC Berkeley undergraduate admissions visit",
+        "https://admissions.berkeley.edu/visit/"
+      ]
+    ],
+    "question": "Is the major choice on a UC Berkeley application a minor detail?",
+    "answer": "No. Berkeley’s major directory identifies high-demand programs and different admission structures across colleges, while some transfer programs use direct admission to the major. Compare the exact college and major rules before applying, complete the relevant preparation and do not assume changing colleges or entering a high-demand major later will be simple.",
+    "description": "Evaluate UC Berkeley through college and major structure, holistic admission, full cost, housing deadlines, disability support, internships and a focused Berkeley campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic paths at UC Berkeley?",
+        "Begin with the college as well as the major. Berkeley’s directory distinguishes programs across Letters and Science, Engineering, Chemistry, Environmental Design, Rausser, Computing, Data Science and Society, and Haas, and it flags high-demand or applicant-specific options. Compare declaration or direct-admission rules, prerequisites and room for electives before applying. Ask whether switching later is permitted and what alternatives remain if the first choice changes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What belongs in a UC Berkeley first-year application plan?",
+        "Meet the UC minimum subject and GPA requirements, but build the application around sustained academic preparation and the complete record because Berkeley uses holistic review and says minimum eligibility is not enough to be competitive. Check whether the chosen major or special program needs supplemental information. Report coursework accurately, monitor MAP@Berkeley and be prepared to verify the record after admission.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I read Berkeley’s student budget?",
+        "Choose the budget that matches a residence hall, campus apartment, off-campus home or living with relatives, then separate billed tuition and fees from estimated housing, food, books, transportation and personal expenses. Add health insurance if it will not be waived and include nonresident supplemental tuition when applicable. Compare the aid offer with the real housing plan and ask about a budget adjustment for documented exceptional expenses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a new student understand about Berkeley housing?",
+        "Housing eligibility depends on the application deadline and the conditions of the guarantee; the undergraduate application asks new students to include broad room and location preferences. Compare residence halls and apartments by daily route, meal plan, contract dates and community rather than assuming a preferred building is guaranteed. Price an off-campus alternative too, including the full lease, utilities and transportation.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "How does a Berkeley student request disability accommodations?",
+        "Apply to the Disabled Students’ Program and provide the requested documentation rather than assuming a high-school or prior-college plan transfers automatically. Discuss how access would work in lectures, laboratories, field courses, housing and exams, and start housing-related requests by the applicable housing deadline. Pair DSP planning with the college or major advisor so accommodations and course sequencing support the same graduation plan.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can a Berkeley student turn an interest into career evidence?",
+        "Use Berkeley Career Engagement to find structured internships through Handshake and other campus channels, then evaluate each opportunity by supervision, skills, work product and fit with the academic calendar. Ask the major department about research or credit and use a career appointment to refine application materials. Keep records of projects, methods and results instead of relying on the university name to explain what you can do.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I investigate during a UC Berkeley visit?",
+        "Reserve the official admissions presentation or student-led tour, then add the college and department that control the intended major. Walk from likely housing or transit to the academic buildings, library, dining and support offices, and note Berkeley’s hills and travel time. Ask about declaration, high-demand or direct-admission rules and request a separate accessibility conversation if the general tour cannot test the route you need.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110644": {
+    "name": "University of California-Davis",
+    "route": "/colleges/california/university-of-california-davis/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Davis undergraduate majors",
+        "https://www.ucdavis.edu/majors"
+      ],
+      [
+        "UC Davis first-year admission",
+        "https://www.ucdavis.edu/admissions/undergraduate/first-year"
+      ],
+      [
+        "UC Davis undergraduate cost and aid",
+        "https://www.ucdavis.edu/admissions/cost"
+      ],
+      [
+        "UC Davis housing eligibility",
+        "https://housing.ucdavis.edu/eligibility/all-students/"
+      ],
+      [
+        "UC Davis Student Disability Center",
+        "https://sdc.ucdavis.edu/students"
+      ],
+      [
+        "UC Davis Career Center",
+        "https://careercenter.ucdavis.edu/"
+      ],
+      [
+        "UC Davis campus visit information",
+        "https://www.ucdavis.edu/admissions/undergraduate/tours"
+      ]
+    ],
+    "question": "How should I compare majors across UC Davis's undergraduate colleges?",
+    "answer": "Start with the curriculum, prerequisites and advising home, not only the major title. UC Davis organizes undergraduate paths across several colleges, and related subjects can approach the same problem through different methods. Compare first-year requirements, opportunities to change direction and the point when specialized courses begin. Then ask an advisor how research, fieldwork or professional preparation fits into a four-year plan.",
+    "description": "Evaluate UC Davis through its college-based academic paths, UC application, full cost, Davis housing and transportation, disability support, career preparation and a decision-focused campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic paths at UC Davis?",
+        "Use the majors directory to compare required courses, college ownership and the kind of work students actually do. Agriculture, biology, environmental science and engineering can overlap in subject while differing in mathematics, laboratory work and field experience. Build a first-year plan for two plausible majors and identify the courses that keep both open. Ask advising when changing majors is straightforward, when capacity or prerequisites matter, and whether a minor, undergraduate research or an internship would provide the second perspective you want.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant verify before applying to UC Davis?",
+        "Follow the current UC Davis first-year timeline and University of California application instructions. Confirm the required college-preparatory courses, application filing period and financial-aid deadlines for your cycle. Because academic paths sit in different colleges, research the intended major before submitting rather than treating every choice as interchangeable. Keep a copy of coursework and application entries, monitor the applicant portal after submission, and report schedule changes through the process UC Davis specifies instead of assuming a counselor update reaches admissions automatically.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should a family read the UC Davis cost of attendance?",
+        "Treat the published cost of attendance as an aid budget, not a guaranteed bill. Separate tuition and campus fees from housing, food, books, transportation, health insurance and personal expenses. Price the housing arrangement and travel pattern you would actually use in Davis, then subtract grants and scholarships before comparing remaining cost. Ask Financial Aid how residency, living at home, outside scholarships or an unusual necessary expense changes the budget, and distinguish a billable charge from an estimate before accepting a loan.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test in Davis?",
+        "UC Davis is a large campus in a bicycle-oriented college town, so test the whole route rather than only the central quad. Walk or bike between a likely residence, an introductory lecture, a laboratory or studio, dining and the library. Check secure bicycle storage, evening lighting and the time needed to reach off-campus errands. If you plan to commute, compare bus and parking schedules with an early class and a late lab. Housing eligibility and guarantees depend on student type, deadlines and other conditions, so read the current rules before making the daily routine part of your decision.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "How can a UC Davis student arrange disability-related support?",
+        "Contact the Student Disability Center after admission to discuss documentation and the accommodation process. An application disclosure or prior school plan does not itself activate university accommodations. Ask how approved support works in timed exams, laboratories, field courses, clinical settings and housing, since those environments can require separate planning. Also identify the academic advising and health or basic-needs contacts you would use if a disability, illness or family disruption affects a quarter. Begin early enough to address access before the first assignment or field trip.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can UC Davis experience become evidence for a career?",
+        "Use the Career Center early to connect interests with internships, research, campus employment and graduate-school preparation. Bring a draft resume and one target role, then ask which experiences would demonstrate the skills that role requires. For research or fieldwork, record methods, equipment, data, collaboration and presentations rather than listing only a lab or program name. Compare opportunities by supervision, learning goals, weekly hours and deliverables, and check how an internship fits around demanding prerequisite or laboratory courses before committing.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I investigate during a UC Davis visit?",
+        "Use the official visit options for orientation, then add a route tied to your decision. Locate the college or department advising home, two likely first-year classrooms, the library, dining and a housing or transit stop. Ask whether prospective students may visit a department, laboratory or specialized facility separately from the general tour. Test the distance between consecutive classes and explore the edge between campus and the City of Davis. Before leaving, write down one unresolved question about major flexibility, housing or cost and send it to the responsible office.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110653": {
+    "name": "University of California-Irvine",
+    "route": "/colleges/california/university-of-california-irvine/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Irvine majors and minors",
+        "https://www.admissions.uci.edu/study/majors-minors.php"
+      ],
+      [
+        "UC Irvine application guidance",
+        "https://admissions.uci.edu/apply/how-to-apply/index.php"
+      ],
+      [
+        "UC Irvine affordability and cost",
+        "https://admissions.uci.edu/afford/index.php"
+      ],
+      [
+        "UC Irvine undergraduate housing",
+        "https://admissions.uci.edu/admitted/housing.php"
+      ],
+      [
+        "UC Irvine Disability Services Center registration",
+        "https://dsc.uci.edu/register/"
+      ],
+      [
+        "UC Irvine Division of Career Pathways",
+        "https://career.uci.edu/undergraduate/"
+      ],
+      [
+        "UC Irvine visit and campus tours",
+        "https://www.admissions.uci.edu/discover/visit/index.php"
+      ]
+    ],
+    "question": "How should I choose a major at UC Irvine before applying?",
+    "answer": "Compare the major's required sequence, school, change-of-major rules and related alternatives before submitting the UC application. UCI lists majors and minors by area of interest, but similarly named programs can require different preparation. Because Admissions does not change an applicant's major after submission, use the current catalog and department information before choosing, then keep a related academic path in mind if the first program is capacity-constrained.",
+    "description": "Evaluate UC Irvine through major choice, UC application requirements, total cost, Ring Road and housing routines, disability support, career preparation and an evidence-focused visit.",
+    "sections": {
+      "path": [
+        "How can I compare UCI majors that lead toward the same goal?",
+        "Start with the majors and minors directory, then open the curriculum for each plausible option. Compare required lower-division courses, the school that advises the program, any specialization and the rules for changing into it. A student interested in computing, health or the environment may find several paths with different mathematics, laboratory and writing demands. Draft two first-year schedules and ask whether they preserve both options. Use a minor only after confirming it fits without delaying prerequisites or adding unaffordable quarters.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should an applicant verify in UCI's application process?",
+        "Use UCI's current how-to-apply guidance together with the University of California application for your cycle. Confirm the academic preparation, filing period and any supplemental requirements attached to an arts or specialized program. Review every course and grade entry before submission, save the confirmation, and monitor the applicant portal for document or schedule-change instructions. Since Admissions says it cannot change the selected major after the application is filed, resolve major questions before submitting rather than treating the choice as a placeholder.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare UCI's on-campus, off-campus and living-at-home budgets?",
+        "Use the cost-of-attendance columns as planning estimates and replace each variable with your real situation. Separate tuition and fees from housing, food, books, transportation, health insurance and personal expenses. A living-at-home plan should include the actual commute and time cost; an apartment plan should include the full lease, utilities and deposits. Subtract grants and scholarships from the relevant budget, not from tuition alone, and ask Financial Aid how residency, housing changes or required program expenses affect aid eligibility.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I test about daily life around UCI's Ring Road?",
+        "Walk a full academic loop: a likely residence or shuttle stop, two first-year classrooms, the library, dining and a student-support office. Time the walk across Ring Road and note how a laboratory, rehearsal or evening exam changes the route. If you expect to use Anteater Express, check the line and service calendar for the terms and days you need rather than assuming every housing area has identical service. Compare residence halls, theme housing and apartment communities by contract, meal plan, location and support—not just room appearance.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "How does a UCI student request accommodations?",
+        "Register with the Disability Services Center and follow its documentation and intake process after admission. Prior accommodations or an application disclosure do not automatically become a UCI plan. Ask how approved support operates in laboratories, timed exams, clinical or studio courses and housing, and whether separate forms or lead times apply. Identify academic advising, counseling and basic-needs contacts as well, so you know where to start if a disability, health issue or sudden financial problem interrupts the quarter.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I build career evidence at UC Irvine?",
+        "Use the Division of Career Pathways before the final year. Choose a target field, review several real postings and identify the technical, communication and teamwork evidence they request. Then compare research, internships, campus employment and student projects by mentorship, responsibilities and deliverables. Ask a career educator to review how you describe an experience, and keep a record of tools used, problems solved and work presented. Confirm that the weekly hours fit the quarter system and required courses before accepting an opportunity.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I do beyond the standard UCI campus tour?",
+        "Reserve an official tour, then trace a route for the major and living plan you are considering. Find the academic school's advising area, introductory classrooms, a likely residence or shuttle stop, the library and the Student Center. UCI notes that residence-hall interiors may not be part of general visit programming, so use official housing materials and ask targeted questions about contracts and location. Check parking or airport directions before travel, and leave with a named office for any unanswered question about major changes, aid or access.",
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "110662": {
+    "name": "University of California-Los Angeles",
+    "route": "/colleges/california/university-of-california-los-angeles/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UCLA undergraduate majors",
+        "https://admission.ucla.edu/apply/majors"
+      ],
+      [
+        "UCLA first-year applicant guidance",
+        "https://admission.ucla.edu/apply/first-year"
+      ],
+      [
+        "UCLA undergraduate cost of attendance",
+        "https://financialaid.ucla.edu/go/coa"
+      ],
+      [
+        "UCLA undergraduate housing and dining",
+        "https://admission.ucla.edu/explore/housing-dining"
+      ],
+      [
+        "UCLA Center for Accessible Education",
+        "https://cae.ucla.edu/students/accommodation-requests"
+      ],
+      [
+        "UCLA Career Center undergraduate services",
+        "https://career.ucla.edu/channels/student/"
+      ],
+      [
+        "UCLA campus visits and tours",
+        "https://admission.ucla.edu/visit/campus-tours"
+      ]
+    ],
+    "question": "Does UCLA consider every first-year applicant by major?",
+    "answer": "No. UCLA says that a first-year applicant's major choice in the College of Letters and Science does not affect admission review, while applicants to professional schools must select the applicable major as their first choice and may face program-specific review. Identify the school that owns your intended program, read its current rules, and do not assume a second-choice major will be considered in the same way.",
+    "description": "Evaluate UCLA through school-specific major rules, the UC application, full Los Angeles cost, housing and campus routine, accessibility, career preparation and a focused Westwood visit.",
+    "sections": {
+      "path": [
+        "How should I compare UCLA majors across the College and professional schools?",
+        "Identify whether each major belongs to the College of Letters and Science or a professional school, because admission, preparation and change-of-major rules can differ. Compare lower-division sequences, prerequisite grades, portfolio or audition requirements and the point when students enter the major. Draft a first-year schedule for two realistic paths and ask whether the same courses advance both. If you hope to switch schools later, read the receiving program's current policy before enrolling; admission to UCLA is not a promise of entry to every major.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a UCLA first-year applicant check before submitting?",
+        "Use UCLA's current first-year guidance and the University of California application instructions for the relevant cycle. Confirm college-preparatory coursework, the filing period and whether the selected school or major requires supplemental materials. Review course and grade entries carefully, save the submitted application and monitor the applicant portal for requests. UCLA explains that major choice is treated differently across its schools, so resolve that distinction before submission and report later schedule changes through the process Admissions provides.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should a family plan for UCLA's total cost?",
+        "Read the cost of attendance by housing arrangement and separate tuition and campus fees from housing, food, books, transportation, health insurance and personal expenses. Replace averages with the Westwood rent, travel and daily costs that apply to your plan. Compare gift aid before loans and calculate the remaining family contribution for the full academic year. Ask Financial Aid how residency, outside scholarships, living arrangement changes or required educational expenses affect the budget, and distinguish estimated expenses from charges that appear on the university bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily UCLA routine should I test?",
+        "Walk from a likely residence or transit stop to two first-year classrooms, a dining location, the library and the advising office for your school. UCLA's compact campus is hilly, and a short map distance can feel different with stairs, crowds or mobility needs. Test an early class and an evening activity, then price the transit or parking plan you would actually use. Housing guarantees have eligibility and deadline conditions, so confirm the current contract rules rather than treating a general promise as an automatic assignment.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "How can a UCLA student arrange academic or housing accommodations?",
+        "Submit an accommodation request through the Center for Accessible Education after admission and follow its documentation process. Disability information in an application does not itself create accommodations. Ask how approved support works for exams, laboratories, performances, clinical settings, transportation and housing, and begin early because separate arrangements may have different timelines. Also identify the academic counseling and student-support offices within your school so you know whom to contact if health, family or financial circumstances affect a term.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can UCLA students turn campus experience into career evidence?",
+        "Use the Career Center's advising, workshops and recruiting resources before senior year. Start with a target role and compare postings for recurring skills, then choose research, internships, campus work or projects that let you practice them. Keep concrete evidence: tools used, problems addressed, collaboration, writing, presentations and outcomes. Ask a career advisor to review how the experience appears on a resume or graduate application. For a demanding opportunity, map the weekly hours against your required courses and Los Angeles travel time before accepting.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I investigate during a UCLA visit?",
+        "Reserve an official campus tour, but add a school-specific route. Locate the department or advising office, likely introductory classrooms, the library, dining, housing or a transit stop, and any studio or laboratory central to the program. Ask whether a class visit, housing tour or departmental session is offered on your date. Walk into Westwood to test food, transportation and daily errands. Before leaving, identify the office that can answer your remaining question about admission by major, financial aid, accessibility or housing.",
+        [
+          0,
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "110671": {
+    "name": "University of California-Riverside",
+    "route": "/colleges/california/university-of-california-riverside/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Riverside undergraduate majors",
+        "https://admissions.ucr.edu/majors"
+      ],
+      [
+        "UC Riverside first-year admission",
+        "https://admissions.ucr.edu/firstyear"
+      ],
+      [
+        "UC Riverside cost of attendance",
+        "https://financialaid.ucr.edu/cost"
+      ],
+      [
+        "UC Riverside housing",
+        "https://housing.ucr.edu/get-housing"
+      ],
+      [
+        "UC Riverside Student Disability Resource Center",
+        "https://sdrc.ucr.edu/current-ucr-students"
+      ],
+      [
+        "UC Riverside Career Center",
+        "https://careers.ucr.edu/"
+      ],
+      [
+        "UC Riverside campus visit information",
+        "https://admissions.ucr.edu/visit"
+      ]
+    ],
+    "question": "How should I evaluate a major at UC Riverside?",
+    "answer": "Begin with the major curriculum and the college that advises it, then compare selective-major preparation, experiential learning and related alternatives. UCR's majors directory connects programs with career interests, but a title alone does not show the required mathematics, laboratories, writing or gateway courses. Build a first-year plan, identify courses that preserve a second option, and ask advising what must happen before a change of major.",
+    "description": "Evaluate UC Riverside through major preparation, UC admission, total cost, housing and transportation, disability support, career-building opportunities and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic paths at UC Riverside?",
+        "Use the majors directory to compare curriculum, college ownership and experiential opportunities. Related programs in business, computing, life science, public policy or engineering may lead toward similar goals with different prerequisite sequences. Draft a first-year schedule for two options and mark the courses that keep both available. Ask whether a program is selective or capacity-limited, what grades or preparation a change requires, and whether research, a minor or an internship supplies the perspective missing from the primary major.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a UCR first-year applicant verify?",
+        "Follow UCR's current first-year page and the University of California application instructions for the intended cycle. Confirm required academic preparation, the application filing period, financial-aid deadlines and any program-specific expectations. Review each course and grade entry before submitting, save the confirmation and monitor the applicant portal. If senior-year courses change, report them using the process UCR specifies. Research the intended major beforehand, especially where preparation or capacity may affect later movement between programs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare UCR's housing-based cost estimates?",
+        "The cost of attendance estimates tuition, campus fees and living expenses for students in university housing, off campus or at home. Replace the average housing, food, transportation and personal amounts with the plan you would actually use in Riverside. Add health insurance and program-specific supplies when applicable, then subtract grants and scholarships before comparing loans or work. Ask Financial Aid how residency, a housing change, outside aid or an unusual necessary expense affects eligibility, and separate billable charges from planning allowances.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily UCR routine should I test?",
+        "Walk from a likely residence, parking area or transit stop to two introductory classrooms, the library, dining and your college advising office. Test the route during the time of day you would use it and include a laboratory, rehearsal or evening activity. Compare residence halls and apartments by contract length, meal plan, location and support. If you will commute, check the actual class schedule against traffic and parking rather than relying on map distance. Confirm current housing deadlines and availability before building your decision around a particular community.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "How does a UCR student request disability accommodations?",
+        "Register with the Student Disability Resource Center, provide the requested information and meet with a disability specialist to develop an accommodation plan. Prior school accommodations or disclosure in an application do not automatically create a UCR plan. Ask how approved support applies to exams, laboratories, fieldwork and housing, and note that a housing accommodation does not replace the housing application or its deadlines. Identify academic advising, counseling and basic-needs resources too, so you know where to start if circumstances change during a quarter.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can a UCR student build career evidence?",
+        "Meet the Career Center early with a field or role you want to explore. Review several postings for repeated skills, then compare research, internships, campus employment and student projects by mentorship, responsibilities and finished work. Keep a record of methods, software, communication, teamwork and presentations so the experience becomes more than a title on a resume. Ask how to prepare for recruiting and whether graduate or professional school changes the experience you should prioritize. Check weekly hours against required courses and commute time before committing.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I investigate during a UC Riverside visit?",
+        "Reserve an official student-led visit and add a route tied to your intended program. Find the college advising office, likely first-year classrooms, the library, dining, housing or a transit stop, and a laboratory or project space relevant to the major. Ask how first-year students access research, internships or specialized advising and whether a departmental session is available. Test the trip from the freeway or transit service and explore nearby daily errands. Leave with a named contact for any unresolved question about major preparation, aid, housing or accessibility.",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "110680": {
+    "name": "University of California-San Diego",
+    "route": "/colleges/california/university-of-california-san-diego/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC San Diego undergraduate colleges",
+        "https://admissions.ucsd.edu/why/colleges/"
+      ],
+      [
+        "UC San Diego first-year application requirements",
+        "https://admissions.ucsd.edu/first-year/application-requirements.html"
+      ],
+      [
+        "UC San Diego undergraduate cost of attendance",
+        "https://fas.ucsd.edu/cost-of-attendance/undergraduates/index.html"
+      ],
+      [
+        "UC San Diego undergraduate academic advising",
+        "https://advising.ucsd.edu/"
+      ],
+      [
+        "UC San Diego Office for Students with Disabilities",
+        "https://osd.ucsd.edu/"
+      ],
+      [
+        "UC San Diego Career Center advising",
+        "https://career.ucsd.edu/services/advising/index.html"
+      ],
+      [
+        "UC San Diego admissions FAQ and campus tours",
+        "https://admissions.ucsd.edu/faq/"
+      ],
+      [
+        "UC San Diego housing rates and services",
+        "https://hdhughousing.ucsd.edu/living-on-campus/housing-contract/rates.html"
+      ]
+    ],
+    "question": "Is a UC San Diego undergraduate college the same thing as a major?",
+    "answer": "No. Every UC San Diego undergraduate is affiliated with one of the university's colleges, but students may pursue any available major regardless of college. The college shapes general-education requirements, advising, community and often the residential neighborhood. Compare both the major curriculum and each college's requirements before ranking colleges on the UC application.",
+    "description": "Compare UC San Diego through its separate major and college choices, screened-major application details, full cost, housing, support, career preparation and a practical La Jolla visit.",
+    "sections": {
+      "path": [
+        "How should I compare a major and a college at UC San Diego?",
+        "Build two requirement maps. First, review the courses and any screening rules for the intended major. Then compare the general-education curriculum for the undergraduate colleges you may rank. A college is not a restriction on the major, but its writing sequence, breadth requirements and advising structure can change the first two years. Ask both a major advisor and a college advisor where requirements overlap, and test the plan with a second possible major before choosing a college only for its housing or reputation.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a first-year applicant check before ranking UC San Diego choices?",
+        "Use the current first-year checklist and confirm whether the proposed major is screened or otherwise has additional considerations. UC San Diego lets applicants rank undergraduate colleges, but that ranking does not choose a major and an offer may assign a different college than the first choice. Review each college's general education before submitting the ranking. If the intended major is screened, choose an alternate major you would genuinely study and keep records showing that every UC application requirement was completed.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I turn UC San Diego's cost of attendance into a family budget?",
+        "Start with the correct undergraduate cohort and housing category on the official cost page. Separate tuition and campus charges from estimated food, housing, books, transportation and personal expenses. Then price the actual housing contract or commute you expect rather than treating the allowance as a bill. Compare the aid offer with each real expense, check whether health coverage changes the total, and ask Financial Aid what documentation is needed if disability costs, dependent care or another necessary expense is not reflected.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test at UC San Diego?",
+        "A student's college neighborhood, major buildings and activities may sit in different parts of the large La Jolla campus. During a visit, walk a realistic sequence from housing or transit to an early class, a major laboratory, advising, dining and a late activity. Compare available housing and dining arrangements with that route. Ask whether first-year courses commonly meet back-to-back across campus and whether a bicycle, campus shuttle or extra passing time would make the schedule more workable.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Where should a UC San Diego student begin when academic or disability support is needed?",
+        "Use college advising for general education, university rules and academic standing, and major advising for department requirements. The Office for Students with Disabilities reviews documentation and determines reasonable accommodations through an interactive process for undergraduate, graduate and professional students. Contact OSD before the term if support may affect testing, laboratories, housing or fieldwork. Ask how an accommodation letter reaches instructors and which office handles a problem when a course activity cannot be accessed as planned.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect UC San Diego coursework with experience before graduation?",
+        "Bring a draft goal rather than waiting for a job search. Career Center advisors can help with career exploration, resumes, interviews, fairs and recruiting, while major advisors can identify department-specific research or internships. Ask whether an internship can earn academic credit, what preparation employers expect in the intended field and which project could produce a portfolio, presentation or technical work sample. Revisit the plan after a first laboratory, studio or upper-division course changes your interests.",
+        [
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during a UC San Diego campus visit?",
+        "Reserve the official tour and read the current visitor instructions before traveling. Ask how the undergraduate college system affects general education and advising, then walk from a likely college neighborhood to the department for the intended major. Time the route to dining, a library and the transit stop you would use. If mobility support is needed for the tour, contact admissions in advance. Finish by asking where screened-major students get advising and what an alternate-major plan would look like.",
+        [
+          0,
+          1,
+          6
+        ]
+      ]
+    }
+  },
+  "110699": {
+    "name": "University of California-San Francisco",
+    "route": "/colleges/california/university-of-california-san-francisco/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UCSF admissions and graduate-only education",
+        "https://www.ucsf.edu/education/admissions"
+      ],
+      [
+        "UCSF graduate and training programs",
+        "https://graduate.ucsf.edu/admission/programs"
+      ],
+      [
+        "UCSF program-specific cost of attendance",
+        "https://finaid.ucsf.edu/application-process/student-coa"
+      ],
+      [
+        "UCSF student and trainee housing",
+        "https://campuslifeserviceshome.ucsf.edu/housing"
+      ],
+      [
+        "UCSF Student Disability Services for prospective students",
+        "https://sds.ucsf.edu/prospective-students"
+      ],
+      [
+        "UCSF Office of Career and Professional Development",
+        "https://career.ucsf.edu/"
+      ],
+      [
+        "UCSF locations",
+        "https://www.ucsf.edu/about/locations"
+      ],
+      [
+        "UCSF transportation services",
+        "https://campuslifeserviceshome.ucsf.edu/transportation"
+      ]
+    ],
+    "question": "Can I apply to UCSF for a bachelor's degree?",
+    "answer": "No. UCSF states that it offers graduate degrees and does not have an undergraduate student population. Applicants choose a specific graduate or health-professions program, such as a program in dentistry, medicine, nursing, pharmacy, physical therapy or another graduate field, and follow that school's or program's admissions process rather than a single undergraduate UC application.",
+    "description": "Evaluate graduate and professional study at UCSF through exact program fit, program-specific admission and cost, multi-site training, housing, support, career development and a focused San Francisco visit.",
+    "sections": {
+      "path": [
+        "Which UCSF program is the right academic starting point?",
+        "Begin with the credential, not the university name. UCSF has no undergraduate degrees; its professional schools and graduate programs lead to different clinical, research and practice paths. Compare the exact curriculum, required rotations or research milestones, faculty mentorship and licensing relevance for each program. For an interdisciplinary graduate group, ask who provides day-to-day advising and where faculty laboratories are located. Confirm that the degree prepares you for the next credential or role you actually want.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Does UCSF use one admissions process for every applicant?",
+        "No. UCSF directs applicants to the individual school or graduate program, and requirements, prerequisites, application services, interviews and deadlines can differ. Read the current page for the exact degree and entry year, then create a checklist for transcripts, recommendations, prerequisite courses and any program-specific evidence. Ask the program whether prior clinical, laboratory or research experience is expected and how international records are reviewed. Do not use the general UC undergraduate application for UCSF graduate admission.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Why must I use the UCSF cost table for my exact program and year?",
+        "UCSF publishes separate budgets for graduate academic, medical, dental, pharmacy, nursing, physical therapy and other programs, with different term lengths, fees, books, equipment, examinations and commute estimates. Select the exact program and year, then separate billed charges from living allowances. Add health coverage, required instruments, licensing steps and travel to clinical sites. Compare grants, scholarships, assistantships and loans with the remaining amount, and ask Financial Aid whether a documented essential expense can change the budget.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "How should I plan for UCSF's multiple San Francisco locations?",
+        "UCSF teaching, research and clinical work span locations including Parnassus Heights, Mission Bay and affiliated sites. Ask the program where required classes, laboratories, clinics and rotations occur in each year. Build a sample week that includes travel between sites, evening preparation and clinical start times. UCSF provides transportation information and shuttles on some routes, but the relevant trip depends on the program. Compare campus housing and off-campus options against the location used most often, not only the admissions office.",
+        [
+          3,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "When should a UCSF applicant discuss disability access?",
+        "Student Disability Services supports graduate and professional students and can arrange accommodations for the admissions process, including interviews or campus visits. Contact SDS directly if access is needed; disclosing to a program does not itself establish academic or clinical accommodations. Before enrolling, ask how approved support applies in laboratories, clinical placements, examinations and off-site rotations. If housing access is needed, begin the housing accommodation process early because it involves both Housing and disability-services review.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How should career planning differ for a UCSF research or health-professions student?",
+        "Use the Office of Career and Professional Development team aligned with the program. A health-professions student may plan for clinical training, residency or practice, while a research graduate student may compare academic, industry, policy and other paths. Ask which milestones demonstrate readiness in your field, when to prepare applications and how mentors outside the primary laboratory or clinic can broaden the plan. Track clinical competencies, research methods, presentations, publications and collaborative work rather than relying on the UCSF name alone.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I see before accepting a UCSF offer?",
+        "Arrange a program-specific visit or admitted-student event because UCSF does not operate as one undergraduate residential campus. Confirm the main teaching location, then see the laboratory, clinic or simulation space relevant to the degree when permitted. Test the trip between that site, potential housing and any second required location. Ask current students how schedules change during rotations or research phases, where they study between obligations and which expenses or commute demands surprised them.",
+        [
+          0,
+          3,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "110705": {
+    "name": "University of California-Santa Barbara",
+    "route": "/colleges/california/university-of-california-santa-barbara/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UCSB undergraduate majors and colleges",
+        "https://admissions.sa.ucsb.edu/majors"
+      ],
+      [
+        "UCSB undergraduate admissions deadlines",
+        "https://admissions.sa.ucsb.edu/deadlines"
+      ],
+      [
+        "UCSB undergraduate cost of attendance",
+        "https://www.finaid.ucsb.edu/costs-estimated-aid/cost-attendance/ucsb-undergraduate-cost-attendance-budget"
+      ],
+      [
+        "UCSB undergraduate enrollment steps",
+        "https://admissions.sa.ucsb.edu/steps-to-enrollment"
+      ],
+      [
+        "UCSB Disabled Students Program application",
+        "https://dsp.sa.ucsb.edu/students/how-apply"
+      ],
+      [
+        "UCSB Career Services for students",
+        "https://career.ucsb.edu/students"
+      ],
+      [
+        "UCSB campus visits",
+        "https://admissions.sa.ucsb.edu/campus-visits"
+      ],
+      [
+        "UCSB undergraduate campus resources",
+        "https://uged.ucsb.edu/campus-resources"
+      ]
+    ],
+    "question": "How should I compare UCSB's undergraduate colleges?",
+    "answer": "Start with the intended major and learning style. UCSB houses undergraduate programs across Letters & Science, Engineering, Creative Studies and the Gevirtz School of Education. Creative Studies emphasizes a small, self-directed academic community, while Engineering and other colleges have their own degree structures. Review admission and major requirements for the exact college rather than treating every UCSB major as interchangeable.",
+    "description": "Compare UC Santa Barbara through its college and major structure, admission steps, full cost, housing routine, access, career preparation and an Isla Vista-area campus visit.",
+    "sections": {
+      "path": [
+        "Which UCSB college and major structure fits the way I want to learn?",
+        "Compare the curriculum inside the exact college that houses the intended major. Letters & Science spans many fields; Engineering has a focused technical structure; Creative Studies is designed for self-directed students doing original work; and the Gevirtz School offers its undergraduate education pathway alongside graduate programs. Read prerequisites and degree requirements, then ask how difficult it is to change into or out of a selective major. Build a four-year outline with a second plausible major before accepting an offer.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What deadlines and major details should a UCSB applicant track?",
+        "Use the current UCSB deadlines page for the relevant first-year or transfer cycle and review whether the proposed major is selective or requires preparation before transfer. Save confirmation of the submitted UC application and monitor all follow-up requests. After admission, complete the enrollment checklist for the deposit, transcripts, housing and other tasks by their separate dates. If considering Creative Studies or another program with added review, confirm whether a supplemental step is required and who evaluates it.",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How should I compare UCSB residence-hall, apartment and commuter costs?",
+        "Select the official undergraduate budget that matches residency and housing arrangement. Separate university charges from estimated food, housing, books, transportation and personal costs. Then replace the housing allowance with the actual contract or Isla Vista-area rent, utilities, deposits and lease length you are considering. Compare financial aid against each scenario, include health coverage and travel home, and ask Financial Aid whether a documented disability-related expense can be added to the cost of attendance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test around UCSB?",
+        "Walk from a likely residence or Isla Vista route to the department for the intended major, a general-education classroom, dining, library and an evening activity. Time the trip rather than assuming the compact coastal setting makes every schedule easy. Ask whether a bicycle is practical for the route and where it can be secured. Compare residence halls and university apartments by meal plan, contract dates and access to the parts of campus you will use most often.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "How does a UCSB student arrange disability or academic support?",
+        "The Disabled Students Program determines eligibility and coordinates services such as exam accommodations and accessible furniture. Submit available documentation through the current DSP process and ask how to activate approved services each term; an old IEP or 504 plan does not automatically continue as a college accommodation. For academic planning, use the advising office in the student's college and the campus-resource directory. Ask which office handles petitions, course access, tutoring and a problem that crosses both disability and degree requirements.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can a UCSB student turn a broad major into career evidence?",
+        "Career Services offers advising, events, recruiting resources and internship support. Start with one possible direction and ask which courses, research groups, campus roles or internships would produce evidence of relevant skills. A Creative Studies project, engineering design, laboratory contribution or humanities research may need a different portfolio. Keep records of methods, collaboration and results, and ask how to describe them to employers or graduate programs. Revisit the plan before each summer rather than waiting until senior year.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify on a UCSB visit?",
+        "Reserve the official campus visit and pair the general tour with the intended college or department when possible. Walk from likely housing through the real first-year route, including a major building, general classroom, library, dining and the transportation option you would use. Ask about changing majors, access to research, advising and the timing of housing decisions. If accommodations are needed for the visit, contact the tour program in advance and note any route that needs a closer accessibility check.",
+        [
+          0,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "110714": {
+    "name": "University of California-Santa Cruz",
+    "route": "/colleges/california/university-of-california-santa-cruz/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Santa Cruz majors and academics",
+        "https://admissions.ucsc.edu/majors-academics"
+      ],
+      [
+        "UC Santa Cruz undergraduate admissions FAQ",
+        "https://admissions.ucsc.edu/resources-support/frequently-asked-questions-faqs"
+      ],
+      [
+        "UC Santa Cruz cost to attend",
+        "https://financialaid.ucsc.edu/managing-aid/budget-cost-to-attend/"
+      ],
+      [
+        "UC Santa Cruz self-guided tour and residential colleges",
+        "https://admissions.ucsc.edu/posts/ucsc-self-guided-tour"
+      ],
+      [
+        "UC Santa Cruz Disability Resource Center student guidance",
+        "https://drc.ucsc.edu/students/"
+      ],
+      [
+        "UC Santa Cruz Career Success",
+        "https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-information/undergraduate-academic-program/advising-from-course-selection-to-careers/career-success"
+      ],
+      [
+        "UC Santa Cruz academic advising",
+        "https://catalog.ucsc.edu/en/current/general-catalog/undergraduate-information/undergraduate-academic-program/advising-from-course-selection-to-careers/academic-advising"
+      ],
+      [
+        "UC Santa Cruz admitted-student tours",
+        "https://admissions.ucsc.edu/posts/admitted-student-tours"
+      ]
+    ],
+    "question": "Does a UC Santa Cruz residential college determine my major?",
+    "answer": "No. Every undergraduate is affiliated with one of UC Santa Cruz's ten residential colleges, but the colleges are not organized by major. The affiliation provides a community, advising base, events and a required core experience, while major requirements come from the academic department. Compare both the residential-college environment and the academic pathway.",
+    "description": "Compare UC Santa Cruz through its separate major and residential-college choices, admission preparation, total cost, redwood-campus routine, support, career planning and a terrain-aware visit.",
+    "sections": {
+      "path": [
+        "How should I compare a UCSC major and residential college?",
+        "Treat them as two connected decisions. The department sets major preparation and degree requirements, while the residential college provides a community, advising home and college core course. Review the intended major, especially any transfer screening criteria, and compare residential colleges by theme, location and support rather than assuming one owns a field. Ask a college advisor and department advisor to review the same sample plan so general education, college requirements and prerequisites fit without avoidable delays.",
+        [
+          0,
+          3,
+          6
+        ]
+      ],
+      "admission": [
+        "What should a UCSC applicant verify about the proposed major?",
+        "Follow the current first-year or transfer instructions and use the admissions FAQ for the cycle being submitted. Transfer applicants should check whether the proposed major screens for completed preparation. First-year applicants considering a capacity-limited field should choose any alternate major thoughtfully rather than naming one they would not pursue. Keep copies of course records and monitor the applicant portal for requests. After admission, confirm deadlines for the decision, transcripts, orientation and housing separately.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I build a UCSC budget around housing and transportation?",
+        "Use the official cost-of-attendance budget for the correct entry cohort, residency and living arrangement. Separate billed tuition and campus fees from estimated housing, food, books, transportation and personal expenses. Replace those allowances with the actual university housing contract or Santa Cruz-area rent, utilities and lease length being considered. Include travel across the hilly campus and trips home. Compare the aid offer with the remaining family amount and ask how health-insurance or documented special expenses affect the budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What daily route should I test on UC Santa Cruz's campus?",
+        "The redwood campus has hills, separated residential-college neighborhoods and academic areas connected by walking routes, shuttles and public transit. Start at a likely college, then time a trip to the major department, a general classroom, dining, library and an evening activity. Check the return route after dark and in wet weather. Ask how often first-year classes require crossing campus quickly and whether the residence, meal plan and transportation routine still work with a job, laboratory or studio schedule.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where does a UCSC student go for academic and disability support?",
+        "College advisers help with university and general-education requirements, academic progress and time-to-degree policies; department advisers handle major requirements. The Disability Resource Center reviews disability documentation and coordinates academic and program access. Contact DRC early if support may affect housing, dining, fieldwork or testing, and remember that housing accommodation requests have a separate process and timeline. Ask how approved services are communicated to instructors and who coordinates a concern that involves both a major course and residential life.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How can a UCSC student connect research or coursework to a career plan?",
+        "Career Success serves undergraduate and graduate students with exploration, preparation and opportunity resources. Bring a working goal to advising and ask which research, internship, campus job or community project could test it. Pair career advice with the major department so technical, creative or research skills appear in tangible work. Keep a record of methods, collaboration, writing, presentations and results. If graduate school is possible, compare prerequisites and mentor relationships early enough to change the academic plan.",
+        [
+          0,
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I look for during a UC Santa Cruz visit?",
+        "Use a student-led or self-guided route that shows both academic areas and residential colleges. Wear shoes suitable for hills and test the transportation option you would actually use. Walk from a likely college to the intended major, dining, library and a bus stop; note grade changes and travel time. Ask how college affiliation is assigned, how first-year advising works and where transfer students enter the community. Request accessibility arrangements in advance if the standard walking route will not work.",
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,2473 @@
+{
+  "107585": {
+    "name": "University of Arkansas Community College-Morrilton",
+    "route": "/colleges/arkansas/university-of-arkansas-community-college-morrilton/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UACCM academic programs",
+        "https://www.uaccm.edu/academics/index.html"
+      ],
+      [
+        "UACCM admissions",
+        "https://www.uaccm.edu/enroll/admission/index.html"
+      ],
+      [
+        "UACCM financial aid",
+        "https://www.uaccm.edu/financial_aid/index.html"
+      ],
+      [
+        "UACCM net-price calculator",
+        "https://www.uaccm.edu/finance/calculator.html"
+      ],
+      [
+        "UACCM accessibility accommodations",
+        "https://www.uaccm.edu/student/development/accessibility_accommodations.html"
+      ],
+      [
+        "UACCM Career Services",
+        "https://uaccm.edu/student/career_services.html"
+      ],
+      [
+        "UACCM campus map",
+        "https://uaccm.edu/campus/map.html"
+      ],
+      [
+        "About UACCM",
+        "https://uaccm.edu/about_uaccm/index.html"
+      ]
+    ],
+    "question": "Does admission to UACCM automatically place me in every health or career program?",
+    "answer": "No. UACCM's general admissions process opens a college file, but the college warns that some programs have additional admission processes and requirements. Confirm the separate checklist, prerequisite sequence, licensure implications and entry term for the exact program before treating general admission as program admission.",
+    "description": "Compare UACCM transfer and career pathways by program requirements, aid, commuting, accessibility, career preparation and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose between a transfer pathway and a career credential at UACCM?",
+        "Start with the exact award in UACCM's academic-program directory. For a transfer path, compare the course sequence with the receiving university and ask which credits satisfy that university's major requirements. For a career-specific path, identify required laboratories, clinical work, industry credentials and any professional-licensure limits. The college serves both transfer and workforce goals, so the program map—not the institution's general description—should drive the decision.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should I verify after submitting the UACCM application?",
+        "Ask Admissions to confirm that every required record has arrived and that the application is complete for the intended start. Then contact the academic program directly because UACCM notes that some programs use additional admission processes. Verify prerequisites, testing, deadlines and whether entry is limited to a particular term. Students preparing for a licensed profession should also review the college's state-authorization guidance before enrolling.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How can I estimate the real cost of attending UACCM?",
+        "Use the net-price calculator as a planning estimate, then build a term budget from the actual credit load. Add books, program fees, tools, uniforms, certification or testing charges and transportation. Complete the financial-aid file early; UACCM explains that normal processing begins only after the FAFSA and required supporting documents are received. Compare the eventual aid offer with the bill rather than assuming the calculator is a guarantee.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a commuter test before registering?",
+        "UACCM is a Morrilton campus with academic, nursing and science, technology, workforce and student-service buildings spread across the site. Use the official map to locate every likely classroom and service, then test the drive, parking and walking time for the earliest and latest class. Ask whether laboratories, internships, clinical experiences or workforce training take place somewhere other than the room shown on the schedule.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "How do I arrange academic or accessibility support?",
+        "Contact the relevant office before classes begin. UACCM publishes an accessibility-accommodations process, while its broader student services include tutoring and individualized academic support. Do not expect an admissions disclosure by itself to activate accommodations. Bring documentation and the actual course schedule, ask when approved arrangements take effect, and confirm how support works in laboratories, clinical settings and online components as well as ordinary classrooms.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can UACCM help turn a credential into a next step?",
+        "Career Services supports career exploration, degree-plan decisions, job searching, résumé and cover-letter preparation, and interview practice. Meet early with the Student Success Center rather than waiting until graduation. Bring the program map and several current job postings so an advisor can identify useful credentials, work experience and application evidence. Transfer students can use the same conversation to connect a bachelor's plan with a realistic occupation.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I request on a UACCM visit?",
+        "Request a program-specific visit, not only a general walk-through. Ask to see the instructional building, laboratories and equipment used by the intended award, then locate advising, financial aid, accessibility services and Career Services on the campus map. Meet someone who can explain the program sequence, extra admission steps and typical scheduling. If off-campus clinical or work-based learning is required, ask where it occurs and how students reach it.",
+        [
+          1,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "107664": {
+    "name": "University of Arkansas-Pulaski Technical College",
+    "route": "/colleges/arkansas/university-of-arkansas-pulaski-technical-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UA-PTC programs of study",
+        "https://uaptc.edu/programs"
+      ],
+      [
+        "UA-PTC admissions",
+        "https://uaptc.edu/uaptc-admissions"
+      ],
+      [
+        "UA-PTC financial aid",
+        "https://uaptc.edu/financial-aid"
+      ],
+      [
+        "UA-PTC net-price calculator",
+        "https://mediaserver.uaptc.edu/net-price-calculator/index.html"
+      ],
+      [
+        "UA-PTC college overview and locations",
+        "https://uaptc.edu/about-us/overview"
+      ],
+      [
+        "UA-PTC academic advising",
+        "https://uaptc.edu/advising"
+      ],
+      [
+        "UA-PTC Career Services",
+        "https://uaptc.edu/career-services/students"
+      ],
+      [
+        "UA-PTC Counseling and Disability Services",
+        "https://uaptc.edu/counseling-disability-services"
+      ],
+      [
+        "UA-PTC campus visits",
+        "https://apply.uaptc.edu/portal/visit"
+      ]
+    ],
+    "question": "Does enrolling at UA-Pulaski Tech mean every program is taught at the North Little Rock main campus?",
+    "answer": "No. UA-PTC operates the main campus, Little Rock-South and the Aerospace Technology Center, and some programs are tied to specialized facilities. Confirm the location and delivery format for every required course before choosing housing, transportation or a work schedule.",
+    "description": "Evaluate UA-Pulaski Tech by exact program and location, admission, aid, advising, disability support, career services and a site-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare transfer and workforce programs at UA-PTC?",
+        "Begin with the official program-of-study page, which separates university-transfer options from technical, allied-health, business, culinary and other career areas. Transfer students should compare the full course map with the intended bachelor's institution. Career students should identify the award level, specialized facility, employer credential and any selective entry requirements. Ask an advisor to show how each semester advances the chosen destination rather than collecting unrelated credits.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What belongs on my admissions checklist?",
+        "Follow the college's current admissions instructions for the application and required records, then verify requirements for the intended program. Allied-health, aviation and other specialized pathways can have prerequisites, separate selection steps or fixed start points. Ask Admissions for written confirmation that the general file is complete and ask the program office whether any second application, testing, orientation or documentation remains.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How do I create a program-specific UA-PTC budget?",
+        "Use the net-price calculator only as an estimate and review the financial-aid process early. Price the actual credit load, residency classification and program fees, then add books, tools, uniforms, certification tests and travel to the correct instructional site. Compare grants, scholarships, work and loans in the official aid offer with the amount billed, and keep transportation and living costs visible because they may not appear on the college bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Why does the program location matter so much?",
+        "UA-PTC's main campus houses broad instruction and student services; Little Rock-South includes transfer instruction, transportation technology, workforce facilities and culinary and hospitality programs; the Aerospace Technology Center serves aviation maintenance. A schedule may therefore require a different commute than the college name suggests. Map every class, laboratory and service appointment, test the trip at class time, and ask whether later semesters change locations.",
+        [
+          4,
+          8
+        ]
+      ],
+      "support": [
+        "Where should I go for academic, personal or disability support?",
+        "Academic Advising uses professional and faculty advising to help with goals, program selection, educational planning and course choices. Counseling and Disability Services provides another point of contact for personal concerns and accommodation requests. Begin before the term, supply the requested documentation and confirm how approved accommodations work in laboratories, clinical experiences, internships and online courses. Keep the assigned advisor informed if the program plan or work schedule changes.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect a UA-PTC program with employment?",
+        "Career Services offers career counseling, employment resources and access to Handshake. Bring the exact program map and several current job descriptions to identify the technical skills, credentials and work examples employers request. Ask about internships, recruiting events and résumé or interview preparation for the chosen field. Because program sites and employer networks differ, request information tied to the specific pathway rather than relying on a college-wide employment claim.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Which UA-PTC location should I visit?",
+        "Visit the location where the intended program is actually taught. The college's visit portal recognizes its different metropolitan-area locations, so request the main campus, Little Rock-South or Aerospace Technology Center as appropriate. See the relevant classrooms, laboratories and equipment; locate advising, financial aid and support services; test parking and transit; and ask whether any required class, clinical experience or internship will occur at another site.",
+        [
+          4,
+          6,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "107983": {
+    "name": "Southern Arkansas University Main Campus",
+    "route": "/colleges/arkansas/southern-arkansas-university-main-campus/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "SAU degrees and programs",
+        "https://www.saumag.edu/academics/degrees/"
+      ],
+      [
+        "SAU application instructions",
+        "https://www.saumag.edu/admissions/apply/"
+      ],
+      [
+        "SAU Financial Aid",
+        "https://web.saumag.edu/finaid/"
+      ],
+      [
+        "SAU tuition and fees",
+        "https://www.saumag.edu/tuition-and-fees/"
+      ],
+      [
+        "SAU housing application",
+        "https://www.saumag.edu/housing/application/"
+      ],
+      [
+        "SAU Disability Support Services",
+        "https://web.saumag.edu/testing/disability-support-services/"
+      ],
+      [
+        "SAU Career Services",
+        "https://www.saumag.edu/career-services/"
+      ],
+      [
+        "SAU campus tours",
+        "https://www.saumag.edu/admissions/campus-tours/"
+      ],
+      [
+        "SAU net-price calculator",
+        "https://www.saumag.edu/netprice/"
+      ]
+    ],
+    "question": "Does admission to Southern Arkansas University Main Campus automatically reserve campus housing?",
+    "answer": "No. SAU treats the university application and housing application as separate steps, and the housing process includes its own deposit and requirements. Review the current residency policy and complete the housing process on time if you expect to live on campus.",
+    "description": "Compare Southern Arkansas University Main Campus by academic pathway, admission, aid, housing, support, career preparation and a decision-focused Magnolia visit.",
+    "sections": {
+      "path": [
+        "How should I narrow SAU's degree choices?",
+        "Use SAU's official degrees-and-programs directory to compare the exact major, award level and delivery format. Read the curriculum and prerequisites, identify the department and map the first year through graduation. Ask how easy it is to change from a nearby major without losing credits and which experiences—laboratories, performances, field placements, internships or licensure preparation—are required. A program title alone does not show the sequence or practical commitments.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should I complete after applying to SAU?",
+        "Follow the applicant-type instructions for the university application and required academic records, then monitor the file until Admissions confirms it is complete. Ask the intended department whether auditions, portfolios, prerequisites or professional-program admission will come later. If living on campus, complete the separate housing application and deposit rather than assuming university admission holds a room. Keep each deadline and confirmation in one checklist.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How can I compare SAU costs without relying on one headline price?",
+        "Start with the current tuition-and-fee schedule and use the net-price calculator for an individualized estimate, not a promise. Add the intended credit load, course and laboratory fees, books, housing and meals, travel, supplies and personal expenses. Complete the financial-aid process early and compare the official offer with the itemized university bill. Separate grants and scholarships from loans and verify renewal conditions for each award.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "daily": [
+        "What daily-life choices should I settle before the first term?",
+        "Decide whether the planned program and schedule fit the housing or commuting arrangement. Students expecting campus housing must follow SAU's separate housing process and current residency rules. Ask where first-year classes, dining, advising and the intended department are located, then test the walk between them. A commuter should test arrival and parking for the earliest class; a resident should compare room, meal and break-period expectations.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "How do I arrange disability support at SAU?",
+        "Contact Disability Support Services directly and follow its documentation and registration process before accommodations are needed. University admission or a prior school's plan does not automatically establish college accommodations. Meet with the office about the actual course schedule and ask how arrangements apply to laboratories, testing, field placements, housing and online work. Also identify the academic advisor and tutoring or learning support connected to the chosen department.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "When should I begin using SAU Career Services?",
+        "Begin in the first year. SAU Career Services offers résumé review, mock interviews, job and career fairs, employer networking and career-readiness events, while making clear that it does not place students in jobs. Bring the major's curriculum and several current job postings to map internships, campus involvement, technical skills and work samples across the degree. Revisit the plan before internship and graduation recruiting cycles.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I accomplish on a Magnolia campus tour?",
+        "Use SAU's campus-tour program to see academic buildings, housing and student-life spaces, then add a meeting with the intended department. Ask an advisor to review the first-year sequence and locate any laboratories, studios or performance spaces. Visit financial aid and housing if those decisions are unresolved, find Disability Support Services if relevant, and ask Career Services how students in the intended major gain experience before graduation.",
+        [
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "107992": {
+    "name": "Southern Arkansas University Tech",
+    "route": "/colleges/arkansas/southern-arkansas-university-tech/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "SAU Tech programs and college information",
+        "https://www.sautech.edu/"
+      ],
+      [
+        "SAU Tech general-degrees admissions",
+        "https://www.sautech.edu/general-degrees-admission"
+      ],
+      [
+        "SAU Tech technical-degrees admissions",
+        "https://www.sautech.edu/technical-degrees-admissions"
+      ],
+      [
+        "SAU Tech financial aid",
+        "https://www.sautech.edu/financial-aid/"
+      ],
+      [
+        "SAU Tech cost information",
+        "https://www.sautech.edu/cost"
+      ],
+      [
+        "SAU Tech housing",
+        "https://www.sautech.edu/housing"
+      ],
+      [
+        "SAU Tech Disability Services",
+        "https://www.sautech.edu/disability-services/"
+      ],
+      [
+        "SAU Tech SOAR orientation and registration",
+        "https://www.sautech.edu/student-orientation-and-registration-soar"
+      ],
+      [
+        "SAU Tech campus tours",
+        "https://www.sautech.edu/schedule-a-tour"
+      ]
+    ],
+    "question": "Do all SAU Tech programs use the same admission steps and daily schedule?",
+    "answer": "No. SAU Tech separates guidance for general-degree and technical-degree pathways, and a program may have its own sequence, facilities and work-based requirements. Confirm the checklist, start term, instructional location and schedule for the exact award before enrolling.",
+    "description": "Evaluate Southern Arkansas University Tech by exact general or technical program, admission, cost, housing, support, career preparation and a program-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare general and technical pathways at SAU Tech?",
+        "Start with the exact credential and its intended next step. A general-degree student should compare courses with the receiving four-year institution, while a technical student should identify the occupation, industry credential, laboratory or shop sequence and any work-based experience connected to the award. Use SAU Tech's program information and separate admissions guidance to verify the award level, start term and completion requirements before choosing classes.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "What should I verify beyond the college application?",
+        "Follow the admission instructions for the correct program category rather than assuming one checklist fits every award. Ask whether the selected pathway has prerequisites, placement requirements, a cohort start, health or safety documentation, testing or a second program decision. Have Admissions confirm that all academic records are received, then ask the program office to confirm in writing that its own requirements are complete.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How can I build a complete SAU Tech budget?",
+        "Use the college's current cost information for the planned credit load and program, then add books, tools, uniforms, safety equipment, certification tests, housing or commuting and travel to any internship or training site. Complete the financial-aid process early enough to resolve missing documents. Compare the official aid offer with the billed charges and keep grants, work and loans separate when deciding what remains affordable.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What daily arrangements should I confirm before classes begin?",
+        "Ask for the actual weekly schedule for the intended program, including laboratories, shops, clinical-style work or off-campus training. Students considering campus housing should review SAU Tech's housing information, deadlines and community expectations separately from admission. Commuters should test arrival, parking and dismissal times; residents should locate dining, classrooms and services. Ask whether later terms change the schedule or instructional location.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "How do I connect with support services at SAU Tech?",
+        "SOAR introduces registration, payment and aid steps as well as tutoring, disability, career and mental-health resources. Use it to identify named contacts before the term. Students seeking accommodations should also follow Disability Services' own request and documentation process; admission alone does not activate accommodations. Confirm how approved arrangements apply in shops, laboratories, internships, testing and online work, not just lecture rooms.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "How should I test a technical program's employment fit?",
+        "SAU Tech describes technical pathways as career preparation connected with industry and placement support. Bring several current job postings to a program advisor and ask which required courses, credentials, equipment and work experiences match them. Confirm whether employers require licensure, background checks, driving, tools or physical tasks beyond graduation. General-degree students should instead build a transfer plan that preserves credits while developing work experience and career evidence.",
+        [
+          0,
+          2,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I request on an SAU Tech visit?",
+        "Schedule a visit for the exact program and ask to see its classrooms, laboratories, shops and equipment, not only general campus spaces. Meet someone who can explain the sequence and schedule, locate financial aid and Disability Services, and inspect housing if it is part of the plan. Ask where internships or employer training occur, what transportation and equipment students provide, and which expenses are outside published tuition.",
+        [
+          4,
+          5,
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  "108092": {
+    "name": "University of Arkansas-Fort Smith",
+    "route": "/colleges/arkansas/university-of-arkansas-fort-smith/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UAFS academic programs",
+        "https://uafs.edu/"
+      ],
+      [
+        "UAFS admissions and visit options",
+        "https://www.uafs.edu/admissions/"
+      ],
+      [
+        "UAFS tuition and fees",
+        "https://uafs.edu/tuition-and-aid/tuition-and-fees/index.php"
+      ],
+      [
+        "UAFS financial aid",
+        "https://uafs.edu/tuition-and-aid/financial-aid/"
+      ],
+      [
+        "UAFS housing application process",
+        "https://uafs.edu/student-life/housing/application-process.php"
+      ],
+      [
+        "UAFS student-success resources",
+        "https://uafs.edu/academics/student-success/index.php"
+      ],
+      [
+        "UAFS Career Services student resources",
+        "https://uafs.edu/academics/academic-guidance/career-services/student-resources.php"
+      ],
+      [
+        "UAFS campus-visit details",
+        "https://uafs.edu/admissions/visit.php"
+      ]
+    ],
+    "question": "Should a student assume every UAFS program follows the same four-year campus plan?",
+    "answer": "No. UAFS offers bachelor’s, associate and certificate pathways, and applied programs can include different sequencing, admission gates or field experiences. Start with the exact program page, then ask an advisor to mark every prerequisite, internship, clinical or off-campus requirement on a term-by-term plan.",
+    "description": "Compare UAFS programs, admission steps, tuition and aid, Fort Smith housing or commuting, academic support, career preparation and questions for a campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare UAFS degree and certificate pathways?",
+        "Begin with the exact credential rather than the broad subject name. UAFS offers programs at different award levels, and an applied pathway may prepare directly for work while a bachelor’s route may require a longer sequence or later admission to a professional phase. Ask the department for a term map showing prerequisites, course rotations, internships and any separate program application before comparing completion time.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What should I verify after submitting the UAFS application?",
+        "Use the admissions checklist to confirm that every transcript and required item has been received, then ask whether the decision covers the intended program or only general university admission. Some health, education or technical pathways can add prerequisites, background requirements or another selection step. Complete orientation and advising early enough to resolve placement and course-sequencing questions before registration.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "How can I build a realistic UAFS budget?",
+        "Price the planned credit load with the current tuition-and-fee schedule, then add course materials, program charges, transportation and the exact housing and meal arrangement if living on campus. Review financial-aid requirements and missing documents separately from the admission checklist. Compare billed charges with the final aid offer and keep personal, travel and off-campus placement costs visible.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I compare before choosing UAFS housing or a commute?",
+        "Housing requires university admission first and accepts applications on a rolling basis, although earlier applicants have a better chance at preferred space. A resident should compare room, meal and contract terms; a commuter should test parking and the trip at the earliest and latest class times. In either case, trace the route to the buildings used by the intended major.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can a UAFS student get help before falling behind?",
+        "Student Success directs students to advising, the Academic Success Center, tutoring, coaching, testing and other resources. Bring the actual course schedule and ask which support is available in person or virtually for each class. Students needing accommodations should contact the appropriate access office early, while eligible students can also ask whether a TRIO program fits their academic needs.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect a UAFS program to work experience?",
+        "The Babb Center for Career Services supports major exploration, internships, job searches, professional documents and employer connections. Bring the program plan and two real job descriptions so staff can identify useful experiences and skill evidence. Ask the department whether an internship, clinical placement, portfolio or license is required and who is responsible for arranging it.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I verify during a UAFS campus visit?",
+        "Register for the visit type that matches the student, then request time near the facilities used by the intended program. UAFS says its visit begins with admissions information and includes a student-led campus tour. Locate advising, tutoring, career services, dining and the likely parking or housing route, and ask which specialized spaces require a separate department appointment.",
+        [
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  "104179": {
+    "name": "University of Arizona",
+    "route": "/colleges/arizona/university-of-arizona/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "University of Arizona undergraduate admissions",
+        "https://www.arizona.edu/admissions/undergraduate"
+      ],
+      [
+        "University of Arizona undergraduate cost and aid",
+        "https://www.arizona.edu/admissions/undergraduate/tuition-aid"
+      ],
+      [
+        "University of Arizona degree search",
+        "https://www.arizona.edu/degree-search"
+      ],
+      [
+        "University of Arizona campus visits and tours",
+        "https://www.arizona.edu/admissions/visit"
+      ],
+      [
+        "University of Arizona academic advising",
+        "https://undergraduate.arizona.edu/academic-advising"
+      ],
+      [
+        "University of Arizona Center for Career Readiness",
+        "https://career.arizona.edu/"
+      ],
+      [
+        "University of Arizona housing FAQ",
+        "https://housing.arizona.edu/getting-started/housing-faqs"
+      ],
+      [
+        "University of Arizona THINK TANK academic support",
+        "https://thinktank.arizona.edu/"
+      ]
+    ],
+    "question": "Does admission to the University of Arizona guarantee entry to every intended major?",
+    "answer": "No. The university reviews applicants with their expressed majors, but some colleges and professional pathways have later progression or competitive requirements. Confirm whether the admission notice names the intended major, then ask the department what GPA, prerequisite, portfolio, audition or secondary-application checkpoint comes next.",
+    "description": "Compare University of Arizona majors, admission and progression, cost and aid, Tucson housing and transportation, academic support, career readiness and campus-visit questions.",
+    "sections": {
+      "path": [
+        "How should I compare majors at the University of Arizona?",
+        "Use Degree Search to compare the exact major, college, curriculum and delivery location rather than relying on a subject label alone. Ask whether students enter the major directly or begin in a pre-major or exploratory status, and identify any later application or minimum-grade requirement. Build two sample schedules so prerequisites and alternatives are visible before committing to the path.",
+        [
+          2,
+          4
+        ]
+      ],
+      "admission": [
+        "What should an undergraduate applicant verify before accepting an offer?",
+        "Follow the first-year or transfer checklist that matches the application, send every required transcript and confirm the admitted major, campus and start term. The admissions page notes that early application can affect priority consideration for admission and merit aid. Students considering a selective program should request its separate progression rules in writing rather than treating general university admission as final program admission.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Why should I build an individual Arizona cost plan?",
+        "The university explains that residency, student type, aid eligibility, housing and other circumstances change total cost. Start with the current cost-of-attendance categories, then substitute the student’s actual tuition classification, housing, meal, books, travel and program charges. Compare that budget with the final aid offer, not an advertised award in isolation, and ask which expenses are billed directly.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Can a Tucson student manage campus without a car?",
+        "The visit page describes a compact campus that can be crossed by walking, bicycle or the free streetcar, but the right answer depends on housing, work and the buildings used by the major. Test the trip at the earliest and latest class times. If living on campus, compare the housing agreement, room-selection process and required meal-plan rules before paying deposits.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Where should I start if I need academic help or major exploration?",
+        "Academic Advising connects students with college advisers, while the A Center serves undeclared and transitional students and supports pre-health and pre-law exploration. THINK TANK provides academic support services. Bring a degree audit and the current course schedule, ask which tutoring or coaching covers each class, and contact disability resources separately when accommodations are needed.",
+        [
+          4,
+          7
+        ]
+      ],
+      "career": [
+        "How can I make career planning specific to an Arizona major?",
+        "Use the Center for Career Readiness before the final year for career exploration, professional materials, internships and employer preparation. Bring two real job descriptions and the major’s curriculum so staff can identify relevant experiences, research, leadership and technical skills. Ask the department which internships, portfolios, clinical work or professional-school prerequisites students normally complete and how each is documented.",
+        [
+          5,
+          2
+        ]
+      ],
+      "visit": [
+        "What should I verify on a University of Arizona visit?",
+        "Register early for a guided tour because space can fill, then add a department conversation if laboratories, studios or professional facilities matter to the major. Walk the route among likely classrooms, advising, academic support, dining and housing. Use the accessibility layer on the campus map when relevant, and ask which specialized facilities a general tour does not enter.",
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "104346": {
+    "name": "Central Arizona College",
+    "route": "/colleges/arizona/central-arizona-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Central Arizona College catalog and programs",
+        "https://catalog.centralaz.edu/"
+      ],
+      [
+        "Central Arizona College admission requirements",
+        "https://catalog.centralaz.edu/academic-information/admissions/admission-requirements"
+      ],
+      [
+        "Central Arizona College paying-for-college resources",
+        "https://centralaz.edu/paying-for-college/"
+      ],
+      [
+        "Central Arizona College locations",
+        "https://centralaz.edu/locations/"
+      ],
+      [
+        "Central Arizona College student support",
+        "https://centralaz.edu/current-students/student-support/"
+      ],
+      [
+        "Central Arizona College tutoring",
+        "https://centralaz.edu/current-students/student-support/tutoring/"
+      ],
+      [
+        "Central Arizona College TRIO Student Support Services",
+        "https://centralaz.edu/current-students/student-support/trio/"
+      ],
+      [
+        "Central Arizona College Signal Peak Campus",
+        "https://centralaz.edu/locations/signal-peak-campus/"
+      ]
+    ],
+    "question": "Does the Coolidge address mean every Central Arizona College program is taught at Signal Peak?",
+    "answer": "No. Central Arizona College operates multiple campuses and centers, and program availability can differ by location and term. Match the exact degree or certificate to its listed campus, then ask an adviser to identify where every required class, laboratory, internship or clinical component will occur.",
+    "description": "Compare Central Arizona College programs by campus, admissions, tuition and aid, housing or commuting, tutoring, transfer and career preparation, and visit questions.",
+    "sections": {
+      "path": [
+        "How should I compare transfer and workforce pathways at CAC?",
+        "Start in the current catalog with the exact degree or certificate and its stated purpose. A transfer pathway should be checked course by course against the intended university, while a workforce credential should be compared with employer, license and internship expectations. Ask an adviser to map prerequisites, term rotations and campus locations so a short-looking credential does not hide unavailable or off-site requirements.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should I complete beyond the CAC application?",
+        "Follow the admission requirements for the applicant type, submit required identity, residency and prior-school records, and complete placement or advising steps before registration. Then check the program itself for selective admission, prerequisites, testing or health and background requirements. Ask for written confirmation that both the college file and any separate program file are complete for the intended start term.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How can I estimate the real cost of attending CAC?",
+        "Use the current tuition and aid information for the student’s residency and credit load, then add course fees, books, tools, uniforms, transportation and any program-specific testing or clinical cost. Pinal County students should verify current eligibility and conditions before relying on a local promise program. Compare the completed budget with the final aid offer and distinguish billed charges from living expenses.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What should I compare when choosing a CAC campus?",
+        "Program availability and student services vary across CAC locations, so test the schedule at the campus where required courses are actually offered. Signal Peak includes on-campus housing, while other locations may suit commuters differently. Check parking, the route between classrooms and support offices, evening access and whether later semesters require travel to another campus or an off-site placement.",
+        [
+          3,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a CAC student get academic and personal support?",
+        "CAC’s student-support directory connects students with tutoring, testing, advising, career and other resources. Tutoring is available through campus learning centers, but subjects and appointment formats can vary. Bring the actual course schedule and ask which location or online option supports each class. Eligible students can also explore TRIO advising, mentoring, tutoring, transfer and career support.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How should I connect a CAC credential to transfer or employment?",
+        "Bring the catalog plan and two real job postings or the intended university’s transfer guide to advising. Ask which courses transfer as major requirements, which applied experiences employers expect, and whether certification or licensing follows graduation. Use career and TRIO resources early enough to plan résumé evidence, internships and transfer applications rather than waiting until the final term.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Central Arizona College visit?",
+        "Visit the location where the intended program is taught, not only the administrative address. Ask to see the relevant laboratory, shop or classroom, then locate advising, tutoring, financial aid and parking. If considering Signal Peak housing, inspect the residence and meal arrangement separately. Request a term-by-term map showing any course that moves to another campus or off-site site.",
+        [
+          3,
+          7
+        ]
+      ]
+    }
+  },
+  "105525": {
+    "name": "Pima Community College",
+    "route": "/colleges/arizona/pima-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Pima Community College academics and programs",
+        "https://www.pima.edu/academics-programs/index.html"
+      ],
+      [
+        "Pima Community College admission steps",
+        "https://www.pima.edu/admission/index.html"
+      ],
+      [
+        "Pima Community College tuition and fees",
+        "https://www.pima.edu/paying-for-college/tuition-fees/"
+      ],
+      [
+        "Pima Community College financial aid",
+        "https://www.pima.edu/paying-for-college/financial-aid/index.html"
+      ],
+      [
+        "Pima Community College support services",
+        "https://www.pima.edu/student-resources/support-services/index.html"
+      ],
+      [
+        "Pima Community College locations",
+        "https://www.pima.edu/about-pima/locations/index.html"
+      ],
+      [
+        "Pima Community College career resources",
+        "https://www.pima.edu/student-resources/career-resources/index.html"
+      ],
+      [
+        "Pima Community College catalog",
+        "https://catalog.pima.edu/"
+      ]
+    ],
+    "question": "Does Pima’s Tucson listing mean every program is available at every campus?",
+    "answer": "No. Pima operates multiple Tucson-area locations plus online options, and program, laboratory and student-service availability can differ. Confirm the location and delivery format for every required course before choosing a commute or assuming a credential can be completed at the nearest campus.",
+    "description": "Compare Pima programs by campus and format, admissions, tuition and aid, commuting, student support, transfer and career preparation, and questions for a program-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare transfer, career and online options at Pima?",
+        "Use the program listing and current catalog to identify the exact degree or certificate, required course sequence and delivery choices. A transfer student should compare courses with the intended university, while a career student should ask which credential, license or work-based experience the program targets. Confirm the campus for laboratories and other in-person requirements even when some classes are online.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should I complete after applying to Pima?",
+        "Follow the admission steps for the student’s goal, submit required records, complete placement and orientation tasks, and meet with an adviser before choosing classes. Then check whether the program has prerequisites, selective admission, testing or a separate application. Ask for written confirmation that both general admission and any program-specific file are ready for the intended term.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Why should I price the exact Pima course schedule?",
+        "Pima’s tuition page notes that some courses carry differential tuition because they cost more to provide. Price the actual credit load, residency category and each course fee, then add books, tools, transportation and program expenses. Review financial-aid requirements in MyPima, compare the final offer with billed charges, and keep living and commuting costs separate from the college invoice.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should a Pima commuter choose a campus and schedule?",
+        "Start with the locations attached to required courses, not the campus closest to home. Test travel, parking and public-transport options for the earliest and latest class, and ask whether later terms move to a specialized site or off-campus placement. Confirm where advising, tutoring and testing are available and whether an online section still requires an in-person laboratory or exam.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Where can I get help at Pima before I fall behind?",
+        "Pima’s support directory connects students with advising, tutoring, counseling, access and disability resources, TRIO and other services. Bring the actual schedule and ask which tutoring or learning center covers each course and campus. Contact access services early when accommodations are needed, and use PimaConnect or the current advising system to identify the responsible program adviser.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect a Pima credential to transfer or employment?",
+        "Use Career Resources and the program adviser early for career exploration, professional documents, internships and employer preparation. Bring two real job postings or the intended university’s transfer plan so staff can identify missing skills and course choices. Ask whether the program includes a required internship, clinical experience, portfolio, certification or license and who arranges each step.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Pima campus visit?",
+        "Visit the campus where the intended program’s required courses and laboratories are taught. Ask to see specialized spaces, then locate advising, tutoring, testing, career support and parking or transit access. Request a term-by-term map showing changes in campus, format or off-site placement, and confirm whether the nearest location can support the entire credential or only selected classes.",
+        [
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  "106148": {
+    "name": "Yavapai College",
+    "route": "/colleges/arizona/yavapai-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Yavapai College programs and areas of study",
+        "https://www.yc.edu/v6/aos/"
+      ],
+      [
+        "Yavapai College admissions",
+        "https://www.yc.edu/v6/admissions/"
+      ],
+      [
+        "Yavapai College 2026–27 tuition and fees",
+        "https://www.yc.edu/v6/academics/tuition-fees-2027.html"
+      ],
+      [
+        "Yavapai College financial aid",
+        "https://www.yc.edu/v6/financial-aid/"
+      ],
+      [
+        "Yavapai College housing",
+        "https://www.yc.edu/v6/facilities/housing/index.html"
+      ],
+      [
+        "Yavapai College tutoring services",
+        "https://www.yc.edu/v6/tutoring/"
+      ],
+      [
+        "Yavapai College career services",
+        "https://www.yc.edu/v6/redc/ajc/counseling.html"
+      ],
+      [
+        "Why Yavapai College",
+        "https://www.yc.edu/v6/admissions/why-yc.html"
+      ]
+    ],
+    "question": "Can I assume every Yavapai College program is available at the Prescott campus?",
+    "answer": "No. Yavapai College serves the county through several campuses and centers, and a program may place its required courses, laboratories or hands-on work at a particular location or online. Confirm the location and delivery format of every course in the intended sequence before choosing housing or building a commute around Prescott.",
+    "description": "Plan a Yavapai College path by exact program and location, then compare admission steps, tuition tiers, aid, housing, tutoring, career preparation and a program-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare Yavapai College transfer and career pathways?",
+        "Begin with the exact award in the areas-of-study directory rather than a broad subject label. Yavapai offers transfer pathways, career and technical programs, certificates, associate degrees and bachelor's options, but the right choice depends on the intended next step. A transfer student should map each course to the receiving university and intended major. A career student should identify the embedded credential, required laboratory or field experience, and whether completion prepares the student for an outside examination or license. Confirm the campus, start term and sequence for every requirement because availability can differ across the district.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should I do after submitting the Yavapai College application?",
+        "Yavapai describes itself as an open-admission college, but admission to the college is not the same as readiness for every program. Follow the published student steps, provide prior records when requested, complete placement or advising work, and establish the account used for registration. Then check the selected program for prerequisites, a separate application, health or safety documentation, or limited-entry review. Ask Admissions and the program contact to identify every unresolved item in writing before relying on a particular start date or registering for a first-term schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "How can I estimate the real cost of attending Yavapai College?",
+        "Use the current tuition page to price the actual courses, because published charges can vary by residency, course tier and special offering. Add mandatory and course-specific fees, books, equipment, transportation and the cost of reaching a second campus or field site. If considering college housing, compare the published housing and food charges with an off-campus budget instead of treating tuition as the whole price. Complete financial-aid requirements early, monitor requests for documents, and compare the final award with both billed charges and living costs before accepting loans or choosing a schedule.",
+        [
+          2,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What daily-life details matter across Yavapai College locations?",
+        "Build the weekly plan from the course schedule, not from the Prescott address attached to the institution record. Check where each lecture, laboratory and practical session meets, whether an online course has scheduled meetings, and whether later terms move to another campus or work site. Test the drive at the earliest and latest class times and budget for weather, parking and gaps between classes. Students considering campus housing should confirm which academic location it supports and whether transportation is practical for the intended program before signing a housing agreement.",
+        [
+          0,
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Where should I seek help if a Yavapai course becomes difficult?",
+        "Use tutoring before a course becomes a crisis. Yavapai publishes tutoring options that include scheduled college support and online access, so bring the exact course number and ask which service covers that subject and modality. Also ask advising how to protect the program sequence if a prerequisite needs attention, and contact the appropriate accessibility office early if accommodations are needed. A useful support plan names the tutor or service, the hours that fit the student's schedule, and the location or link to use from the first week.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "How can I connect a Yavapai credential to a specific next step?",
+        "Bring the exact program map to Career Services and compare it with current entry-level roles or the intended transfer major. Ask which internships, employer contacts, work-based projects, résumé evidence or outside credentials are realistic for that pathway and location. Transfer students should coordinate career planning with university transfer requirements rather than waiting until the final semester. Career-program students should verify whether an employer screening, license, examination or field placement sits outside the college award and when to begin preparing for it. Career guidance is most useful when it starts before registration choices narrow later options.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Yavapai College visit?",
+        "Visit the location where the intended program is actually taught, not only the most convenient campus. Ask to see the classrooms, laboratories, equipment and student-support spaces used by that program, then have an advisor map the full sequence by term and location. Test parking and the walk between likely rooms at the relevant class time. If housing is under consideration, inspect the available option and compare its rules, charges and travel time with the academic schedule. Leave with the names of the program, aid, tutoring and career contacts who can answer follow-up questions.",
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "108667": {
+    "name": "College of Alameda",
+    "route": "/colleges/california/college-of-alameda/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "College of Alameda degrees and certificates",
+        "https://alameda.edu/degrees-and-certificates"
+      ],
+      [
+        "Peralta Community College District admissions",
+        "https://www.peralta.edu/admissions"
+      ],
+      [
+        "College of Alameda financial aid",
+        "https://alameda.edu/financial-aid"
+      ],
+      [
+        "College of Alameda visit-campus information",
+        "https://alameda.edu/visit-campus"
+      ],
+      [
+        "College of Alameda Learning Resource Center",
+        "https://alameda.edu/lrc"
+      ],
+      [
+        "College of Alameda student resources",
+        "https://alameda.edu/student-resources"
+      ],
+      [
+        "College of Alameda campus tours",
+        "https://alameda.edu/campus-tours"
+      ],
+      [
+        "College of Alameda Office of Student Learning and Success",
+        "https://alameda.edu/academics/office-of-student-learning-success"
+      ]
+    ],
+    "question": "Is every College of Alameda class held on the main Alameda campus?",
+    "answer": "No. College of Alameda's visit information identifies a separate Science Annex a few blocks from the main campus, and course locations can also include online formats. Read every section's location and room code, then test the trip between sites before finalizing back-to-back classes.",
+    "description": "Compare College of Alameda transfer and career awards, district admission, aid eligibility, campus locations, learning support, career guidance and the details to verify on a tour.",
+    "sections": {
+      "path": [
+        "How should I choose between a transfer path and a career credential at College of Alameda?",
+        "Use the degree-and-certificate directory to identify the exact award and then read its required courses in sequence. A transfer student should confirm the intended major, the current general-education pattern and course acceptance with the receiving university. A career student should ask what technical skill, industry credential or work-based experience the certificate or degree is designed to support. College of Alameda also offers courses for skill building and personal development, so do not assume that completing a group of classes automatically completes an award. Have counseling document a term-by-term plan tied to one named outcome.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What enrollment steps should I complete after applying to the Peralta district?",
+        "Follow the district admissions steps to create the student record and complete any required residency, transcript, orientation, placement and counseling work. Because College of Alameda is one of the Peralta colleges, verify that the intended course and program are attached to the correct college even though the district shares systems and services. Students with prior college work should request an evaluation rather than guessing which requirements remain. Before registration, check the student portal for holds and ask Admissions and Records to confirm that the file is complete for the intended term and educational goal.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "How should I plan for College of Alameda costs and financial aid?",
+        "Estimate enrollment charges from the actual unit load and residency status, then add books, supplies, transportation, food and any program equipment. The college explains that aid eligibility requires enrollment as a regular student in an eligible degree, certificate or transfer program, so confirm that the declared goal and classes fit that rule before depending on an award. Submit aid forms early, protect the student's own FSA ID, respond to document requests and compare the final offer with the account balance. Keep indirect Bay Area living and commuting costs separate from college-billed charges.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "What should a College of Alameda commuter check before registration?",
+        "Read the location and room code for every section. The college's visit information notes that rooms beginning with the A-ATLANTIC designation are at the Science Annex, about three blocks from the main campus, so a short passing period can matter. Test transit, bicycle, driving and parking options at the actual class times and allow for the move between buildings. Confirm whether online classes are synchronous, whether laboratories meet in person and whether a later course in the sequence is offered at the same site and time of day.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Which College of Alameda support should I arrange before classes begin?",
+        "The student-resources directory connects students with counseling, accessibility services, financial aid, library help and career or transfer guidance. The Learning Resource Center provides tutoring and virtual support; follow its current enrollment and check-in instructions rather than assuming a tutor is automatically assigned. Bring the actual schedule when asking for help so staff can match services to each subject and modality. Students who may qualify for a specialized program should review its eligibility and participation expectations early, because some resources require an application or ongoing appointments.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I turn a College of Alameda program into a career or transfer plan?",
+        "Start with the exact degree or certificate and ask career and transfer staff to identify its next step. For a career program, compare the curriculum with current entry-level postings and ask about internships, employer engagement, portfolios, examinations or outside licenses. For transfer, verify major preparation and application timing for the intended university rather than relying only on general education. Use counseling and learning-success staff to choose courses that produce evidence of skill, and revisit the plan before each registration period so a convenient elective does not displace a required class.",
+        [
+          0,
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I request on a College of Alameda tour?",
+        "Arrange the appropriate campus tour and name the intended program in advance, because specialized career-technical visits may follow particular schedules. Ask to see the classrooms and laboratories used by that program, the Learning Resource Center, counseling and accessibility services, and the career or transfer office. Walk the route to the Science Annex if a likely class meets there, and test the arrival method at a realistic time. Leave with a written first-term plan and the contact information for Admissions, financial aid and the academic department rather than relying only on a general campus overview.",
+        [
+          3,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "108807": {
+    "name": "Allan Hancock College",
+    "route": "/colleges/california/allan-hancock-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Allan Hancock College programs",
+        "https://www.hancockcollege.edu/pathways/index.php"
+      ],
+      [
+        "Allan Hancock College enrollment services",
+        "https://www.hancockcollege.edu/enrollment/index.php"
+      ],
+      [
+        "Allan Hancock College registration steps",
+        "https://www.hancockcollege.edu/apply/register.php"
+      ],
+      [
+        "Allan Hancock College financial aid",
+        "https://www.hancockcollege.edu/finaid/"
+      ],
+      [
+        "Allan Hancock College tutoring",
+        "https://www.hancockcollege.edu/tutoring/"
+      ],
+      [
+        "Allan Hancock College student services directory",
+        "https://www.hancockcollege.edu/studentservices/index.php"
+      ],
+      [
+        "Allan Hancock College Career Center",
+        "https://www.hancockcollege.edu/careers/"
+      ],
+      [
+        "Allan Hancock College outreach and campus tours",
+        "https://www.hancockcollege.edu/asbg/outreach.php"
+      ]
+    ],
+    "question": "Should I choose Allan Hancock College classes before confirming which location offers them?",
+    "answer": "No. Allan Hancock College serves northern Santa Barbara County through multiple locations as well as online offerings. Verify the campus or center, delivery format and meeting pattern of every required section, especially laboratories and later courses in a sequence, before committing to a commute or back-to-back schedule.",
+    "description": "Build an Allan Hancock College plan around the exact award, enrollment file, aid, course location, tutoring, student services, career preparation and a program-specific campus tour.",
+    "sections": {
+      "path": [
+        "How should I compare Allan Hancock certificates, associate degrees and transfer paths?",
+        "Start in the program directory and name the intended outcome: a job skill, certificate, associate degree or transfer major. Then compare the required sequence, prerequisites and location of instruction. Transfer students should verify major preparation and course acceptance with the intended university. Career students should ask whether the pathway includes laboratories, clinical or field work, an outside examination, or an employer-recognized credential. Do not count general-interest or community-education classes toward a credit award without written confirmation. Ask counseling for a term-by-term plan and revisit it before every registration cycle.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should I complete after applying to Allan Hancock College?",
+        "Follow the registration checklist rather than stopping after the application. The college directs students to orientation, counseling and placement work, and it uses high-school or prior-college information to support English and mathematics placement. Students who attended another accredited college should send official transcripts for evaluation. Check the myHancock portal for holds and unfinished requirements, then ask Enrollment Services to confirm that the record, educational goal and prerequisites are ready before the registration date. A specialized program may add a separate application or eligibility review to the general college process.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How can I create a complete Allan Hancock College budget?",
+        "Price the actual unit load and residency status, then add campus fees, books, supplies, equipment, transportation and any program-specific expenses. After applying for aid, use the myHancock portal to check outstanding documentation, satisfactory-academic-progress information and disbursement details; an application alone is not a final award. Compare grants, scholarships, work-study and any loan offer with both billed charges and living costs. If courses meet at different locations or a field site, budget that travel separately and ask which expenses are not included in published enrollment charges.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What location and schedule details should an Allan Hancock commuter verify?",
+        "Check the location, room, meeting dates and delivery method of every section rather than assuming the Santa Maria campus. Test the trip to the relevant campus or center at the earliest start and latest dismissal, and leave enough time for parking and walking. Ask whether laboratories, performances, clinical work or internships meet away from the listed classroom and whether the next course in the sequence is offered at the same location. Online students should also verify scheduled meeting times, testing requirements and access to the campus services they expect to use.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Where can I get academic and personal support at Allan Hancock College?",
+        "The student-services directory connects students to counseling, accessibility, basic-needs, veteran, health, financial-aid and other programs. Tutoring offers subject help in person and online, so bring the exact course and assignment when asking which option fits. Contact accessibility services before classes begin when accommodations are needed, and ask how approved support works in laboratories, field placements and online courses. Students who may qualify for EOPS or another specialized service should check eligibility early, because an application, appointments or continued participation may be required.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How should I use Allan Hancock's Career Center while enrolled?",
+        "Meet the Career Center early with the exact program map and several current job descriptions. Ask staff which cooperative work experience, student employment, employer contacts, résumé materials and interview preparation fit the intended field. Career-program students should identify any outside license, examination or employer screening and the point in the sequence when it becomes relevant. Transfer students can use the same process to connect the major with internships and future roles. Keep copies of projects, evaluations and credentials so the completed award is supported by concrete evidence of skill.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I inspect on an Allan Hancock College visit?",
+        "Schedule a tour through Outreach and specify the intended program and likely location. Ask to see the actual classrooms, laboratories, equipment or performance spaces used by that pathway, plus tutoring, counseling, financial aid and the Career Center. Test parking, transit and the walk from arrival to the likely first class. Have an advisor explain the full sequence by term and campus, and ask whether a later laboratory, clinical experience or internship changes the commute. Leave with named contacts for the department, Enrollment Services and financial aid.",
+        [
+          5,
+          6,
+          7
+        ]
+      ]
+    }
+  },
+  "108870": {
+    "name": "American Film Institute Conservatory",
+    "route": "/colleges/california/american-film-institute-conservatory/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "AFI Conservatory admissions requirements",
+        "https://conservatory.afi.com/admissions-requirements/"
+      ],
+      [
+        "AFI Conservatory enrollment requirements",
+        "https://conservatory.afi.com/enrollment-requirements/"
+      ],
+      [
+        "AFI Conservatory tuition and fees",
+        "https://conservatory.afi.com/tuition-and-fees/"
+      ],
+      [
+        "AFI Conservatory applying for aid",
+        "https://conservatory.afi.com/applying-for-aid/"
+      ],
+      [
+        "AFI Conservatory campus",
+        "https://conservatory.afi.com/campus/"
+      ],
+      [
+        "AFI Conservatory frequently asked questions",
+        "https://conservatory.afi.com/frequently-asked-questions/"
+      ],
+      [
+        "AFI Conservatory federal disclosures",
+        "https://conservatory.afi.com/federal-disclosures/"
+      ],
+      [
+        "AFI Conservatory admissions events",
+        "https://conservatory.afi.com/admissions-events/"
+      ]
+    ],
+    "question": "Can I visit the American Film Institute Conservatory campus without arranging access first?",
+    "answer": "No. AFI says campus visitors must be pre-approved and must check in with security using a state- or government-issued ID. Contact Admissions or the campus-tour address in AFI's admissions information before traveling, and ask for confirmation of the date, entry instructions and areas included in the visit.",
+    "description": "Evaluate AFI Conservatory by discipline, portfolio-based admission, total graduate cost, collaborative production demands, aid, career fit and a pre-approved campus visit.",
+    "sections": {
+      "path": [
+        "How should I decide whether AFI's production-based MFA fits my goals?",
+        "Choose the intended discipline first and read its admissions materials as a preview of the work AFI expects. The Conservatory is a graduate, production-based and collaborative environment, so compare the discipline's creative role, portfolio evidence and team responsibilities with the job the applicant actually wants. Ask how Fellows move through development, production and exhibition, how projects are assigned, and what work can be retained for a portfolio. This is not a general undergraduate film survey or a transfer pathway; AFI's federal disclosures state that the Conservatory does not accept transfer students because of the program's structure.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What makes an AFI Conservatory application complete?",
+        "Follow the current requirements for the selected discipline, not an older checklist or another discipline's portfolio. AFI requires application materials that can include written responses, creative samples, recommendations and transcripts, with the exact combination varying by discipline; an incomplete file is ineligible for review. International applicants should also follow the language and immigration instructions. If admitted, complete the separate enrollment requirements, including the tuition deposit, agreements and official transcripts, by the stated deadlines. Ask Admissions to confirm receipt rather than assuming an uploaded or mailed item has been matched to the file.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "How should I budget for AFI beyond the tuition figure?",
+        "Use AFI's current cost-of-attendance presentation, which separates tuition, materials and fees from estimated living, transportation and miscellaneous expenses. Then build a Los Angeles budget for the actual academic period, including housing, food, local travel and personal production-related needs that are not institutionally covered. Apply for aid on the published timeline, complete any loan counseling or promissory-note requirements, and wait for the actual aid and scholarship notices before calculating the remaining gap. Compare borrowing with a realistic post-graduation repayment plan rather than treating the maximum available amount as the recommended amount.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I expect from daily life in a collaborative conservatory?",
+        "Plan around intensive team production rather than a schedule made only of classroom meetings. Ask the discipline how coursework, preparation, shoots, post-production, screenings and project deadlines are distributed, and how much work occurs outside standard daytime hours or away from campus. Before choosing a place to live, test the commute to the AFI campus at likely call and dismissal times and ask whether a car or other transportation is needed for productions. Confirm current facility-access rules and security procedures, because campus entry is controlled and visitors require advance approval.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "What support questions should an AFI Fellow settle before enrolling?",
+        "Ask Admissions and the appropriate Conservatory office how academic advising, accessibility accommodations, wellness support, equipment training and production problem-solving work for the selected discipline. A collaborative production can involve long or changing schedules, so clarify who handles a conflict, safety concern or accommodation on a shoot as well as in class. Financial-aid staff serve prospective and current Fellows, but the student must complete required forms and respond to requests. International applicants should separately confirm language, visa and enrollment obligations rather than treating general admission as the final step.",
+        [
+          3,
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How should I judge AFI's career value for my discipline?",
+        "Define the target role before applying and ask how the discipline helps Fellows create work, credits, collaborations and professional relationships relevant to that role. At an admissions event, request concrete information about mentorship, showcases, portfolio or reel development, alumni engagement and the transition from the second year into paid work. Compare those opportunities with the total cost and with the applicant's current experience. No school can guarantee employment, so the strongest plan identifies what the Fellow must produce, which professional habits the program tests, and how those outputs will be presented after graduation.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I request during an AFI Conservatory visit?",
+        "Contact Admissions or CampusTours in advance, because AFI requires visitor pre-approval and government-issued identification at security. Name the intended discipline and ask whether the visit can include its teaching, production and post-production spaces rather than only general grounds. Request time to discuss a typical week, project collaboration, equipment access, transportation demands and the distinction between application and enrollment requirements. Attend an official admissions event if an in-person visit cannot answer discipline-specific questions, and confirm all entry instructions before traveling to campus.",
+        [
+          1,
+          4,
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "109208": {
+    "name": "American River College",
+    "route": "/colleges/california/american-river-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "American River College 2025–26 catalog",
+        "https://arc.losrios.edu/arc/main/doc/ARC03-Academics/ARC-Programs-and-Majors/catalog-archive/2025-26-catalog-20260101.pdf"
+      ],
+      [
+        "American River College Get Started and Apply",
+        "https://arc.losrios.edu/admissions/get-started-and-apply"
+      ],
+      [
+        "American River College tuition and fees",
+        "https://arc.losrios.edu/admissions/financial-aid-and-fees/tuition-and-fees"
+      ],
+      [
+        "American River College graduation and transfer",
+        "https://arc.losrios.edu/why-arc/graduation-and-transfer"
+      ],
+      [
+        "American River College campus tutoring programs",
+        "https://arc.losrios.edu/student-resources/campus-tutoring-programs"
+      ],
+      [
+        "American River College support for undecided students",
+        "https://arc.losrios.edu/academics/support-for-undecided-students"
+      ],
+      [
+        "American River College Handshake job and internship platform",
+        "https://arc.losrios.edu/handshake"
+      ],
+      [
+        "American River College campus tour",
+        "https://arc.losrios.edu/campus-tour"
+      ]
+    ],
+    "question": "Does American River College's Sacramento listing mean every class and service is in one place?",
+    "answer": "No. ARC offers different course modalities and serves students through program-specific spaces and services, so the Sacramento address alone does not identify where or how every requirement is delivered. Check the live schedule for each course and confirm the location of laboratories, tutoring, internships and any off-campus learning before fixing a commute.",
+    "description": "Compare American River College transfer and career pathways, application steps, tuition, Sacramento commuting, HomeBase support, internships and a program-specific campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose an ARC degree or certificate?",
+        "Begin with the current catalog and identify the exact award, required sequence and intended destination. A transfer student should map ARC courses to the receiving university and use the Transfer Center before registration; a career student should ask which skills, equipment, work experience or external credentials the program develops. ARC groups related programs into HomeBase communities, so students who are undecided can explore alternatives with a success team before accumulating unrelated units.",
+        [
+          0,
+          3,
+          5
+        ]
+      ],
+      "admission": [
+        "What should I complete after applying to American River College?",
+        "Follow ARC's Get Started and Apply sequence rather than treating the online application as the last step. Activate the Los Rios account, complete the placement and orientation tasks that apply, submit residency or transcript documents when requested, and meet with counseling to build an education plan. Nursing and other selective pathways can have a separate application or prerequisites, so ask the program to confirm both the college file and program file are complete.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How can I estimate the real cost of attending ARC?",
+        "Use the tuition-and-fees page for the current enrollment charge and the catalog for rules that affect the selected term, then price the actual unit load. Add books, access codes, supplies, parking or transit, program equipment and travel to internships or clinical sites. Complete the aid process early and compare grants, waivers and scholarships with the final account balance; a low per-unit price does not include every commuting and program expense.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "What should a Sacramento-area commuter verify before registering?",
+        "Build the week from the live section details, including campus building, online or hybrid meetings, laboratory blocks and short-term dates. Test parking or transit for the earliest start and latest finish, and leave enough time between remote work and an in-person class. If a pathway includes fieldwork, clinical practice or an internship, ask where placements typically occur and whether the student supplies transportation before choosing a work schedule.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Where can I get help if I am undecided or struggling in a class?",
+        "ARC's HomeBase model connects related majors with counselors, faculty, peer mentors and student-support staff, while campus tutoring programs provide free subject help and online options. Start with the HomeBase for the intended program and bring the actual schedule to identify tutoring for each course and modality. Students needing accommodations should contact the appropriate disability-support office early; tutoring and accommodations solve different needs and require separate arrangements.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can ARC students turn a program into transfer or employment momentum?",
+        "Use Transfer Center advising for university planning and Handshake for jobs, internships, appointments and employer events. ARC also describes work-experience pathways that connect classroom learning with the workplace. Bring staff the exact award plan plus several current job descriptions or a target university major, then ask which courses, portfolio pieces, certifications, internship terms or application milestones should be completed first. Begin this work well before the final semester.",
+        [
+          3,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request during an ARC campus visit?",
+        "Take the general tour for orientation, then add a program-specific meeting. Ask to see the classrooms, laboratories or performance spaces used by the intended pathway, locate its HomeBase and tutoring options, and walk from likely parking or transit stops at the time classes would meet. Ask an advisor to show the course sequence, transfer or career milestones and any requirements delivered online or away from the main campus.",
+        [
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "109350": {
+    "name": "Antelope Valley Community College District",
+    "route": "/colleges/california/antelope-valley-community-college-district/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Antelope Valley College program finder",
+        "https://www.avc.edu/find-program"
+      ],
+      [
+        "Antelope Valley College application steps",
+        "https://www.avc.edu/information-welcome-center/how-apply"
+      ],
+      [
+        "Antelope Valley College student expenses and fees",
+        "https://www.avc.edu/admissions-records/student-expenses-and-fees"
+      ],
+      [
+        "Antelope Valley College financial aid and scholarships",
+        "https://www.avc.edu/financial-aid-scholarships"
+      ],
+      [
+        "Antelope Valley College counseling services",
+        "https://www.avc.edu/counseling/services"
+      ],
+      [
+        "Antelope Valley College student support directory",
+        "https://www.avc.edu/equity/find-support"
+      ],
+      [
+        "Antelope Valley College Career Center",
+        "https://www.avc.edu/career"
+      ],
+      [
+        "Antelope Valley College Transfer Center",
+        "https://www.avc.edu/transfer-center"
+      ],
+      [
+        "Antelope Valley College outreach and campus tours",
+        "https://www.avc.edu/community/outreach/k12tours"
+      ]
+    ],
+    "question": "Does the federal name Antelope Valley Community College District identify one districtwide class location?",
+    "answer": "No. The institution presents its public programs and student services as Antelope Valley College, and course or service locations can differ between Lancaster, the Palmdale Center, online delivery and off-campus learning. Verify the exact program, section location and required in-person activities in AVC's current materials before planning a commute.",
+    "description": "Evaluate Antelope Valley College pathways, admission, fees and aid, Lancaster or Palmdale commuting, counseling, transfer planning and career preparation.",
+    "sections": {
+      "path": [
+        "How should I compare AVC transfer and workforce programs?",
+        "Use the program finder to open the exact degree or certificate rather than choosing from a broad subject name. Transfer students should work backward from a university major and review the Transfer Center timeline, general-education pattern and major preparation with a counselor. Career students should identify the practical courses, industry requirements and work-based learning attached to the credential, then confirm that every required class is scheduled at a workable location and time.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What comes after the AVC admission application?",
+        "AVC's application guide describes an Apply, Plan and Pay process. Complete the online application for the intended term, set up the student account, and finish orientation, placement and an education plan when they apply. Submit transcripts or residency documents requested by Admissions and Records. A health, public-safety or other selective program may add prerequisites or a separate application, so obtain written confirmation of both general and program-specific completion.",
+        [
+          0,
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I budget for AVC beyond enrollment fees?",
+        "Price the current per-unit charge and mandatory fees for the actual schedule, then add books, supplies, parking or transit, tools, uniforms, testing and travel to clinical or internship sites. AVC states that it does not provide on-campus housing, so living costs remain a separate decision. Complete the FAFSA or California Dream Act process early and use the financial-aid dashboard to resolve holds before counting aid against the bill.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should an Antelope Valley commuter check before enrolling?",
+        "Confirm whether each section meets in Lancaster, at the Palmdale Center, online or at another required site. Test the trip at class time, price parking or transit and inspect gaps between lecture and laboratory meetings. Because AVC does not offer campus housing, compare the full weekly travel plan with work and family obligations. Ask whether later terms, practicums or clinical placements change the location or require personal transportation.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Which AVC resources can help me stay on track?",
+        "Counseling can help build a comprehensive education plan and clarify the career or transfer sequence. AVC's support directory also routes students to resources for tutoring, food, housing referrals, transportation, technology and mental-health needs. Contact accessibility services separately when accommodations are needed and start before the term. Bring the course schedule and education plan to each conversation so the referral addresses the actual class, location and deadline.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How do career and transfer services divide their work at AVC?",
+        "The Career Center helps students explore majors and careers and directs employment, internship, résumé and interview needs to job-placement resources. The Transfer Center focuses on selecting and applying to four-year institutions through advising, workshops, university representatives and transfer activities. Choose the office based on the next destination, but share the same education plan with both when a transfer degree also needs work experience or career exploration.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during an AVC visit?",
+        "Use an outreach tour to learn the campus, then request a program-specific stop. See the laboratories, studios or equipment used by the intended credential, locate counseling and the Career or Transfer Center, and walk the route from parking or transit. Ask where first-term and later-term classes meet, how often required courses run, and whether the pathway uses Palmdale or an off-campus placement. Leave with a named contact and current sequence.",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "109651": {
+    "name": "Art Center College of Design",
+    "route": "/colleges/california/art-center-college-of-design/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "ArtCenter undergraduate admissions and majors overview",
+        "https://www.artcenter.edu/admissions/undergraduate-admissions/overview.html"
+      ],
+      [
+        "ArtCenter undergraduate application requirements",
+        "https://www.artcenter.edu/admissions/undergraduate-admissions/how-to-apply.html"
+      ],
+      [
+        "ArtCenter undergraduate admission dates",
+        "https://www.artcenter.edu/admissions/undergraduate-admissions/important-dates.html"
+      ],
+      [
+        "ArtCenter tuition and aid overview",
+        "https://www.artcenter.edu/admissions/tuition-and-aid/overview.html"
+      ],
+      [
+        "ArtCenter estimated cost of attendance",
+        "https://www.artcenter.edu/admissions/tuition-and-aid/tuition-and-fees/estimated-cost-of-attendance.html"
+      ],
+      [
+        "ArtCenter admitted undergraduate next steps",
+        "https://www.artcenter.edu/admissions/undergraduate-admissions/next-steps.html"
+      ],
+      [
+        "ArtCenter disability support services",
+        "https://www.artcenter.edu/student-life/student-experience/disability-support-services.html"
+      ],
+      [
+        "ArtCenter career professional development",
+        "https://www.artcenter.edu/student-life/career-development/professional-development.html"
+      ],
+      [
+        "ArtCenter tours and virtual sessions",
+        "https://www.artcenter.edu/admissions/tours-virtual-sessions.html"
+      ]
+    ],
+    "question": "Is one strong general art portfolio enough for every ArtCenter undergraduate major?",
+    "answer": "No. ArtCenter publishes major-specific application and portfolio requirements, and the work that demonstrates readiness for one discipline may not answer another department's prompt. Choose the intended major first, follow its current portfolio instructions, and use an admissions or department session to test whether the selected work shows the required process and point of view.",
+    "description": "Compare ArtCenter majors by portfolio expectations, admission timing, total cost, off-campus housing, student support, creative-career preparation and department visits.",
+    "sections": {
+      "path": [
+        "How should I decide among ArtCenter's design majors?",
+        "Compare each major's curriculum, facilities and portfolio expectations against the kind of work you want to make, not just the program title. Review student outcomes and ask where the discipline overlaps with or differs from adjacent majors. The best test is whether you can explain why the major's studio sequence, critique culture and professional destination fit your goals. Applicants still exploring should also review ArtCenter's First Year Immersion option and its limits.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What makes an ArtCenter application complete?",
+        "Follow the instructions for the exact undergraduate major: submit the application, required academic records and the specified portfolio or creative materials. ArtCenter generally uses rolling admission, but the important-dates page identifies exceptions and priority timing, so do not assume every major follows the same calendar. Ask Admissions to confirm that the portfolio format, transcripts and aid materials arrived, and keep enough time to revise work before the desired entry term.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How can I compare ArtCenter's full cost instead of tuition alone?",
+        "Start with the current tuition-and-aid information and the estimated cost of attendance, which separates billed charges from estimates such as housing, food, books, supplies and transportation. Then build a major-specific materials and software budget and account for health insurance unless an approved waiver applies. Review the actual aid offer before paying a nonrefundable enrollment deposit, and compare renewable conditions, borrowing and living costs across the full expected program.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "What should I plan for housing and travel in Pasadena?",
+        "ArtCenter directs students to off-campus housing resources rather than a residential-campus assignment, so compare leases, roommates, deposits and commute time independently. Verify whether the intended major uses Hillside, South Campus or both, and test travel with studio materials at the hours classes and labs actually operate. Ask how late facilities remain open and whether the first-term schedule leaves realistic time for meals, production work and travel between locations.",
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "How should I arrange disability or student support at ArtCenter?",
+        "The Center for the Student Experience coordinates reasonable accommodations and advises students to contact Disability Support Services after acceptance or when a disability is identified. Start early, obtain the required documentation and discuss how approved accommodations work in critiques, studios, shops and timed assignments. The center also addresses off-campus housing resources, health-insurance questions and other student concerns, but accommodations are an individual process rather than an automatic result of disclosing a condition on an application.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How does ArtCenter connect studio work to a creative career?",
+        "Career and Professional Development offers individual counseling, résumé and cover-letter review, interview and networking preparation, workshops and studio tours. Bring a developing portfolio and examples of target roles rather than waiting for graduation. Ask what employers expect from the intended discipline, how internships fit the course sequence, and which projects need clearer process documentation. Use critiques and career advising together so the portfolio communicates both creative judgment and production readiness.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I request beyond a general ArtCenter tour?",
+        "Pair the campus tour with the department or virtual session for the intended major. Ask to see the studios, shops and equipment students use after the introductory term, learn which facilities are at Hillside or South Campus, and bring portfolio questions specific to the published requirements. Also ask about a typical first-term schedule, critique expectations, after-hours access, transportation between facilities and where students meet career and disability-support staff.",
+        [
+          1,
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  "109785": {
+    "name": "Azusa Pacific University",
+    "route": "/colleges/california/azusa-pacific-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Azusa Pacific University degree program finder",
+        "https://www.apu.edu/programs/"
+      ],
+      [
+        "Azusa Pacific undergraduate admissions",
+        "https://www.apu.edu/undergraduate-admissions/"
+      ],
+      [
+        "Azusa Pacific undergraduate tuition and aid",
+        "https://www.apu.edu/tuition/undergraduate/"
+      ],
+      [
+        "Azusa Pacific housing and residence life",
+        "https://www.apu.edu/housing/"
+      ],
+      [
+        "Azusa Pacific campus tour",
+        "https://www.apu.edu/visit/campus-tour/"
+      ],
+      [
+        "Azusa Pacific academic support and services",
+        "https://www.apu.edu/academic-support-services/"
+      ],
+      [
+        "Azusa Pacific Office of Career Development",
+        "https://www.apu.edu/career/"
+      ],
+      [
+        "Azusa Pacific accessibility and disability resources",
+        "https://www.apu.edu/student-life/accessibility/"
+      ],
+      [
+        "Azusa Pacific Choose APU visit program",
+        "https://www.apu.edu/visit/choose-apu/"
+      ]
+    ],
+    "question": "Does an APU program search result mean the program is taught on the Azusa campus?",
+    "answer": "No. APU's program finder includes different levels, locations and delivery formats, and it also identifies offerings from APU Global, a separately accredited online affiliate. Open the exact program page and confirm that its location, student type and format match the Azusa experience before using the university's main-campus housing or visit information to make a decision.",
+    "description": "Compare Azusa Pacific programs by location and format, undergraduate admission, aid, East and West Campus life, academic support, faith context and career preparation.",
+    "sections": {
+      "path": [
+        "How should I verify that an APU program fits my goals and location?",
+        "Filter the program finder by degree level and open the exact program page to confirm campus, format, curriculum and school. Distinguish traditional Azusa undergraduate offerings from regional, online, graduate and APU Global results. Then compare the required courses with the role, license, graduate study or portfolio you want after college. Ask the department which opportunities are guaranteed requirements and which internships, study-away experiences or concentrations depend on application and availability.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What should a traditional undergraduate applicant confirm?",
+        "Use the undergraduate admissions process for the intended entry type and term, submit the requested academic records and monitor the application portal for missing items. Transfer, international and first-year applicants can follow different requirements, while some majors add prerequisites, auditions, portfolios or progression standards. Ask Admissions and the academic department to identify every program-specific step and the date by which the file must be complete for admission, housing and aid consideration.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How do I build an APU budget from the financial-aid offer?",
+        "Start with the undergraduate tuition page and the student's actual enrollment and housing plan. Separate billed tuition, fees, housing and meal charges from estimates for books, transportation and personal expenses. Review each grant, scholarship, loan and work option for renewal conditions and remaining need rather than relying on an advertised award rate. Ask Student Financial Services how changing credits, residence or program affects aid before making the change.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I understand about everyday life on APU's Azusa campuses?",
+        "The campus tour covers both East and West Campus, so test the walk or shuttle pattern between likely residence, classrooms, dining and support offices. Review each housing option's eligibility and community expectations, then compare the meal, parking and transportation plan with the actual schedule. Commuters should repeat the route at peak class time, while residents should ask how late laboratories, libraries and dining remain available across the two-campus day.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Which APU offices can help with academics or accommodations?",
+        "APU's support directory connects students with the Academic Success Center, advising, major exploration, tutoring and writing or speaking help. Accessibility and Disability Resources uses documentation and an intake process to determine individualized accommodations, which apply proactively rather than retroactively. Contact that office well before classes begin, then bring the course schedule to academic support so tutoring, advising and approved access arrangements fit the exact classes and campus locations.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can an APU student connect a major with meaningful work?",
+        "The Office of Career Development supports career exploration and experiential learning, and APU's career platform connects students and alumni with jobs, internships, appointments and events. Begin with a target role or problem area, then ask which courses, service-learning experiences, internships and campus leadership roles build relevant evidence. Bring several current job descriptions to an appointment and map their skills to the program plan instead of waiting until senior year to start a résumé.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask during an Azusa Pacific visit?",
+        "Use the tour to compare East and West Campus, then meet the department that owns the intended program. Ask to see its classrooms, laboratories or performance spaces and confirm where first-year and advanced courses meet. A Choose APU program can add conversations about students, faculty, financial aid and chapel life. Ask directly how the university's Christian identity shapes the curriculum and community expectations, and decide whether that daily environment fits.",
+        [
+          0,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "109819": {
+    "name": "Bakersfield College",
+    "route": "/colleges/california/bakersfield-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Bakersfield College Learning and Career Pathways",
+        "https://www.bakersfieldcollege.edu/academics/pathways/index.html"
+      ],
+      [
+        "Bakersfield College Admissions and Records",
+        "https://www.bakersfieldcollege.edu/services-and-resources/admissions/"
+      ],
+      [
+        "Bakersfield College tuition and fees guide",
+        "https://www.bakersfieldcollege.edu/enrollment-aid/tuition-fees.html"
+      ],
+      [
+        "Bakersfield College Counseling and Advising Services",
+        "https://www.bakersfieldcollege.edu/enrollment-aid/counseling/services.html"
+      ],
+      [
+        "Bakersfield College services and resources",
+        "https://www.bakersfieldcollege.edu/services-and-resources/"
+      ],
+      [
+        "Bakersfield College Student Education Plan guidance",
+        "https://www.bakersfieldcollege.edu/enrollment-aid/counseling/student-education-plan.html"
+      ],
+      [
+        "Bakersfield College career counseling",
+        "https://www.bakersfieldcollege.edu/services-and-resources/career-services/career-counseling.html"
+      ],
+      [
+        "Bakersfield College campus tours",
+        "https://www.bakersfieldcollege.edu/campus-life/campus-tours.html"
+      ]
+    ],
+    "question": "Does the Bakersfield listing mean every Bakersfield College program and class meets at the Panorama campus?",
+    "answer": "No. Bakersfield College organizes programs through distinct Learning and Career Pathways and serves students through multiple locations and delivery formats. Confirm the location and modality of every required course in the live schedule, then ask a Pathways counselor whether later terms, laboratories or work-based requirements change the commute.",
+    "description": "Compare Bakersfield College pathways by transfer or career goal, enrollment steps, actual costs, course location, support, career planning and a program-specific campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose between a transfer pathway and a workforce credential at Bakersfield College?",
+        "Begin with the Learning and Career Pathway that contains the intended major, then compare the exact degree or certificate requirements rather than the pathway label alone. Transfer students should build a Comprehensive Student Education Plan around the destination university and verify articulation course by course. Career students should ask which technical skills, licenses, work experience and sequence of prerequisites the award is designed to support.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "What should a new Bakersfield College student complete before registration?",
+        "Admissions and Records directs new students to submit the online application and first-time students to complete orientation before registration. Watch the college account and email for the student ID, residency or transcript requests, and any placement or prerequisite follow-up. A selective health, public-safety or other specialized program can have a separate process, so confirm both general admission and program eligibility in writing.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How can I estimate what Bakersfield College will actually cost?",
+        "Use the current tuition and fees guide for the enrollment charge tied to residency and unit load, then add the charges that apply to the planned term. Budget separately for books, online access, tools, uniforms, certification testing, transportation and living expenses. Apply for aid early, compare the processed award with the bill in BanWeb, and do not treat an aid application as confirmation that every balance is covered.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "What should a commuter verify before accepting a Bakersfield College schedule?",
+        "Read the live class schedule line by line for campus, room, meeting days and instructional mode. Test the trip to the actual location at the earliest start and latest dismissal, and leave time for parking and the walk to class. Ask whether laboratories, clinical work, internships or later courses in the sequence occur somewhere else, because the college name alone does not define the weekly route.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Where can I get help staying on track at Bakersfield College?",
+        "The college lists tutoring and labs, disability services, online-learning help, health and wellness resources, TRIO and other student services. A Pathways counselor can develop or revise the education plan and address transfer, prerequisite and academic-standing questions. Contact the relevant office before classes begin when possible, and ask how support is delivered for the exact campus, time and course modality on the schedule.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How should I connect a Bakersfield College program to a job or transfer goal?",
+        "Use career counseling early to examine interests and occupations, then bring the chosen program map and several current job descriptions to an appointment. Ask which courses create portfolio evidence, which employers or transfer partners engage with the pathway, and whether internships, examinations or licenses sit outside the degree. Transfer students should keep the education plan aligned with the intended university while also building experience.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on a Bakersfield College visit?",
+        "Request the campus and facilities used by the intended program, not only a general walk around Panorama. Ask to see a typical classroom or laboratory, the Welcome Center, tutoring and the office that supports the chosen pathway. Bring a draft first-term schedule, test parking and walking time, and ask a counselor where every requirement in the first year is normally offered.",
+        [
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "109907": {
+    "name": "Barstow Community College",
+    "route": "/colleges/california/barstow-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Barstow Community College academics and programs of study",
+        "https://www.barstow.edu/academics_1"
+      ],
+      [
+        "Barstow Community College admissions and aid steps",
+        "https://www.barstow.edu/admissions-aid"
+      ],
+      [
+        "Barstow Community College financial aid",
+        "https://www.barstow.edu/admissions-aid/financial-aid"
+      ],
+      [
+        "Barstow Community College counseling services",
+        "https://www.barstow.edu/student-services/counseling-services"
+      ],
+      [
+        "Barstow Community College Welcome Resource Center",
+        "https://www.barstow.edu/admissions-aid/welcome-resource-center"
+      ],
+      [
+        "Barstow Community College student services overview",
+        "https://www.barstow.edu/student-services"
+      ],
+      [
+        "Barstow Community College services available to students",
+        "https://www.barstow.edu/academics/schedule-classes/services-available-students"
+      ],
+      [
+        "Barstow Community College campus tours",
+        "https://www.barstow.edu/admissions-aid/welcome-resource-center/campus-tours"
+      ]
+    ],
+    "question": "Does the Barstow address mean every Barstow Community College class is face to face at the main campus?",
+    "answer": "No. Barstow Community College publishes face-to-face and online options and also identifies a Fort Irwin location. Check the current schedule for the campus and format of each required section, and confirm that a program can be completed through the combination of locations and modalities that works for you.",
+    "description": "Evaluate Barstow Community College by exact program, transfer or career plan, enrollment and aid tasks, desert commute, student support and questions for a tailored visit.",
+    "sections": {
+      "path": [
+        "How should I compare Barstow transfer degrees, career programs and certificates?",
+        "Use the current program list and catalog to compare the exact award requirements, then match them to a destination. For an associate degree for transfer, ask a counselor to verify preparation for the intended CSU major rather than assuming every course transfers the same way. For a career program, identify the technical sequence, equipment, certifications and work-based learning, and confirm where and how each required course is offered.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What are the practical first steps for a new Barstow student?",
+        "Create an OpenCCC account, submit the BCC application, and watch for the BNumber and next-step message. The college then directs students to financial-aid applications, orientation, placement and education planning before registration. Send requested transcripts or residency documents promptly, meet with a counselor to select classes, and verify whether the chosen program has prerequisites or a separate application.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How do I build a realistic Barstow Community College budget?",
+        "Start with the college's current tuition and enrollment-fee information for the residency category and planned units. Add books, course materials, tools, uniforms, testing and transportation; desert commuting and any travel to Fort Irwin or a training site can change the practical total. Complete the FAFSA or California Dream Act application as applicable, then compare the final aid offer and account balance rather than relying on an estimate.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "What should I verify about location and schedule before registering?",
+        "Check the live schedule for each section's campus, meeting times and online expectations. Test the drive to the main campus at the hours you would travel, plan for outdoor heat and time between parking and class, and ask whether required laboratories or technical courses are offered every term. Online flexibility still requires reliable technology and scheduled study time, so compare the full weekly routine before enrolling.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Which Barstow services can help me persist and transfer?",
+        "Counseling provides education planning, transfer and career guidance, degree and certificate evaluation and help with academic policies. Student services also identify targeted programs and other assistance, while the Welcome Resource Center can connect students with enrollment and day-one resources. Ask which services match your eligibility, where appointments occur and whether help is available remotely during the hours you are free.",
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect a Barstow program to transfer or employment?",
+        "Meet with counseling and the Transfer and Career Planning Center before the final semester. Bring the program requirements, a target university or current job postings, and ask staff to identify transfer milestones, employer contacts, career exploration tools and application preparation. Career-program students should verify whether an external license, background check, internship or employer screening is required beyond earning the college award.",
+        [
+          3,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I include in a Barstow campus visit?",
+        "Choose a tour, presentation or orientation that fits your stage and request the facilities used by the intended program. Locate counseling, financial aid, the Welcome Resource Center and the Transfer and Career Planning Center; inspect laboratories or technical spaces if relevant. Test the parking-to-class route, ask about accessibility needs in advance, and confirm the campus and format of first-year requirements with an advisor.",
+        [
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "110097": {
+    "name": "Biola University",
+    "route": "/colleges/california/biola-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Biola University degrees, majors and programs",
+        "https://www.biola.edu/academics/majors-programs"
+      ],
+      [
+        "Biola University undergraduate admissions",
+        "https://www.biola.edu/admissions/undergrad"
+      ],
+      [
+        "Biola University undergraduate tuition and costs",
+        "https://www.biola.edu/financial-aid/tuition-costs/undergrad"
+      ],
+      [
+        "Biola University Housing and Residence Life",
+        "https://www.biola.edu/housing"
+      ],
+      [
+        "Biola University student services catalog",
+        "https://catalog.biola.edu/student-life/student-services/"
+      ],
+      [
+        "Biola University Career Center",
+        "https://www.biola.edu/career-center"
+      ],
+      [
+        "Biola University visit options",
+        "https://www.biola.edu/admissions/visit"
+      ],
+      [
+        "Biola University 2026–27 programs offered catalog",
+        "https://catalog.biola.edu/programs-offered/"
+      ]
+    ],
+    "question": "Is Biola University simply a private university with an optional religious identity?",
+    "answer": "No. Biola presents its undergraduate education as explicitly Christ-centered, so faith integration is part of the academic and campus experience rather than an incidental label. Applicants should examine the curriculum, community expectations and spiritual-life commitments alongside the major, cost and housing before deciding whether that environment fits.",
+    "description": "Assess Biola University through its Christ-centered academic model, exact major, admission process, net cost, residential choices, student support, career preparation and a customized visit.",
+    "sections": {
+      "path": [
+        "How should I compare Biola majors and learning formats?",
+        "Filter the program directory by undergraduate level, campus format and school, then open the catalog requirements for the exact degree. Compare major courses, the undergraduate core, faith-integrated study, internship or clinical expectations and any admission gate inside the program. A program appearing in the university directory does not mean every format or concentration is interchangeable, so map a four-year sequence with an advisor.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should an undergraduate applicant verify beyond submitting Biola's application?",
+        "Follow the current first-year or transfer checklist and track every item in the applicant account. Ask Admissions which transcripts, recommendations or other materials apply to your situation and whether the intended major has an additional review, portfolio, audition or prerequisite. Because Biola uses rolling admission, also confirm the current scholarship and housing-priority timing instead of assuming that admission alone reserves either.",
+        [
+          1,
+          6
+        ]
+      ],
+      "cost": [
+        "How can I compare Biola's price with other universities?",
+        "Use the undergraduate cost-of-attendance page for the correct academic year, program load and housing situation, then run the net-price calculator and wait for the individualized aid offer. Separate tuition and university-billed housing or meals from books, transportation, personal expenses and possible program fees. Compare renewable scholarships year by year and ask what academic or enrollment conditions must be maintained.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "What daily-life decision matters most for a Biola undergraduate?",
+        "Decide whether the intended experience and budget assume residence on campus or commuting. Housing and Residence Life manages the residential process, while the academic schedule, chapel and co-curricular commitments shape time on campus. Prospective residents should compare room and meal-plan choices; commuters should test traffic, parking and late-evening travel. In either case, build a weekly plan around the actual major sequence.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "What support should I investigate before enrolling at Biola?",
+        "Biola's student-services catalog points to academic and career advising, success coaching for designated online programs, health services and other whole-student resources. Contact the relevant office directly about tutoring, accessibility accommodations, counseling, health-insurance requirements or support for a specific student population. Ask how soon services begin, whether documentation is needed and how access differs for residential, commuter and online students.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How should I use Biola's Career Center before senior year?",
+        "Start with career and major advising, then use internships, research, shadowing or clinical experience to test a direction. The Career Center also offers professional preparation, events, alumni connections and Handshake. Bring a major map and several target roles to an appointment, ask which experiences employers or graduate programs expect, and set milestones for a résumé, networking and applications well before graduation.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask to experience during a Biola visit?",
+        "Choose a daily tour, preview event or customized individual visit and request exposure to the intended academic department, not just general campus spaces. Sit in on a class or chapel when available, tour a residence hall, meet an admissions counselor and locate the Career Center and student-support offices. Ask current students how faith integration, housing and the major's workload affect an ordinary week.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "110246": {
+    "name": "Butte College",
+    "route": "/colleges/california/butte-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Butte College academic programs and Communities of Interest",
+        "https://www.butte.edu/academic-programs/"
+      ],
+      [
+        "Butte College new-student application guidance",
+        "https://www.butte.edu/apply-and-pay/apply_now/new_student/"
+      ],
+      [
+        "Butte College orientation",
+        "https://www.butte.edu/apply-and-pay/orientation/"
+      ],
+      [
+        "Butte College cost of attendance",
+        "https://www.butte.edu/apply-and-pay/financial_aid/cost_of_attendance/"
+      ],
+      [
+        "Butte College financial-aid application guidance",
+        "https://www.butte.edu/apply-and-pay/financial_aid/apply_for_fa/"
+      ],
+      [
+        "Butte College support programs",
+        "https://www.butte.edu/student-resources/support-programs/"
+      ],
+      [
+        "Butte College Career Center",
+        "https://www.butte.edu/student-resources/career-center/"
+      ],
+      [
+        "Butte College campus tours",
+        "https://roadrunners.butte.edu/portal/campus_tours"
+      ]
+    ],
+    "question": "Does the Oroville listing mean every Butte College requirement is completed at one city campus?",
+    "answer": "No. Butte College's main campus has most programs, but students should verify the location and format of every required class and service in the current schedule. A program may also involve online work, another college location, fieldwork, clinical training or an employer site, so plan the complete sequence rather than relying on the mailing city.",
+    "description": "Plan for Butte College by comparing transfer and career programs, application and orientation, full attendance costs, the rural main-campus commute, support, career services and a tailored tour.",
+    "sections": {
+      "path": [
+        "How should I compare Butte College transfer and career pathways?",
+        "Start with the Community of Interest that contains the intended field, then compare the exact degree or certificate requirements. Transfer students should identify a destination university and verify how each course applies to the intended major. Career students should ask what technical competencies, licenses, equipment and work-based experiences the pathway includes, and whether the full sequence is offered at the location and times they can attend.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "What should a new Butte College student complete before classes begin?",
+        "Submit the CCCApply application and monitor the follow-up message for the student ID, account access and remaining steps. Butte directs new students toward program exploration, financial aid and orientation; the in-person orientation connects students with financial aid, counseling and registration. Send requested transcripts or residency documents, complete the education plan and check whether the selected program has a separate application or prerequisites.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How can I turn Butte College's cost of attendance into a personal budget?",
+        "Separate charges billed by the college from indirect expenses such as books, supplies, housing, food, transportation and personal costs. The college notes that some programs require additional equipment, supplies or fees, so price the exact pathway. Complete the FAFSA or California Dream Act application as appropriate, review every requested document, and compare the finalized aid offer with both the account balance and the commute or living budget.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should I test before committing to a Butte College schedule?",
+        "Use the live schedule to identify campus, room, meeting pattern and online components for every section. The main campus is outside central Oroville, so test the route at class time and account for parking, the walk between buildings and gaps between classes. Ask whether later laboratories, clinical assignments, fieldwork or internships change the location, and compare transportation plans for early or evening meetings.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Which Butte College support programs should I contact early?",
+        "Butte lists specialized programs that help eligible students build community and stay on track, alongside broader student resources. Review options such as EOPS/CARE, TRIO, MESA, accessibility, basic-needs and identity- or circumstance-specific support, then contact the relevant office about eligibility and application timing. Also ask where tutoring and advising occur for the courses and location on your schedule.",
+        [
+          2,
+          5
+        ]
+      ],
+      "career": [
+        "How should I use Butte College's Career Center?",
+        "Use the Career Center for one-on-one guidance, career exploration, job opportunities and connections with student work programs. Bring the exact program map and several current job descriptions so staff can identify useful skills, internships, portfolio evidence and application milestones. Confirm whether the intended occupation also requires a state license, examination, background check or experience that is not automatically completed by earning the college award.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on a Butte College tour?",
+        "Request a tour tailored to the intended program and ask to see its classrooms, laboratories or shops as well as counseling, financial aid, tutoring and the Career Center. Test the full parking-to-class route and ask how students reach other locations or field sites. Bring a draft first-term schedule and verify where each course meets, how often the sequence runs and which support offices are open during your likely hours.",
+        [
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "110334": {
+    "name": "Cabrillo College",
+    "route": "/colleges/california/cabrillo-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cabrillo College majors and career programs",
+        "https://www.cabrillo.edu/academics-and-careers/"
+      ],
+      [
+        "Cabrillo College Admissions and Records",
+        "https://www.cabrillo.edu/admissions-and-records/"
+      ],
+      [
+        "Cabrillo College Financial Aid",
+        "https://www.cabrillo.edu/financial-aid/"
+      ],
+      [
+        "Cabrillo College academic counseling",
+        "https://www.cabrillo.edu/counseling/"
+      ],
+      [
+        "Cabrillo College Transfer Services",
+        "https://www.cabrillo.edu/transfer-services/"
+      ],
+      [
+        "Cabrillo College student services",
+        "https://www.cabrillo.edu/student-services/"
+      ],
+      [
+        "Cabrillo College Career Services",
+        "https://www.cabrillo.edu/career-services/"
+      ],
+      [
+        "Cabrillo College maps, directions and parking",
+        "https://www.cabrillo.edu/maps-parking/"
+      ]
+    ],
+    "question": "Does the Aptos listing mean every Cabrillo College class is taught on the Aptos campus?",
+    "answer": "No. Cabrillo also lists a Watsonville Center, online learning and program-specific locations or work-based experiences. Check every required course in the current schedule and ask an academic counselor where laboratories, clinical work, internships and later terms are actually delivered before building a commute around Aptos.",
+    "description": "Compare Cabrillo College transfer and career pathways, application steps, aid, Aptos and Watsonville logistics, support, work experience and a program-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cabrillo transfer and career pathways?",
+        "Start with the exact major or certificate page, then build an education plan with academic counseling. Transfer students should identify a target university and verify lower-division major preparation, general education and application milestones rather than assuming every associate degree transfers the same way. Career students should compare required laboratories, work-based learning and any outside credential or license connected with the program.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "admission": [
+        "What should I complete after submitting the Cabrillo application?",
+        "Use Admissions and Records to finish the identity, residency and transcript steps that apply to you, then complete orientation, placement and advising tasks shown for your student type. Send prior college, AP or IB records early enough for review. A selective allied-health or other special program can have a separate application, prerequisites and deadline, so ask for written confirmation that both the college file and program file are complete.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How can I estimate the real cost of attending Cabrillo?",
+        "Build the budget from your residency category and planned units, then add books, course materials, equipment, uniforms, licensing or clinical costs and transportation. Apply for aid early and monitor the Financial Aid office's requests, including any satisfactory-academic-progress or verification item. Compare grants, waivers, scholarships and loans with the bill, while keeping food, housing and commuting costs in a separate monthly plan.",
+        [
+          2,
+          5
+        ]
+      ],
+      "daily": [
+        "What should a Cabrillo commuter verify before registering?",
+        "Confirm whether each section meets in Aptos, Watsonville, online or at another program site, and check how that location changes in later terms. Test the trip at the time of the earliest class and locate the correct parking area and classroom before the first day. Ask whether a required laboratory, clinical placement or work-experience course creates travel beyond the campus printed on the schedule.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Where can I get academic or accessibility support at Cabrillo?",
+        "Student Services lists tutoring, basic-needs, counseling, EOPS and the Accessibility Support Center alongside other resources. Contact the relevant office before classes if you need accommodations or help with food, housing, technology or academic planning; an application alone does not arrange services. Bring your actual schedule and ask which support is available at its campus, during its hours and for its delivery format.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "How can I connect a Cabrillo program with work?",
+        "Career Services offers exploration, resume help and internship or job resources, including work-experience education. Bring the program map and two current job descriptions to identify the skills, portfolio evidence, certificates and experience employers expect. Transfer-focused students can also use this conversation to choose practical experiences before moving to a university; career-program students should ask when placement preparation belongs in the course sequence.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I do on a Cabrillo College visit?",
+        "Visit the location that actually delivers your intended program, not only the main entrance in Aptos. Walk from the likely parking or transit stop to classrooms, laboratories, counseling and student-support offices. If courses may meet in Watsonville, inspect that trip too. Ask an advisor to show the education plan, transfer or career milestones, course rotation and any off-campus experience that could change the weekly schedule.",
+        [
+          3,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "110361": {
+    "name": "California Baptist University",
+    "route": "/colleges/california/california-baptist-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "California Baptist University academics",
+        "https://calbaptist.edu/academics/"
+      ],
+      [
+        "California Baptist University undergraduate admissions",
+        "https://calbaptist.edu/admissions-aid/undergraduate/"
+      ],
+      [
+        "California Baptist University undergraduate cost of attendance",
+        "https://calbaptist.edu/admissions-aid/tuition-aid/undergraduate/cost-of-attendance/"
+      ],
+      [
+        "California Baptist University undergraduate financial aid",
+        "https://calbaptist.edu/admissions-aid/tuition-aid/undergraduate/"
+      ],
+      [
+        "California Baptist University student support services",
+        "https://calbaptist.edu/life-at-cbu/student-support-services/"
+      ],
+      [
+        "California Baptist University disability services",
+        "https://www.calbaptist.edu/explore-cbu/offices/academic-success-center/disability-services/"
+      ],
+      [
+        "California Baptist University life and career resources",
+        "https://calbaptist.edu/life-at-cbu/"
+      ],
+      [
+        "California Baptist University undergraduate campus tours",
+        "https://calbaptist.edu/admissions-aid/undergraduate/visit/campus-tours"
+      ]
+    ],
+    "question": "Is California Baptist University a good fit if I want a college experience separate from Christian formation?",
+    "answer": "Probably not without a closer look. CBU presents academics, student life, service and spiritual development as parts of one Christ-centered university experience. Review the current undergraduate catalog and visit academic and student-life settings so you understand chapel, faith integration and community expectations before deciding whether that structure fits you.",
+    "description": "Evaluate California Baptist University by academic and faith fit, admission steps, net cost, Riverside living, support, career preparation and targeted visit questions.",
+    "sections": {
+      "path": [
+        "How should I choose a CBU major?",
+        "Begin with the curriculum for the exact degree and compare its prerequisites, laboratories, clinical work, portfolio requirements or professional accreditation with your intended career. Ask where specialized instruction occurs; for example, some programs can use facilities beyond the main Riverside classroom core. Because CBU describes education through a Christian worldview, also ask faculty how faith integration appears in courses and professional preparation rather than treating institutional mission as a separate extracurricular detail.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should I verify during the CBU undergraduate application?",
+        "Follow the application checklist for your applicant type and use your assigned admissions counselor to confirm required transcripts and any additional program materials. Transfer, international and first-year applicants can have different document paths. After admission, check whether your major has a separate progression standard, audition, portfolio or clinical requirement, and do not assume university admission alone guarantees later entry to a selective professional phase.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How do I compare CBU's price with my actual net cost?",
+        "Use the current undergraduate cost-of-attendance page for tuition, fees and living assumptions, then compare it with your individualized aid offer. Add major-specific fees, books, equipment, travel and health or professional requirements. Review scholarships, grants, government aid and loans with Financial Aid, and ask which awards renew, what academic progress they require and whether housing or enrollment choices can change the package.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should I compare about living on campus and commuting?",
+        "Model the whole week, including class locations, chapel or community commitments, laboratory hours, meals, work and student activities. A commuter should test Riverside traffic and parking at the earliest and latest required times. A residential student should compare each living-area option, meal expectations and current housing terms. In either case, ask whether internships, clinical work, aviation training or another major requirement creates regular off-campus travel.",
+        [
+          0,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Which CBU support offices should I contact before classes?",
+        "Student Support Services connects academic, personal, international, spiritual and other resources. Students seeking accommodations should contact Disability Services early, provide the requested documentation and learn how approved accommodations are delivered; disclosure to Admissions does not replace that process. Ask where tutoring and advising for your major occur, how to get help after ordinary business hours and which office coordinates a serious personal or academic disruption.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can I test whether a CBU degree supports my career plan?",
+        "Use the Center for Career and Professional Development and the academic department together. Bring two current job descriptions and ask which courses, internships, projects, licensure steps and campus recruiting relationships build the required evidence. For a regulated field, confirm progression and licensing requirements in writing. Ask how service, leadership and faith-based professional formation are translated into concrete work samples and interview examples.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I request on a California Baptist University visit?",
+        "Take the admissions presentation and walking tour, then add an academic session or meeting for the intended major. Ask to see the laboratories, studios, performance spaces or other facilities you would actually use, plus a living area if housing matters. Attend or observe a setting that shows the university's Christian mission in daily practice, and test the route to any off-campus program facility before deciding.",
+        [
+          0,
+          1,
+          7
+        ]
+      ]
+    }
+  },
+  "110398": {
+    "name": "University of California College of the Law-San Francisco",
+    "route": "/colleges/california/university-of-california-college-of-the-law-san-francisco/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "UC Law San Francisco JD program",
+        "https://www.uclawsf.edu/academics/jd-program/"
+      ],
+      [
+        "UC Law San Francisco JD application instructions",
+        "https://www.uclawsf.edu/admissions/jd-how-to-apply/"
+      ],
+      [
+        "UC Law San Francisco JD application FAQ",
+        "https://www.uclawsf.edu/admissions/jd-program-faq/"
+      ],
+      [
+        "UC Law San Francisco JD cost of attendance",
+        "https://www.uclawsf.edu/admissions/jd-cost-of-attendance/"
+      ],
+      [
+        "UC Law San Francisco financial aid",
+        "https://www.uclawsf.edu/admissions/financial-aid/"
+      ],
+      [
+        "UC Law San Francisco Disability Resource Program",
+        "https://www.uclawsf.edu/academics/academic-success/disability-resource-program/"
+      ],
+      [
+        "UC Law San Francisco experiential learning opportunities",
+        "https://www.uclawsf.edu/experiential-learning-opportunities/"
+      ],
+      [
+        "Visit UC Law San Francisco",
+        "https://www.uclawsf.edu/admissions/visituclawsf/"
+      ]
+    ],
+    "question": "Can I enter UC Law San Francisco's JD program directly from high school?",
+    "answer": "No. UC Law SF states that a JD candidate must earn a bachelor's degree or foreign equivalent from an accredited higher-education institution before beginning the program. This is a graduate professional law school, so prospective students should plan an undergraduate path first and then follow the current LSAC-based JD application instructions.",
+    "description": "Evaluate UC Law San Francisco's full-time JD through curriculum, application, cost, Civic Center logistics, disability support, experiential learning and a law-school-specific visit.",
+    "sections": {
+      "path": [
+        "How should I compare the UC Law SF JD with other law programs?",
+        "Compare the required JD curriculum, available concentrations and experiential opportunities with the legal work you want to test. Ask when clinics, externships, simulation courses and specialized electives fit into the three-year sequence and which options are capacity-limited. The useful question is not only whether a subject appears in the catalog, but whether you can combine doctrinal foundation, supervised practice and career preparation on a workable schedule.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What belongs in a complete UC Law SF JD application?",
+        "Follow the current application instructions and LSAC process, including the required bachelor's degree, Credential Assembly Service materials and the essays, resume, recommendations or disclosures requested for the cycle. Use the JD FAQ to verify the fall-entry timeline and rules for transfer, visiting or international applicants. Separately complete the FAFSA and UC Law SF financial-aid supplement if seeking aid; an admission application does not substitute for those forms.",
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I budget for law school in San Francisco?",
+        "Start with the JD cost-of-attendance page for the correct academic year and residency category, then separate billed tuition and fees from estimated housing, food, transportation, books and personal expenses. Price your actual housing and commute instead of treating the allowance as a promise. Compare scholarships, grants, federal borrowing and repayment obligations, and ask Financial Aid how residency, health insurance, summer work or enrollment changes affect the budget.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should I test about daily life at UC Law SF?",
+        "The JD is a full-time day program in San Francisco's Civic Center area. Test the commute at the times you would arrive for an early class and leave after an evening activity, and compare housing options by door-to-door time rather than distance alone. Build a weekly plan that includes reading, writing, office hours, student organizations and any courthouse, clinic or externship travel beyond the main academic buildings.",
+        [
+          2,
+          7
+        ]
+      ],
+      "support": [
+        "How do I arrange disability-related support at UC Law SF?",
+        "Contact the Disability Resource Program directly, review its documentation process and allow time for an individualized determination before an exam or course deadline. Admission disclosure does not automatically create accommodations. Also ask how approved arrangements work in classes, examinations, clinics and externships, and identify academic-success and wellness resources early so you know where to go before the first high-stakes assessment.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect the JD to actual legal work?",
+        "Use experiential learning and career advising as a sequence, not a final-semester job search. Compare clinics, judicial or agency externships and other supervised practice by prerequisites, time commitment and the skills they document. Bring target job descriptions to an advisor, ask when recruiting occurs for those employers, and plan writing samples, networking and bar-related preparation early enough to shape course and placement choices.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I examine on a UC Law SF visit?",
+        "Attend an admissions visit or speak with a counselor, then walk the Civic Center setting at realistic commute times. Ask to see teaching, library, student and clinical spaces and learn which activities occur in separate buildings or off campus. Request a concrete example of a first-year week, ask when students begin career and experiential planning, and compare the housing and transportation budget with your own route.",
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "110404": {
+    "name": "California Institute of Technology",
+    "route": "/colleges/california/california-institute-of-technology/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Caltech admissions, degree programs and undergraduate research overview",
+        "https://www.caltech.edu/admissions-aid"
+      ],
+      [
+        "Caltech first-year application requirements",
+        "https://www.admissions.caltech.edu/apply/first-year-applicants/application-requirements"
+      ],
+      [
+        "Caltech undergraduate cost of attendance",
+        "https://www.finaid.caltech.edu/Costs"
+      ],
+      [
+        "Caltech undergraduate academic advising",
+        "https://www.admissions.caltech.edu/why-caltech/academics/academic-advising"
+      ],
+      [
+        "Caltech student support resources",
+        "https://studentaffairs.caltech.edu/student-support"
+      ],
+      [
+        "Caltech undergraduate housing",
+        "https://www.admissions.caltech.edu/why-caltech/student-life/housing"
+      ],
+      [
+        "Caltech undergraduate campus visits",
+        "https://www.admissions.caltech.edu/visit/visit-campus"
+      ]
+    ],
+    "question": "Does a student apply to a specific Caltech major?",
+    "answer": "No. Caltech calls majors “options,” and undergraduate applicants apply to the Institute rather than securing admission to one option. Students begin with a common academic foundation and advising, then declare an option later. Compare the core, option requirements and research opportunities before assuming a high-school specialty will define the entire Caltech path.",
+    "description": "Evaluate Caltech through its rigorous common foundation, option choice, application evidence, full cost, residential life, support, research and a focused Pasadena visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic options at Caltech?",
+        "Start with the shared undergraduate foundation and then compare the curriculum for each option, including prerequisites, laboratory intensity and room for electives or interdisciplinary work. Use first-year and option advising to test more than one path before declaring. Research is central to the academic environment, so ask when students in each option typically join a group, what preparation a faculty mentor expects and how research fits beside the regular course load.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What does Caltech require from a first-year applicant?",
+        "Follow the current first-year checklist rather than an older admissions summary. Caltech lists the application, school report, transcripts, recommendations, required testing and any international-applicant materials for the cycle. Optional research or portfolio work should add context, not replace required documents. Ask a school counselor to send official records on time, and use the applicant portal to confirm receipt and respond to any verification request.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I read Caltech's cost of attendance?",
+        "Separate direct charges such as tuition, fees, housing and food from estimated books, supplies and personal expenses. The published cost of attendance is used to construct aid eligibility and is not identical to the bill. Price travel, health insurance and individual equipment needs, then compare the financial-aid offer with actual family resources. Ask Financial Aid which expenses can be adjusted and what documentation is required.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "What should I understand about Caltech's residential experience?",
+        "Caltech describes a close residential living-and-learning community and requires undergraduates to live on campus for the first two years, subject to its published policies. Compare Houses and other residence halls by community and practical routine, not reputation alone. Build a sample week with problem sets, laboratories, meals, advising, research and activities, and ask current students how they protect sleep and seek help during demanding academic periods.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Where can a Caltech student get academic or disability support?",
+        "The support network includes first-year and option advisors, undergraduate deans, peer academic coaches, wellness resources, the CARE Team and Caltech Accessibility Services for Students. Contact accessibility services early with the requested documentation; admission disclosure does not itself arrange accommodations. Ask how approved support works in laboratories, timed assessments and research settings, and learn which office to contact for academic difficulty, health concerns or an urgent personal disruption.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect Caltech research with a career plan?",
+        "Treat research, internships and career advising as related but distinct choices. Ask an academic advisor what foundation is needed for faculty research, and ask career advisors how an experience can demonstrate skills to graduate programs or employers. Compare laboratory work, off-campus opportunities and summer research by mentorship, deliverables and time. Keep a record of methods, collaboration, presentations and technical writing rather than relying on the Caltech name alone.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I look for during a Caltech visit?",
+        "Register for the official information session and student-led tour, but know that the standard tour does not enter laboratories. Use the visit to ask about the common curriculum, advising, residential rotation, collaboration and undergraduate research. Walk between likely residence, classroom, library and dining areas, explore Pasadena transportation, and request a virtual or departmental conversation if you need detail the general tour cannot provide.",
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  }
+}

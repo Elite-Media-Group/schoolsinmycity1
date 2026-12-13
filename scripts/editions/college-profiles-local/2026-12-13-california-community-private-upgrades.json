@@ -1,0 +1,2483 @@
+{
+  "111081": {
+    "name": "California Institute of the Arts",
+    "route": "/colleges/california/california-institute-of-the-arts/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CalArts admissions FAQs",
+        "https://calarts.edu/admissions-aid/admissions/faqs"
+      ],
+      [
+        "CalArts academic support",
+        "https://calarts.edu/academic-support"
+      ],
+      [
+        "CalArts cost of attendance",
+        "https://calarts.edu/admissions-aid/tuition/tuition-and-fees/cost-attendance"
+      ],
+      [
+        "CalArts housing",
+        "https://calarts.edu/housing"
+      ],
+      [
+        "CalArts career services for students",
+        "https://calarts.edu/career-services/center-life-and-work/career-services-students"
+      ],
+      [
+        "CalArts plan a visit",
+        "https://calarts.edu/plan-visit"
+      ],
+      [
+        "CalArts BFA Character Animation application",
+        "https://calarts.edu/apply/bfa-character-animation"
+      ]
+    ],
+    "question": "Does a CalArts applicant apply to the institute generally or to a specific program?",
+    "answer": "Apply to the specific program you want to enter. CalArts says faculty in that program evaluate the artistic materials, while Admissions reviews academic preparation. Each additional program requires its own application, fee and portfolio or audition, and an admitted student cannot simply switch majors without applying again. Compare program requirements before deciding where your work fits.",
+    "description": "Evaluate CalArts through program-specific artistic admission, academic mentoring, full cost, housing, career preparation and a focused Valencia campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare academic and artistic paths at CalArts?",
+        "Begin with the curriculum and review expectations for the exact school and program, not only the broad art form. CalArts pairs BFA students with a faculty mentor for creative development and an Institute Academic Advisor for graduation and Critical Studies requirements. Ask how often your program conducts reviews, which facilities or production opportunities are available to newer students, and how much room exists to collaborate across schools. A transfer applicant should also ask how accepted general-education credit affects Critical Studies while recognizing that artistic year placement is determined through the portfolio or audition rather than transferred units alone.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What makes the CalArts application different from a general college application?",
+        "The artistic submission is program-specific and central to the decision. Faculty consider the portfolio or audition, artist statement and recommendations; Admissions separately checks academic preparation. Build backward from the exact program checklist because materials cannot be added after submission. For Character Animation, that means reviewing the portfolio, sketchbook video and video-introduction instructions together rather than treating them as interchangeable samples. If you are considering two programs, budget for two complete applications and ask Admissions whether each body of work clearly addresses the requested discipline.",
+        [
+          0,
+          6
+        ]
+      ],
+      "cost": [
+        "How should a family read the CalArts cost of attendance?",
+        "Use the living-arrangement column that matches the plan: on campus, off campus or at home. The cost of attendance combines direct charges with estimates for items such as books, supplies, transportation and personal expenses, and it also limits total aid. Compare the award with the actual tuition statement, then price art materials, equipment, software, travel and portfolio production that may vary by program. Ask Financial Aid which expenses are billed, which are estimates, whether a documented program expense can change the aid budget, and what borrowing would remain after grants and scholarships.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What should I understand about daily life and housing at CalArts?",
+        "On-campus housing sits next to the Main Building, with Chouinard serving undergraduates and Ahmanson offering suites for upper-level undergraduate and graduate students. Housing is available by application rather than guaranteed for every eligible student. Build a weekly routine around studio, rehearsal, production and Critical Studies time, then compare it with an off-campus commute in Santa Clarita. Ask whether your likely late-night facilities, dining plan and equipment storage align with your residence choice, and confirm which supplies are permitted in a room before assuming a studio material can be stored there.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Who helps a CalArts student stay on track?",
+        "The faculty mentor focuses on artistic development and métier requirements, while the Institute Academic Advisor helps interpret degree progress and Critical Studies. Use both roles: bring creative goals and review feedback to the mentor, and bring the My Progress audit and registration plan to the advisor. The Writing Center and school-specific library research consultations add practical academic support. Students seeking disability accommodations should contact the designated office early and ask how an approved plan works in studios, performances, critiques and timed academic work rather than assuming one arrangement covers every setting.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "How can a CalArts student turn creative work into career evidence?",
+        "The Center for Life and Work helps with resumes, portfolios, cover letters, websites, social presence, networking and job searches. Treat each production, performance or exhibition as a chance to document a role, collaborators, process and finished result. Ask a career advisor which materials are appropriate to share publicly and how to describe team-based work without overstating your contribution. Pair career advising with faculty feedback: a portfolio that shows artistic development may need different organization, captions and context when it is used for an internship, grant, freelance pitch or graduate application.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I verify during a CalArts visit?",
+        "Reserve the Admissions tour and information session in advance because space is limited, and register with Campus Safety as instructed. A general tour cannot answer every program question, so ask beforehand whether you can attend a public performance, exhibition or event and whether the spaces most important to your discipline will be visible. Walk from housing to the Main Building, dining and likely late-day workspace. Ask how first-year students gain facility access, where they store work and equipment, and what transportation is realistic for internships or events beyond the Valencia campus.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  },
+  "111434": {
+    "name": "Canada College",
+    "route": "/colleges/california/canada-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cañada College Associate Degree for Transfer guidance",
+        "https://www.canadacollege.edu/transfercenter/adt.php"
+      ],
+      [
+        "Cañada College Transfer Center",
+        "https://www.canadacollege.edu/transfercenter/"
+      ],
+      [
+        "Cañada College cost of attendance",
+        "https://www.canadacollege.edu/financialaid/cost-of-attendance.php"
+      ],
+      [
+        "Cañada College Promise Scholars Program",
+        "https://www.canadacollege.edu/promise/"
+      ],
+      [
+        "Cañada College student services programs",
+        "https://www.canadacollege.edu/studentservices/programs.php"
+      ],
+      [
+        "Cañada College Career Center",
+        "https://www.canadacollege.edu/careercenter/"
+      ],
+      [
+        "Cañada College campus map and directory",
+        "https://canadacollege.edu/about/campusmap.php"
+      ],
+      [
+        "Cañada College theatrical costume course",
+        "https://catalog.canadacollege.edu/current/courses/fashion-design-and-merchandising/fash-199.php"
+      ]
+    ],
+    "question": "Should a Cañada College transfer student choose courses before selecting a destination and major?",
+    "answer": "No. Start with the intended major and possible universities, then build the education plan with a counselor. An Associate Degree for Transfer can combine lower-division major preparation and general education and may provide CSU admission benefits, but it does not guarantee a particular campus or major. Confirm the current articulation and petition deadlines before registering.",
+    "description": "Plan Cañada College around transfer alignment, Promise eligibility, actual Redwood City costs, support, career experience and a practical campus visit.",
+    "sections": {
+      "path": [
+        "How should I choose an academic path at Cañada College?",
+        "Decide whether the goal is transfer, an associate degree, a career certificate or skill development, then compare the required sequence and scheduling format. For transfer, check whether Cañada offers an ADT in the intended major and whether the target universities expect additional preparation. An ADT can provide admission benefits but does not guarantee the campus or program you prefer. Students balancing work should also examine evening, online and weekend availability rather than assuming every required course follows the same format. Have a counselor place prerequisites, general education, major preparation and the graduation petition on one term-by-term map.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a new or returning Cañada student complete before registration?",
+        "Follow the admissions path for your student type, obtain the district student identification, complete placement or orientation steps that apply, and meet with counseling before selecting a scattered first schedule. Send official transcripts and test scores early if prior work could satisfy prerequisites or degree requirements; an unofficial copy may help a conversation but does not replace formal evaluation. A transfer-focused student should ask when the education plan must be updated and when an ADT petition is due, because the university application and the community-college degree verification are separate steps.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a Cañada College budget?",
+        "The cost of attendance includes more than enrollment charges. Use the college estimate as an aid-budget framework, then replace allowances with your own books, technology, food, transportation and housing figures. Promise Scholars can receive waived tuition and fees, textbook support, priority registration and dedicated counseling for two or three years when they meet pathway and engagement requirements, but eligibility and continued participation must be confirmed. Compare a full-time and part-time plan, including how each affects program eligibility, aid timing, work hours and the number of terms needed to finish.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How should I test the daily routine on the Redwood City campus?",
+        "Use the campus map to locate the Welcome Center, counseling, Transfer Center, Career Center, library, disability resources and classrooms for the first-term schedule. Time the uphill or cross-campus walk between consecutive classes and check the transportation or parking plan at the hours you would actually attend. If you expect to mix online, evening and in-person courses, identify a quiet place and a realistic meal break between formats. Ask whether a required laboratory, studio or performance course meets outside the usual lecture window before committing to a work schedule.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Which Cañada services could remove a barrier before it becomes a withdrawal?",
+        "Student Services connects students with academic, transfer, career and personal counseling, financial aid, disability resources, Promise Scholars and SparkPoint. SparkPoint adds financial coaching, a food pantry, public-benefit access and other stability supports. Meet the relevant office early rather than waiting for a missed deadline or an emergency. Ask who owns the next action, what documents are needed and when to follow up. A student using accommodations should verify how approved support works in online courses, laboratories, field placements and timed assessments.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "How can a Cañada student connect classes with work experience?",
+        "The Career Center supports career exploration and job searches and maintains internship and employment resources. Start with a target role and ask which certificate, associate pathway or transfer major develops the necessary skills. Build evidence through course projects, work experience and internships, recording the tools used and results produced. A fashion student, for example, can evaluate whether a production course such as theatrical costuming adds collaborative fitting, alteration and deadline experience. Confirm whether an opportunity is paid, how many hours it requires and whether academic credit changes registration or aid.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Cañada College visit?",
+        "Bring a possible major and destination university rather than asking only for a general tour. Find the Welcome Center, counseling and COLTS-U Transfer Center, then ask where you would verify prerequisites, articulation and petition deadlines. Walk the route among likely classrooms and the student-support offices you may use. Ask how often required courses run, whether a full sequence is available at the times you need, and what happens if a class is full. If Promise Scholars matters to the plan, confirm the current application window and participation requirements directly.",
+        [
+          1,
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "111461": {
+    "name": "College of the Canyons",
+    "route": "/colleges/california/college-of-the-canyons/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "College of the Canyons Transfer Services",
+        "https://www.canyons.edu/studentservices/counseling/transfer/"
+      ],
+      [
+        "College of the Canyons Financial Aid resources",
+        "https://www.canyons.edu/studentservices/financialaid/resources/"
+      ],
+      [
+        "College of the Canyons Canyons Promise",
+        "https://www.canyons.edu/studentservices/enrollmentservices/canyonspromise/"
+      ],
+      [
+        "College of the Canyons campus tours",
+        "https://www.canyons.edu/studentservices/outreach/tours.php"
+      ],
+      [
+        "College of the Canyons parking information",
+        "https://www.canyons.edu/studentservices/campussafety/services/parking/"
+      ],
+      [
+        "College of the Canyons MakerSpace",
+        "https://www.canyons.edu/academics/schools/appliedtechnologies/programs/makerspace/"
+      ],
+      [
+        "College of the Canyons Discover Day",
+        "https://www.canyons.edu/studentservices/enrollmentservices/discoverday/"
+      ]
+    ],
+    "question": "Which College of the Canyons campus should I plan around?",
+    "answer": "Use the current class schedule and your education plan to see whether required courses meet at Valencia, Canyon Country or online. Parking permits work across both physical campuses, but a permit does not guarantee a space. Test the real trip and avoid building a back-to-back schedule across locations unless the published meeting pattern makes the transition practical.",
+    "description": "Compare College of the Canyons through transfer preparation, Canyons Promise, two-campus logistics, support, hands-on work and a schedule-based visit.",
+    "sections": {
+      "path": [
+        "How should I build a transfer or career pathway at College of the Canyons?",
+        "Start with the intended bachelor’s major or job field, then map prerequisites, general education and the local degree or certificate with counseling. Transfer Services offers university preparation and workshops, but the receiving institution still controls admission and major requirements. Check current articulation before each registration cycle and keep alternatives for courses that fill quickly. For a career pathway, compare whether the program leads directly to a credential, prepares for licensure or is designed mainly for transfer. Ask which courses must be taken in sequence and whether every required class is offered at the same campus.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What should a new COC student complete before choosing classes?",
+        "Finish the application and onboarding steps for your student category, then use counseling to connect the first schedule to a declared goal. Send transcripts early when previous college, dual-enrollment or exam credit may affect prerequisites. A student hoping to transfer should identify the destination and major before treating a course as transferable. A prospective Promise student must apply separately and meet the program’s first-time, full-time and residency or AB 540 conditions; admission to the college alone does not enroll someone in Promise.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "What does Canyons Promise cover, and what stays in the budget?",
+        "For eligible first-time full-time students who are accepted and maintain program requirements, Canyons Promise can cover college fees for fall and spring for up to two years and adds counseling, priority registration and first-year parking or local bus assistance. It does not cover summer or winter charges, textbooks, or second-year transportation assistance. Complete the financial-aid process even if Promise is the plan, then budget books, technology, food, housing and travel between home and the assigned campus. Ask what happens to benefits if enrollment drops below the required level.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "How should I plan a week across Valencia and Canyon Country?",
+        "Build the schedule from the listed meeting locations rather than from the college name alone. Parking permits are required and valid at both campuses, but they do not guarantee a space, so test arrival at the actual class time. Avoid a tight campus-to-campus change unless you have timed the trip, parking and walk to the next room. For an online class between in-person meetings, locate a reliable study space and power access. Include office hours, tutoring and transfer appointments in the week rather than assuming every service is available at both sites at every hour.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Where can a COC student find help beyond a classroom?",
+        "Use Discover Day and the enrollment-services directory to identify counseling, academic accommodations, financial aid, basic-needs help and student organizations before the term begins. Promise students receive program-specific counseling and workshops, while other students can still use college-wide services. Contact the accommodation office early and ask how support applies across physical campuses, online classes, laboratories and field-based courses. When a financial or transportation problem threatens attendance, ask Financial Aid and the Basic Needs Center which assistance is current rather than relying on an older list.",
+        [
+          1,
+          2,
+          6
+        ]
+      ],
+      "career": [
+        "How can a COC student turn hands-on work into career evidence?",
+        "Choose projects that demonstrate a process, safety practice and finished result, then document your individual role. The MakerSpace offers access through an open-lab structure, including a free noncredit option for community members, but shared equipment is generally used in arrival order. Before building a major project, ask about training, availability, materials and whether the work can be photographed for a portfolio. Pair that experience with the related academic or career-education pathway so an employer can understand the competencies behind the artifact rather than seeing only a hobby project.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a College of the Canyons visit?",
+        "Request the tour for the campus where your likely classes meet; the college offers separate Valencia and Canyon Country options. Bring a sample schedule and walk from parking or transit to the first classroom, then to counseling, the library and a study space. Ask whether the next courses in your sequence are offered at the same location and time of day. Check where parking permits are purchased and how early students arrive during busy periods. If transfer is the goal, end at Transfer Services with questions about the intended major and university.",
+        [
+          0,
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "111887": {
+    "name": "Cerritos College",
+    "route": "/colleges/california/cerritos-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cerritos College academics",
+        "https://www.cerritos.edu/academics/"
+      ],
+      [
+        "Cerritos College Admissions and Records",
+        "https://www.cerritos.edu/admissions-and-records"
+      ],
+      [
+        "Cerritos College Financial Aid",
+        "https://www.cerritos.edu/support/financial-aid/"
+      ],
+      [
+        "Cerritos Complete Promise Program",
+        "https://www.cerritos.edu/support/cerritos-complete/"
+      ],
+      [
+        "Cerritos College student services directory",
+        "https://www.cerritos.edu/support/student-services/student-services-directory.htm"
+      ],
+      [
+        "Cerritos College Career Services",
+        "https://www.cerritos.edu/support/career-services/default.htm"
+      ],
+      [
+        "Cerritos College campus tours",
+        "https://www.cerritos.edu/support/school-relations/campus-tours.htm"
+      ],
+      [
+        "Cerritos College Woodworking",
+        "https://www.cerritos.edu/academics/divisions/technology/woodworking/"
+      ],
+      [
+        "Cerritos College Transfer Center",
+        "https://www.cerritos.edu/support/transfer-center/"
+      ]
+    ],
+    "question": "How should I choose between transfer and career preparation at Cerritos College?",
+    "answer": "Start with the destination: a specific university major, employment field, license or promotion. Then ask counseling to map the required sequence and check whether the program is designed for transfer, direct workforce preparation or both. Do not assume that a hands-on certificate automatically satisfies lower-division university requirements or that a transfer degree includes every technical course you want.",
+    "description": "Plan Cerritos College through transfer alignment, Cerritos Complete, support, career evidence, hands-on programs and a practical Norwalk campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cerritos academic pathways?",
+        "Use the college’s learning and career areas to narrow the field, then compare the exact award and course sequence. A transfer student should identify the university and major, review general education and major preparation with the Transfer Center, and keep the associate-degree petition separate from the university application. A career student should ask whether the program prepares for an external license, industry certification, apprenticeship or immediate work. In a hands-on field such as woodworking, compare furniture, cabinetmaking, hand-tool, turning and CNC courses by the actual skills and equipment needed for your goal.",
+        [
+          0,
+          7,
+          8
+        ]
+      ],
+      "admission": [
+        "What should a new Cerritos student do before registering?",
+        "Complete the college application, obtain the student identification and follow the orientation, placement and counseling steps that apply to your situation. Send official transcripts when previous coursework could satisfy a prerequisite or degree requirement, and confirm that evaluation is complete before relying on it. Build the first schedule from an education plan rather than from open seats alone. If Cerritos Complete is part of the plan, verify partner-school eligibility and complete its onboarding requirements; general admission does not automatically provide the Promise benefits.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "What belongs in a Cerritos College cost comparison?",
+        "Start with enrollment charges, then add books, supplies, food, transportation, housing and program-specific equipment. Financial Aid lists application and document steps, while Cerritos Complete can provide eligible students from partner schools two years of tuition plus counseling and support. Confirm the current eligibility and continuation rules before treating tuition as zero. A student in a tool-intensive program should price personal protective equipment and materials separately. Compare the cost of attending full time with the additional terms and transportation that may follow from a lighter schedule.",
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "How should I test the daily routine on the Norwalk campus?",
+        "Bring a tentative class schedule to the campus map and time the walk among the Welcome Center, classrooms, laboratory or shop spaces, library and support offices. The official tour begins at the Welcome Center and notes paid visitor parking in designated lots, so include parking or transit in the test. Ask whether an evening or weekend section provides the same sequence you need and whether a shop or laboratory has additional open-lab hours. Leave room for counseling, tutoring and career appointments rather than filling every gap with another class.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Which Cerritos services could help a student persist?",
+        "The Student Services directory connects students to counseling, financial aid, accessibility services, the Falcon’s Nest basic-needs resources, student life and specialized programs. Identify the office that fits the barrier and contact it before an absence or missed deadline compounds the problem. A student seeking accommodations should ask how approved support works in online classes, shops, laboratories and off-campus practicums. If food, housing, transportation or emergency costs are unstable, use the basic-needs referral process and ask what documentation and follow-up are required.",
+        [
+          2,
+          4
+        ]
+      ],
+      "career": [
+        "How can a Cerritos student build career evidence?",
+        "Career Services offers major and career exploration, education planning, resume and interview help, job-search support and specialized re-entry assistance. Bring a target job posting to an appointment and compare its skills with the current course sequence. In a technical program, photograph or document finished work when permitted, record the machines, software and safety processes used, and distinguish your individual contribution from a team project. Ask whether an internship, work-based learning course or campus job provides supervision and a concrete deliverable that can be described to employers.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Cerritos campus tour?",
+        "Register for the official tour and bring photo identification, water and the current parking instructions. Ask the ambassador to help locate buildings for a possible first schedule, then visit the Welcome Center, counseling and the Transfer or Career office relevant to your goal. If a program uses a shop or specialized laboratory, ask whether the tour enters it and arrange a separate department conversation if not. Verify course frequency, prerequisite timing and open-lab access. A transfer student should leave with the next articulation or application action, not only a campus impression.",
+        [
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  "111896": {
+    "name": "Cerro Coso Community College",
+    "route": "/colleges/california/cerro-coso-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cerro Coso admissions and enrollment steps",
+        "https://www.cerrocoso.edu/services-and-resources/admissions/index.html"
+      ],
+      [
+        "Cerro Coso tuition, fees and cost of attendance",
+        "https://www.cerrocoso.edu/services-and-resources/admissions/tuition-and-fees.html"
+      ],
+      [
+        "Cerro Coso campus and center locations",
+        "https://www.cerrocoso.edu/about/locations/index.html"
+      ],
+      [
+        "Cerro Coso counseling and advising",
+        "https://www.cerrocoso.edu/enrollment-aid/counseling/index.html"
+      ],
+      [
+        "Cerro Coso Transfer Center",
+        "https://www.cerrocoso.edu/enrollment-aid/transfer-center/"
+      ],
+      [
+        "Cerro Coso Disabled Student Programs and Services",
+        "https://www.cerrocoso.edu/services-and-resources/access-programs/dsps/"
+      ],
+      [
+        "Cerro Coso Career Center",
+        "https://www.cerrocoso.edu/services-and-resources/career-center/"
+      ],
+      [
+        "Cerro Coso first-time student and campus-tour information",
+        "https://www.cerrocoso.edu/enrollment-aid/outreach/getting-started-cc/first-time-college-student.html"
+      ],
+      [
+        "Cerro Coso forestry and outdoor recreation pathways",
+        "https://www.cerrocoso.edu/academics/cte/forestry.html"
+      ]
+    ],
+    "question": "Which Cerro Coso location should I plan around?",
+    "answer": "Start with the class schedule, not just the college name. Cerro Coso serves a wide desert and mountain region through Ridgecrest, Bishop, Mammoth Lakes, Tehachapi, Edwards Air Force Base and Lake Isabella locations, alongside online study. A program may not offer every required course at every site. Ask counseling to build a term-by-term plan around the location and delivery format you can actually use.",
+    "description": "Compare Cerro Coso through its program and transfer paths, open-admission steps, living and travel budget, multi-location routine, support, career preparation and a location-specific visit.",
+    "sections": {
+      "path": [
+        "How should I choose between a Cerro Coso career pathway and transfer plan?",
+        "Begin with the credential required for the next step. A student interested in outdoor work, for example, should compare Sustainable Outdoor Recreation Leadership with Forestry, Climate and Conservation by course content, field expectations, internship access and the jobs or transfer majors each one supports. For any field, ask a counselor to place the certificate or associate degree beside the CSU or UC preparation for the intended major. Confirm which required classes run at your home site or online and which must be taken elsewhere.",
+        [
+          3,
+          4,
+          8
+        ]
+      ],
+      "admission": [
+        "What should a new or returning Cerro Coso student do before registration?",
+        "Complete the current CCCApply process and any identity-verification step, then watch the email address used on the application. Send prior college transcripts when they are needed and request an evaluation early if those courses should satisfy a prerequisite or degree requirement. Complete orientation, meet with counseling for placement and a Student Education Plan, and apply for financial aid before choosing classes. Students still in high school, veterans and other applicant groups should follow the additional instructions linked from Admissions rather than assuming the standard sequence is enough.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "How should I build a realistic Cerro Coso budget?",
+        "Use the current cost-of-attendance table for the correct residency and living arrangement, but treat it as an aid budget rather than a bill. Separate enrollment fees and required course charges from books, equipment, housing, food, personal costs and transportation. Replace the published allowances with the actual mileage or internet access required for your chosen site and delivery format. If a field course, laboratory or internship changes the travel plan, price that separately. Ask Financial Aid which expenses are documented estimates and which charges will appear on the account.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "What daily routine should I test before enrolling at Cerro Coso?",
+        "Check the class schedule against the exact campus or center, because Cerro Coso's locations span Ridgecrest, Bishop, Mammoth Lakes, Tehachapi, Edwards Air Force Base and Lake Isabella. Build a sample week that includes travel, online meetings, study time and any laboratory or field requirement. Do not assume a course listed by the college meets at the nearest site. If you combine online and in-person sections, ask whether an exam, orientation or support appointment requires a separate trip and whether the route remains workable in winter or after an evening class.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "How can a Cerro Coso student arrange academic or disability support?",
+        "Counseling works with students across locations and delivery modes on educational planning, career direction and transfer preparation. DSPS serves students whose verified disability creates an educational limitation and requires the student to request services and provide the application materials and verification. Contact DSPS before the term if accommodations may affect alternative media, testing, fieldwork or an online course. Ask which office serves your home location, whether appointments can be remote and how approved accommodations are communicated to instructors each semester.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "How can Cerro Coso connect a program with employment or transfer?",
+        "Use both the Career Center and Transfer Center when the long-term plan is not settled. Career staff offer exploration, resume and interview resources, job information and Jobspeaker access; transfer staff provide application workshops, university contacts and planning resources. Bring a specific program map and ask which experience would prove its skills: an internship, campus job, field project or portfolio. If a bachelor's degree is possible, check articulation and major preparation before filling the schedule with electives that count only toward local unit totals.",
+        [
+          4,
+          6,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Cerro Coso visit?",
+        "Schedule the visit with Outreach and name the site you intend to use. At Ridgecrest or another center, find the classrooms for the program, counseling or student-services contact, library or study space, parking and the safest route after an evening class. Ask which required courses are normally offered at that location and which are online or require travel. If you cannot visit, use the virtual tour and request a remote meeting with the program and counseling. Leave with a sample first-term schedule tied to one location.",
+        [
+          2,
+          7
+        ]
+      ]
+    }
+  },
+  "111920": {
+    "name": "Chabot College",
+    "route": "/colleges/california/chabot-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Chabot academic programs",
+        "https://www.chabotcollege.edu/academics/"
+      ],
+      [
+        "Chabot first-time college student steps",
+        "https://chabotcollege.edu/admissions/become-student/first-time-student.php"
+      ],
+      [
+        "Chabot cost of attendance",
+        "https://www.chabotcollege.edu/finaid/cost%20of%20attendance.php"
+      ],
+      [
+        "Chabot Transfer Center",
+        "https://www.chabotcollege.edu/counseling/transfer-center/"
+      ],
+      [
+        "Chabot Career Center",
+        "https://www.chabotcollege.edu/counseling/career-center/"
+      ],
+      [
+        "Chabot Disability Programs and Services",
+        "https://www.chabotcollege.edu/dsps/about-dsps.php"
+      ],
+      [
+        "Chabot tutoring centers",
+        "https://chabotcollege.edu/academics/tutoring/index.php"
+      ],
+      [
+        "Directions and transit to Chabot",
+        "https://www.chabotcollege.edu/about/directions.php"
+      ],
+      [
+        "Chabot campus maps",
+        "https://www.chabotcollege.edu/about/campus-maps.php"
+      ]
+    ],
+    "question": "Can Chabot work as both a career college and a transfer starting point?",
+    "answer": "Yes, but the two goals require different course choices. Chabot offers associate degrees, certificates, career technical education and university-transfer preparation. Before registering, name the intended job or bachelor's major and ask counseling to map the courses for that outcome. A class that supports one local credential may not automatically satisfy the preparation expected by a particular university major.",
+    "description": "Compare Chabot College through its career and transfer routes, enrollment steps, total commuter cost, Hayward routine, support, career preparation and a transit-aware visit.",
+    "sections": {
+      "path": [
+        "How should I compare Chabot's degree, certificate and transfer programs?",
+        "Start with the outcome rather than the broad subject label. A certificate can build a focused employment skill, an associate degree can combine major and general education work, and a transfer plan must fit the receiving university's major preparation. Review Chabot's program page and then take the intended credential to counseling or the Transfer Center. Ask which classes count twice, which sequence has prerequisites and whether the course is offered in the day, evening or online when you need it. Recheck the map before every registration period.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a first-time Chabot student complete before choosing classes?",
+        "Follow the current first-time student process, retain the student W number and use the college systems named in the instructions. Complete orientation and placement or counseling steps before building the schedule, and submit prior records when they affect prerequisites or a degree plan. Career technical programs can be open through the college while still having sequencing, safety or clinical requirements, so ask the department what follows general admission. Confirm financial-aid and registration deadlines separately rather than treating the application confirmation as permission to start every course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a Chabot commuter budget?",
+        "Use Chabot's cost-of-attendance estimate for the correct living arrangement as a planning ceiling for aid, not as the exact amount owed. Separate enrollment and campus fees from books, technology, food, transportation and personal expenses. Replace transportation estimates with the actual AC Transit fare, fuel or parking plan for the days and times on your schedule. Price special supplies for laboratories, studios or career programs. Compare grants and waivers with the remaining family amount, and ask Financial Aid how a lower or higher course load changes eligibility.",
+        [
+          2,
+          7
+        ]
+      ],
+      "daily": [
+        "How should I test the daily trip to Chabot's Hayward campus?",
+        "Use the current campus map and test the route at the time your earliest or latest class will meet. AC Transit serves the college, but the useful comparison is door-to-door time, including the connection, walk to the classroom and return after an evening lab. Locate the library, tutoring center, Transfer and Career Center, food options and a place to study between classes. If work or caregiving limits the day, build a sample schedule with realistic gaps and confirm that online sections do not require unplanned campus meetings.",
+        [
+          6,
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where can a Chabot student get academic and disability support?",
+        "Tutoring is organized through several subject and learning centers, so identify the center tied to the actual courses on the first-term plan. Chabot's accessibility program is DSPS, also called the Accessibility Center for Education, and the intake process asks students to connect with staff and provide disability verification for accommodations. Start before classes if testing, alternative formats, interpreting or learning support may be needed. Ask how approved services work in an online class, laboratory or internship and how to update a Student Education Plan.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can a Chabot student turn coursework into a transfer or employment plan?",
+        "The Career Center supports exploration, appointments and campus employment, while the Transfer Center focuses on university options, articulation and applications. Bring both offices the same program map. Ask Career staff which project, campus job or internship could demonstrate the program's skills, and ask Transfer staff whether those courses also prepare for the intended bachelor's major. Keep examples of technical work, writing, teamwork and presentations. Schedule application workshops early enough to correct missing major preparation before the final Chabot term.",
+        [
+          3,
+          4
+        ]
+      ],
+      "visit": [
+        "What should I inspect during a Chabot visit?",
+        "Begin with the campus map and follow the route from the bus stop or parking area to likely classrooms, counseling, the Transfer and Career Center, tutoring and the library. Time the walk between two buildings that could appear back-to-back. Ask a program representative when required courses run, whether a sequence starts only once a year and what supplies or field placements cost. If astronomy is an interest, remember the planetarium primarily serves classes and special events; confirm any public program separately rather than planning around daily shows.",
+        [
+          0,
+          8
+        ]
+      ]
+    }
+  },
+  "111939": {
+    "name": "Chaffey College",
+    "route": "/colleges/california/chaffey-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Chaffey future-student overview",
+        "https://www.chaffey.edu/future-students/index.php"
+      ],
+      [
+        "Chaffey campus locations",
+        "https://www.chaffey.edu/campuses/"
+      ],
+      [
+        "Chaffey estimated cost of attendance",
+        "https://www.chaffey.edu/financialaid/cost.php"
+      ],
+      [
+        "Chaffey academic and career counseling",
+        "https://www.chaffey.edu/counseling/new-and-returning-students.php"
+      ],
+      [
+        "Chaffey Transfer Center",
+        "https://www.chaffey.edu/studentsupport/transfer/"
+      ],
+      [
+        "Chaffey Disability Programs and Services",
+        "https://www.chaffey.edu/studentsupport/dps/contact.php"
+      ],
+      [
+        "Chaffey Career Services",
+        "https://www.chaffey.edu/careerservices/"
+      ],
+      [
+        "Chaffey open house and guided tours",
+        "https://www.chaffey.edu/admissions/hs-outreach/open-house.php"
+      ],
+      [
+        "Chaffey CSU transfer pathway guidance",
+        "https://www.chaffey.edu/studentsupport/transfer/csu.php"
+      ],
+      [
+        "Chaffey workforce training programs",
+        "https://www.chaffey.edu/workforce/index.php"
+      ]
+    ],
+    "question": "Which Chaffey College campus should I use?",
+    "answer": "Choose from the actual program schedule, not the closest Chaffey sign. The district operates Rancho Cucamonga, Fontana and Chino campuses plus the InTech workforce center, and offerings differ by location. Ask counseling to identify where every required course in the first two terms meets, then test the commute at those times before building a schedule across campuses.",
+    "description": "Compare Chaffey through its campus-specific program and transfer paths, enrollment planning, commuter cost, multi-campus routine, support, career preparation and a guided visit.",
+    "sections": {
+      "path": [
+        "How should I compare a Chaffey degree, transfer pathway and workforce program?",
+        "Name the destination first: a local certificate or associate degree, a specific bachelor's major, or advancement in an industrial career. Counseling can build the Student Education Plan, the Transfer Center can check university preparation, and InTech serves industrial and employer training. For a CSU Associate Degree for Transfer, remember that the pathway supports admission to the CSU system in a similar major but does not promise a particular campus. Confirm the required courses, campus location and sequence before choosing electives or assuming a nearby Chaffey site offers the whole program.",
+        [
+          3,
+          4,
+          8,
+          9
+        ]
+      ],
+      "admission": [
+        "What should a new or returning Chaffey student do before registration?",
+        "Use the current future-student and Admissions process, then connect with counseling after prior college transcripts are on file. Develop a Student Education Plan during the first semester and review the registration date in the MyChaffey portal. General college admission does not guarantee an immediate seat in every sequenced, clinical or limited-capacity course, so ask the department about prerequisites and separate requirements. Confirm financial-aid steps and residency documentation before the payment deadline, and check which campus provides the in-person service you need.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "How should I calculate Chaffey's real cost?",
+        "The published cost of attendance is a standard aid budget, not a bill. Separate enrollment fees and required charges from books, technology, food, housing, personal expenses and transportation. Replace the travel allowance with the actual commute to Rancho Cucamonga, Fontana or Chino for each day on the proposed schedule. Add special tools, uniforms or certification costs for a workforce program and any unpaid time required for a placement. Compare aid and fee waivers with the remaining amount, and ask Financial Aid how enrollment intensity affects the package.",
+        [
+          1,
+          2,
+          9
+        ]
+      ],
+      "daily": [
+        "What should I test before building a schedule across Chaffey campuses?",
+        "Use the campus pages and live schedule to place each required class on a map. Rancho Cucamonga, Fontana and Chino all offer classes and support, but program availability and service hours differ. Time the trip at the actual class hour, include parking or transit and check the distance to counseling, tutoring and food. Avoid a back-to-back plan at different campuses unless the travel window has been tested. If work or caregiving limits the day, compare a concentrated on-campus schedule with hybrid or online options course by course.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "How can a Chaffey student arrange counseling or disability support?",
+        "Academic and Career Counseling offers appointments at Rancho, Chino and Fontana and asks students with external transcripts to have them on file before the meeting. Disability Programs and Services serves students across all three campuses with accommodations and academic support. Start the DPS process before the term if testing, alternate media, interpreting or access in a laboratory or workplace setting may be needed. Ask which campus or remote channel will handle each appointment and how approved accommodations move with a course taught at another Chaffey location.",
+        [
+          3,
+          5
+        ]
+      ],
+      "career": [
+        "How can Chaffey connect coursework to employment or transfer?",
+        "Career Services supports job exploration, campus employment and preparation, while the Transfer Center helps students compare universities and complete applications. Bring both offices the same education plan and ask which course project, internship, apprenticeship or student job can demonstrate the program's skills. For industrial training, ask InTech how classroom instruction relates to employment or an apprenticeship. For transfer, verify major preparation and application dates early. Keep work samples and a record of technical tasks, teamwork and communication instead of relying only on the credential title.",
+        [
+          4,
+          6,
+          9
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Chaffey visit?",
+        "Attend an open house or arrange a visit at the campus that offers the intended program, not automatically the Rancho campus. Follow the route from parking or transit to likely classrooms, Admissions, counseling, DPS, the Transfer and Career Center and a study space. Ask when required courses run and whether later terms shift to another campus. If the goal involves InTech, visit that center separately and ask about equipment, safety expectations and apprenticeship links. Leave with a sample first-term schedule labeled by campus and delivery mode.",
+        [
+          1,
+          7,
+          9
+        ]
+      ]
+    }
+  },
+  "111948": {
+    "name": "Chapman University",
+    "route": "/colleges/california/chapman-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Chapman undergraduate admission and program exploration",
+        "https://www.chapman.edu/admission/undergraduate/index.aspx"
+      ],
+      [
+        "Chapman undergraduate admission FAQ",
+        "https://www.chapman.edu/admission/undergraduate/how-to-apply/faq.aspx"
+      ],
+      [
+        "Chapman transfer admission",
+        "https://www.chapman.edu/admission/undergraduate/how-to-apply/transfer-students/index.aspx"
+      ],
+      [
+        "Chapman undergraduate cost of attendance",
+        "https://www.chapman.edu/students/tuition-and-aid/financial-aid/undergraduate/cost-of-attendance.aspx"
+      ],
+      [
+        "Chapman undergraduate housing overview",
+        "https://www.chapman.edu/admission/undergraduate/student-life/housing.aspx"
+      ],
+      [
+        "Chapman Disability Services for applicants",
+        "https://www.chapman.edu/admission/undergraduate/how-to-apply/disability-resources.aspx"
+      ],
+      [
+        "Chapman Career and Professional Development",
+        "https://www.chapman.edu/campus-services/career-professional-development/"
+      ],
+      [
+        "Chapman undergraduate campus visits",
+        "https://www.chapman.edu/admission/undergraduate/visit/campus-visits/index.aspx"
+      ],
+      [
+        "Chapman University visit overview and campus distinctions",
+        "https://www.chapman.edu/about/visit/"
+      ],
+      [
+        "Chapman housing rates",
+        "https://www.chapman.edu/housing/housing-rates.aspx"
+      ]
+    ],
+    "question": "Does every Chapman program meet on the Orange campus?",
+    "answer": "No. Chapman identifies Orange as its undergraduate campus, while the Rinker campus in Irvine houses specific graduate health and pharmacy programs. Undergraduate applicants should still verify the school, facilities and any off-campus experiences tied to their intended major. Use an Orange campus visit for the undergraduate routine and request a program-specific session when the general tour cannot show specialized spaces.",
+    "description": "Evaluate Chapman through its school and major fit, application requirements, full private-university cost, three-year housing policy, support, career preparation and an Orange-campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare undergraduate programs at Chapman?",
+        "Start with the curriculum and school that owns the major, then compare room for a minor, research, internships, study abroad or an accelerated graduate pathway. Specialized creative programs may require additional application materials, so academic fit and admission preparation are connected. Ask a department adviser to show a sample four-year plan with prerequisites and a realistic first-year schedule. If you may change majors, identify which requirements would still count and whether entry into the new program requires a separate review rather than assuming all majors are interchangeable after enrollment.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What should a Chapman applicant verify beyond the common application?",
+        "Use the current first-year or transfer checklist for the application cycle. Certain creative-talent majors have additional requirements, while the general admission FAQ cautions applicants against sending unrequested extras. Transfer students should compare major-specific course preparation and are advised to complete transferable college-level English and math before starting. Keep records of every required submission and monitor the applicant portal. After admission, track the enrollment, transcript, housing and orientation deadlines separately; completing one does not automatically complete the others.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I compare a Chapman financial-aid offer?",
+        "Begin with the official cost of attendance for the correct living arrangement, but separate billed tuition, fees, housing and meal charges from estimated books, transportation and personal expenses. Compare the housing rate for the actual assignment, add health insurance or program materials when applicable and price travel home. Subtract grants and scholarships before loans or work expectations. Ask Financial Aid which awards renew, what academic or enrollment conditions apply and whether an outside scholarship changes institutional aid. Compare the remaining four-year family amount, not only the first-year discount.",
+        [
+          3,
+          9
+        ]
+      ],
+      "daily": [
+        "What should I understand about Chapman's housing routine?",
+        "Chapman states that incoming first-year undergraduates are generally required to live in university housing for their first three years, with published exceptions; transfers are not subject to that requirement and may request guaranteed first-year transfer housing. Compare residence halls and university apartments by distance, meal plan, room type, shuttle or walking routine and full contract cost. Build a sample week from housing to the intended academic building, dining, work and an evening activity. Confirm the current residency rule and exception process before signing another lease.",
+        [
+          4,
+          9
+        ]
+      ],
+      "support": [
+        "How should a Chapman student arrange academic or disability support?",
+        "Disability Services handles academic access, while housing accommodations use the Residence Life process. An applicant can arrange to meet Disability Services around a campus tour, but disclosure in the admission application does not itself establish accommodations. Contact the appropriate office early, provide the requested documentation and ask how support works in laboratories, studios, performances, field placements or study abroad. Also identify academic advising and tutoring within the intended school. For a concern spanning housing and coursework, ask which office coordinates communication and which deadlines are separate.",
+        [
+          0,
+          5
+        ]
+      ],
+      "career": [
+        "How can a Chapman student test a career direction?",
+        "Use Career and Professional Development alongside the major department. Ask career staff which internship, campus job, alumni conversation or recruiting event can test the target role, then ask faculty which coursework or project would make the experience meaningful. For creative, business, science or helping professions, keep concrete evidence of methods, collaboration, writing, performance or production rather than relying on the university name. Discuss internship timing, credit and travel before accepting an opportunity, and compare graduate-school prerequisites early enough to preserve room in the academic plan.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I look for during a Chapman visit?",
+        "Register for an undergraduate visit on the Orange campus and add a department session if available. Walk from likely first-year housing to the intended school, a general classroom, library, dining and Career and Professional Development, then explore the Orange transit and neighborhood route you would use. Ask how specialized facilities, internships and housing affect a typical week. The Rinker campus in Irvine serves particular graduate programs, so do not substitute a visit there for the undergraduate routine. Request accessibility arrangements in advance if the standard tour route will not work.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "112172": {
+    "name": "Citrus College",
+    "route": "/colleges/california/citrus-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Citrus College programs of study",
+        "https://catalog.citruscollege.edu/programs-study/"
+      ],
+      [
+        "Citrus College Welcome Center",
+        "https://www.citruscollege.edu/studentsuccess/welcomecenter/"
+      ],
+      [
+        "Citrus College fees, tuition and cost of attendance",
+        "https://www.citruscollege.edu/studentservices/admissions/feestuition.html"
+      ],
+      [
+        "Citrus College transfer services",
+        "https://www.citruscollege.edu/studentservices/supportservices/transfer/"
+      ],
+      [
+        "Citrus College Disabled Students Programs and Services",
+        "https://www.citruscollege.edu/studentservices/dsps/"
+      ],
+      [
+        "Citrus College career services",
+        "https://www.citruscollege.edu/studentservices/supportservices/career/"
+      ],
+      [
+        "Citrus College maps and directions",
+        "https://www.citruscollege.edu/general/maps/"
+      ]
+    ],
+    "question": "Can Citrus College support both transfer and career-training goals?",
+    "answer": "Yes. Citrus lists associate degrees for transfer, other associate degrees, certificates and skill awards across academic and career fields. The useful first decision is not simply which subject sounds interesting, but whether the credential and course sequence lead to a specific job, satisfy lower-division requirements for an intended university major, or do both. Build that distinction into the education plan before registering.",
+    "description": "Compare Citrus College through its transfer and career credentials, open-enrollment steps, total commuter cost, academic support, career planning and a route-tested Glendora visit.",
+    "sections": {
+      "path": [
+        "How should I choose among a Citrus degree, transfer degree and certificate?",
+        "Start with the official program list and identify the exact credential attached to the field. An associate degree for transfer is designed around a California transfer pathway; a local associate degree or certificate may organize courses differently for employment or further study. Take the target credential to a counselor and ask which classes satisfy the program, general education and any receiving-university major preparation at the same time. Recheck the plan before every registration period because prerequisites and course availability affect the sequence.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a new Citrus student complete before selecting classes?",
+        "Use the college's application and registration sequence, then activate the student account, complete placement or orientation steps that apply, and meet with counseling to create an education plan. The Welcome Center can help with application, residency, registration and navigating services, but it cannot decide a transfer major for the student. Bring prior transcripts and a clear goal to the first advising conversation. Confirm that prerequisite clearance and any separate program admission have been completed before relying on a seat in a course.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "What belongs in a Citrus College commuter budget?",
+        "Use the current enrollment fee and cost-of-attendance table, not the phrase “community college” as a price estimate. Separate tuition and required fees from books, materials, food, housing, personal costs and transportation. Citrus publishes different living-expense estimates for students living with parents and away from home. Add the actual parking permit or transit routine, required program equipment and summer enrollment. Then compare grants and waivers with the amount the student must still cover rather than treating the full aid budget as a bill.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How can I test the daily trip to Citrus College?",
+        "Citrus is a commuter campus in Glendora, so visit at the time the student would normally travel. Use the official map to locate the main entrance, student parking, accessible drop-off points, Student Services and the buildings for likely classes. Price a permit and compare driving with transit before choosing morning, evening or back-to-back sections. Walk a sample route between a general-education classroom, a program lab and the Career/Transfer Center, and leave enough time for parking and crossing campus.",
+        [
+          2,
+          6
+        ]
+      ],
+      "support": [
+        "How does a Citrus student arrange disability accommodations?",
+        "Apply to the college first so a student ID is available, then follow DSPS's separate application and documentation process. DSPS reviews functional limitations with the student and develops an Academic Accommodation Plan for approved support. An accommodation is not created automatically by an admission application or high-school plan. Contact the office early if testing, adaptive technology, interpreters or classroom access may affect registration, and ask how accommodations work in laboratories, clinical settings, performances or other hands-on courses.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can I test a career direction before completing a Citrus program?",
+        "The Career/Transfer Center offers career assessment, counseling and job or internship search resources. Bring two or three possible roles rather than asking for a single career to be chosen for you. Compare the skills, licenses, work settings and education each role requires, then ask which Citrus course, project or work-based experience could test the best option soon. For a transfer goal, connect the career conversation with the intended university major so the associate plan does not solve only one half of the decision.",
+        [
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Citrus College visit?",
+        "Start at the Welcome Center and request a route that reflects the intended credential, not only a general campus loop. Ask where program advising occurs, which courses are hardest to schedule, whether specialized labs have separate orientations and how transfer review differs from career counseling. Then find DSPS, the Career/Transfer Center, library or study space and the likely parking or transit stop. Before leaving, confirm the next application, counseling and registration actions and who will review prior college credit.",
+        [
+          1,
+          3,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "112190": {
+    "name": "City College of San Francisco",
+    "route": "/colleges/california/city-college-of-san-francisco/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "CCSF degrees, certificates and transfer programs",
+        "https://www.ccsf.edu/degrees-certificates"
+      ],
+      [
+        "CCSF steps for new credit students",
+        "https://www.ccsf.edu/future-credit-students"
+      ],
+      [
+        "CCSF tuition and fees",
+        "https://www.ccsf.edu/admissions-recordsregistration/tuition-and-fees"
+      ],
+      [
+        "CCSF Free City program",
+        "https://www.ccsf.edu/free-city"
+      ],
+      [
+        "CCSF locations and centers",
+        "https://www.ccsf.edu/about/our-locations"
+      ],
+      [
+        "CCSF Disability Services and Programs for Students",
+        "https://www.ccsf.edu/student-services/support-programs/disabled-students-programs-services"
+      ],
+      [
+        "CCSF Career Services",
+        "https://www.ccsf.edu/academics/career-education/career-services"
+      ],
+      [
+        "CCSF Transfer Center",
+        "https://www.ccsf.edu/student-services/counseling/transfer-center"
+      ],
+      [
+        "CCSF campus visits",
+        "https://www.ccsf.edu/student-services/outreach-recruitment/visit-campus"
+      ]
+    ],
+    "question": "Does CCSF's Free City program cover every college expense?",
+    "answer": "No. Free City covers enrollment fees for eligible San Francisco residents who meet California residency or exemption rules, but CCSF states that health, student activity, representation, materials and other costs may remain. Eligibility is finalized through registration. Build a budget for the specific program, location and schedule instead of treating “free tuition” as a zero-cost semester.",
+    "description": "Evaluate City College of San Francisco through its degrees and certificates, transfer planning, Free City limits, multi-location routine, support, career services and an exact-center visit.",
+    "sections": {
+      "path": [
+        "How should I choose a CCSF degree, certificate or transfer route?",
+        "Use CCSF's program directory to identify whether the goal is an associate degree, an associate degree for transfer, a certificate, university preparation or focused skill development. Programs can have different sequences, prerequisites and teaching locations. Meet with counseling early, compare the CCSF course plan with the receiving university's major preparation, and confirm that a career program is currently admitting and scheduling required courses. The existing aircraft-maintenance hold is a reminder to verify current delivery rather than relying on an older program description.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What should a new credit student do after applying to CCSF?",
+        "Follow the new-credit-student steps and watch for the student identification and account messages needed for orientation, counseling, registration and financial aid. Bring prior transcripts to counseling so completed coursework can be considered when building the education plan. Application to the college does not guarantee a seat in every class or admission to a selective program. Check prerequisites, registration dates and any department process separately, and verify which campus or center hosts each required section before finalizing the schedule.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I compare Free City with financial aid?",
+        "First verify whether the student meets Free City's San Francisco residence and California residency or exemption rules. Then list what the program covers and what remains: CCSF identifies enrollment fees as covered while other semester and materials fees can still apply. Review the current tuition-and-fee page, submit the FAFSA or California Dream Act application when eligible, and price books, tools, transit, food and reduced work hours. If a course is dropped, check refund and Free City repayment deadlines before assuming the charge disappears.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Which CCSF location should I test before registering?",
+        "CCSF operates Ocean Campus, five centers and CityOnline, and programs are not interchangeable across every site. Build the proposed schedule first, then map each section to its actual location and delivery mode. Test the trip at class time, including transfers between centers if the same day uses more than one location. Confirm where tutoring, financial aid and program equipment are available, and leave enough time for evening transportation. A short commute to one center does not solve a required course offered elsewhere.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "How does a CCSF student request disability support?",
+        "DSPS asks new students to submit a request and disability verification and then meet with the team to determine appropriate services. Support is available through multiple CCSF locations, but office availability can change; the John Adams Center DSPS office is currently listed as temporarily closed for construction. Contact DSPS before the term if accommodations affect testing, classroom access, adaptive technology or a hands-on program. Ask which office coordinates the approved plan and how it follows the student across centers or online courses.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can CCSF career and transfer planning work together?",
+        "Career Services offers exploration, employment preparation, employer connections and worksite activities, while the Transfer Center focuses on university planning and application support. Use both when the intended occupation requires a bachelor's degree. Ask Career Services what entry-level experience can test the field now, and ask Transfer Center staff which lower-division courses the intended university major expects. Keep responsibility for deadlines and course verification: CCSF cautions that the student remains responsible for completing a successful transfer program.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify during a CCSF campus visit?",
+        "Register for a guided or self-directed visit at the location tied to the intended program. At Ocean Campus or a center, find the actual department, classrooms or labs, counseling, DSPS, study space and the transportation stop the student would use. Ask whether all required courses run at that site, whether any are online or at another center, and which support offices are available there. Finish by confirming the next application, education-plan, financial-aid and registration actions rather than leaving with only a general campus impression.",
+        [
+          1,
+          4,
+          8
+        ]
+      ]
+    }
+  },
+  "112251": {
+    "name": "Claremont Graduate University",
+    "route": "/colleges/california/claremont-graduate-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Claremont Graduate University academic programs",
+        "https://www.cgu.edu/academics/"
+      ],
+      [
+        "CGU application process and requirements",
+        "https://www.cgu.edu/admissions/how-to-apply/"
+      ],
+      [
+        "CGU tuition and fees",
+        "https://www.cgu.edu/admissions/cost-aid/tuition-fees/"
+      ],
+      [
+        "CGU financial aid and fellowships",
+        "https://www.cgu.edu/admissions/cost-aid/financial-aid-fellowships/"
+      ],
+      [
+        "CGU graduate housing and dining",
+        "https://www.cgu.edu/student-life/housing-dining/"
+      ],
+      [
+        "CGU academic resources and support",
+        "https://www.cgu.edu/student-life/resources-support/"
+      ],
+      [
+        "CGU Career and Professional Development for students",
+        "https://my.cgu.edu/career-development/students/"
+      ],
+      [
+        "CGU campus visits",
+        "https://www.cgu.edu/visit-us/"
+      ],
+      [
+        "CGU doctoral degree requirements",
+        "https://my.cgu.edu/registrar/students/academic-policies/doctoral-degree-regulations-and-requirements/"
+      ]
+    ],
+    "question": "Does Claremont Graduate University offer undergraduate bachelor's degrees?",
+    "answer": "No. CGU is a graduate-focused university whose program directory lists master's, doctoral, professional-doctorate, certificate and nondegree options rather than undergraduate bachelor's programs. Applicants should compare the exact program, modality, faculty fit, unit requirement and culminating work. The neighboring undergraduate Claremont Colleges are separate institutions even though consortium resources may be shared.",
+    "description": "Compare graduate study at CGU through program-specific requirements, faculty review, per-unit tuition, fellowships, graduate housing, support, career development and a focused Claremont visit.",
+    "sections": {
+      "path": [
+        "How should I compare master's and doctoral study at CGU?",
+        "Begin with the exact program page and degree type, then map required units, methods or tools, qualifying milestones, culminating project and expected schedule. CGU's program directory includes in-person, hybrid and online options, but modality varies by program. Doctoral students should review the university regulations as well as department rules, including the transdisciplinary requirement where it applies. Ask a faculty or program representative which advisor, research group and course sequence fit the proposed question before treating a broad academic field as a complete plan.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "What makes a complete CGU application?",
+        "CGU directs applicants to program-specific requirements and deadlines because faculty in the proposed area make graduate admission decisions. Confirm the correct degree and term, then submit the application, transcripts, recommendations, statement and any portfolio, writing sample, test or prerequisite the program requires. Priority deadlines can affect early review and fellowship consideration. An unofficial transcript may support review in some programs, but admitted students must satisfy official-record requirements. Contact the assigned admissions representative before substituting one document for another.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I estimate the full cost of a CGU degree?",
+        "CGU publishes tuition by unit, with different rates for some programs, so multiply the current rate by the actual remaining units rather than a generic graduate-school average. Add mandatory fees, health coverage if applicable, books, research travel, housing and the cost of maintaining status during thesis or dissertation work. Compare the fellowship across every coursework term, review satisfactory-progress conditions and complete federal-aid steps if relevant. Ask the program for a term-by-term sequence so the budget reflects time to degree, not just one academic year.",
+        [
+          2,
+          3,
+          8
+        ]
+      ],
+      "daily": [
+        "What daily routine should a CGU student test?",
+        "Graduate schedules can combine seminars, independent research, assistantship work, consortium resources and evening or hybrid meetings. Build a sample week from the intended program's actual course pattern. If considering Oasis graduate housing, compare the lease, food plan, study space and walk to the department with an off-campus option; CGU also points students to consortium housing resources. Online applicants should confirm synchronous meeting times and residency expectations. Include library, laboratory or studio access and the trip home after the latest required meeting.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Where can a CGU student get academic and disability support?",
+        "CGU identifies the Writing Center, Center for Academic and Faculty Excellence, career office, mentor resources and disability services among its graduate supports. Contact disability services early with documentation and questions about seminars, comprehensive exams, laboratories, fieldwork or dissertation milestones. For academic difficulty, distinguish the program advisor's role from writing, methods and student-services support. Ask who coordinates a concern that crosses departments or consortium services, and how support continues when a student is registered for thesis, dissertation or continuous-status work rather than ordinary classes.",
+        [
+          5,
+          8
+        ]
+      ],
+      "career": [
+        "How can a CGU student connect graduate work to a career goal?",
+        "Career and Professional Development supports students and alumni with exploration, professional materials, networking and opportunity resources. Start with a target role or problem area, then identify which course deliverable, research project, assistantship or internship can produce evidence of the needed skill. Ask faculty and career staff to review the same plan so disciplinary credibility and employer communication reinforce one another. Doctoral students should also compare faculty, research and nonacademic paths before assuming every milestone points only toward a tenure-track position.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I accomplish during a CGU visit?",
+        "Register for an admissions visit or program event, then request time with the representative for the exact degree. Walk from the department to the library, likely classroom, student services and any laboratory or studio central to the program. If housing is under consideration, include Oasis and the real evening route. Ask about cohort size, advising assignment, course frequency, assistantship expectations, research fit and how long recent students take to complete the degree. Leave with written program requirements and a realistic next application or funding deadline.",
+        [
+          0,
+          1,
+          4,
+          7
+        ]
+      ]
+    }
+  },
+  "112260": {
+    "name": "Claremont McKenna College",
+    "route": "/colleges/california/claremont-mckenna-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Claremont McKenna departments, majors and programs",
+        "https://www.cmc.edu/academic/departments-majors-programs"
+      ],
+      [
+        "Claremont McKenna admission",
+        "https://www.cmc.edu/admission"
+      ],
+      [
+        "Claremont McKenna 2026-27 college costs and payments",
+        "https://www.cmc.edu/financial-aid/college-costs-and-payments"
+      ],
+      [
+        "Claremont McKenna residential life",
+        "https://www.cmc.edu/student-life/residential-life"
+      ],
+      [
+        "Claremont McKenna Accessibility Services",
+        "https://www.cmc.edu/accessibility-services"
+      ],
+      [
+        "Claremont McKenna Soll Center career services",
+        "https://www.cmc.edu/soll-center/students"
+      ],
+      [
+        "Claremont McKenna internships and experiences",
+        "https://www.cmc.edu/soll-center/internships-and-experiences"
+      ],
+      [
+        "Claremont McKenna campus visits",
+        "https://www.cmc.edu/admission/visit"
+      ],
+      [
+        "Claremont McKenna transfer application instructions",
+        "https://www.cmc.edu/admission/transfer-application-instructions"
+      ]
+    ],
+    "question": "Is Claremont McKenna limited to economics and government majors?",
+    "answer": "No. CMC offers traditional, dual and intercollegiate majors and interdisciplinary sequences across a wider liberal-arts curriculum, including science and data-related study. Economics and government are prominent options, but a student should compare the actual major, general-education requirements and courses available through the Claremont consortium rather than choosing CMC from a narrow reputation alone.",
+    "description": "Evaluate Claremont McKenna through its liberal-arts and consortium options, selective admission, full net cost, residential routine, accessibility, internships and a decision-focused campus visit.",
+    "sections": {
+      "path": [
+        "How should I build an academic plan at Claremont McKenna?",
+        "Start with the major and general-education requirements, then distinguish a dual major, sequence, intercollegiate major or off-campus option from a standard CMC major. Courses across The Claremont Colleges can broaden the plan, but approval and scheduling still matter. Draft four years that include writing, quantitative work, language or other general education, the intended major and room for research or off-campus study. Ask an advisor which requirements must be completed at CMC and how cross-registration or transfer credit will appear in the degree audit.",
+        [
+          0,
+          8
+        ]
+      ],
+      "admission": [
+        "What should a CMC applicant verify before submitting?",
+        "Use the instructions for the applicant type and cycle, including required school or college records, recommendations, essays and any interview rule. CMC describes holistic review, but every required item still needs to arrive on time. Transfer applicants must follow a separate process and should compare completed courses with CMC general education and the intended major; a course transfers only when an equivalent is offered at CMC or another Claremont college. Keep copies and monitor the application portal rather than assuming a recommender or registrar completed delivery.",
+        [
+          1,
+          8
+        ]
+      ],
+      "cost": [
+        "How should I read CMC's published cost of attendance?",
+        "Separate direct charges—tuition, student activity fee, housing and food—from estimated books, transportation and miscellaneous expenses. Add the one-time orientation charge and health insurance if the student cannot document other coverage. Then compare the financial-aid offer with the family's actual remaining amount and use the official calculator for an estimate. Ask how the budget changes for study abroad, off-campus housing or a different meal plan, and whether a funded internship or research opportunity changes aid or travel costs.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "What is distinctive about the CMC residential routine?",
+        "CMC residential life manages housing assignments, room draw, resident assistants and meal plans; residence-hall meal plans can also be used at other Claremont Colleges dining halls. Build a sample week that includes CMC classes, cross-campus courses, dining, the Athenaeum or activities, study time and a possible job. Walk between the farthest likely locations rather than treating the consortium as one building. Ask how breaks, off-campus study and housing changes affect the meal plan and where a student seeks help after normal office hours.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "How does a CMC student arrange academic or housing accommodations?",
+        "Accessibility Services uses a separate process with documentation and deadlines for academic and housing requests. Contact the office early, particularly when a request affects room assignment, dining, testing, language study, laboratory work or off-campus programs. Admission disclosure does not itself create an accommodation. Ask which decisions are made by CMC and when the shared Student Disability Resource Center is involved, how approved support is communicated to faculty, and what the student should do if a course's essential requirement conflicts with the requested adjustment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How can a CMC student turn exploration into work evidence?",
+        "The Soll Center's career model supports interest exploration, preparation and action, while its internship resources include coaching, Handshake, a student internship database and funding for some experiences. Start early with two possible fields and use alumni conversations, research institutes, campus work or an internship to test them. Ask what deliverable will remain afterward: analysis, writing, data work, presentation or project results. Connect the experience to courses and faculty mentoring so it demonstrates more than participation in a well-known program.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I test during a Claremont McKenna visit?",
+        "Use an official information session and student-led tour, noting that the tour focuses on CMC facilities. Visit a residence hall, Collins Dining Hall, a likely academic department, Accessibility Services and the Soll Center, then walk to another Claremont college if cross-registration matters to the plan. Ask how advising works before a major is declared, how frequently students take consortium courses, and what an internship or research week looks like. Transfer applicants should complete any required interview on the correct timeline.",
+        [
+          0,
+          5,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "112385": {
+    "name": "Coastline Community College",
+    "route": "/colleges/california/coastline-community-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Coastline associate degrees for transfer",
+        "https://www.coastline.edu/academics/associate-degree-programs/transfer-degrees.php"
+      ],
+      [
+        "Coastline locations and digital campus",
+        "https://www.coastline.edu/locations/index.php"
+      ],
+      [
+        "Coastline new-student steps",
+        "https://www.coastline.edu/admissions-and-records/new-students/index.php"
+      ],
+      [
+        "Coastline tuition and fees",
+        "https://www.coastline.edu/cost-and-aid/tuition-and-fees/index.php"
+      ],
+      [
+        "Coastline Career and Transfer Center",
+        "https://www.coastline.edu/student-services/career-transfer-center.php"
+      ],
+      [
+        "Coastline Disability Services eligibility and application",
+        "https://www.coastline.edu/student-services/disability-services/how-to-apply-and-eligibility.php"
+      ],
+      [
+        "Coastline academic counseling frequently asked questions",
+        "https://www.coastline.edu/student-services/academic-counseling/counseling-faq.php"
+      ],
+      [
+        "Coastline Acquired Brain Injury program",
+        "https://www.coastline.edu/student-services/disability-services/acquired-brain-injury.php"
+      ]
+    ],
+    "question": "Is Coastline Community College one physical campus?",
+    "answer": "No. Coastline describes itself as a campus without walls, with teaching locations in Garden Grove, Newport Beach and Westminster, a Student Services Center in Fountain Valley, and online options. Check the location and delivery mode for every course before judging the commute from the federal directory's Fountain Valley address.",
+    "description": "Compare Coastline Community College by delivery mode, transfer plan, enrollment steps, current fees, disability support, career services and the Orange County location that fits each course.",
+    "sections": {
+      "path": [
+        "How should I build a Coastline transfer plan?",
+        "Start with the intended university, major and entry term rather than selecting a transfer degree by title alone. Coastline lists multiple AA-T and AS-T options and explains that the credential can support CSU admission with junior standing, but it does not guarantee a particular campus or major. Ask a counselor to map the current transfer curriculum and major preparation, then verify every planned course against the receiving program before registration.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What should a new Coastline student complete before choosing classes?",
+        "Submit the admission application, activate the student account, complete the orientation and arrange counseling early enough to create a Student Education Plan. Send official college records when prior work may satisfy a prerequisite or degree requirement. The course list should come after that review: an online or conveniently located section is useful only when it advances the correct certificate, associate degree or transfer pathway.",
+        [
+          2,
+          6
+        ]
+      ],
+      "cost": [
+        "Which Coastline charges belong in a real semester budget?",
+        "Price the enrollment fee by units, then add the current health, student representation, college services and any parking charges that apply. Nonresident students should use the separate nonresident tuition and capital-outlay amounts instead of assuming the California resident rate. Compare aid with the final enrolled schedule, and include a computer, internet access, books and travel among the costs that may sit outside the basic tuition figure.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "How can I test whether Coastline's distributed model fits my week?",
+        "Mark each class as online, Garden Grove, Newport Beach or Westminster, then identify which services require a trip to the Fountain Valley Student Services Center. Open the online course in Canvas only when the official class begins, and test the device and connection you will use. For an in-person schedule, time the actual trip at class hour and confirm parking before combining sections at different Orange County locations.",
+        [
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "How should I arrange disability support at Coastline?",
+        "Apply separately to Disability Services after completing college admission and provide documentation that explains the educational limitation. Ask how approved accommodations operate in online courses, testing and at the specific campus where a class meets. Adults considering the Acquired Brain Injury program should use its dedicated inquiry process: it is a structured educational option for people approaching the end of traditional medical rehabilitation, not a substitute for medical treatment.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "Can Coastline connect transfer planning with career preparation?",
+        "Yes. The Career and Transfer Center combines major and career exploration, resume and cover-letter review, interview practice, internship and job-search guidance, transfer workshops and access to university representatives. Bring one target occupation and one possible bachelor's major to an appointment. Ask which Coastline experience could show relevant skills now and which transfer courses preserve options if the career direction changes.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Coastline visit?",
+        "Visit the location tied to the program or classes you are considering, not only the Fountain Valley mailing address. At the Student Services Center, ask Career and Transfer staff to review a sample first-term schedule and the intended transfer destination. Confirm where tutoring, disability support and exams occur for online students, then compare travel between services and class sites before deciding that a distributed schedule is practical.",
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "112561": {
+    "name": "Columbia College",
+    "route": "/colleges/california/columbia-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Columbia College transfer planning",
+        "https://gocolumbia.edu/transfer/index.html"
+      ],
+      [
+        "Columbia College Admissions and Records",
+        "https://gocolumbia.edu/admissions/"
+      ],
+      [
+        "Columbia College cost of attendance",
+        "https://gocolumbia.edu/financial_aid/cost_of_attendance.html"
+      ],
+      [
+        "Columbia College financial aid process",
+        "https://gocolumbia.edu/financial_aid/paying_for_college.html"
+      ],
+      [
+        "Columbia College student housing",
+        "https://gocolumbia.edu/housing/index.html"
+      ],
+      [
+        "Columbia College disability services",
+        "https://gocolumbia.edu/dsps/index.html"
+      ],
+      [
+        "Columbia College career and job placement services",
+        "https://gocolumbia.edu/career_job_placement_services/index.html"
+      ],
+      [
+        "Columbia College basic-needs resources",
+        "https://gocolumbia.edu/basicneeds/index.html"
+      ]
+    ],
+    "question": "Can a Columbia College student live on the Sonora campus?",
+    "answer": "Yes. Columbia College links to student housing located on campus at 11800 Columbia College Drive. Treat housing as a separate decision from admission: check current availability, terms and total charges directly with the housing operation before using it in a cost comparison.",
+    "description": "Evaluate Columbia College in Sonora through transfer sequencing, admissions records, 2026–27 costs, campus housing, disability access, basic-needs support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I plan a Columbia College transfer?",
+        "Choose a target major and university, then ask a counselor to build the Starfish Educational Plan around transferable coursework and the receiving campus's requirements. Columbia explains that a full-time student may often transfer after two years, while a slower unit pace takes longer, and that not every course transfers. Decide whether an Associate Degree for Transfer adds value for the intended destination rather than assuming every associate degree follows the same route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What records should I send to Columbia before advising?",
+        "Follow the application and orientation steps, then have official transcripts sent directly through a secure service or in sealed envelopes. Prior college work should be evaluated before building a schedule around presumed credit. Ask Admissions and Records when the evaluation will be available, and bring the result to counseling so prerequisites, degree requirements and transfer courses are based on posted credit rather than an unofficial estimate.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare Columbia's living-at-home and away budgets?",
+        "Use the current cost-of-attendance columns for the correct living situation and enrollment level. The budget includes estimates for books, transportation, food, housing and personal expenses in addition to enrollment charges; it is not the same as the college bill. Complete the aid application, respond to requested documents in the financial-aid portal, then compare the offer with actual housing, commuting and supply costs.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What changes if I live on campus instead of commuting to Sonora?",
+        "Campus housing can reduce the daily drive, but it adds a separate application, contract and living budget. Ask which meal, utility, deposit and break-period costs are included before comparing it with living at home. A commuter should test the route to an early class and investigate local transit. In either case, map time between Manzanita services, laboratories and program facilities instead of judging the week only from the main address.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "How can a Columbia student arrange disability or basic-needs support?",
+        "Contact Disabled Student Programs and Services with documentation and ask which accommodations apply to the actual classes and labs in the schedule. The office lists educational planning, test facilitation, accessible technology and equipment among its supports. Separately, use Basic Needs to identify food, housing, health and transportation resources. Start both conversations before a crisis or a major assessment rather than assuming one office handles every need.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect a Columbia program with work experience?",
+        "Use Career and Job Placement Services to review current job leads, campus career events and the skills employers expect. For a career-technical program such as fire technology, ask which sequence, licenses or academy requirements belong on the educational plan and what experience can be documented for an employer. For a transfer major, compare immediate work opportunities with the preparation needed for the bachelor's-level role you ultimately want.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Columbia College visit?",
+        "Walk the route from parking or housing to the buildings used by the intended program, Admissions, counseling and Financial Aid. If transfer is the goal, take a draft course list to Transfer Services and ask which items still need articulation confirmation. If housing matters, tour the residence area separately and request current contract details. Ask how seasonal weather, transportation and evening class times would change the routine.",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "112686": {
+    "name": "Compton College",
+    "route": "/colleges/california/compton-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Compton College application for admission",
+        "https://www.compton.edu/apply/"
+      ],
+      [
+        "Compton College transfer-student enrollment steps",
+        "https://www.compton.edu/start-here/transfer-students.aspx"
+      ],
+      [
+        "Compton College fees, deadlines and refunds",
+        "https://www.compton.edu/admissions-aid/fees.aspx"
+      ],
+      [
+        "Compton College cost of attendance",
+        "https://compton.edu/admissions-aid/financial-aid/cost-of-attendance.aspx"
+      ],
+      [
+        "Compton College Transfer and Career Center",
+        "https://www.compton.edu/student-support/transfer-career/index.aspx"
+      ],
+      [
+        "Compton College Child Development Center",
+        "https://compton.edu/student-support/child-development-center/index.aspx"
+      ],
+      [
+        "Compton College Special Resource Center",
+        "https://www.compton.edu/student-support/special-resource-center/index.aspx"
+      ],
+      [
+        "Compton College student health and support",
+        "https://www.compton.edu/student-support/health-center/index.aspx"
+      ]
+    ],
+    "question": "Can Compton College combine transfer and career planning?",
+    "answer": "Yes. Its Transfer and Career Center offers counseling, workshops, university visits and application help alongside career decision support. Bring both the intended university major and the occupation you are considering so the counselor can test whether one course plan serves both goals.",
+    "description": "Plan Compton College through application and transcript steps, transfer preparation, current costs and fees, disability access, childcare, health support and career decisions.",
+    "sections": {
+      "path": [
+        "How should I choose a Compton degree or transfer route?",
+        "Begin with the job or bachelor's major you want, then use counseling to compare the certificate, AA or AS, and transfer pathway that serves it. A transfer student should submit prior transcripts and request an official evaluation rather than repeating a course based on guesswork. Build an education plan with required major preparation and general education, and check university requirements before assuming every course in the local degree will transfer.",
+        [
+          1,
+          4
+        ]
+      ],
+      "admission": [
+        "What happens after I submit the Compton application?",
+        "Watch for the Admissions and Records email, activate MyCompton and the college email account, and complete the enrollment steps tied to your student type. Request official transcripts from previous colleges, then ask counseling about prerequisite clearance or evaluated credit. Use the registration appointment shown in the system; admission alone does not reserve a class, satisfy a prerequisite or place a student in a preferred section.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "What belongs in a Compton College budget?",
+        "Separate enrollment charges and optional campus fees from the broader cost of attendance. The financial-aid budget can include estimates for books, transportation, food, housing and personal expenses, while the amount due to the college follows the enrolled schedule and current fee rules. Check payment and refund deadlines, then compare grants and scholarships with the actual commute, course materials, childcare and reduced work time.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How can caregiving change a Compton schedule?",
+        "The Child Development Center considers children from 12 through 48 months for full- or part-time care, subject to eligibility, need, schedule and space. Contact the center with the planned class and work hours before relying on care in a semester plan. Keep a backup for closures or waitlists, and test the walk between the center, parking and classrooms so the first and last class fit the child's actual drop-off and pickup window.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Where can a Compton student arrange disability or wellness support?",
+        "Contact the Special Resource Center to discuss documentation, approved academic accommodations and how they apply in the intended courses. Use the Student Health Center and its linked support for physical care, mental health, basic needs and success coaching as separate resources. Ask early how testing, accessible materials or technology will be arranged; an admissions application or conversation with an instructor does not by itself activate formal accommodations.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "What should I take to Compton's Transfer and Career Center?",
+        "Bring a draft education plan, one or two target universities, and examples of jobs you might pursue. The center offers transfer and career counseling, workshops, application support, university tours and representative visits. Ask which course or work experience demonstrates relevant skills now, whether a transfer admission guarantee fits the target, and how application timing changes if you attend part time or still need major preparation.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "What should I test during a Compton College visit?",
+        "Start with the Welcome or Admissions area and confirm the steps remaining before registration. Walk from the usual parking or transit stop to the intended classrooms, Transfer and Career Center, Special Resource Center and, if relevant, the Child Development Center. Ask for a sample schedule in the program, check the time between buildings, and confirm which services offer remote appointments when work or caregiving makes an extra campus trip difficult.",
+        [
+          0,
+          4,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "112826": {
+    "name": "Contra Costa College",
+    "route": "/colleges/california/contra-costa-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Contra Costa College academic programs",
+        "https://www.contracosta.edu/academics/"
+      ],
+      [
+        "Contra Costa College Admissions and Records FAQ",
+        "https://www.contracosta.edu/admissions-records-office/admissions-records-frequently-asked-questions/"
+      ],
+      [
+        "Contra Costa College fees and tuition",
+        "https://www.contracosta.edu/pay-for-college/fees-tuition/"
+      ],
+      [
+        "Contra Costa College transfer services",
+        "https://www.contracosta.edu/student-support/transfer-services/"
+      ],
+      [
+        "Contra Costa College student support resources",
+        "https://www.contracosta.edu/student-support/"
+      ],
+      [
+        "Contra Costa College disability services overview",
+        "https://www.contracosta.edu/student-support/disability-services/dsps-overview/"
+      ],
+      [
+        "Contra Costa College campus visit information",
+        "https://www.contracosta.edu/visit/"
+      ],
+      [
+        "Contra Costa College Culinary Arts Management",
+        "https://www.contracosta.edu/academics/departments/culinary-arts-management/"
+      ]
+    ],
+    "question": "Should I choose a Contra Costa College program before planning transfer?",
+    "answer": "Choose both a program and a possible destination. The college's program mapper can show local degree and certificate sequences, while Transfer Services helps align courses with a major and target university. A counselor should confirm the final plan because transfer general-education and major preparation rules can change by catalog year and destination.",
+    "description": "Compare Contra Costa College through program maps, transfer requirements, enrollment records, current fees, disability and student support, culinary practice and a San Pablo campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare Contra Costa College pathways?",
+        "Use the program mapper to compare certificates, associate degrees and transfer-oriented programs by required courses and likely sequence. For transfer, identify the university and major before locking the plan. Transfer Services explains that students beginning general education after fall 2025 use Cal-GETC, while earlier completed patterns may be treated differently. Ask a counselor to verify the catalog year, major preparation and which courses appear in ASSIST for the target campus.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should I settle with Admissions before registration?",
+        "The college does not charge an admission application fee, but students still need to complete enrollment steps, determine placement and resolve prior records or prerequisites. Send official transcripts when earlier coursework may count, then use counseling to place that credit in the degree or transfer plan. Confirm residency and registration status before the fee deadline; continuing status and priority depend on completing the college's student-success requirements.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Which Contra Costa charges should I price?",
+        "Calculate enrollment fees from the planned units, then add any current material, parking or nonresident charges that apply. The student activity fee is optional, and the college lists no charge for the student ID card. Financial aid may reduce the balance, but books, transportation, food and lost work time still belong in the comparison. Read refund rules before changing a section because dropping a class does not always reverse every cost automatically.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "How can I test the San Pablo campus routine?",
+        "Use the campus map to walk from the likely parking or transit arrival point to the classrooms, Student Services Center, library and any laboratory or career facility in the intended program. Check parking requirements and the time between an evening class and the last practical ride home. A student combining online and in-person sections should also confirm where exams, tutoring or required hands-on work occur before treating the online label as a fully remote routine.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "What support can a Contra Costa student arrange?",
+        "Student Services connects students with academic and career counseling, basic-needs help and other campus programs. Disability Services separately lists accommodations such as adaptive technology, interpreting, alternate-format texts, testing support, educational planning and mobility assistance. Complete its intake process and discuss the actual course demands early. Ask how support works in laboratories, clinical or culinary spaces rather than assuming one accommodation operates identically in every setting.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "How can a program show me the work, not just describe it?",
+        "Look for settings where students practice the work and ask how performance is evaluated. In Culinary Arts Management, Aqua Terra Grill functions as the fine-dining teaching restaurant and Pronto as the takeout counter, allowing students to encounter different service models. In another field, request the equivalent laboratory, internship, clinic or portfolio experience. Ask which credential employers expect and whether the program includes preparation for any required license.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask on a Contra Costa College tour?",
+        "Schedule through the Welcome Center or tour calendar and bring a proposed major plus a target transfer university. Visit the program's teaching space, then stop at counseling or Transfer Services to ask whether the first-term courses serve both the local credential and the destination major. Check the Science Center, library, Student Services and transportation route that matter to your week, and ask which services can continue remotely after the visit.",
+        [
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "113111": {
+    "name": "Crafton Hills College",
+    "route": "/colleges/california/crafton-hills-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Crafton Hills College academic and career programs",
+        "https://www.craftonhills.edu/"
+      ],
+      [
+        "Crafton Hills College future-student steps and campus tours",
+        "https://www.craftonhills.edu/here/"
+      ],
+      [
+        "Crafton Hills respiratory care bachelor application process",
+        "https://www.craftonhills.edu/academic-and-career-programs/divs-and-depts/career-ed-and-human-dev/allied-health-services/respiratory-care/bsrc-application-process.php"
+      ],
+      [
+        "Crafton Hills University Transfer Center",
+        "https://www.craftonhills.edu/current-students/university-transfer-center/index.php"
+      ],
+      [
+        "Crafton Hills College fee information",
+        "https://www.craftonhills.edu/admissions-and-records/enroll/fee-information.php"
+      ],
+      [
+        "Crafton Hills College financial aid",
+        "https://www.craftonhills.edu/current-students/Financial-Aid/"
+      ],
+      [
+        "Crafton Hills College student services",
+        "https://www.craftonhills.edu/current-students/student-services.php"
+      ],
+      [
+        "Crafton Hills College career programs",
+        "https://www.craftonhills.edu/current-students/counseling/career-services/careerprograms.php"
+      ]
+    ],
+    "question": "Can Crafton Hills support both a transfer plan and a career-focused degree?",
+    "answer": "Yes, but the plan must be built around the intended outcome. Crafton Hills organizes associate degrees, transfer preparation, career education and a respiratory care bachelor’s pathway. Start with a counselor and an education plan, then use the Transfer Center or the relevant career program to confirm prerequisites, application steps and the semester in which required courses are actually offered.",
+    "description": "Compare Crafton Hills College through its transfer and career pathways, application steps, current fees, Yucaipa routine, support services, work preparation and a focused visit.",
+    "sections": {
+      "path": [
+        "How should I choose among Crafton Hills pathways?",
+        "Begin with the credential or next institution, not only a broad subject. Crafton Hills groups programs into academic and career pathways that include transfer-oriented associate study, technical certificates and health programs. The respiratory care bachelor’s degree has a separate application and eligibility review, so prior college work does not automatically place a student into the upper-division sequence. Ask a counselor to map general education, major preparation and any selective-program prerequisites term by term. A transfer student should also compare that map with the receiving university’s current major requirements before enrolling in courses simply because they fit an associate degree.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "What should I complete after the general college application?",
+        "Crafton Hills directs new students to submit the online admission application and then meet with a counselor to develop a Student Education Plan before registration. Treat that as the beginning rather than the end of admission. A health or bachelor’s pathway may require an additional program application, prerequisite review or supporting documents. For the respiratory care bachelor’s degree, follow the separate application process and counseling eligibility check. Save application confirmations, activate the student account and verify that transcripts or placement information have been received before the registration appointment opens.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a Crafton Hills budget?",
+        "Use the current fee page to calculate enrollment and mandatory charges for the planned unit load, then add books, program equipment, transportation and meals. Upper-division bachelor’s coursework carries an additional per-unit fee, and nonresident charges differ substantially from California-resident enrollment fees. The published fee list is not the same as a personal annual budget. Complete the applicable aid application, review the actual award and ask Financial Aid how aid will be applied to institutional charges. Price repeated travel to Yucaipa and any clinical or field schedule separately before comparing Crafton Hills with another option.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "How can I test the Yucaipa routine before enrolling?",
+        "Use an official campus tour to locate the counseling, transfer, tutoring and program spaces that would appear in a normal week. Then test the trip to 11711 Sand Canyon Road at the time of the earliest likely class, not only during a quiet tour window. Crafton lists both in-person and online services, but that does not mean every required class is available online. Build a sample schedule from the current course offerings, leave realistic time between classes and support appointments, and confirm whether a specialized lab or clinical requirement changes the number of campus days.",
+        [
+          1,
+          6
+        ]
+      ],
+      "support": [
+        "Which support office should a Crafton Hills student contact first?",
+        "Match the question to the office. Counseling develops and updates the education plan; the University Transfer Center helps with university research and transfer steps; Student Accessibility Services handles accommodation arrangements; tutoring provides academic help; and EOPS, CARE, veterans and basic-needs resources serve students with different circumstances. Do not wait for one office to refer every issue. Contact the appropriate program early, ask what documentation or appointment type is required, and learn which services are available online when work, family care or transportation makes a second campus trip difficult.",
+        [
+          3,
+          6
+        ]
+      ],
+      "career": [
+        "How can I connect a Crafton Hills program to work experience?",
+        "Use the Career Center and program faculty to identify experiences that build evidence of skill, not just a line on a résumé. Crafton’s career programming points students toward employment preparation and structured opportunities, while the Transfer Center supports students whose next step is a university. Ask whether an internship, work-study role or program experience carries credit, has prerequisites and produces a portfolio, certification or supervisor reference. For a transfer path, compare the experience with the receiving major’s preparation so employment hours do not crowd out a required course sequence.",
+        [
+          3,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask during a Crafton Hills visit?",
+        "Schedule the official tour, then add a counseling or program conversation if possible. Bring the short list of intended programs and ask which courses must be taken in sequence, which are offered less frequently and whether the program uses labs, clinical placements or off-campus work. Transfer students should visit the University Transfer Center and ask how staff verify major preparation for a specific destination. Walk the route among likely classrooms, parking, tutoring and student services, and time the trip home. Leave with a draft first-term schedule and the name of the office responsible for the next unresolved step.",
+        [
+          1,
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  "113193": {
+    "name": "Cuesta College",
+    "route": "/colleges/california/cuesta-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cuesta College degrees and certificates",
+        "https://www.cuesta.edu/academics/areas-of-study/all-degrees-certificates.html"
+      ],
+      [
+        "Cuesta College admissions and aid",
+        "https://www.cuesta.edu/admissionsaid/index.html"
+      ],
+      [
+        "Cuesta College academic counseling",
+        "https://www.cuesta.edu/become-student/counseling/index.html"
+      ],
+      [
+        "Cuesta Promise eligibility and renewal",
+        "https://www.cuesta.edu/become-student/finaid/cuestapromise/"
+      ],
+      [
+        "Cuesta College cost of attendance",
+        "https://www.cuesta.edu/become-student/finaid/cost-attendance/index.html"
+      ],
+      [
+        "Cuesta College University Transfer and Career Center",
+        "https://www.cuesta.edu/student-support/univ-transfer/index.html"
+      ],
+      [
+        "Cuesta College student support programs",
+        "https://www.cuesta.edu/student-support/"
+      ],
+      [
+        "Cuesta College campus tours",
+        "https://www.cuesta.edu/become-student/outreach/campustours.html"
+      ],
+      [
+        "Cuesta College internships",
+        "https://www.cuesta.edu/student-support/career-services/Internships/"
+      ]
+    ],
+    "question": "How should a Cuesta student turn a degree list into a semester plan?",
+    "answer": "Choose the end goal first: a specific transfer major, an associate degree or a career certificate. Then meet with a counselor to build a Student Education Plan and verify the requirements in the current catalog. Transfer students should use the University Transfer and Career Center to check major preparation and application timing instead of assuming that every course counting toward a Cuesta credential will satisfy the receiving university.",
+    "description": "Evaluate Cuesta College through its degree and transfer paths, enrollment steps, Promise and total costs, campus routine, student support, internships and San Luis Obispo visit planning.",
+    "sections": {
+      "path": [
+        "Which Cuesta credential fits the intended next step?",
+        "Use the current degrees and certificates list to distinguish an associate degree for transfer, a local associate degree and a career certificate. Similar subject names can lead to different general education or major-course patterns. A student planning a university move should identify the intended major and destination before finalizing the education plan, then use the Transfer and Career Center to check articulation and application timing. A student pursuing immediate employment should ask the department which certificate, license preparation or work experience employers expect. Revisit the plan if the major or transfer campus changes.",
+        [
+          0,
+          2,
+          5
+        ]
+      ],
+      "admission": [
+        "What should happen between applying to Cuesta and registering?",
+        "Complete the college application, activate the student account and follow the assigned enrollment steps for the student type. Submit prior transcripts when they are needed for prerequisite or transfer-credit review. Meet with an academic counselor for a Student Education Plan rather than selecting the first available classes independently. A quick appointment can answer a focused question, while a longer appointment is appropriate for a full plan, transfer review or major change. Verify registration dates and any placement or prerequisite clearance before building a work schedule around a course that is not yet secured.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I compare the Cuesta Promise with the full cost of attendance?",
+        "The Cuesta Promise can cover enrollment fees for eligible recent local graduates who begin in the required summer or fall term and complete the renewal steps. It does not make transportation, housing, food, books or personal costs disappear. Compare the official at-home and off-campus cost-of-attendance budgets with the family’s real situation, then replace estimates with the expected commute, rent and program supplies. Submit the required aid application on time for Promise renewal and review the resulting award. Ask Financial Aid which amounts are institutional charges and which are planning estimates.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What should I test about the Cuesta daily routine?",
+        "Confirm which campus and delivery format will host each required class before estimating travel. For a San Luis Obispo schedule, use the official tour to find Student Services, likely classrooms, tutoring and the Transfer and Career Center. Build a sample week that includes course meetings, laboratory time, study blocks and employment. If a program uses another Cuesta site or online sections, verify that the required sequence is actually available there. Test the commute at class time and price the difference between several shorter campus days and a compressed schedule with long gaps.",
+        [
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Where can a Cuesta student get help beyond general counseling?",
+        "Cuesta’s student-support directory includes tutoring, disability support, EOPS/CARE, MESA, veterans services, basic-needs help and other programs alongside counseling and financial aid. Start with the service that matches the barrier, and ask about eligibility, documentation and appointment format. Transfer students can use specialized planning through the University Transfer and Career Center; a student in a selective health program should use the program-specific advising route. Contact disability support early enough to arrange accommodations before an exam or lab rather than assuming a prior school’s plan transfers automatically.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "How can Cuesta experience become evidence for an employer?",
+        "Career Services connects students with internships through its official resources and Handshake. Before accepting an opportunity, ask whether it is paid, whether college credit is available, who supervises the work and what schedule is expected. Choose work that develops a skill or product you can describe: a completed project, technical method, customer responsibility or documented hours in the field. Meet with a career or program advisor to connect that experience to the credential. Transfer-bound students should also protect the course load needed for major preparation and application deadlines.",
+        [
+          5,
+          8
+        ]
+      ],
+      "visit": [
+        "What should I accomplish on a Cuesta campus tour?",
+        "Reserve the official student-ambassador tour of the San Luis Obispo campus, but add your own route after the general introduction. Locate the program department, counseling, financial aid, tutoring and the Transfer and Career Center. Ask where the first required courses normally meet and whether a chosen pathway uses another campus, online delivery, a lab or an off-campus placement. Bring the intended unit load and ask about the likely number of campus days. Before leaving, time the commute, identify where a long break could be used productively and record the next application or advising deadline.",
+        [
+          2,
+          5,
+          7
+        ]
+      ]
+    }
+  },
+  "113218": {
+    "name": "Cuyamaca College",
+    "route": "/colleges/california/cuyamaca-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Cuyamaca College academics",
+        "https://www.cuyamaca.edu/academics/"
+      ],
+      [
+        "Cuyamaca College admissions",
+        "https://www.cuyamaca.edu/admissions/index.php"
+      ],
+      [
+        "Cuyamaca College transfer degrees",
+        "https://www.cuyamaca.edu/student-support/transfer-center/transfer-degrees.php"
+      ],
+      [
+        "Cuyamaca College cost of attendance",
+        "https://www.cuyamaca.edu/financial-aid/cost-of-attendance.php"
+      ],
+      [
+        "Cuyamaca College student support",
+        "https://www.cuyamaca.edu/student-support/"
+      ],
+      [
+        "Cuyamaca College Career Center",
+        "https://www.cuyamaca.edu/student-support/career-center/"
+      ],
+      [
+        "Cuyamaca College campus tour request",
+        "https://www.cuyamaca.edu/admissions/outreach/campus-tour-request-form.php"
+      ],
+      [
+        "Cuyamaca College Center for Water Studies internships",
+        "https://www.cuyamaca.edu/academics/academic-and-career-pathways/environmental-and-applied-technology/center-for-water-studies/internships.php"
+      ]
+    ],
+    "question": "Can Cuyamaca combine transfer preparation with applied career experience?",
+    "answer": "Yes. Cuyamaca offers associate degrees for transfer, career pathways and work-connected options such as the Center for Water Studies placements. The useful combination depends on a written education plan: verify the lower-division courses for the intended university, then confirm whether an internship or work-experience course counts toward the Cuyamaca credential and fits beside the required transfer sequence.",
+    "description": "Compare Cuyamaca College through its transfer and career pathways, enrollment steps, full El Cajon budget, commuter routine, support, work experience and campus visit.",
+    "sections": {
+      "path": [
+        "How should I compare Cuyamaca transfer and career pathways?",
+        "Start with the intended outcome and read the current program requirements. An Associate Degree for Transfer is built for a CSU pathway, but a specific university or selective major may require additional preparation. Career programs can lead to certificates, associate degrees or applied experience. Use counseling and the Transfer Center to compare the course pattern with the intended destination. If the goal involves water, environmental technology or another work-based field, ask the department which courses must come before an internship and whether the experience applies to the credential rather than treating all electives as interchangeable.",
+        [
+          0,
+          2,
+          7
+        ]
+      ],
+      "admission": [
+        "What should a new Cuyamaca student verify before registration?",
+        "Complete the official application and follow the college’s enrollment steps for the relevant student type. Activate the college account, complete orientation or placement steps that apply and submit prior transcripts when they are needed for prerequisite or transfer-credit evaluation. Meet with a counselor to choose an educational goal and plan courses. A transfer goal, degree or certificate can affect priority registration and the recommended sequence. Before registering, confirm that a course belongs to the current plan and that any laboratory, program or work-experience prerequisite has been cleared.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "How should I read Cuyamaca's cost of attendance?",
+        "The official cost of attendance includes estimated living, transportation, books and personal expenses as well as tuition and fees; Cuyamaca explicitly notes that the college does not bill every listed amount. Compare the living-with-parent and living-away estimates with the actual household arrangement. Then calculate enrollment charges for the planned unit load and add the real commute, supplies and any program-specific costs. Complete the aid application and review the award before assuming the estimate will be covered. Ask Financial Aid whether a documented change in circumstances can affect the budget used for aid.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "What should a commuter test before choosing a Cuyamaca schedule?",
+        "Request an official campus tour and walk from the arrival point to the buildings for likely classes, tutoring, counseling and student services. Tours normally take about an hour, but a normal school day may include longer gaps and a different arrival time. Use the live schedule to group courses realistically, then test the El Cajon trip during the morning or evening period that matters. If a pathway includes a laboratory, field activity or internship, add that location and travel time. Confirm which support services offer remote appointments before planning an extra campus day.",
+        [
+          4,
+          6,
+          7
+        ]
+      ],
+      "support": [
+        "Which Cuyamaca support service matches my situation?",
+        "Cuyamaca’s support directory includes counseling, tutoring, disability services, EOPS/CARE/NextUp, veterans resources, basic-needs help, mental health support, transfer advising and identity-focused centers. Contact the office tied to the specific barrier and ask about eligibility or documentation. Disability accommodations require the college’s process rather than automatic continuation of a prior plan. A transfer student should use the Transfer Center for application and major-preparation questions, while a student struggling in a current class can begin with tutoring and the instructor. Learn the urgent-help route before a crisis.",
+        [
+          2,
+          4
+        ]
+      ],
+      "career": [
+        "How can I use Cuyamaca experience in a career plan?",
+        "The Career Center offers job and internship tools, workshops and employer connections, while academic departments may manage field-specific placements. Use both. Ask Career Center staff to review a résumé and identify opportunities, then ask the program coordinator whether a placement matches learning objectives and can carry credit. The Center for Water Studies, for example, describes work-experience units with participating agencies under college supervision. Before enrolling, confirm the agency, required hours, supervision, grading and how the experience applies to the certificate, degree or transfer plan.",
+        [
+          5,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I ask on a Cuyamaca campus visit?",
+        "Submit the official tour request early enough for the group size, then add a program or counseling conversation. Bring the intended major and ask which first-year courses are prerequisites, when they are offered and whether they meet on campus, online or at a field site. Transfer-bound students should ask how the plan is checked against the intended CSU, UC or other destination. Walk between likely classrooms and support offices, locate a practical place for a long break and test the commute. Leave with a first-term outline and the contact for the next unresolved program step.",
+        [
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  "113333": {
+    "name": "De Anza College",
+    "route": "/colleges/california/de-anza-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "De Anza College academics",
+        "https://www.deanza.edu/academics/"
+      ],
+      [
+        "De Anza College admissions",
+        "https://www.deanza.edu/admissions/"
+      ],
+      [
+        "De Anza College Transfer Center",
+        "https://www.deanza.edu/transfercenter/"
+      ],
+      [
+        "De Anza articulation and transfer services",
+        "https://www.deanza.edu/articulation/index.html"
+      ],
+      [
+        "De Anza College cost of attending",
+        "https://www.deanza.edu/financialaid/apply/cost.html"
+      ],
+      [
+        "De Anza College student services",
+        "https://www.deanza.edu/services/"
+      ],
+      [
+        "De Anza College Career Center",
+        "https://www.deanza.edu/career-center/"
+      ],
+      [
+        "De Anza College campus tours",
+        "https://www.deanza.edu/maps-and-tours/campus_tours.html"
+      ],
+      [
+        "De Anza College parking",
+        "https://www.deanza.edu/parking/"
+      ]
+    ],
+    "question": "How should a De Anza student build a transfer plan?",
+    "answer": "Choose a specific major and a working list of destinations, then meet with a counselor and use the Transfer Center and articulation resources to compare requirements. De Anza courses can meet associate-degree, general-education and university major-preparation goals differently. Confirm the plan against the current receiving institution before registration, especially for a selective major or a private or out-of-state university.",
+    "description": "Evaluate De Anza College through its degree and transfer choices, enrollment steps, full Cupertino budget, commuter routine, student support, career preparation and campus visit.",
+    "sections": {
+      "path": [
+        "Which De Anza program structure fits my goal?",
+        "De Anza offers associate degrees, transfer degrees, certificates, a bachelor’s option and noncredit study, so begin with the credential rather than a course title. A transfer student should identify the intended major and destinations, then compare the De Anza program, general education and lower-division major preparation. Career-focused students should ask whether a shorter certificate stacks into a larger credential and what work-based learning is available. Because the college uses the quarter system, map prerequisites across actual quarters and verify how the receiving institution will treat each course before assuming a sequence will fit in two years.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "What should happen after applying to De Anza?",
+        "Use De Anza’s current admissions process and watch for the Campuswide ID and enrollment instructions. Complete the orientation, placement and education-planning steps that apply to the student type, and submit prior transcripts when evaluation or prerequisite clearance is needed. Select a specific educational goal rather than leaving the plan vague, because transfer, degree and certificate goals affect course planning. Confirm the registration date in the student portal and check for holds. Before paying, verify that each course applies to the current plan and that any linked laboratory or prerequisite is included.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a De Anza budget beyond enrollment fees?",
+        "Use the Financial Aid Office’s cost-of-attendance figures as a planning framework, not a promise that every amount is billed or covered. Separate college charges from estimated books, food, housing, transportation and personal expenses. Replace broad estimates with the actual Cupertino commute, parking or transit, course materials and household arrangement. Complete the aid application, review the award and ask which budget was used. If enrollment changes, confirm how the quarter unit load affects aid. Compare the remaining family cost across three quarters rather than looking at one registration bill.",
+        [
+          4
+        ]
+      ],
+      "daily": [
+        "How can I test the De Anza commuter routine?",
+        "Reserve an official tour and then walk the route among likely classrooms, the Registration and Student Services Building, tutoring, library and Transfer or Career Center. Tours begin at the student-services building and last roughly 45 to 60 minutes, but a class day may start earlier or end later. Test the Cupertino trip at the relevant time and review the current digital parking-permit rules if driving. Build a sample quarter schedule with realistic passing time and study gaps. Ask whether a required course is offered online, on campus or only in a particular quarter.",
+        [
+          5,
+          7,
+          8
+        ]
+      ],
+      "support": [
+        "Where can a De Anza student get targeted support?",
+        "The student-services directory connects students with counseling, disability support, basic-needs resources, health services, veterans support, financial aid, learning communities and transfer or career help. Start with the office that matches the issue. Disability accommodations require De Anza’s process and timing; financial-aid questions belong with that office; and specialized programs may provide their own counselor. The Transfer Center advises students to use designated program counselors first when applicable. Ask whether appointments are in person or remote and learn the urgent-support route before academic or personal difficulty becomes a missed deadline.",
+        [
+          2,
+          5
+        ]
+      ],
+      "career": [
+        "How can De Anza coursework connect to employment?",
+        "Use the Career Center to explore careers, develop application materials and find jobs or internships, then involve the academic department to judge whether an experience fits the program. Ask whether an internship is paid, carries credit, requires enrollment or has a faculty supervisor. Choose an opportunity that produces evidence of skills: a project, portfolio, technical process, customer responsibility or supervisor feedback. A transfer student should protect major-preparation requirements while adding work experience. Career-certificate students should ask how the program’s sequence, industry expectations and any stackable credential align with the roles they want.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I accomplish during a De Anza visit?",
+        "Book the free official tour directly with De Anza, then add a focused stop at the program department, Transfer Center or Career Center. Bring the intended major and ask which courses begin the sequence, whether any are offered only in certain quarters and how articulation is confirmed for the target university. Walk from student parking or the planned transit arrival to the first likely classroom and then to support services. If driving, check the current permit system rather than relying on an old visitor instruction. Leave with a draft first-quarter plan and a named next contact.",
+        [
+          2,
+          3,
+          7,
+          8
+        ]
+      ]
+    }
+  },
+  "113573": {
+    "name": "College of the Desert",
+    "route": "/colleges/california/college-of-the-desert/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "College of the Desert academic programs",
+        "https://collegeofthedesert.edu/students/acad-prog/"
+      ],
+      [
+        "College of the Desert application for admission",
+        "https://www.collegeofthedesert.edu/students/admissions/application.php"
+      ],
+      [
+        "College of the Desert cost of attendance",
+        "https://www.collegeofthedesert.edu/students/fin-aid/costs.php"
+      ],
+      [
+        "College of the Desert Transfer Center",
+        "https://www.collegeofthedesert.edu/students/transfer-center/default.php"
+      ],
+      [
+        "College of the Desert locations",
+        "https://www.collegeofthedesert.edu/students/locations/default.php"
+      ],
+      [
+        "College of the Desert Disabled Students Programs and Services",
+        "https://www.collegeofthedesert.edu/students/dsps/"
+      ],
+      [
+        "College of the Desert Career and Workforce Solutions Center",
+        "https://www.collegeofthedesert.edu/students/cwsc/"
+      ],
+      [
+        "College of the Desert basic-needs resources",
+        "https://collegeofthedesert.edu/students/basic-needs/"
+      ]
+    ],
+    "question": "Can a College of the Desert student build a transfer plan and a career plan at the same time?",
+    "answer": "Yes. College of the Desert offers transfer degrees and major preparation as well as career-focused associate degrees and certificates. Start with the credential that matches the goal, then ask a counselor whether its courses also satisfy the intended university major. The Transfer Center and Career and Workforce Solutions Center serve different parts of that decision, so use both before registering.",
+    "description": "Compare College of the Desert through its transfer and career pathways, open-access application, full commuter budget, valley locations, support services and a practical Palm Desert visit.",
+    "sections": {
+      "path": [
+        "How should I choose between a transfer degree and a career credential?",
+        "Begin with the job or bachelor's program you want, not only a program title. College of the Desert lists associate degrees for transfer, other associate degrees and certificates with different purposes. An ADT can support CSU transfer, but it does not guarantee a particular campus or major. Bring the requirements for a target university and an alternative career credential to counseling. Ask which COD courses satisfy major preparation, which apply only to the local award and whether work experience or licensing steps sit outside the degree.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should a new or returning student complete before registration?",
+        "Submit the official CCCApply application and wait for the COD student ID and portal instructions before trying to register. A student who attended another college should arrange official transcripts and ask how prior work will be evaluated. Open admission does not mean every class or selective program is immediately available. After the application is processed, complete the placement, orientation and counseling steps assigned to your student type, then confirm prerequisites and any separate program application before building the first schedule.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How should I turn COD's cost of attendance into a commuter budget?",
+        "Use the cost table that matches California residency and whether you live with family or off campus. The published cost of attendance is a financial-aid budget, not simply the amount billed by the college. Separate enrollment and health fees from estimated books, food, housing, transportation and personal expenses. Price the actual drive to the campus where each class meets, including parking and days per week. Ask Financial Aid whether a program-specific licensing cost or another documented necessary expense can be considered.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Which College of the Desert location fits my weekly routine?",
+        "Do not assume every course or service is offered at every valley location. COD lists the Palm Desert campus and education centers serving other communities, while support hours and class availability can differ. Search the live schedule by location and delivery mode, then map a full week that includes counseling, laboratory or clinical time and work. Basic-needs resources include food support at several sites, but confirm the current location and hours before relying on a service between classes.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "How can a COD student arrange disability or basic-needs support?",
+        "Contact Disabled Students Programs and Services after admission rather than assuming an earlier school plan automatically transfers. DSPS offers disability-related counseling and can discuss accommodations, assistive technology and testing needs through an individual process. Ask how support will work at the location and in the course format you chose. COD's basic-needs hub also points students to food, health, housing and counseling resources. Save both contacts before the term and ask which documents or enrollment status each service requires.",
+        [
+          5,
+          7
+        ]
+      ],
+      "career": [
+        "How can I connect a COD program with local work experience?",
+        "Take a draft goal to the Career and Workforce Solutions Center early. Its services include career counseling, assessments, resume and interview help, workshops, Handshake and job or internship information. Ask what employers expect beyond the credential and whether a work-experience course, internship, portfolio or license should be built into the academic plan. If transfer is also a goal, compare the time required for career preparation with major prerequisites so an attractive short-term opportunity does not delay a required sequence.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "What should I verify during a College of the Desert visit?",
+        "Start at the Palm Desert admissions location listed by the college and bring photo identification if you need an in-person records discussion. Walk from the parking or transit stop to the buildings for the intended program, counseling, DSPS, the Transfer Center and career services. If courses may meet in Indio, Palm Springs or another center, compare that site separately rather than treating one tour as representative. Ask where the next required course will meet and whether its services and laboratory hours fit your transportation plan.",
+        [
+          1,
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "113634": {
+    "name": "Diablo Valley College",
+    "route": "/colleges/california/diablo-valley-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Diablo Valley College programs and interest areas",
+        "https://www.dvc.edu/academics/explore-our-programs?page=0"
+      ],
+      [
+        "Diablo Valley College transfer programs",
+        "https://www.dvc.edu/academics/transfer-programs"
+      ],
+      [
+        "Diablo Valley College application",
+        "https://www.dvc.edu/admissions/apply-dvc"
+      ],
+      [
+        "Diablo Valley College estimated cost of attendance",
+        "https://www.dvc.edu/financial-aid/tuition-fees/estimated-cost-attendance"
+      ],
+      [
+        "Diablo Valley College student services",
+        "https://www.dvc.edu/student-services"
+      ],
+      [
+        "Diablo Valley College campus visit information",
+        "https://www.dvc.edu/admissions/visit-us"
+      ],
+      [
+        "Diablo Valley College campus maps",
+        "https://www.dvc.edu/about-dvc/campus-locations/campus-maps"
+      ],
+      [
+        "Diablo Valley College university tours",
+        "https://www.dvc.edu/student-services/transfer-services/university-tours"
+      ]
+    ],
+    "question": "Is every Diablo Valley College program available at both Pleasant Hill and San Ramon?",
+    "answer": "No. DVC operates Pleasant Hill and San Ramon campuses and also offers online study, but programs, courses and services can differ by location. Search the current schedule and program page before planning a commute. For transfer, confirm that the required major preparation and general-education courses are offered in the sequence and location you can attend.",
+    "description": "Evaluate Diablo Valley College through its exact program and transfer path, open-access application, Bay Area commuter costs, two-campus routine, support and career preparation.",
+    "sections": {
+      "path": [
+        "How should I build a DVC transfer or career pathway?",
+        "Use DVC's interest areas to identify the exact degree or certificate, then separate three requirement lists: the local award, transfer general education and preparation for the intended university major. For students starting transfer general education after fall 2025, ask a counselor how Cal-GETC applies. An associate degree for transfer can create a structured CSU route, but program and campus availability still vary. Confirm articulation with the receiving institution and keep an alternate university plan before enrolling in courses chosen only by title.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What happens after I submit the DVC application?",
+        "Complete the official CCCApply application and monitor the email address used for the DVC student ID and next steps. DVC describes open admission for applicants who meet its age or education criteria, with no application fee or SAT or ACT requirement, but individual courses and selective programs may have prerequisites or separate processes. Identify the student checklist that fits first-time, returning, transfer, international or high-school enrollment, send prior transcripts when needed and complete orientation and counseling before registration.",
+        [
+          2,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I read DVC's Bay Area cost estimate?",
+        "Choose the current cost-of-attendance table for residency, enrollment intensity and living arrangement. The estimate combines college fees with allowances for books, food, housing, transportation and personal expenses; it is not the same as the bill. Price a real commute to Pleasant Hill or San Ramon, including transit, fuel, tolls and parking, and compare it with the off-campus living allowance. Ask Financial Aid about documented childcare, licensure or disability-related expenses rather than assuming the standard allowance fits every student.",
+        [
+          3,
+          6
+        ]
+      ],
+      "daily": [
+        "What daily route should I test before choosing a DVC campus?",
+        "Start with the location attached to each required section in the live schedule. DVC's maps distinguish the larger Pleasant Hill campus from San Ramon, and an online class may still have scheduled or in-person requirements. Walk from the transit stop or parking area to a likely classroom, student services, library and a late class. If a program uses laboratories or clinics, ask whether all terms meet at the same site and whether back-to-back courses require travel between campuses.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Where can a DVC student begin when support is needed?",
+        "DVC's student-services directory brings together academic support, basic-needs resources, counseling, career services and Disability Support Services. A student seeking accommodations should apply to DVC first, then contact DSS to arrange an individual review instead of expecting a high-school plan to carry over automatically. Ask how approved support works in online courses, laboratories, internships and testing. Save the basic-needs and counseling contacts too, and verify the location and remote-service options before the term becomes difficult.",
+        [
+          2,
+          4
+        ]
+      ],
+      "career": [
+        "How can I connect a DVC program with a four-year or employment goal?",
+        "Use Career Services for exploration, internships, fairs and job preparation, while the Transfer Center checks university requirements. Bring both offices the same proposed academic plan. Ask whether a work-experience course or internship can produce a portfolio, reference or verified skill, and whether it affects the transfer timeline. DVC also organizes university visits for eligible students; use those trips to compare the actual major department, financial aid and commute rather than treating admission to any campus as the only goal.",
+        [
+          1,
+          4,
+          7
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Diablo Valley College tour?",
+        "Reserve the official tour for the campus you expect to use; do not substitute a Pleasant Hill visit for San Ramon. Bring the intended program and first-semester course list, then locate the classrooms, counseling, Disability Support Services, Career and Transfer Center and transportation connection. Ask which courses in the sequence are offered at that campus and at what times. If the answer depends on the term, learn how to search the schedule by location before leaving.",
+        [
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "113698": {
+    "name": "Dominican University of California",
+    "route": "/colleges/california/dominican-university-of-california/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Dominican University of California undergraduate programs",
+        "https://www.dominican.edu/academics/undergraduate-programs"
+      ],
+      [
+        "Dominican University of California first-year admissions",
+        "https://www.dominican.edu/admissions/undergraduate-first-year-admissions"
+      ],
+      [
+        "Dominican University of California undergraduate cost and aid",
+        "https://www.dominican.edu/admissions/tuition-and-financial-aid/total-cost-attendance/undergraduate-tuition-and-aid"
+      ],
+      [
+        "Dominican University of California residence halls",
+        "https://www.dominican.edu/campus-life/living-campus/residence-halls"
+      ],
+      [
+        "Dominican University of California accessibility and disability services",
+        "https://www.dominican.edu/campus-life/student-services-and-resources/accessibility-and-disability-services"
+      ],
+      [
+        "Dominican University of California career development",
+        "https://www.dominican.edu/campus-life/student-services-and-resources/career-development"
+      ],
+      [
+        "Dominican University of California visits and tours",
+        "https://www.dominican.edu/admissions/visit-and-connect"
+      ],
+      [
+        "Dominican University of California Dance and LINES Ballet transition",
+        "https://www.dominican.edu/academics/undergraduate-programs/dancelines-ballet"
+      ]
+    ],
+    "question": "Should a Dominican applicant verify that a program is still accepting a new cohort?",
+    "answer": "Yes. Dominican offers a broad undergraduate program list, but the university says the Alonzo King LINES Ballet BFA stopped accepting new applications in spring 2026 while current students complete a transition. Use the current program page and admissions counselor for the exact major, entry term and any separate application before relying on an older catalog or promotional page.",
+    "description": "Compare Dominican University of California through current program availability, holistic admission, private-college cost and aid, required first-year housing, support, careers and a San Rafael visit.",
+    "sections": {
+      "path": [
+        "How should I compare Dominican majors and accelerated options?",
+        "Start with the current undergraduate program directory and map the required courses, experiential work and any professional prerequisites for the intended major. Accelerated or combined options can change the sequencing, so ask when a student formally enters the graduate or credential portion and what academic threshold applies. Program availability matters too: the LINES Ballet partnership is completing a teach-out for enrolled students and is not taking new applicants. Confirm the exact cohort before using a specialized pathway in the college decision.",
+        [
+          0,
+          7
+        ]
+      ],
+      "admission": [
+        "What evidence does Dominican consider in first-year admission?",
+        "Follow the current first-year application instructions and submit every required record by the stated deadline. Dominican describes a review that considers academics, leadership, a recommendation and the personal essay, not just a single number. A major such as nursing or another specialized program may have additional expectations, so ask whether the admission offer applies directly to the intended program. Transfer and graduate applicants should use their own route rather than assuming the first-year checklist or deadline applies.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "How should I compare Dominican's private-college price with aid?",
+        "Begin with the 2026–27 cost table for on-campus, off-campus or living-with-family status. Separate tuition and required fees from housing, meal plan and estimated indirect expenses, then compare that total with the actual grant and scholarship offer. The net price calculator is an estimate, not an award. Ask whether merit aid renews automatically, what academic progress is required and how the price changes if housing or enrollment changes. Include travel, health coverage, program supplies and any clinical costs in the family budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "What should a first-year student understand about living at Dominican?",
+        "Dominican states that first-year undergraduates are required to live on campus unless an exemption is granted, while transfer students are not required. Compare residence-hall types and meal options by the actual academic-year charge and daily route, not only room appearance. Ask when the housing application opens after the enrollment deposit, what an exemption requires and how breaks are handled. Walk from a likely hall to the major's classrooms, dining, library, gym and the transportation you would use for an internship.",
+        [
+          2,
+          3
+        ]
+      ],
+      "support": [
+        "How should a Dominican student arrange disability support?",
+        "Contact Accessibility and Disability Services directly and review its documentation process before the term. Admission disclosure does not itself put accommodations in place. Ask how approved support applies in laboratories, clinical placements, internships and housing, and note the university's separate process and deadline for housing accommodations. If a condition or need changes, return to the office rather than relying on an informal arrangement. Identify academic advising and wellness contacts as part of the same support plan.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How can I test whether a Dominican program leads toward my goal?",
+        "Use Career Development from the first year for exploration, goal setting and job-search preparation rather than waiting for graduation. Bring the intended major's curriculum and ask which internship, research, clinical or community experience can demonstrate the skills employers or graduate programs expect. Request a plan for a resume, interview practice and a tangible work sample. For a regulated field, separately confirm licensure requirements and placement expectations with the academic program; career advising cannot substitute for program accreditation or state rules.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during a Dominican campus visit?",
+        "Reserve the guided San Rafael tour and tell admissions which program you are evaluating. Ask to locate its classrooms or laboratories, academic advising, Career Development, accessibility services, dining and a residence-hall area. First-year students should test the route from housing to an early class; commuters and transfers should test parking or transit and late-day access. Ask an admissions counselor whether the intended program has a separate application, required placement or cohort limit, and compare the current cost sheet with the housing option you saw.",
+        [
+          1,
+          2,
+          6
+        ]
+      ]
+    }
+  },
+  "113856": {
+    "name": "East Los Angeles College",
+    "route": "/colleges/california/east-los-angeles-college/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "East Los Angeles College career and academic pathways",
+        "https://www.elac.edu/academics/pathways"
+      ],
+      [
+        "East Los Angeles College admissions",
+        "https://www.elac.edu/admissions"
+      ],
+      [
+        "East Los Angeles College 2026–27 cost of attendance",
+        "https://www.elac.edu/cost-tuition/cost-college"
+      ],
+      [
+        "East Los Angeles College transfer services",
+        "https://www.elac.edu/student-services/transfer-center/services"
+      ],
+      [
+        "East Los Angeles College student services",
+        "https://www.elac.edu/student-services"
+      ],
+      [
+        "East Los Angeles College Career and Job Services",
+        "https://www.elac.edu/student-services/cjs"
+      ],
+      [
+        "East Los Angeles College DSP&S services",
+        "https://www.elac.edu/student-services/spr/dsps/services"
+      ],
+      [
+        "East Los Angeles College campus guide",
+        "https://www.elac.edu/about/campus-guide"
+      ],
+      [
+        "East Los Angeles College Vincent Price Art Museum",
+        "https://www.elac.edu/campus-life/vincentprice"
+      ]
+    ],
+    "question": "How should an East Los Angeles College transfer student choose courses?",
+    "answer": "Start with the intended major and receiving university, then build an educational plan with counseling and the Transfer Center. ELAC's pathway maps suggest a sequence, but transfer requirements can differ by campus and major. Verify general education, major preparation and application timing before registration, and keep the local degree requirements separate on the plan.",
+    "description": "Evaluate East Los Angeles College through its pathway maps, open-access enrollment, real commuter budget, transfer planning, student support, career preparation and Monterey Park campus route.",
+    "sections": {
+      "path": [
+        "How should I use ELAC's career and academic pathways?",
+        "Choose the pathway that contains the intended program, then open the faculty-built academic map as a planning tool rather than a universal promise. A transfer student should compare that sequence with the receiving university's current major preparation and Cal-GETC rules. Meet with counseling and the Transfer Center to mark which courses satisfy the local degree, transfer general education and the target major. If more than one campus is possible, keep a second plan because prerequisites and admission selection can differ.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "What should happen after an ELAC application is submitted?",
+        "Use the official admissions route for the correct student type and monitor the student portal for the ID, placement, orientation, counseling and registration steps. Residency classification affects fees, so resolve missing documents before relying on a tuition estimate. Prior college students should send transcripts and ask how prerequisites are cleared. Open community-college admission does not guarantee a seat in every class or selective program; verify whether nursing, another cohort program or a course sequence has a separate application and deadline.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "How should I read ELAC's 2026–27 cost of attendance?",
+        "Select the table matching residency and living arrangement. ELAC's cost of attendance combines direct college charges with estimated books, living expenses, transportation and personal costs; most of that estimate is not a college bill. Price the actual number of weekly trips to Monterey Park or another instructional site and add parking, transit and program supplies. Compare those expenses with the aid offer, and ask Financial Aid about the Promise Grant, Los Angeles College Promise and documentation for an unusual necessary expense.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "What daily route should an ELAC student test?",
+        "Use the current campus guide and class schedule to identify the exact site and building for every required course. On the Monterey Park campus, walk from the transportation or parking point to classrooms, E1 student services, a tutoring location and any laboratory or evening class. If a course meets at another ELAC location, map that trip separately. Build enough time for counseling, financial aid or transfer appointments during their posted hours instead of assuming those offices remain open after a late class.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Where can an ELAC student begin when academic or disability support is needed?",
+        "The student-services directory identifies counseling, basic needs, health, First Year Experience, EOPS, veterans and other support. A student seeking accommodations should contact DSP&S for an individual documentation review and interactive process; a high-school plan does not automatically activate college support. Ask how an accommodation works in online courses, laboratories, fieldwork and testing, and request alternate-format or interpreting support early. Save the office location and email before the semester, then confirm current hours for in-person help.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "How can I connect an ELAC program with work or transfer?",
+        "Use Career and Job Services for major and career exploration, assessments, resumes, job search and interview preparation. Use the Transfer Center separately for university requirements, application help, representative meetings and transfer guarantees. Bring both offices the same proposed schedule and ask whether an internship, work-based course or campus job can produce a reference or portfolio without delaying a required sequence. For a regulated occupation, confirm licensure and program eligibility directly with the department before treating a job listing as proof of qualification.",
+        [
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "What should I verify during an East Los Angeles College visit?",
+        "Begin with the campus guide and locate E1 student services, the academic department, library or tutoring, Career and Job Services, DSP&S and the Transfer Center. Test the route from the bus stop or parking area at the time a real class would meet. The Vincent Price Art Museum is in Building S1, so use it as one check that you can read the map and navigate the campus. Ask where each first-term course meets and whether any program orientation or laboratory is held elsewhere.",
+        [
+          7,
+          8
+        ]
+      ]
+    }
+  }
+}

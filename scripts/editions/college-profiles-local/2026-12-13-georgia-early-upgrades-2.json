@@ -1,0 +1,389 @@
+{
+  "139311": {
+    "name": "Clayton  State University",
+    "route": "/colleges/georgia/clayton-state-university/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Clayton State University",
+        "https://www.clayton.edu/"
+      ],
+      [
+        "Clayton State admissions",
+        "https://www.clayton.edu/admissions/"
+      ],
+      [
+        "Clayton State financial aid",
+        "https://www.clayton.edu/financial-aid"
+      ],
+      [
+        "Clayton State net price calculator",
+        "https://www.clayton.edu/financial-aid/docs/net-price-calculator-2023.html"
+      ],
+      [
+        "Clayton State disability services",
+        "https://www.clayton.edu/disability"
+      ],
+      [
+        "Spivey Hall at Clayton State",
+        "https://catalog.clayton.edu/student-handbook/student-resources-services/campus-centers-activities/spivey-hall/"
+      ]
+    ],
+    "question": "What should a student compare before choosing Clayton State University?",
+    "answer": "Compare the degree path, the admissions steps for your applicant type, a personalized aid estimate, the Morrow campus routine, and the support you may need. Clayton State's official pages let a student turn each of those topics into a concrete question before committing.",
+    "description": "A sourced guide to Clayton State University academics, admissions, costs, campus routine, support, career planning and visit questions.",
+    "sections": {
+      "path": [
+        "Start with the program, not just the university name",
+        "Use Clayton State's academic links to identify the exact major or credential, then read the department requirements before comparing it with another school. Ask which courses begin the sequence, whether the program expects fieldwork or a cohort schedule, and how changing majors would affect time to completion. The university site is the best starting point for the current program map.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Follow the checklist for your applicant type",
+        "Clayton State separates admissions information by student pathway, so a first-year applicant should not rely on a transfer checklist and vice versa. Confirm the application materials, transcript process, deadlines and any program-level requirements directly with admissions. Transfer students should also ask for a written evaluation of prior credit before using an estimated graduation date in a cost comparison.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build an individual estimate before comparing prices",
+        "Begin with the financial-aid office's current guidance, then use the university's net price calculator as an estimate rather than a bill. List tuition and fees alongside books, transportation, food and housing costs that apply to your own routine. Ask which grants or scholarships renew automatically, what academic progress is required, and when aid is credited to the student account.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Test the Morrow routine on a normal class day",
+        "A campus decision should include the time between arrival, classes, meals, study and the trip home. Visit while classes are in session if possible and walk the likely route from parking or drop-off to the buildings used by the intended major. Clayton State's official site can orient the visit; the goal is to test whether the weekly schedule is sustainable, not simply tour attractive spaces.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Contact support before it becomes urgent",
+        "Students who may use accommodations should begin with Clayton State disability services and ask about documentation, the intake process and how approved accommodations are communicated. Also identify academic advising, tutoring and wellness contacts relevant to the intended program. This makes support a planned part of the first term rather than something a student must discover after a difficult week.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Connect coursework to a specific next step",
+        "Ask the department how students in the intended program build evidence of their skills through projects, clinical work, internships or other applied experiences. Then compare that sequence with the occupations or graduate study the student is considering. Clayton State also houses Spivey Hall, so a student interested in music or arts-related learning should ask how its campus presence connects to courses, events and opportunities rather than assume access from the venue name alone.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Bring questions that can change the decision",
+        "On a visit, ask to see where the first required classes meet, how advising works before registration, and what a realistic first-term schedule looks like. Ask financial aid to explain the estimate in writing and admissions to confirm unresolved documents. Finally, test the commute at the time classes would occur and ask a program representative what students commonly misunderstand before enrolling.",
+        [
+          0,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  "139348": {
+    "name": "Columbia Theological Seminary",
+    "route": "/colleges/georgia/columbia-theological-seminary/",
+    "checked": "2026-12-13",
+    "status": "complete",
+    "sources": [
+      [
+        "Columbia Theological Seminary",
+        "https://www.ctsnet.edu/"
+      ],
+      [
+        "Columbia Seminary admissions",
+        "https://www.ctsnet.edu/admissions"
+      ],
+      [
+        "Columbia Seminary financial aid",
+        "https://www.ctsnet.edu/admissions/financial-aid/"
+      ],
+      [
+        "Columbia Seminary at a glance",
+        "https://www.ctsnet.edu/about-us/columbia-at-a-glance"
+      ]
+    ],
+    "question": "How should a prospective student evaluate Columbia Theological Seminary?",
+    "answer": "Evaluate Columbia as a graduate theological school: compare the purpose and requirements of the specific degree, the admissions and vocational-discernment process, the full financing plan, and the experience of studying in Decatur. The official seminary pages provide the current points to verify with staff.",
+    "description": "A sourced guide to Columbia Theological Seminary degree paths, admissions, aid, campus life, support, vocation and visit questions.",
+    "sections": {
+      "path": [
+        "Choose the degree that matches the intended work",
+        "Begin with Columbia's current academic offerings and ask how each degree differs in purpose, length, required formation and expected preparation. A ministry-oriented professional degree is not interchangeable with an academic research degree. Request the current curriculum and map prerequisite, language, field-education and residency expectations before deciding whether the program fits the student's vocational and educational goal.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Treat admission as a program-specific conversation",
+        "Use the admissions page for the current application route, then confirm the materials and timing for the chosen degree directly with the seminary. Ask whether an interview, references, denominational steps or prior coursework apply to that pathway. International and transfer applicants should request a written explanation of any additional documentation and how earlier graduate theological work will be reviewed.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare the whole graduate-school budget",
+        "Read Columbia's financial-aid information before building a budget, and separate institutional aid from outside or denominational support. Include tuition and required fees as well as books, housing, food, transportation and any travel connected with field education. Ask when awards are issued, whether they continue in later years, what enrollment level they require and how borrowing would affect the student's post-graduation choices.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Picture the Decatur week, not only the classroom",
+        "Graduate theological study includes reading, community commitments and practical formation as well as scheduled class. Use Columbia's official overview to understand the institution and location, then ask for a sample weekly rhythm in the intended program. A prospective student should test travel to Decatur, learn which activities require presence on campus and determine whether work, family or congregational responsibilities fit that rhythm.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Ask how formation and academic support work in practice",
+        "Before enrolling, identify the people responsible for advising, writing or research help, accessibility, pastoral care and student-life concerns. Ask when a student is assigned an adviser and what happens when the degree plan, vocational direction or personal circumstances change. The seminary's own overview is a useful starting point, but the best visit question is who handles each need and how quickly a student can reach that person.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Connect the degree to vocation and authorization",
+        "Ask how the chosen program supports the student's intended ministry, nonprofit, educational or academic work, and which experiences provide supervised practice. Students seeking ordination should separately verify their denomination's requirements; admission to a seminary degree does not by itself establish denominational eligibility. Request examples of how field education, mentoring and alumni connections are organized, then compare those structures with the student's actual next step.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Use the visit to resolve consequential questions",
+        "Meet with admissions about the exact degree, financial aid about a multiyear plan, and a program representative about the academic and formation calendar. Ask to see the spaces used for class, worship, study and community life and to discuss a realistic week with a current student if available. Leave with written follow-ups for requirements, estimated costs and any denominational or field-placement questions that remain open.",
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "140447": {
+    "checked": "2026-12-13",
+    "status": "complete",
+    "description": "Explore Mercer's residential undergraduate experience in Macon, including transfer-credit review, aid planning, campus support and applied engineering service.",
+    "question": "How can a Mercer student connect classroom engineering with service beyond Macon?",
+    "answer": "Mercer On Mission's prosthetic-limb program has taken faculty and students to Vietnam to fit devices for amputees. A prospective student should ask which majors and courses prepare participants for that work and how selection, travel costs and supervision operate in the next cycle.",
+    "sections": {
+      "path": [
+        "Which Macon program matches the work I want to do?",
+        "Mercer offers undergraduate study through several colleges and schools, so begin with the academic program list rather than the university name alone. Compare the required sequence, opportunities outside class and the campus where each course is taught. For engineering, ask how design preparation connects to the prosthetic-limb service work and when students can first contribute under faculty direction.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When will my transfer credits become certain?",
+        "For the residential undergraduate program in Macon, Mercer classifies an applicant with nine or more post-high-school semester hours as a transfer student. Official transcripts must come from the prior institution or an approved delivery service, and the Registrar completes the official credit evaluation after admission. Bring course descriptions and ask what will apply to your intended major before choosing a start term.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "What belongs in a realistic first-year budget?",
+        "Use Mercer's financial-aid instructions and net price calculator as starting points, then request an award-year estimate tied to the Macon undergraduate program. Separate billed tuition, housing and required fees from books, transportation and possible program travel. If an experiential project interests you, ask whether its travel or equipment cost is included, separately billed or supported by designated aid.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Would living on campus simplify my schedule?",
+        "Mercer's Macon visit program presents the historic campus, residential accommodations, academic programs and student life. Walk from a possible residence area to the buildings for your likely first-term classes, then repeat the route at the time of day you would use it. Transfer students should compare available housing with off-campus options before assuming that a particular space is guaranteed.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Who helps when access needs affect a lab or trip?",
+        "Access and Accommodation coordinates disability-related requests. Contact the office early with questions about documentation and the interactive process, especially if a laboratory, field activity or international program is central to your plan. Ask how approved adjustments are communicated to instructors and which arrangements need separate lead time for housing, transportation or off-campus participation.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "How do I turn service work into career evidence?",
+        "Mercer's Center for Career and Professional Development is one place to connect academic choices with internships, resumes and interviews. Ask an adviser how students document team-based design, client communication and ethical decision-making without overstating their role. For the prosthetics project, discuss which artifacts may be shared publicly and how faculty supervision should be described to an employer.",
+        [
+          8,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I verify on a Macon visit?",
+        "Schedule the official Macon experience, then ask to meet someone from the intended program. Verify where introductory courses, advising and hands-on work actually occur; whether the desired project is open to students at your stage; and how transfer credit could change the sequence. Also test a residence-to-class route and ask for the current total-cost worksheet rather than relying on a headline price.",
+        [
+          5,
+          2,
+          3
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Mercer On Mission prosthetic-limb work",
+        "https://engineering.mercer.edu/research-and-innovation/prosthetic-limbs/"
+      ],
+      [
+        "Mercer academic programs",
+        "https://www.mercer.edu/academics/"
+      ],
+      [
+        "Mercer transfer admission",
+        "https://undergrad.mercer.edu/transfer-admissions/"
+      ],
+      [
+        "Mercer financial aid",
+        "https://financialaid.mercer.edu/"
+      ],
+      [
+        "Mercer net price calculator",
+        "https://mercer.studentaidcalculator.com/survey.aspx"
+      ],
+      [
+        "Visit Mercer's Macon campus",
+        "https://undergrad.mercer.edu/visit-campus/"
+      ],
+      [
+        "Accepted transfer student housing guidance",
+        "https://undergrad.mercer.edu/accepted-transfer-students/"
+      ],
+      [
+        "Access and Accommodation",
+        "https://access.mercer.edu/"
+      ],
+      [
+        "Career and Professional Development",
+        "https://career.mercer.edu/"
+      ]
+    ],
+    "name": "Mercer University",
+    "route": "/colleges/georgia/mercer-university/"
+  },
+  "140553": {
+    "checked": "2026-12-13",
+    "status": "complete",
+    "description": "Explore Morehouse College in Atlanta through majors, transfer admission, residence life, financial aid, student support and career preparation.",
+    "question": "How should a student compare Morehouse as both a college and a residential community?",
+    "answer": "Compare the intended major and its required courses with the support available through Morehouse's Atlanta residential setting. The official visit should include questions about advising, housing, aid and career preparation, not just a campus tour.",
+    "sections": {
+      "path": [
+        "Which academic route fits my intended work?",
+        "Morehouse publishes its majors and minors across areas including business and economics, humanities and arts, social sciences, and STEM. Read the page for the specific major and sketch a first-year plan before deciding on the college from reputation alone. Ask how the major's required courses, electives and possible graduate-school preparation would fit into four years.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What must a transfer applicant submit?",
+        "Morehouse tells transfer applicants to provide official college transcripts from every school attended. Build one list of institutions, attendance dates and transcript-delivery status so a missing record does not delay review. Before enrolling, ask when your credit evaluation is issued, which courses meet major or core requirements and how remaining credits affect the expected graduation date.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "How do I compare the award with the full plan?",
+        "The financial-aid and scholarship office explains the aid process, while Morehouse's calculator gives an estimate rather than a final offer. Compare grants and scholarships separately from loans and family payment. Add housing, meals, books, travel and personal expenses, then ask which awards renew automatically and which require a particular application, deadline or academic progress standard.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "What does residential life add to the decision?",
+        "Morehouse describes first-year housing with Resident Advisors and Residential Academic Mentors, and places the college within the Atlanta University Center. Ask how residence assignments, meals and cross-campus travel work for your expected schedule. On a weekday visit, time the walk from a residence hall to the likely first class and identify where evening study would happen.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Where would I go before a concern becomes urgent?",
+        "The Office of Student Services links students to programs supporting academic and personal development. The Student Counseling and Accessibility Center handles counseling and disability-access questions. Contact the relevant office before enrollment if you need an accommodation, and ask how approved arrangements work in classes, housing and campus activities rather than assuming one request covers every setting.",
+        [
+          7,
+          8
+        ]
+      ],
+      "career": [
+        "How early can career planning begin?",
+        "Career Services supports students preparing for employment as well as postgraduate and professional study. Bring two possible outcomes to an early appointment and ask which campus experiences would test each one. Seek feedback on a resume that shows specific skills from coursework, leadership or research, and ask when recruiting and graduate-school preparation normally begin for your intended field.",
+        [
+          9
+        ]
+      ],
+      "visit": [
+        "Who should I meet beyond the tour?",
+        "Schedule the official student-ambassador tour, then request a conversation tied to the intended major. Ask how students find faculty guidance, what a realistic first-year weekly schedule looks like, and how residence life connects with academic support. Transfer applicants should add a question about credit evaluation; every visitor should ask for a current, individualized cost and aid timeline.",
+        [
+          10,
+          0,
+          2
+        ]
+      ]
+    },
+    "sources": [
+      [
+        "Morehouse majors and minors",
+        "https://morehouse.edu/academics/majors-minors"
+      ],
+      [
+        "Morehouse academics",
+        "https://morehouse.edu/academics/"
+      ],
+      [
+        "Morehouse transfer admission",
+        "https://morehouse.edu/admissions/apply/transfer-students"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://morehouse.edu/admissions/financial-aid-and-scholarships/"
+      ],
+      [
+        "Morehouse net price calculator",
+        "https://morehouse.clearcostcalculator.com/student/default/netpricecalculator/survey"
+      ],
+      [
+        "Morehouse college housing",
+        "https://morehouse.edu/life/locations/housing"
+      ],
+      [
+        "Life at Morehouse and the Atlanta University Center",
+        "https://morehouse.edu/life"
+      ],
+      [
+        "Office of Student Services",
+        "https://morehouse.edu/life/student-services"
+      ],
+      [
+        "Student Counseling and Accessibility Center",
+        "https://morehouse.edu/life/student-services/student-counseling-accessibility-center/"
+      ],
+      [
+        "Career Services and Development",
+        "https://morehouse.edu/life/career-services-development"
+      ],
+      [
+        "Schedule a Morehouse tour",
+        "https://morehouse.edu/admissions/visit-morehouse/schedule-a-tour"
+      ]
+    ],
+    "name": "Morehouse College",
+    "route": "/colleges/georgia/morehouse-college/"
+  }
+}

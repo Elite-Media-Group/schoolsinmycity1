@@ -1,0 +1,1178 @@
+{
+  "188915": {
+    "name": "Arnot Ogden Medical Center",
+    "route": "/colleges/new-york/arnot-ogden-medical-center/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Arnot Health’s fall 2026 evening program announcement",
+        "https://www.arnothealth.org/news/arnot-ogden-medical-center-school-of-nursing-announces-areas-only-evening-nursing-program"
+      ],
+      [
+        "School of Nursing entrance exam and credit review",
+        "https://arnothealthson.org/admissions/"
+      ],
+      [
+        "2026–27 evening nursing charges by semester",
+        "https://arnothealthson.org/wp-content/uploads/26-27-tuition-books-fees-Evening.pdf"
+      ],
+      [
+        "Housing and travel to clinical assignments",
+        "https://arnothealthson.org/residences-and-activities/"
+      ],
+      [
+        "Nursing school applications, clinical experience and DOH HELP Grant",
+        "https://arnothealthson.org/"
+      ],
+      [
+        "Nursing degree and licensing examination",
+        "https://arnothealthson.org/accreditations-and-affiliations/"
+      ],
+      [
+        "Teaching Center and library access",
+        "https://arnothealthson.org/facilities/"
+      ],
+      [
+        "School of Nursing location and contact form",
+        "https://arnothealthson.org/contact/"
+      ]
+    ],
+    "question": "How many nights a week would I spend at Arnot Ogden Medical Center for evening nursing classes?",
+    "answer": "Arnot Health announced about four nights a week in Elmira, with nursing classes lasting four to five hours each. Elmira College offers evening general education online. Confirm clinical shift times separately before committing to a work schedule.",
+    "description": "Plan for evening nursing at Arnot Ogden Medical Center in Elmira. Check transfer credit, six semesters of charges, transportation and child care support.",
+    "sections": {
+      "path": [
+        "Can I start nursing courses in the first year?",
+        "The 33-month evening plan combines 21 general education credits with 39 nursing credits. At launch, students who needed general education spent year one on those courses. Arnot also announced five places for students ready to begin nursing immediately. Ask whether that option will return and send transcripts for review early.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What do I need before an admissions interview?",
+        "Arnot requires proof of a qualifying ATI TEAS score before scheduling an interview. If you’re changing careers, the school suggests references from people familiar with your work. Its application link points to fall 2027, but the adult checklist still shows 2025 dates. Verify the current testing deadline and score threshold directly with admissions.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Which figure should I use for the evening track?",
+        "Start with the evening program’s six-semester table for 2026–27. It lists $20,400 in tuition and a total of $26,472 including books and fees before housing. The school updates charges annually. Ask for a revised estimate after your credit review, especially if you have already taken the Elmira College science courses.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Who gets me from work to a clinical assignment?",
+        "Students arrange their own transportation to classes and clinical practice. Before trading shifts with a coworker, request a sample clinical calendar showing where to report and when you can leave. Try the trip from your workplace at the busiest hour and allow for parking and the walk inside.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Is there help with child care during evening classes?",
+        "The school describes child care and transportation assistance through the DOH HELP Grant. Participants can also get tutoring and academic coaching once classes begin. Ask whether the grant accepts new applicants for your start date, which care arrangements qualify and whether you need to pay your provider before reimbursement.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "How does hospital experience lead into the RN exam?",
+        "Arnot students work with patients during clinical training at the medical center. Graduates of the associate program must take the NCLEX-RN as part of the licensing process. Ask an instructor how evening students get feedback after a shift and where they can review topics that need more practice.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "Where should I go to see the teaching facilities?",
+        "Contact the School of Nursing at 600 Roe Avenue to request a visit to the L.D. Clute Education Building. Its Teaching Center has nursing and computer labs beside the hospital’s clinical facilities. Check when the labs close and how to use Elmira College’s library online after class.",
+        [
+          7,
+          6
+        ]
+      ]
+    }
+  },
+  "190682": {
+    "name": "CUNY School of Law",
+    "route": "/colleges/new-york/cuny-school-of-law/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Evening clinic hours, placement priorities and exceptions",
+        "https://www.law.cuny.edu/academics/clinical-programs/evening-clinics/"
+      ],
+      [
+        "Part-time evening J.D. curriculum",
+        "https://www.law.cuny.edu/academics/j-d-evening-p-t-curriculum-requirements/"
+      ],
+      [
+        "Evening program application requirements",
+        "https://www.law.cuny.edu/admissions-and-aid/evening-program/"
+      ],
+      [
+        "CUNY Law part-time tuition and fees",
+        "https://www.law.cuny.edu/admissions-and-aid/tuition-financial-aid/tuition-fees/"
+      ],
+      [
+        "Weekend support at the Irene Diamond Professional Skills Center",
+        "https://www.law.cuny.edu/academics/academic-resources-support/irene-diamond-professional-skills-center/"
+      ],
+      [
+        "Main Street Legal Services and clinical supervision",
+        "https://www.law.cuny.edu/academics/clinical-programs/msls/"
+      ],
+      [
+        "Career counseling and fellowships through Symplicity",
+        "https://www.law.cuny.edu/careers/"
+      ],
+      [
+        "Student-led tours in Long Island City",
+        "https://www.law.cuny.edu/admissions-and-aid/visit/"
+      ]
+    ],
+    "question": "Can I do all my CUNY School of Law clinic work after my day job?",
+    "answer": "Evening seminars are only part of the commitment. CUNY Law estimates about 30 hours a week for the seminar, preparation and client or project work combined. Discuss daytime availability with your professor and the clinic dean before arranging your work shifts.",
+    "description": "Fit a clinic into CUNY School of Law’s evening J.D. Compare placement timing, daytime commitments, part-time tuition and weekend academic support.",
+    "sections": {
+      "path": [
+        "When should I plan for a clinic in the four-year J.D.?",
+        "Evening students can take the required clinic in semester five or seven. Students in their seventh semester get priority for placements. If you want the Defenders Clinic, work backward from Lawyering Seminar III. Students in the Defenders section qualify for automatic enrollment, and the clinic has no separate registration.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Can I apply before my LSAT writing sample is ready?",
+        "CUNY Law waits for the writing sample before evaluating your file. Submit it early enough to appear on your Credential Assembly Service report. For fall 2027, the school lists April 15 as the first-year application deadline and accepts scores through the April LSAT. Allow time for two recommendations through LSAC.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Which tuition rate applies to a ten-credit clinic?",
+        "CUNY designs the clinic to fill your semester. Ten credits fall within the part-time band of nine to eleven credits. The school lists fall or spring charges of $5,478.95 for New York residents and $8,988.95 for nonresidents. Confirm your residency classification and the rate for your clinic term before budgeting.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "What might happen before the evening seminar?",
+        "One sample day starts at 9 a.m. with two students planning a workshop for a nonprofit board. Drafting follows before a 6:15 p.m. seminar. That example comes from Community and Economic Development, whose evening offering ends in 2027. Ask your prospective clinic which weekday meetings you’ll need to attend.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Can I get help with case reading on weekends?",
+        "The Irene Diamond Professional Skills Center regularly schedules weekend sessions and individual conferences for evening students. Optional first-year workshops follow the material in required courses. Bring one case you struggled to summarize and your notes from class. Ask what you could leave out of your next brief.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Whose law office will supervise my client work?",
+        "Every clinic operates through Main Street Legal Services, a nonprofit separate from CUNY. Its attorneys include the faculty who supervise students. When you start applying for fellowships, book a career appointment through Symplicity. Practice explaining your role in a case while keeping identifying details out of your application.",
+        [
+          5,
+          6
+        ]
+      ],
+      "visit": [
+        "What can I learn from a student-led tour?",
+        "Look at the classrooms, lounge and shared spaces with a workday in mind. Where could you meet a clinic partner between a shift and class? Ask whether an evening student can talk through a recent week, including how often a client meeting moved and how much notice they had.",
+        [
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "446127": {
+    "name": "ATA Career Education",
+    "route": "/colleges/florida/ata-career-education/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Spring Hill Medical Assisting options",
+        "https://www.ata.edu/campus/spring-hill-fl/medical-assisting/"
+      ],
+      [
+        "July 2026 Spring Hill catalog and course descriptions",
+        "https://www.ata.edu/wp-content/uploads/2026/09/ATASH_CourseCatalog_July-1-2026.pdf"
+      ],
+      [
+        "Florida tuition, books and fees by credential",
+        "https://www.ata.edu/wp-content/uploads/2026/09/ATA-FL-TF-Nov-2025-rev-0726.pdf"
+      ],
+      [
+        "Financial aid and award review",
+        "https://www.ata.edu/financial-aid/"
+      ],
+      [
+        "Tutoring, exam preparation and career services",
+        "https://www.ata.edu/student-services/"
+      ]
+    ],
+    "question": "What do the extra three quarters of medical assisting at ATA Career Education in Spring Hill cover?",
+    "answer": "The seven-quarter associate degree includes two phlebotomy courses, medical coding and psychology. The four-quarter diploma already includes clinical procedures, ECG training and a 180-hour externship. Both routes combine online study with campus labs.",
+    "description": "Compare ATA Career Education’s Spring Hill medical assisting diploma and associate degree by cost, lab courses, transfer rules and externship hours.",
+    "sections": {
+      "path": [
+        "Which route includes dedicated phlebotomy classes?",
+        "The 91-credit Associate of Occupational Science includes Phlebotomy Techniques I and II. ATA says graduates can pursue an additional phlebotomy technician certification through the National Center for Competency Testing. The 57-credit diploma shares several courses with the degree, including two in clinical procedures and two in laboratory procedures. Both options include a medical assistant certification review course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "When should I send my previous college transcript?",
+        "Start before classes begin. ATA requires approval of transfer requests within the first week of training. Have your previous college mail an official transcript. For medical assisting, ATA considers similar courses completed within seven years with grades of C or better. Admission also requires high school graduation or a GED, a meeting with a representative and authorization for a background check.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "What is the price difference after books and fees?",
+        "ATA’s Florida fee schedule, revised in July 2026, estimates $18,033 for the diploma and $28,384 for the associate degree. Both figures include tuition, standard fees and estimated book charges. That leaves a $10,351 difference before aid. When reviewing the award letter, ask what the three extra quarters would cost after grants and any approved transfer credit.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Where would I need to be during the final quarter?",
+        "Plan for a change in your commute. Lab classes bring you to the retail center at 7351 Spring Hill Drive, Unit 11. During the final quarter, EXT200 takes you to a medical office for 180 hours. Ask Career Services when you will receive the office address and whether the site can accommodate your work schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "Can I arrange help before the certification review course?",
+        "ATA offers individual and group tutoring at no additional charge, along with review classes before certification exams. If medical math is slowing you down, take a few missed problems to an individual session. For MED175, ask the instructor how the exam review sessions complement the material already covered in class.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Who evaluates my work during the externship?",
+        "The host office evaluates how you apply your training. Duties can include maintaining records and working with medical office equipment. Ask your supervisor for feedback on both administrative and patient-facing tasks. ATA matches students with a career advisor near the end of coursework, so bring examples of what you did to a practice interview.",
+        [
+          1,
+          4
+        ]
+      ],
+      "visit": [
+        "Which parts of the Spring Hill campus should I see?",
+        "Ask to visit the shared medical assisting and phlebotomy lab. The catalog describes room for up to 20 students in the medical lab. Find out how many students share each station and how instructors observe individual work. Then check when you can use the learning resource computers between classes to finish online assignments.",
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "446552": {
+    "name": "Southern Technical College",
+    "route": "/colleges/florida/southern-technical-college-446552/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Orlando campus, satellite addresses and virtual tours",
+        "https://www.southerntech.edu/locations/orlando/"
+      ],
+      [
+        "Welding Technology degree and schedule options",
+        "https://www.southerntech.edu/programs/school-of-technical-trades/associate-of-applied-science/welding-technology/"
+      ],
+      [
+        "2026 catalog, course prerequisites and lab access",
+        "https://www.southerntech.edu/wp-content/uploads/2026/10/STC_Catalog_2026_101226.pdf"
+      ],
+      [
+        "Enrollment and transfer questions",
+        "https://www.southerntech.edu/admissions/enrollment-faqs/"
+      ],
+      [
+        "August 2026 Orlando tuition supplement",
+        "https://www.southerntech.edu/wp-content/uploads/2026/08/STC-Tuition-Supplement-08-03-2026-All-Campuses.pdf"
+      ],
+      [
+        "Grant and loan options",
+        "https://www.southerntech.edu/admissions/financial-options/"
+      ],
+      [
+        "Career fairs and employer interviews",
+        "https://www.southerntech.edu/career-guidance/"
+      ]
+    ],
+    "question": "Where does Southern Technical College hold welding classes in Orlando?",
+    "answer": "Welding classes meet at 2400 Sand Lake Road, Suite 600. The Orlando main campus is at 1485 Florida Mall Avenue. A third location at 1801 Florida Mall Avenue serves HVAC and electrical trades students.",
+    "description": "Find Southern Technical College’s Orlando welding lab and compare day and evening schedules, degree costs, pipe welding prerequisites and open lab options.",
+    "sections": {
+      "path": [
+        "How soon could I take pipe welding?",
+        "Start with Introduction to Welding, the prerequisite for Basic Pipe Welding. That second course covers blueprints, fittings and joint preparation. The catalog lists Basic Pipe Welding as the prerequisite for both Pipe Welding I and II. Ask which sections run in the evening as you map out the 90 quarter credits in the Associate of Applied Science degree.",
+        [
+          1,
+          2
+        ]
+      ],
+      "admission": [
+        "Will a welding course from another school shorten the degree?",
+        "Bring the course description to your admissions interview. Southern Technical considers comparable technical classes taken within five years with grades of C or better. Official transcripts from every college you attended must arrive within 30 days of starting your first term. Ask whether credit for an introductory class would let you register for a more advanced lab immediately.",
+        [
+          3,
+          2
+        ]
+      ],
+      "cost": [
+        "What does the Orlando welding price include?",
+        "The August 2026 tuition supplement lists $34,450 for Welding Technology and includes a set of required materials and textbooks. Tuition is due at the start of each quarter. Ask which personal items you still need to buy and how much of the first payment a Pell Grant would cover if you qualify. Repeating a class can change the total.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Can I plan on the same drive for every class?",
+        "The Orlando campus spans three buildings. Match your schedule to the addresses before testing your commute. Welding classes meet on Sand Lake Road, but the degree also requires communications, English composition and college math. Ask where those sections meet and whether a day or evening schedule would require a trip between buildings on the same day.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "support": [
+        "How do I get extra time in a welding booth?",
+        "Contact Orlando’s Education department about open labs for technical students. Availability varies, so ask which Sand Lake Road sessions cover your current course and whether an instructor can review a practice piece. For help with the math behind a drawing, arrange free tutoring with your instructor outside regular class hours.",
+        [
+          2,
+          0
+        ]
+      ],
+      "career": [
+        "How could I prepare for a fabrication shop interview?",
+        "The degree includes a six-credit Career Preparation course. Southern Technical also offers mock interviews and organizes recruiting days and group interviews with employers. Ask Career Services which Orlando employers have recruited welders recently. Choose a project from Introduction to Fabrication and practice explaining how you interpreted the assignment and checked your finished work.",
+        [
+          2,
+          6
+        ]
+      ],
+      "visit": [
+        "Which virtual tour shows the equipment I would use?",
+        "Select the welding tour on the Orlando page. The college provides separate views of the main campus and trades facilities. For a follow-up visit, ask to see where students practice MIG welding in Pipe Welding I and TIG welding in Pipe Welding II. Find out how much individual practice time a typical class allows on each machine.",
+        [
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "209746": {
+    "name": "Portland Community College",
+    "route": "/colleges/oregon/portland-community-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Landscape Technology programs",
+        "https://www.pcc.edu/programs/landscape/"
+      ],
+      [
+        "Rock Creek campus and maps",
+        "https://www.pcc.edu/locations/rock-creek/"
+      ],
+      [
+        "Tuition and course fees",
+        "https://www.pcc.edu/enroll/paying-for-college/tuition/"
+      ],
+      [
+        "How PCC calculates aid",
+        "https://www.pcc.edu/enroll/paying-for-college/financial-aid/review-award/how-award-amounts-are-determined/"
+      ],
+      [
+        "Blue Line schedule",
+        "https://www.pcc.edu/transportation/alternatives/shuttles/blue/"
+      ],
+      [
+        "Winter 2027 landscape fieldwork",
+        "https://www.pcc.edu/ccog/lat/280a/"
+      ],
+      [
+        "Landscape employment and design projects",
+        "https://www.pcc.edu/programs/landscape/employment/"
+      ],
+      [
+        "Multicultural Centers",
+        "https://www.pcc.edu/multicultural/"
+      ],
+      [
+        "Core Transfer Maps",
+        "https://catalog.pcc.edu/degreecertificateandcourseoverview/coretransfermaps/"
+      ],
+      [
+        "Enrollment steps",
+        "https://www.pcc.edu/enroll/"
+      ]
+    ],
+    "question": "Which Portland Community College campus should I visit for landscape design?",
+    "answer": "Head to Rock Creek on NW Springville Road. Portland Community College bases Landscape Technology there, with outdoor teaching space and a design degree that leads to a project for a local residential client.",
+    "description": "Compare PCC landscape training at Rock Creek with an Oregon transfer plan. Check shuttles, lab fees and how a landscaping job might earn credit.",
+    "sections": {
+      "path": [
+        "Would a tree care certificate or a design degree suit me?",
+        "For a focused introduction to tree work, PCC lists an Arboriculture certificate that takes less than a year at full time. The Landscape Technology Design associate degree takes two. Think about whether you want to spend that extra time translating a homeowner’s priorities into a plan you can explain to a client.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "What if I want to keep a university option open?",
+        "Apply for free, complete the emailed orientation and set up MyPCC. Before registration, compare the landscape plan with a transfer guide for your intended major. Oregon’s Core Transfer Map covers at least 30 general education credits at public universities in the state. Have an adviser identify exactly which landscape courses would count toward that bachelor’s degree.",
+        [
+          8,
+          9
+        ]
+      ],
+      "cost": [
+        "What changes when I add another lab?",
+        "PCC charges tuition, student activity and technology fees by the credit. Look up each lab separately in the schedule because course fees can add up even when two possible schedules have identical credit totals. Use the aid amount actually offered when comparing them. PCC cautions that limited funds can leave some calculated need uncovered.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Can I fit a Sylvania class after a Rock Creek lab?",
+        "Check the Blue Line in the Rock Creek to Sylvania direction. Allow time to put equipment away and reach the stop near Buildings 5 and 9, then walk from the TCB at Sylvania. Check Friday separately because some evening runs disappear, which can change your ride home after class.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Where can I settle in between classes at Rock Creek?",
+        "Try the Multicultural Center if you need a group study spot or someone to help you navigate college systems. The centers support students of color through mentoring and leadership opportunities. For a break from coursework, look up the current Helzer Gallery exhibit or see when you can visit the Learning Garden.",
+        [
+          1,
+          7
+        ]
+      ],
+      "career": [
+        "Can my current landscaping job earn course credit?",
+        "Possibly. PCC’s winter 2027 guide for LAT 280A includes existing landscape employment among the options and requires department permission. Take your supervisor a proposed learning goal, such as documenting a new irrigation skill. The instructor and supervisor work with you to define what you will learn on site.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "What would make a Rock Creek visit useful?",
+        "Start at the program office in Building 3, room 201. Ask whether you can see an outdoor class and an example of a second-year client project. How did the student revise a design after meeting the homeowner? What tools did they have to bring for their first construction lab?",
+        [
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "209922": {
+    "name": "Reed College",
+    "route": "/colleges/oregon/reed-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Registrar’s transfer guide",
+        "https://www.reed.edu/registrar/reed-college-transfer-student-faq.html"
+      ],
+      [
+        "English qualifying exam",
+        "https://www.reed.edu/english/junior-qual.html"
+      ],
+      [
+        "Transfer applications",
+        "https://www.reed.edu/admission-aid/how-to-apply/transfer/"
+      ],
+      [
+        "Attendance budget for 2026–27",
+        "https://www.reed.edu/admission-aid/costs-and-financial-aid/costs.html"
+      ],
+      [
+        "Residency rules for transfers",
+        "https://www.reed.edu/campus-life/housing-dining/policies/residency-requirement.html"
+      ],
+      [
+        "The Reed Thrive Guide",
+        "https://www.reed.edu/reed-magazine/articles/2026/the-reed-thrive-guide-support.html"
+      ],
+      [
+        "Summer Opportunity Fellowship Award",
+        "https://www.reed.edu/academics/student-funding-and-fellowships/reed-sponsored-opportunities/oppfellowship.html"
+      ],
+      [
+        "Thesis Hub",
+        "https://www.reed.edu/academics/thesis-hub.html"
+      ]
+    ],
+    "question": "Can I start a senior thesis as soon as I transfer to Reed College?",
+    "answer": "Plan for a department exam first. At Reed in Portland, passing the junior qualifying examination opens the way to senior work. A transfer credit evaluation alone cannot tell you when your thesis will start.",
+    "description": "Plan a transfer to Reed College in Portland around the junior exam, housing rules, summer mentorship and the time between a thesis oral and final approval.",
+    "sections": {
+      "path": [
+        "What would the junior exam feel like in English?",
+        "Imagine spending a weekend moving between a poem, a work of fiction and a piece of literary criticism. Reed’s English department usually distributes readings in advance and limits writing time to six hours. If close reading under a deadline appeals to you, look at how seminars prepare students for that spring exercise.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Which application fits a student with college credit?",
+        "Students graduating from a dual enrollment program apply as first years. Enrolling at an accredited college after high school can put you in the transfer pool even if you left before finishing the term. For junior standing, Reed also looks for a processed major declaration once you have completed thirteen units. Ask who approves yours.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "How much of Reed’s estimate will appear on the bill?",
+        "Reed lists tuition of $73,960 for 2026–27. Add fees and, for campus residents, room and board. Books and travel are estimates for expenses you handle separately. Reed uses a standard off-campus allowance when calculating aid, so compare that figure with your share of an actual Portland lease before signing.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Will I need to live on campus after transferring?",
+        "Transfers entering as first years or sophomores should expect two semesters on campus. Junior and senior transfers can request housing even though Reed exempts them from the requirement. Get your entering status confirmed by Residence Life if your credit evaluation is still changing and a landlord wants a deposit.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Where could I take a research problem between classes?",
+        "Bring a sample spreadsheet to Data at Reed if your thesis idea depends on a survey or archive. The team can help with finding, organizing and citing data. For a regular chance to work with classmates, try a drop-in tutoring group in an introductory subject like psychology or computer science.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "How can I test a career idea away from campus?",
+        "Reed’s Summer Opportunity Fellowship Award has supported mentored work ranging from art to atmospheric research. Start with a skill you need and a person who can teach it. The application calls for evidence of acceptance by a mentor or research team, so budget time for outreach before the funding deadline.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "What should I ask a senior about the last two weeks?",
+        "On Reed’s fall 2026 calendar, the December 4 submission and December 18 library approval bracket an oral exam and corrections. Ask a senior what the board wanted revised, how they arranged time with their adviser and what they wish they had checked about formatting before the first PDF went in.",
+        [
+          7
+        ]
+      ]
+    }
+  },
+  "224350": {
+    "name": "Del Mar College",
+    "route": "/colleges/texas/del-mar-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Welding pathways and Windward department address",
+        "https://delmar.edu/degrees/welding-applied-technology/index.html"
+      ],
+      [
+        "First-time application and placement testing",
+        "https://www.delmar.edu/becoming-a-viking/apply/index.html"
+      ],
+      [
+        "2027–28 Freedom to Dream requirements",
+        "https://www.delmar.edu/freedom/"
+      ],
+      [
+        "Del Mar financial aid services",
+        "https://delmar.edu/becoming-a-viking/afford/index.html"
+      ],
+      [
+        "Heritage tutoring and Student Success Center",
+        "https://www.delmar.edu/offices/ssc/index.html"
+      ],
+      [
+        "Vikings Care resources by campus",
+        "https://www.delmar.edu/offices/engage/basic-needs-resources.html"
+      ],
+      [
+        "Career Development services and mobile résumé reviews",
+        "https://www.delmar.edu/offices/career/index.html"
+      ],
+      [
+        "College visits and campus maps",
+        "https://www.delmar.edu/becoming-a-viking/discover/index.html"
+      ]
+    ],
+    "question": "Which Del Mar College campus should I visit for welding in Corpus Christi?",
+    "answer": "Start at Windward, 4101 Old Brownsville Road. Del Mar lists the Industrial Technology office in Emerging Technology, Room 114. The department page also shows a Baldwin Boulevard address, so check your appointment building before setting out.",
+    "description": "Find Del Mar’s welding department in Corpus Christi, compare certificates with the associate degree and plan around support services on two campuses.",
+    "sections": {
+      "path": [
+        "Which credential fits the work I want?",
+        "Del Mar offers an applied science associate degree alongside several certificates. Compare the Level I wire welding option with the specialty certificate in art and design, then ask an adviser which courses count toward the longer degree. Bring a local job posting to check whether an employer expects a separate qualification.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which application gets me into credit courses?",
+        "Follow the first-time college checklist for the credit program. Del Mar handles noncredit continuing education separately. Ask whether your existing scores satisfy Texas Success Initiative requirements. If testing is necessary, complete the pre-assessment activity before arranging your test and confirm whether you will need to visit Heritage. Request official transcripts early and keep a record of when they were sent.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Could I use the tuition waiver while studying part time?",
+        "The 2027–28 Freedom to Dream waiver requires at least 12 credits per term beginning in fall 2027. Ask Enrollment to check your in-district status and review the separate eligibility rules for recent graduates and adults. If work limits your course load, ask Financial Aid for a part-time estimate including supplies.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "How much driving will my schedule involve?",
+        "Your welding department is at Windward. Del Mar’s Student Success Center is at Heritage on the third floor of the Venters Business Building. Group any scheduled tutoring there with other Heritage errands. Check each class location before you assume you can get from one appointment to the next between shifts.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Where can I get practical help alongside classwork?",
+        "For math or reading preparation before the TSI assessment, ask the Student Success Center for tutoring times. If groceries are stretching your budget, the Vikings Care directory lists a pantry in Room 133 of Windward’s Coleman Center. Review the referral form before your first visit.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Can I get résumé feedback on a Windward day?",
+        "Career Development lists Thursday résumé reviews in Health Science 3 at Windward. Confirm hours for your week and take along a job description. Ask how to distinguish college certificates from employer testing on a résumé, then try a mock interview or use Handshake to compare openings.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What should I ask on a tour?",
+        "Request a Windward visit and check that the department can meet you. Ask which courses have fixed attendance blocks and whether there are opportunities to meet other students through the annual welding competition. Find the walk from Industrial Technology to the career review location before scheduling both stops.",
+        [
+          7,
+          0,
+          6
+        ]
+      ]
+    }
+  },
+  "229115": {
+    "name": "Texas Tech University",
+    "route": "/colleges/texas/texas-tech-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Renewable Energy BS curriculum and scholarships",
+        "https://www.ttu.edu/programs/bachelors/renewable-energy/"
+      ],
+      [
+        "Approved global experience options",
+        "https://www.depts.ttu.edu/renewableenergy/NWI_SITE/GlobalComponent.php"
+      ],
+      [
+        "Renewable energy internship search and preparation",
+        "https://www.depts.ttu.edu/renewableenergy/ResearchandOpportunity/GlobalComponent/FindingAnInternship.php"
+      ],
+      [
+        "RE 4000 credit, timing and documentation (PDF)",
+        "https://www.depts.ttu.edu/renewableenergy/CurrentStudents/RE_Internship_FAQ.pdf#page=1"
+      ],
+      [
+        "First-year admissions and RaiderConnect",
+        "https://www.depts.ttu.edu/admissions/apply/status/first_freshmen/"
+      ],
+      [
+        "2026–27 financial aid attendance budgets",
+        "https://www.depts.ttu.edu/financialaid/costToAttend.php"
+      ],
+      [
+        "Lubbock residence hall rates for fall 2026 and spring 2027",
+        "https://www.depts.ttu.edu/housing/financial/index.php"
+      ],
+      [
+        "Learning Center tutoring formats and locations",
+        "https://www.depts.ttu.edu/provost/aiss/learning-center/tutoring/"
+      ]
+    ],
+    "question": "Can I meet Texas Tech’s renewable energy global requirement without going abroad?",
+    "answer": "Yes. The department allows an approved internship with an international company in the United States. The work must relate to renewable energy. Get approval before you start, since Texas Tech rules out registering for credit after finishing the internship.",
+    "description": "Plan the Renewable Energy BS in Lubbock, compare internship and study abroad routes and budget for housing, travel and the cost of earning internship credit.",
+    "sections": {
+      "path": [
+        "Is the degree mainly about wind turbines?",
+        "The 120-credit program also covers solar, geothermal energy and battery storage. Finance, project management and energy law sit alongside the technical material. Compare a project development job with a hands-on field role. Which would you rather spend a day doing, assessing whether a site makes business sense or working with equipment?",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Which application should a high school senior use?",
+        "Texas Tech accepts Common App or ApplyTexas. Submit one application, then use the same name and email when setting up RaiderConnect. Check there for missing documents. Before picking your first courses, ask the department how early you need to begin planning for a junior or senior internship.",
+        [
+          4,
+          2
+        ]
+      ],
+      "cost": [
+        "Will I pay tuition while I am working?",
+        "Yes, the internship guidance says students pay tuition for the credits they register for. Ask about summer aid before accepting an offer. The university considers applicants for merit scholarships at admission. Its general 2026–27 undergraduate budget estimates $11,852 in tuition and fees for Texas residents, with course choices affecting the bill.",
+        [
+          3,
+          0,
+          5
+        ]
+      ],
+      "daily": [
+        "Why is the housing estimate higher than a traditional double?",
+        "The financial aid budget uses $7,500 for housing. Texas Tech’s separate rate sheet prices a traditional double with built-in furniture at $5,275 for both semesters of 2026–27 in halls including Stangel and Hulen. Price food separately and check what happens to your housing plans if an internship takes you away from Lubbock.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Where can I work through a difficult calculation?",
+        "Try the Learning Center’s drop-in peer tutoring at Drane Hall. Check the schedule for your particular course first. If a few classmates are struggling with the same problem, look for a scheduled small group session. Online help is another option when getting back to campus is difficult.",
+        [
+          7
+        ]
+      ],
+      "career": [
+        "What should the employer put in writing?",
+        "Ask for the job description, location, dates and a supervisor or human resources contact. The global internship route calls for 200 hours and a report for three credits. Use a mock interview at the Career Center to practice explaining how the proposed work fits your degree.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "visit": [
+        "What should I bring to a department visit?",
+        "Bring two internship postings, one for field work and one involving mapping or project development. Ask which duties could qualify for credit, who signs off and how the timetable compares with an approved study abroad option. Leave with a date to start your search. Ask to speak with someone who recently completed the requirement.",
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    }
+  },
+  "231624": {
+    "name": "William & Mary",
+    "route": "/colleges/virginia/william-and-mary/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Charles Center grant terms and 2027 deadlines",
+        "https://www.wm.edu/as/charlescenter/student-research/project-funding/summer/"
+      ],
+      [
+        "Housing for undergraduate summer researchers",
+        "https://www.wm.edu/as/charlescenter/student-research/summer-research-housing/"
+      ],
+      [
+        "Regular Decision and aid dates",
+        "https://www.wm.edu/admission/undergraduateadmission/how-to-apply/datesdeadlines/"
+      ],
+      [
+        "Undergraduate costs for 2026–27",
+        "https://www.wm.edu/admission/cost/"
+      ],
+      [
+        "Writing and Communication Center consultations",
+        "https://www.wm.edu/as/wcc/appointments/whattoexpect/"
+      ],
+      [
+        "Museum and public service internships",
+        "https://www.wm.edu/as/charlescenter/internships/"
+      ]
+    ],
+    "question": "Does a William & Mary summer research grant guarantee a free room in Williamsburg?",
+    "answer": "No. Students apply separately for complimentary research housing, and space is limited. For summer 2027, the Charles Center requires faculty supervision and a graduation date of August 2027 or later. A grant award alone will not reserve a bed.",
+    "description": "Compare grant and housing deadlines for summer research in Williamsburg, review William & Mary’s tuition budget and explore a museum internship alternative.",
+    "sections": {
+      "path": [
+        "Could I build a summer project around local history?",
+        "Yes. The Charles Center funds mentored work in the humanities as well as science and other fields. First-year students through juniors can apply if they will return the following fall or participate in a William & Mary study abroad program. Start with one historical question and identify which materials you would need to examine in person.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Which dates matter before and after enrollment?",
+        "For first-year Regular Decision, William & Mary lists January 5 for the Common App and February 1 for priority financial aid consideration using the FAFSA and CSS Profile. The research application comes later, once enrolled. For summer 2027, grant applications are due February 15 and mentor recommendations February 18.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "How should I budget for seven weeks of research?",
+        "The standard Summer Research Grant provides $4,000 for seven full-time weeks. Build a summer budget separate from the university’s 2026–27 academic-year estimates of $44,881 in direct costs for Virginia residents and $71,895 for nonresidents. Price the same project twice, once with a campus room and once paying for your own lodging.",
+        [
+          0,
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "How do I request a room?",
+        "For 2027, the Charles Center lists a March housing application and a separate verification from your faculty mentor. If selected, confirm acceptance and complete the Residence Life application too. Check the dates before booking travel because the housing page still shows conflicting years for move-in and move-out.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Where can I practice explaining my project?",
+        "Bring an outline, notes or a draft presentation to the Writing and Communication Center. Ask the consultant where someone unfamiliar with your topic might lose the thread. Try the revised opening on a friend from another major before presenting the project to a broader audience. Leave time for a second rehearsal with your slides.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Would a museum placement suit me better?",
+        "For experience caring for collections or designing public programs, compare the Woody museum studies internships. The Charles Center describes ten full-time weeks involving internship work and research. Applications for summer 2027 have closed, so ask when the next cycle begins if you are planning ahead.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "What should I ask a mentor in Williamsburg?",
+        "Which sources can I consult from home, and which require a trip to an archive? Ask the mentor to sketch a week of work with you. Housing decisions can take account of financial need, time on campus and whether the project requires your physical presence.",
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  },
+  "231712": {
+    "name": "Christopher Newport University",
+    "route": "/colleges/virginia/christopher-newport-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Torggler public hours and exhibition locations",
+        "https://cnu.edu/academics/cah/fine-art/galleries.html"
+      ],
+      [
+        "Art major portfolio and scholarship review",
+        "https://cnu.edu/admission/how-to-apply/art-major.html"
+      ],
+      [
+        "Studios, photography show and local internships",
+        "https://cnu.edu/academics/cah/fine-art/beyond.html"
+      ],
+      [
+        "Museum Studies minor",
+        "https://cnu.edu/academics/programs/museum-studies.html"
+      ],
+      [
+        "Peer mentors and success coaching",
+        "https://cnu.edu/center-for-academic-success/"
+      ],
+      [
+        "2026–27 direct costs and supply estimates",
+        "https://cnu.edu/financial-aid/cost-of-attendance.html"
+      ],
+      [
+        "Residency exceptions and application deadline",
+        "https://cnu.edu/life/housing/residency-guarantee.html"
+      ]
+    ],
+    "question": "Do I have to send an art portfolio to apply to Christopher Newport University?",
+    "answer": "No. Christopher Newport encourages a portfolio from prospective fine arts majors and considers strong work for a limited number of scholarships. If you want that review, indicate studio art or art history in the Common Application and follow the SlideRoom link.",
+    "description": "Decide whether to send an art portfolio to Christopher Newport, plan for studio materials and visit the Torggler galleries in Newport News.",
+    "sections": {
+      "path": [
+        "Do I want to make prints or plan an exhibition?",
+        "Christopher Newport gives art majors access to printmaking and screenprinting studios as well as a digital arts lab. If arranging and interpreting work appeals to you, look at the Museum Studies minor. It covers curation, education and collections care and can complement a major outside the arts.",
+        [
+          2,
+          3
+        ]
+      ],
+      "admission": [
+        "Where do I upload my work?",
+        "Look in the left menu of the Common Application after selecting your intended field. The art department lists a $10 SlideRoom charge in addition to the $65 general application fee. Before paying, ask which media the reviewers accept and whether they want to see process photographs alongside finished pieces.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "How much should I allow for materials?",
+        "Christopher Newport’s 2026–27 undergraduate budget estimates $1,648 for books and supplies for a student living on campus. This allowance covers all classes. Ask for a sample first-year studio shopping list, price the materials you would buy yourself and compare the result with the amount left after textbooks. Find out whether students can borrow cameras or share equipment.",
+        [
+          5,
+          2
+        ]
+      ],
+      "daily": [
+        "Could I commute from a relative’s house?",
+        "Living with a relative roughly within 25 miles can be grounds for a residency exemption. The university lists June 1 for incoming first-year requests. Submit the form and documentation through the Housing Portal before signing a housing contract. Ask how the last evening studio session would fit your ride home.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "How could I meet other photographers?",
+        "Ask about the annual campus photography show and the art projects Kappa Pi takes into the community. If preparing prints for a show competes with your other deadlines, bring your calendar to a success coach. A peer mentor can also share how students organize work outside class.",
+        [
+          2,
+          4
+        ]
+      ],
+      "career": [
+        "Can I try gallery work before graduation?",
+        "The department describes local internships involving gallery preparation, photography and research. Decide which part of an exhibition you want to learn. Ask whether a placement would let you photograph objects, work on an installation or help research labels, and what you could document for a future portfolio.",
+        [
+          2,
+          3
+        ]
+      ],
+      "visit": [
+        "When should I visit the Torggler?",
+        "Public hours run Tuesday through Saturday from 10 a.m. to 5 p.m. and Sunday from noon to 5 p.m. Check exhibition dates separately. For the spring thesis show, the galleries page directs visitors to the first floor. Confirm the room for your date before heading upstairs to the student displays.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "234669": {
+    "name": "Bellevue College",
+    "route": "/colleges/washington/bellevue-college/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Radiation and Imaging Sciences credential requirements",
+        "https://www.bellevuecollege.edu/imaging/apply/"
+      ],
+      [
+        "Radiologic Technology AAS prerequisites",
+        "https://www.bellevuecollege.edu/ratec/aa/"
+      ],
+      [
+        "Summer 2027 AAS application checklist",
+        "https://www.bellevuecollege.edu/ratec/aa/apply/"
+      ],
+      [
+        "Clinical hours, rotations and campus schedule",
+        "https://www.bellevuecollege.edu/ratec/aa/faq/"
+      ],
+      [
+        "Financial aid and transfer school code",
+        "https://www.bellevuecollege.edu/admissions-aid/financial-aid/apply/"
+      ],
+      [
+        "Eastgate bus connections and ORCA help",
+        "https://www.bellevuecollege.edu/maps-directions/bus-orca-card/"
+      ],
+      [
+        "Academic Success Center Math Lab",
+        "https://www.bellevuecollege.edu/asc/math-lab/"
+      ],
+      [
+        "Program advising and clinical competencies",
+        "https://www.bellevuecollege.edu/ratec/advising/"
+      ]
+    ],
+    "question": "Can I keep the same weekday shifts throughout Bellevue College’s Radiologic Technology program?",
+    "answer": "That would be difficult. From fall through spring, first-year students spend Tuesdays and Thursdays at clinical sites and the other three weekdays on campus. Those days switch in year two. Between the two years, Bellevue schedules eleven weeks of full-time clinical work.",
+    "description": "Compare Bellevue’s imaging pathways, application costs, clinical rotations and weekday travel between the Eastgate area and hospital sites.",
+    "sections": {
+      "path": [
+        "Which imaging program should I start with?",
+        "If you have no imaging credential, Bellevue directs you to an associate program first. The Radiologic Technology AAS combines daytime classes with more than 1,800 hours of clinical education. Compare that workload with the schedule you can realistically keep before planning a later bachelor’s degree in Radiation and Imaging Sciences.",
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "admission": [
+        "Which application steps need extra time?",
+        "For summer 2027 entry, Bellevue lists February 15, 2027 as the online program application deadline. Save the completion certificate from the required virtual information session for your application. Check each prerequisite grade against the 2.7 minimum. If you are still finishing a course, confirm eligibility directly with the program before paying.",
+        [
+          2,
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "How much does it cost to apply to two programs?",
+        "Radiologic Technology charges a nonrefundable $40 program application fee. A second health program requires its own application and fee, so check its price separately. If you already filed FAFSA for another college, add Bellevue using code 003769. Ask financial aid how summer enrollment changes your funding calendar. Include trips to clinical sites when you estimate transportation expenses.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Can I rely on a single bus route?",
+        "Map a classroom day first, using the Eastgate Park & Ride or the stops near the campus garage. Then plan the clinical commute separately. Bellevue describes a primary site in year one, plus rotations at another site and Harborview Medical Center in year two. Take both schedules to the Transportation Desk in C105.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Where could I study between classes?",
+        "Bring an algebra or statistics assignment to the Academic Success Center and check which drop-in sessions cover your course. The Math Lab concentrates on the calculus track. Ask classmates to set up a regular study hour on a campus day so you can keep clinical days clear.",
+        [
+          1,
+          6
+        ]
+      ],
+      "career": [
+        "What does graduation qualify me to do?",
+        "Completing the program lets you apply for national certification testing. Ask your clinical advisor how required competencies are recorded and when you can review your progress. Bellevue cautions that some students may need additional work experience to meet the certification requirements.",
+        [
+          1,
+          7
+        ]
+      ],
+      "visit": [
+        "How could I test this schedule before committing?",
+        "Walk from the bus stop to the classroom building on a weekday. Then ask program staff when you would learn your clinical location and how early you could have to arrive. Check whether your employer can accommodate the eleven-week summer stretch of five eight-hour days.",
+        [
+          3,
+          5
+        ]
+      ]
+    }
+  },
+  "235316": {
+    "name": "Gonzaga University",
+    "route": "/colleges/washington/gonzaga-university/",
+    "checked": "2026-12-12",
+    "status": "complete",
+    "sources": [
+      [
+        "Senior Design teams and the public Design Expo",
+        "https://www.gonzaga.edu/school-of-engineering-applied-science/student-experiences/cede/about"
+      ],
+      [
+        "First-semester registration and academic interests",
+        "https://www.gonzaga.edu/academics/academic-resources/center-for-student-academic-success/academic-advising-assistance/new-students/freshman-registration/freshman-registration-faqs"
+      ],
+      [
+        "Manufacturing Technology Center, maker space and clubs",
+        "https://www.gonzaga.edu/school-of-engineering-applied-science/student-experiences"
+      ],
+      [
+        "Fall 2026 First-Year Design Challenge",
+        "https://www.gonzaga.edu/news-events/stories/fall-2026-first-year-design-challenge-showcases-creativity"
+      ],
+      [
+        "Engineering applications and laptop requirements",
+        "https://www.gonzaga.edu/school-of-engineering-applied-science/about/apply"
+      ],
+      [
+        "Gonzaga Access Pledge eligibility",
+        "https://www.gonzaga.edu/admission/tuition-scholarships-aid/financial-aid/types-of-aid/grants/gonzaga-access-pledge"
+      ],
+      [
+        "Housing requirement and exceptions",
+        "https://www.gonzaga.edu/student-life/housing-dining/help-center/residency-requirement"
+      ],
+      [
+        "First-year STEM residential community",
+        "https://www.gonzaga.edu/student-life/housing-dining/living-learning-communities/1st-year-llcs/stem"
+      ]
+    ],
+    "question": "Can I try an engineering design project at Gonzaga before senior year?",
+    "answer": "Yes. Gonzaga’s Manufacturing Technology Center welcomes students working on class, club or portfolio projects. In fall 2026, first-year students also had the option to design a sensor solution, build a spring-powered car or test a model bridge in a design challenge.",
+    "description": "Explore Gonzaga engineering in Spokane, from first-semester course choices and the STEM residence community to project teams and Design Expo visits.",
+    "sections": {
+      "path": [
+        "What kind of engineering work might I like?",
+        "Consider what you would want to do after a model bridge fails a test. You might redo the structural analysis, redesign the printed parts or work on a way to measure the failure. Ask the engineering school which introductory classes let you try each role before selecting a specialty. Compare the workshop support available for each of those first projects.",
+        [
+          3,
+          2
+        ]
+      ],
+      "admission": [
+        "What if I am undecided when I apply?",
+        "Use the Common Application route linked by the School of Engineering and Applied Science. After admission, take care with the Academic Interest Survey. Advisors use it to build your first schedule, and engineering requires specific first-semester courses. Talk to advising about keeping that option open while you compare majors.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Could the Gonzaga Access Pledge cover my equipment?",
+        "The pledge combines grants and scholarships to cover tuition for qualifying first-year students with a permanent Washington address and high financial need. File FAFSA, or WASFA for undocumented Washington residents. Ask separately about technology expenses. Check the engineering school’s laptop requirements against any computer you already own before pricing a replacement.",
+        [
+          5,
+          4
+        ]
+      ],
+      "daily": [
+        "Should I budget for housing if I live near Spokane?",
+        "Gonzaga generally requires first- and second-year students under 21 to live in university housing. The four semesters exclude summer. If you plan to commute from home, ask Housing to review your circumstances and wait for a decision before building your budget around an exemption.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Where could I find people to build with?",
+        "The first-year STEM residential community offers research workshops, study groups and connections with faculty and peer mentors. If you prefer meeting through a project, check the engineering clubs. Ask whether a newcomer can join a team midway through a build and who introduces new members to the equipment.",
+        [
+          7,
+          2
+        ]
+      ],
+      "career": [
+        "How much say would I have in my senior project?",
+        "Seniors vote for preferred projects, then a committee assigns teams of two to five. Faculty advisors and volunteer industry mentors provide feedback. Keep a record of how your team responded to a sponsor’s request. Ask what you can share publicly before adding project documents to your portfolio.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What can I see at the Design Expo?",
+        "The public can see posters and any prototypes. Some projects deliver software or analysis documents, so ask a team to explain what the sponsor actually received. Find out which decision changed between the fall presentation and the final handoff and what evidence led to that change.",
+        [
+          0
+        ]
+      ]
+    }
+  }
+}
