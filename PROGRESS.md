@@ -1,3 +1,11 @@
+## December 13, 2026 · Release of PR 3 and recurring publication
+
+[PR 3](https://github.com/Elite-Media-Group/schoolsinmycity1/pull/3) merged at [a04640c](https://github.com/Elite-Media-Group/schoolsinmycity1/commit/a04640c7ba502d559de0d457d10907c69641bd8b). The repository moved to Elite-Media-Group/schoolsinmycity1 (ID 1284243957). This release policy supersedes earlier draft-only instructions for validated Schools In My City batches.
+
+- The 48 guides below were committed in a74c906 and b11e684. The release includes 1,210 full college guides and 77 additional school answers on 44 K–12 directory pages. No new writing is counted for this workflow update. The queue and holds below still apply.
+- The [nationwide build](https://github.com/Elite-Media-Group/schoolsinmycity1/actions/runs/49128190936), [School Commons mobile check](https://github.com/Elite-Media-Group/schoolsinmycity1/actions/runs/49128190944) and Netlify preview passed for b11e684. Coverage 16682446344 and audit 16681534384 show 321,448 reachable pages, 4,564 indexable pages, 4,564 sitemap destinations and zero automated findings. The merge preserved the production Google tag and IndexNow integration. Verify production and indexing separately.
+- Start each batch from current main on a fresh editorial/college-first-* branch, with one active PR. Check the final head, nationwide coverage and crawl, mobile run and Netlify preview before merging the verified batch. Hold failures and check pending runs at the next invocation. Confirm production independently, record live evidence in the next checkpoint and distinguish IndexNow submission from confirmed indexing.
+
 ## 1,210 full college guides · December 13, 2026
 
 [Draft PR 3](https://github.com/elitemediagroup1/schoolsinmycity1/pull/3) · [early checkpoint a74c906](https://github.com/elitemediagroup1/schoolsinmycity1/commit/a74c906fc9e3df7eec680b40317276447b3cea68) · [44-guide continuation](scripts/editions/college-profiles-local/2026-12-13-georgia-hawaii-idaho-illinois-continuation.json)

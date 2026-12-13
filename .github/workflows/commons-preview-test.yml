@@ -3,6 +3,17 @@ on:
   pull_request:
     paths:
       - '.github/workflows/commons-preview-test.yml'
+      - 'content/*-local.json'
+      - 'content/*-status-review.json'
+      - 'content/college-inventory-hd2024.json'
+      - 'content/city-college-topics.json'
+      - 'scripts/editions/**/*.json'
+      - 'scripts/editorial_registry.py'
+      - 'scripts/colleges.py'
+      - 'scripts/k12*.py'
+      - 'scripts/render*'
+      - 'assets/college-*.css'
+      - 'assets/college-*.js'
       - 'scripts/school_commons.py'
       - 'scripts/test_school_commons_mobile.py'
       - 'content/school-commons.json'

@@ -16,6 +16,11 @@ on:
       - 'content/*-status-review.json'
       - 'assets/commons/**'
       - 'content/*-local.json'
+      - 'scripts/editions/**/*.json'
+      - 'scripts/editorial_registry.py'
+      - 'assets/college-*.css'
+      - 'assets/college-*.js'
+      - 'assets/styles.css'
       - 'content/city-college-topics.json'
       - 'content/college-inventory-hd2024.json'
 
