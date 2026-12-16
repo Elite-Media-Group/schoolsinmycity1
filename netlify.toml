@@ -7,3 +7,6 @@
 
 [[plugins]]
   package = "./scripts/indexnow-plugin"
+
+[[plugins]]
+  package = "./netlify/plugins/emg-ga4-coverage"
