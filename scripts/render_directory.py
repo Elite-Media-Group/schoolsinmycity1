@@ -473,6 +473,22 @@ def local_page(writer, city, schools, colleges, state_label, editorial, nearby_s
                   section('Choose the support you need',category_links), related], crumbs, False)
     for slug,(name,guide) in CATEGORIES.items():
         local_answer = support_copy(slug, city, current_schools, current_colleges, nearby_schools)
+        if slug == 'after-school-enrichment' and route == '/states/florida/cities/sarasota/':
+            source = 'https://www.sarasotacountyschools.net/o/emmaebooker/page/after-school-care/'
+            answer = ('Comparing after-school care in Sarasota? Check which options serve your child’s campus, '
+                      'whether you need an application and who handles pickup or transportation.')
+            example = ('<p>Emma E. Booker Elementary lists an on-campus program called Booker Boost. Its school page '
+                       'says an application is required and lists separate Boys &amp; Girls Club options off campus. '
+                       'Confirm current availability and how your child would get to the program before making arrangements.</p>'
+                       '<p>' + link(source, 'Emma E. Booker Elementary after-school options') + '</p>')
+            writer.write(route+'services/'+slug+'/', 'After-School Care in Sarasota, FL: Applications and Pickup',
+                         answer, [section('Start with your child’s school', example),
+                                  section('What to confirm before applying',
+                                          '<p>Ask which grades can attend, what happens on early-release days, when pickup ends '
+                                          'and whether the school or provider handles transportation.</p>'),
+                                  section('Find your school', links([(route+'k12/', 'Find a Sarasota school')]))],
+                         [*crumbs,(route+'services/','Student services in '+city['name'])],True)
+            continue
         writer.write(route+'services/'+slug+'/', name+' in '+label, local_answer,
                      [section('Before you call', '<p>' + escape(guide) + '</p>'),
                       section('Where to start',links([(route+'k12/','Find a school in '+city['name']),('/services/'+slug+'/',name+' guide')])),related],
