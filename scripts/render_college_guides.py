@@ -138,7 +138,8 @@ def render_guide(output, row, profile, original, *, namesake=False):
     # Qualify metadata only, preserving the authored heading and canonical.
     if namesake:
         name += ' in ' + esc(row['city'] + ', ' + row['stateCode'])
-    title = name + ' | Admissions, costs and campus life | Schools In My City'
+    topic = 'Fisheries degrees and campus visits' if uid == '102614' else 'Admissions, costs and campus life'
+    title = name + ' | ' + topic + ' | Schools In My City'
     description = esc(profile['description'])
     output = re.sub(r'<title>.*?</title>', lambda _: '<title>'+title+'</title>', output, count=1)
     for field, value in [('name="description"', description), ('property="og:description"', description),
