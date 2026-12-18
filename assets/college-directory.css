@@ -82,9 +82,17 @@
 #ipeds-institutions h3 { font-size: 1.3rem; line-height: 1.2; color: var(--deep); margin: .8rem 0 .45rem; }
 #ipeds-institutions .campus-type { color: #524768; margin-bottom: 1rem; }
 #ipeds-institutions .campus-action { color: var(--purple); font-weight: 850; margin-top: auto; }
-@media (max-width: 720px) {
-  #ipeds-institutions .campus-filters { grid-template-columns: minmax(0,1fr); gap: .65rem; padding: 1rem; }
-  .state-directory .college-hero-grid { gap: 1.25rem; }
+@media (max-width: 860px) {
+  #ipeds-institutions .campus-filters:not([hidden]) { grid-template-columns: minmax(0,1fr); gap: .65rem; padding: 1rem; }
+  .state-directory .college-hero-grid { grid-template-columns: minmax(0,1fr); gap: 1.25rem; }
   .state-directory .college-hero-copy h1 { font-size: clamp(2rem, 10vw, 3rem); }
   .state-directory .actions > a { width: 100%; }
 }
+
+#ipeds-institutions .campus-filters :is(input,select,button),
+#ipeds-institutions li a, .state-directory .actions > a {
+  box-sizing: border-box;
+  min-width: 0;
+  max-width: 100%;
+}
+#ipeds-institutions .campus-filters > * { min-width: 0; }
