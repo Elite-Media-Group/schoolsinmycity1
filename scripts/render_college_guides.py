@@ -17,6 +17,12 @@ TOPICS = {
     'visit': ('compare', 'Questions for a visit'),
 }
 REGISTRY = 'content/college-profiles-local.json'
+RELATED_VISITS = {
+    '102614': (
+        'https://familiesinmycity.com/places/alaska/fairbanks/university-of-alaska-museum-of-the-north/',
+        'Museum of the North family visit guide',
+    ),
+}
 
 
 def load_profiles(root, records, output=None):
@@ -76,8 +82,13 @@ def guide_html(uid, p):
         links.append(f'<a href="#{anchor}">{label}</a>')
         sources = [p['sources'][i] for i in refs]
         citations = ' · '.join(f'<a href="{esc(url)}">{esc(name)}</a>' for name, url in sources)
+        related = ''
+        if key == 'visit' and uid in RELATED_VISITS:
+            url, link_text = RELATED_VISITS[uid]
+            related = (f'<p>Visiting UAF with family? See the <a href="{esc(url)}">{esc(link_text)}</a>'
+                       ' from our sister site Families In My City for a stop on campus.</p>')
         sections.append(f'<article class="card" id="{anchor}"><span class="pill">{label}</span>'
-                        f'<h3>{esc(title)}</h3><p>{esc(body)}</p><p class="guide-links">{citations}</p></article>')
+                        f'<h3>{esc(title)}</h3><p>{esc(body)}</p>{related}<p class="guide-links">{citations}</p></article>')
     checked = date.fromisoformat(p['checked'])
     intro = ('<h2>Plan your college visit</h2>' if p.get('template_sha256') else
              f'<h2>{esc(p["question"])}</h2><p>{esc(p["answer"])}</p>')
