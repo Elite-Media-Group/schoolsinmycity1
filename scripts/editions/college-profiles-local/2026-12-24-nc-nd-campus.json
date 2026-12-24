@@ -1,0 +1,1049 @@
+{
+  "198756": {
+    "name": "Johnson C Smith University",
+    "route": "/colleges/north-carolina/johnson-c-smith-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore criminology at Johnson C. Smith University in Charlotte, from community surveys to mock trials. Plan a Gold Line visit and check admissions and aid.",
+    "question": "What would I actually do in a criminology class at Johnson C. Smith?",
+    "answer": "You might prepare for an arraignment, examine a simulated crime scene or test a survey in Charlotte. The major gives you a way to try courtroom work and community research before choosing which one to pursue.",
+    "sources": [
+      [
+        "Criminology at JCSU",
+        "https://www.jcsu.edu/academics/undergraduate-program/criminology"
+      ],
+      [
+        "First-time freshman application",
+        "https://www.jcsu.edu/admissions/freshman-admissions"
+      ],
+      [
+        "University costs and fees",
+        "https://www.jcsu.edu/admissions/tuition-and-financial-aid/university-costs-and-fees"
+      ],
+      [
+        "Financial aid options",
+        "https://www.jcsu.edu/admissions/tuition-and-financial-aid/financial-aid-options"
+      ],
+      [
+        "Visiting JCSU by streetcar",
+        "https://www.jcsu.edu/who-we-are/visit-jcsu"
+      ],
+      [
+        "Johnson C. Smith University student accommodations",
+        "https://www.jcsu.edu/life-jcsu/jcsu-disability-services/student-accommodations"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "From a neighborhood question to a dataset",
+        "In research methods, students help design and validate a survey, conduct it in the Charlotte-Mecklenburg community and analyze the responses. Ask to see an example of a question the class revised after testing it. That small change can show how much judgment goes into interpreting the findings.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "What your counselor needs to send",
+        "JCSU lists an application fee and an official high school transcript for first-time freshmen. ACT and SAT scores are optional. While deciding whether to report yours, request the transcript and check that admissions has matched it to your application.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Put outside awards on the same worksheet",
+        "Open the fee schedule linked from University Costs and Fees and use the term you plan to enter. List JCSU funding and outside scholarships separately. If a community organization pays after classes start, ask which charges you’ll need to cover before that check arrives.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the Gold Line on a class day",
+        "Charlotte’s Gold Line connects JCSU with the east side of the city. If you expect to commute by streetcar, time the walk from the stop to your first classroom as well as the ride. Repeat the trip when an evening activity would end.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan for more than a written exam",
+        "A mock trial and a neighborhood survey put students in different settings. When you meet with Disability Services, describe the role you expect to play in each. Bring the accommodation request form and ask how to coordinate arrangements for an exercise away from your usual classroom.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Meet people on both sides of a case",
+        "JCSU’s Criminal Justice Association offers professional mentoring. The department also describes Lunch and Learn conversations with judges, attorneys and law enforcement professionals. Take one question about evidence to people in different roles and compare what each needs to document.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "A question for the Charlotte tour",
+        "Request a look at where students run a mock investigation. Ask a faculty member how the class goes from collecting evidence to presenting a case and which parts each student gets to practice. A sample assignment can make that division of work clear.",
+        [
+          0,
+          4
+        ]
+      ]
+    }
+  },
+  "199032": {
+    "name": "Montreat College",
+    "route": "/colleges/north-carolina/montreat-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare outdoor recreation paths at Montreat College, plan for field days near Pisgah National Forest and weigh first-year costs and visit options.",
+    "question": "Which Montreat outdoor program fits someone who wants to teach on a trail?",
+    "answer": "Start with Environmental Education and Interpretation if you want to help visitors understand the landscape. Compare it with Outdoor Leadership and Adventure Education if you would prefer to guide a group through a physical challenge.",
+    "sources": [
+      [
+        "Outdoor Recreation Studies concentrations and fieldwork",
+        "https://www.montreat.edu/on-campus/outdoor-recreation-studies/"
+      ],
+      [
+        "Montreat first-year application",
+        "https://www.montreat.edu/on-campus/first-year/"
+      ],
+      [
+        "On-campus tuition and aid",
+        "https://www.montreat.edu/on-campus/tuition-aid/"
+      ],
+      [
+        "Campus visits and Discovery Day",
+        "https://www.montreat.edu/on-campus/visit/"
+      ],
+      [
+        "Montreat College disability services",
+        "https://www.montreat.edu/thrive/disability-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Two ways to teach outdoors",
+        "Imagine taking a group into the woods near Montreat. Would you rather design a lesson about the forest or teach the group how to navigate a difficult section together? Ask faculty for a sample teaching assignment from each concentration and compare how instructors evaluate it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Make room for the first field course",
+        "Montreat takes a high school transcript with its free application and requires the final official copy before enrollment. If offered conditional admission, plan around the first semester’s 14-credit limit and two required courses. Ask where an introductory outdoor course fits in that schedule.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the equipment before buying it",
+        "The on-campus budget breaks out room, board, tax on meals and a general student fee. Take that list to Student Financial Services along with your scholarship offer. Have the outdoor department mark which items on a field packing list students can borrow before you buy boots or technical gear.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "How long is a field day?",
+        "Pisgah National Forest is next to Montreat, and the program also uses a climbing tower and high ropes course. Ask for a recent weekly schedule showing where the class met and when it returned. Leave time for the trip back before committing to a regular work shift.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access before a wilderness activity",
+        "Use the Discovery Wilderness Program as a concrete example when talking with Disability Services. Describe the terrain, group activities and overnight arrangements you need to understand. Returning students have a separate request process and meet with the coordinator to get updated faculty letters.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Check the steps toward a ranger position",
+        "Conservation Law Enforcement combines environmental interpretation with criminal justice. Montreat says prior Basic Law Enforcement Training can cover some concentration requirements. Bring your training record to an adviser and compare the remaining courses with the hiring criteria of a specific park agency.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick a visit that includes teaching",
+        "Discovery Day offers a class, lunch and time with departments. If seeing the Team and Leadership Center matters more, request a tailored visit and confirm what will be open. Ask a student leader to explain how the group prepares for a first climb.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "199209": {
+    "name": "North Carolina Wesleyan University",
+    "route": "/colleges/north-carolina/north-carolina-wesleyan-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Check the second admission step for Exercise Science at North Carolina Wesleyan in Rocky Mount, plan prerequisite courses and make a weekday visit count.",
+    "question": "When do I know I have a place in Exercise Science at North Carolina Wesleyan?",
+    "answer": "Declaring the major early lets you plan the right classes. A later review determines admission to the program. At Rocky Mount, bring a transcript to the director and identify the last course you need for that review.",
+    "sources": [
+      [
+        "Exercise Science BS requirements (PDF)",
+        "https://ncwu.edu/wp-content/uploads/2025/11/Exercise-Science-BS-Academic-One-Pager_Oct2025_DIGITAL.pdf"
+      ],
+      [
+        "First-year and early college applicants",
+        "https://ncwu.edu/admissions/apply-for-admission/freshman/"
+      ],
+      [
+        "Financial aid and net price",
+        "https://ncwu.edu/admissions/apply-for-admission/financial-assistance/"
+      ],
+      [
+        "Bishop Weekdays and Saturday visits",
+        "https://ncwu.edu/admissions/schedule-a-visit/"
+      ],
+      [
+        "North Carolina Wesleyan orientation guidance",
+        "https://ncwu.edu/admissions/orientation/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from the program review",
+        "The Exercise Science department lists 56 semester hours, a cumulative college GPA of at least 2.5 and minimum grades in eight courses. Mark BIO 231 and 232 on your plan alongside the six EXS courses. Have the director check the sequence before you register for electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Put dual enrollment on two checklists",
+        "An early college transcript can affect your progress toward the major even when you apply as a freshman. Confirm your applicant category with admissions. Then ask the program director which college courses satisfy named prerequisites and which count only toward the total hours.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Read the tour scholarship conditions",
+        "Wesleyan advertises a campus tour scholarship for new traditional students who visit and submit a deposit for the upcoming academic year. Before including it in your budget, confirm that your visit qualifies and ask how the award would change the grant estimate in the net price calculator.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Try a weekday in Rocky Mount",
+        "Use a Bishop Weekday to sit in on a class. If you can stay for lunch, walk from the classroom to the cafeteria and back to the next building on your proposed timetable. Check how much time remains to change clothes before an activity session.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Bring a practical task to the access meeting",
+        "Students learn to assess physical fitness and lead exercise for individuals and groups. Describe a particular assessment to Counseling and Accessibility Services and ask how a timed demonstration would work. Take current supporting records along with any school plan you already have.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Compare coaching with graduate study",
+        "Ask an instructor to show how students adapt an exercise session for participants with different levels of experience. If you enjoy the testing more than leading the session, compare the preparation for a fitness credential with the science prerequisites of a graduate program you’re considering.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "What happens if a course slips?",
+        "Request a conversation with the program director when booking your tour. Bring a copy of the degree sheet and circle a required class. If you had to repeat it, when would you be eligible for the next review, and what could you take in the meantime?",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "199306": {
+    "name": "Pfeiffer University",
+    "route": "/colleges/north-carolina/pfeiffer-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan a biology degree at Pfeiffer’s Misenheimer campus. Compare three concentrations, check science scholarship steps and prepare for a lab visit.",
+    "question": "Can I explore forensics and medical school through the same biology major at Pfeiffer?",
+    "answer": "Pfeiffer offers a biology BS in Misenheimer with general biology, biomedical sciences and forensic science concentrations. Start by comparing the lab courses in each with the requirements of a job or professional school you have in mind.",
+    "sources": [
+      [
+        "Misenheimer biology BS",
+        "https://www.pfeiffer.edu/program/biology/"
+      ],
+      [
+        "Undergraduate application steps",
+        "https://www.pfeiffer.edu/admissions/undergraduate-admissions/"
+      ],
+      [
+        "Academic and Milton Rose scholarships",
+        "https://www.pfeiffer.edu/admissions/scholarships/"
+      ],
+      [
+        "Wick Sharp Student Success Center",
+        "https://www.pfeiffer.edu/academics/academic-centers/student-success-center/"
+      ],
+      [
+        "Pfeiffer visits and campus map",
+        "https://www.pfeiffer.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find the first course where the tracks differ",
+        "Pfeiffer describes a science sequence that includes microbiology, organic chemistry, physics and cell and molecular biology. Ask for the general and forensic plans side by side. Mark the first semester when choosing one would delay a required course in the other.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply through undergraduate admissions",
+        "The biology department directs prospective majors to Pfeiffer’s undergraduate application. Ask your high school counselor to send the official transcript. When your admissions counselor gets in touch, bring a list of completed science classes and ask who can review your preparation for the first lab.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Watch for the science award in your portal",
+        "Pfeiffer reviews completed freshman applications for an academic award using unweighted high school GPA. The Milton Rose Science Fellows scholarship has its own application for qualifying science majors with a GPA of at least 3.5. Check your portal and ask which renewal terms apply to each award.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan around Misenheimer lab hours",
+        "Use the campus map to plan a trip to Misenheimer on a day when a biology lab meets. Check the time students actually finish cleanup and return equipment. If you drive to a shift after class, use that departure time to test the commute.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Get help with a lab report",
+        "The Wick Sharp Student Success Center offers free tutoring and writing support on the Misenheimer campus. Bring the rubric and a draft of your results section. Ask a tutor where a reader might confuse what you observed with your explanation of why it happened.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Choose the next experience for a reason",
+        "Pfeiffer lists both science writing and further study in medicine among possible directions. A writing sample and an entrance exam call for different preparation. Compare a chance to explain a research finding to the public with the center’s MCAT preparation resources.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Ask to follow one experiment",
+        "When booking a campus visit, request time with a biology instructor. Pick a recent experiment and ask what students did themselves, from setting up the apparatus to interpreting a questionable result. Find out when undergraduates can first use that equipment independently.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "199865": {
+    "name": "Warren Wilson College",
+    "route": "/colleges/north-carolina/warren-wilson-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "See how sustainable agriculture classes, crew shifts and research fit together at Warren Wilson College in Swannanoa. Plan a visit and compare aid.",
+    "question": "Does studying agriculture at Warren Wilson mean I’ll work on the farm crew?",
+    "answer": "The working farm is one place you can study agriculture, but a major and a crew assignment answer different questions. Ask which farm experiences are part of a course and which depend on your work assignment.",
+    "sources": [
+      [
+        "Sustainable Agriculture and Food Studies",
+        "https://www.warren-wilson.edu/programs/sustainable-agriculture/"
+      ],
+      [
+        "Warren Wilson’s working farm",
+        "https://www.warren-wilson.edu/farm/"
+      ],
+      [
+        "First-year admission materials",
+        "https://www.warren-wilson.edu/admission/first-year-students/"
+      ],
+      [
+        "Tuition and need-based grants",
+        "https://www.warren-wilson.edu/admission/tuition-and-aid/"
+      ],
+      [
+        "Swannanoa campus visits",
+        "https://www.warren-wilson.edu/admission/visit/"
+      ],
+      [
+        "Warren Wilson College work program supervision",
+        "https://www.warren-wilson.edu/academics/neuroinclusion/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a meal across campus",
+        "The Sustainable Agriculture and Food Studies major connects agricultural ecology with the politics of food. The college lists its farm, cafeteria and compost operation as learning sites. Pick one ingredient and ask how a class might trace its path from production to the dining room and back to the soil.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What to put in a recommendation",
+        "First-year applicants submit an official high school transcript or GED certificate. Warren Wilson encourages a recommendation and makes the interview optional. If a teacher saw you troubleshoot an experiment with classmates, ask them to describe the decision you helped the group make.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate the work schedule from the aid offer",
+        "Use the net price calculator and file the FAFSA for consideration for Warren Wilson’s own need-based grants. Then ask the Financial Aid Office to show how the work program appears on your statement. Check that you haven’t counted the same credit twice when budgeting for the semester.",
+        [
+          3,
+          5
+        ]
+      ],
+      "daily": [
+        "Build a week around crew hours",
+        "Students spend at least ten hours a week on a crew. For a livestock shift, ask where to report and how much time to allow afterward to clean up and get to class. Try that schedule alongside a long afternoon lab and a regular study block.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Use the supervisor meeting to choose a skill",
+        "Crew supervisors hold formal evaluations each semester. Keep a short log of a task you learned, an error you corrected and something you can now teach a new teammate. Bring it to the evaluation and set a goal you can demonstrate by the next meeting.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Turn a farm observation into a study",
+        "The major includes an internship and original research. Students have studied long-term effects of no-till agriculture on the college farm. Ask how a student joins an existing project, decides which measurements to collect and hands over records when the growing season extends past finals.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan two hours in Swannanoa",
+        "The weekday visit includes a student-led walk and offers a class visit and optional interview. Mention your interest in agriculture on the booking form. Confirm any farm access in advance so you know whether you’ll see a working area or need a separate appointment.",
+        [
+          4,
+          1
+        ]
+      ]
+    }
+  },
+  "200156": {
+    "name": "University of Jamestown",
+    "route": "/colleges/north-dakota/university-of-jamestown/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare University of Jamestown nursing entry routes, simulation labs and senior clinical placements. Plan a Jamestown visit and a budget for travel.",
+    "question": "How much of Jamestown’s nursing program takes place away from campus?",
+    "answer": "Plan for a mix of simulation work on campus and clinical assignments that can take you outside Jamestown. The senior practicum alone pairs you with a registered nurse for 168 hours. Ask how locations and shifts are assigned before making a transportation plan.",
+    "sources": [
+      [
+        "University of Jamestown undergraduate nursing",
+        "https://www.uj.edu/academics/programs/nursing-bachelors/"
+      ],
+      [
+        "Jamestown application options",
+        "https://www.uj.edu/admission-aid/apply/"
+      ],
+      [
+        "UJ aid and work-study",
+        "https://www.uj.edu/admission-aid/financial-aid-scholarships/"
+      ],
+      [
+        "Weekday, weekend and virtual visits",
+        "https://visit.uj.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Practice making decisions in the lab",
+        "The nursing program uses adult and pediatric simulators as well as a birthing simulator with a newborn. Ask an instructor to describe a scenario involving several patients. How do students decide who needs attention first, and how does the instructor review that decision afterward?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the application that fits your starting point",
+        "Prospective campus students can start with UJ’s free in-person undergraduate application. The department describes direct entry for new students and a second route for those already at Jamestown. If you’re transferring, ask for a written assessment of where your previous coursework puts you in that sequence.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for the weeks you’re off site",
+        "Jamestown lists part-time employment through work-study alongside scholarships and grants. Sketch one week of a possible senior practicum. How many paid hours would still fit around those shifts? Compare travel and parking expenses with the income you can reasonably earn that month.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Check the trip to Fargo",
+        "The department lists pediatric experience in Fargo among its clinical examples. Request recent reporting times and ask how students without a car reached their assigned sites. Find out how much advance notice you would have to arrange a ride if your clinical location changed.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Coordinate activities with a nursing adviser",
+        "UJ assigns a nursing faculty adviser from the start. Bring practice times or rehearsal dates to that first meeting. If you want a shorter commitment, ask the Nursing Student Association about helping at a blood drive or one of its community events.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Pick a skill to develop with a preceptor",
+        "During the senior capstone you work individually with an RN. Ask how much say students have in the practice setting. Think about a skill such as handing over care at a shift change and ask how your preceptor would document progress over several weeks.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose a tour around lab availability",
+        "Jamestown lists weekday, weekend and virtual appointments. Before picking a date, request a time when the simulation space is available to visitors. Ask to compare the room setup with a recent clinical assignment and find out what changes when students move into a hospital.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "200226": {
+    "name": "Mayville State University",
+    "route": "/colleges/north-dakota/mayville-state-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan Mayville State’s distance elementary education degree around live classes, field placements and transfer credit. Compare full-time and part-time costs.",
+    "question": "Can I keep my daytime job while studying elementary education through Mayville State?",
+    "answer": "Check the live meeting times and classroom placements before you decide. Mayville offers evening and online coursework, but some classes meet together by video and the cohort follows a set sequence. A placement may be harder to schedule around work than a lecture.",
+    "sources": [
+      [
+        "Distance elementary education B.S.Ed.",
+        "https://www.mayvillestate.edu/msu-online/programs/bsed-elementary-education/"
+      ],
+      [
+        "Online and distance admissions",
+        "https://www.mayvillestate.edu/msu-online/distance-online-admissions/"
+      ],
+      [
+        "Mayville undergraduate tuition bands",
+        "https://www.mayvillestate.edu/paying-school/tuition-fees/"
+      ],
+      [
+        "Mayville campus and virtual visits",
+        "https://www.mayvillestate.edu/future-students/visit-us/"
+      ],
+      [
+        "Mayville State University teacher education",
+        "https://www.mayvillestate.edu/academics/teacher-education/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a focus before filling electives",
+        "Mayville lists reading, special education and early childhood as specialization options. Compare their required courses with an online minor that interests you. If you already hold a bachelor’s degree, ask how the minor exemption changes your remaining hours and when you can join the next group.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use two rounds of transcript review",
+        "Ask the program adviser for an unofficial review to see where earlier courses fit in the rotation. For degree admission, follow the freshman or transfer instructions and arrange official transcripts. Highlight any credit that counts toward graduation but leaves a prerequisite unfinished.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare two complete semesters",
+        "Mayville bands undergraduate tuition and fees from 12 through 18 credits. Price one part-time plan and one within the band using your residency category. Before adding a course to reach full time, check that it advances your cohort plan and leaves time for fieldwork.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Put live meetings on the household calendar",
+        "Some distance classes require everyone to join by video at the same time. Put those meetings in your own time zone and add travel to a possible placement school. Check with the program before assuming a missed live session can be made up independently.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Get the placement process in writing",
+        "The program describes two field experiences and student teaching. Ask the education office who approaches a host school, who observes your teaching and how you’ll get feedback. A working paraprofessional should also check whether any activities at their current school can qualify.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Check the state where you intend to teach",
+        "Mayville directs prospective teachers outside North Dakota to discuss state requirements with the education division. Give the adviser your intended teaching location and grade range. Ask separately about enrolling from that state, completing placements there and meeting its credential requirements.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Bring a scheduling problem to Mayville",
+        "Request a faculty appointment when arranging a visit with an enrollment specialist and student ambassador. Show the instructor one term when work could interfere. Ask when the missed course runs again and how far that change would push back student teaching.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "200305": {
+    "name": "North Dakota State College of Science",
+    "route": "/colleges/north-dakota/north-dakota-state-college-of-science/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Map the Case IH diesel degree at NDSCS in Wahpeton. Compare dealership sponsorships, internship moves, tool expenses and campus labs before applying.",
+    "question": "How often would I move between Wahpeton and a Case IH dealer?",
+    "answer": "The NDSCS catalog divides the program into nine terms of about eight weeks each. Terms four and six are spent at the sponsoring dealership, with a return to Wahpeton between them. That middle stretch matters if the shop is far from campus.",
+    "sources": [
+      [
+        "North Dakota State College of Science Case IH diesel technology catalog",
+        "https://catalog.ndscs.edu/diesel-technology/associate-in-applied-science/diesel-technology-case-ih"
+      ],
+      [
+        "NDSCS application and transcripts",
+        "https://ndscs.edu/admissions-aid/apply-to-ndscs/"
+      ],
+      [
+        "Employer sponsorship agreements",
+        "https://ndscs.edu/student-support/academic-career-advising/academic-advising/sponsorships/"
+      ],
+      [
+        "NDSCS financial aid",
+        "https://ndscs.edu/admissions-aid/paying-for-college/financial-aid/"
+      ],
+      [
+        "Wahpeton and Fargo visit options",
+        "https://ndscs.edu/admissions-aid/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look past the engine rebuild",
+        "The Case IH associate degree includes electrical diagnostics, hydraulic systems and Advanced Farming Systems alongside engine work. Pick a fault that could have either a hydraulic or electrical cause and ask how students decide what to test first on a machine in the lab.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start the sponsor search during admission",
+        "NDSCS accepts an in-progress high school transcript for an initial decision and needs the final record after graduation. The Case IH program also requires a sponsoring dealership. Ask the diesel department what evidence of sponsorship it needs and when the dealer should submit it.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Read the tool agreement line by line",
+        "NDSCS lists tool purchases and tuition reimbursement among possible sponsorship terms. Find out who owns the tools, when reimbursement arrives and what happens if you change employers. Bring the agreement to financial aid when you discuss your annual FAFSA and remaining expenses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan for two separate shop stays",
+        "Mark the end of term three and the start of term seven on a calendar. Between them you’ll go to the dealer, come back to college and return to the dealer. Compare the cost of keeping your Wahpeton room with arranging temporary housing near the shop.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Know who can resolve a mismatch",
+        "NDSCS has a sponsorship contact for students. Save a copy of the employer agreement and ask whom to call if the work schedule conflicts with a required return to campus. Have the dealer and the college confirm the same start and end dates.",
+        [
+          2,
+          1
+        ]
+      ],
+      "career": [
+        "Document a repair from start to finish",
+        "The curriculum pairs shop service management with two internships. Ask whether you can keep an anonymized record of a diagnostic job showing the symptom, tests, repair and result. Have a supervisor review how clearly you explained the work to someone outside the shop.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Choose Wahpeton on the booking page",
+        "NDSCS offers visits in both Fargo and Wahpeton. Select Wahpeton for the face-to-face Case IH program and request a department meeting. Ask to see which machines students train on before the first placement and what changes after they return from the dealership.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "200314": {
+    "name": "Dakota College at Bottineau",
+    "route": "/colleges/north-dakota/dakota-college-at-bottineau/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore photography at Dakota College at Bottineau. Plan a studio visit, price equipment and see how editing and client work fit into the program.",
+    "question": "What would it cost to finish a portrait assignment at Dakota College at Bottineau?",
+    "answer": "Price the whole job, from lighting the subject to delivering the print. DCB teaches studio technique, digital editing and packaging. Ask which steps use college equipment and which expenses fall to you before committing to a camera or software subscription.",
+    "sources": [
+      [
+        "Dakota College at Bottineau photography program",
+        "https://www.dakotacollege.edu/academics/programs/photography"
+      ],
+      [
+        "Applying to Dakota College",
+        "https://www.dakotacollege.edu/admissions-financial-aid/how-apply"
+      ],
+      [
+        "DCB costs and course fees",
+        "https://www.dakotacollege.edu/admissions-financial-aid/cost-attendance"
+      ],
+      [
+        "Booking a Bottineau visit",
+        "https://www.dakotacollege.edu/explore-dcb/visit-campus"
+      ],
+      [
+        "Photography studio tour",
+        "https://www.dakotacollege.edu/explore-dcb/campus-map/photography-studio-tour"
+      ],
+      [
+        "Academic Center for Excellence",
+        "https://www.dakotacollege.edu/student-life/academic-center-excellence"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow one portrait through editing",
+        "The program covers DSLR cameras, studio lighting and editing in Lightroom, Bridge and Photoshop. Ask for a sample assignment that starts with several exposures. How do students choose a frame, correct it for printing and decide whether it belongs in a professional portfolio?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your credits to studio time",
+        "DCB asks transfer applicants for official records from each previous institution. Send the transcripts, then bring course descriptions to the photography adviser. Ask whether a prior digital art class meets an editing requirement and which studio courses you should still take in Bottineau.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate tuition from production expenses",
+        "DCB describes a tuition band for 12 to 18 credits and an access fee for online classes. Get a quote for your actual mix of sections. Add test prints, storage and packaging to the supplies line and check what the studio already provides.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Find space for a second shoot",
+        "Preview the photography studio online. On campus, ask how to reserve the room, where to pick up lights and how much time to leave for resetting the space. If a customer needs a reshoot, could you get another slot before the printing deadline?",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Use a second reader for the quote",
+        "The Academic Center for Excellence arranges tutoring and mentoring on request. Bring a mock client estimate and ask for help checking the arithmetic. Can another reader tell how many prints the package includes and what the customer would pay for an extra copy?",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Build two portfolios for two clients",
+        "DCB identifies sports and advertising among the fields students practice. Choose a fast-moving event and a carefully lit product for separate portfolio pages. Ask career services how to present your role in each project and where to look for related work experience.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Request a weekday studio stop",
+        "Bottineau asks for at least 72 hours’ notice for a weekday visit and checks staff availability. List photography as your interest. Before traveling, confirm that someone can show you the lighting setup and explain how students get access between scheduled classes.",
+        [
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  "200332": {
+    "name": "North Dakota State University-Main Campus",
+    "route": "/colleges/north-dakota/north-dakota-state-university-main-campus/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan landscape architecture at NDSU in Fargo. Check second-year selection, downtown studio travel, exchange course fees and where to start a campus tour.",
+    "question": "Would my landscape architecture classes all be on NDSU’s main campus?",
+    "answer": "Include downtown Fargo in your plans. Klai Hall houses design studios, a library and fabrication space at 711 Second Avenue North. Ask which courses meet there during your first year and how the timetable changes after selection for the professional program.",
+    "sources": [
+      [
+        "Landscape architecture major and minor",
+        "https://www.ndsu.edu/programs/undergraduate/landscape-architecture"
+      ],
+      [
+        "Landscape architecture admission",
+        "https://www.ndsu.edu/landscape-architecture/for-students/admission"
+      ],
+      [
+        "Klai Hall facilities",
+        "https://www.ndsu.edu/landscape-architecture/facilities/klai-hall"
+      ],
+      [
+        "North Dakota State University Metro College Alliance catalog",
+        "https://catalog.ndsu.edu/academic-policies/metro-college-alliance/"
+      ],
+      [
+        "NDSU One Stop financial aid",
+        "https://www.ndsu.edu/onestop/finaid"
+      ],
+      [
+        "Visitor parking and tour details",
+        "https://www.ndsu.edu/visit/preparing-your-visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try a design problem before choosing a degree",
+        "NDSU offers both a major and a minor in landscape architecture. Imagine redesigning a park entrance to handle snow, foot traffic and drainage. Ask which studio would let you develop that idea from a sketch through critique and whether students in the minor can enroll.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Know what counts toward second-year selection",
+        "High school applicants can indicate Landscape Architecture or Environmental Design as the intended major. The department considers overall grades and performance in ENVD courses for the second year. Map the first year’s 11 Environmental Design credits with an adviser before moving any of them to a later term.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Where a second bill could come from",
+        "Use One Stop for NDSU aid questions. If you add an eligible Metro College Alliance course, tuition stays with your home institution, but the provider can charge for supplies or studio use. Request those fees directly from the other campus before comparing electives.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Time the trip to Klai Hall",
+        "The main campus tour starts with visitor parking in the MU Lot. Klai Hall is downtown. After the tour, try the trip to Second Avenue North with a studio start time in mind. Leave enough time to reach the room carrying a model or drawing supplies.",
+        [
+          2,
+          5
+        ]
+      ],
+      "support": [
+        "Find the right workspace for a deadline",
+        "Klai Hall brings a design library, computer lab and digital fabrication facilities into the same building. Ask who trains new students on the equipment and how far ahead they should reserve time when several studios have reviews in the same week.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Test an elective against a career goal",
+        "For park planning, look for a course that adds a skill missing from your design work. The exchange excludes internships and courses with professional components. Show the description to your adviser and check the NDSU catalog for an equivalent before counting on a partner institution.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Arrange a second stop in Fargo",
+        "Display your visitor pass for the main campus walk. Contact the department separately about seeing Klai Hall. Ask to compare a first-year Environmental Design project with one produced after selection so you can see what changes in the scale and detail of the work.",
+        [
+          5,
+          2,
+          1
+        ]
+      ]
+    }
+  },
+  "200341": {
+    "name": "Williston State College",
+    "route": "/colleges/north-dakota/williston-state-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare Williston State welding certificates and the associate degree, check program admission and match regional scholarships to your training plan.",
+    "question": "Should I choose a welding certificate or the full degree at Williston State?",
+    "answer": "Start with the work you want to show an employer. Williston offers short options in specific welding processes and a broader fabrication degree. The choice also matters for funding because the regional scholarships have conditions tied to the credential you’re pursuing.",
+    "sources": [
+      [
+        "Welding Technology options and selection",
+        "https://willistonstate.edu/programs/Welding-Technology/"
+      ],
+      [
+        "First-year transcript requirements",
+        "https://willistonstate.edu/admissions/how-to-apply/First-Year-Students/"
+      ],
+      [
+        "Williston State College regional scholarships",
+        "https://willistonstate.edu/admissions/Student-Financial-Aid/Scholarships/"
+      ],
+      [
+        "Williston campus visits",
+        "https://willistonstate.edu/admissions/schedule-a-tour/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the blueprint as well as the weld",
+        "The 62-credit minimum associate program covers layout, metallurgy and blueprint reading alongside several welding processes. Compare its education plan with the Metal Inert Gas and Shielded Metal Arc certificates of completion. Ask which option includes building an assembly from a drawing you interpret yourself.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Track two admission decisions",
+        "A current high school student can send Williston State an in-progress transcript and follow up with the final one. Admissions also supplies a welding application for instructor review. The department describes a limited class and alternates, so confirm your program status before planning a fall move.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the degree condition before counting aid",
+        "A Williams County applicant can start with Homesteader, while Dawson County appears in the MonDak group. Both programs target students working toward a first associate degree. If you plan to take only a welding certificate, get a funding decision for that exact credential.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Try the walk with a shop schedule",
+        "Use the Williston visit to compare a residence hall with the route you’d take from off campus. Locate the welding entrance and ask where protective gear can be stored. Time the walk to the next general education class after allowing for shop cleanup.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Set up the right scholarship account",
+        "Williston State uses AwardSpring for internal scholarship matching. The account is separate from Campus Connection. When applications open, fill in your welding plans and check which opportunities match. Bring any questions about an earlier degree to Student Financial Aid before relying on an award.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Prepare a sample for a fabrication employer",
+        "Ask an instructor what a strong first project shows about interpreting symbols, preparing metal and checking the finished piece. Save a drawing with dimensions and a photo of the result if allowed. Practice explaining how you found and fixed a fit problem.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask what happens on the alternate list",
+        "Request a welding representative when scheduling the tour. If you miss the first intake, the department suggests general education coursework while you wait. Have someone mark the courses that apply to your intended credential and explain how priority works for the following year.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "200572": {
+    "name": "Valley City State University",
+    "route": "/colleges/north-dakota/valley-city-state-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare Valley City State’s online STEM certificate options, graduate tuition and courses. Plan a visit with the Great Plains STEM Education Center.",
+    "question": "Which Valley City State STEM courses would fit the work I already do as a teacher?",
+    "answer": "Start with the grade level you teach and the credential you need. The graduate certificate has elementary and secondary options. Both total 12 credits, but a course that fills a choice in one plan can be required in the other.",
+    "sources": [
+      [
+        "Graduate STEM certificate course lists",
+        "https://catalog.vcsu.edu/graduate-catalog/programs/certificates/stem-education/"
+      ],
+      [
+        "Valley City State University Great Plains STEM Education Center",
+        "https://www.vcsu.edu/academics/academic-centers/great-plains-stem-education-center/"
+      ],
+      [
+        "Graduate admissions materials",
+        "https://www.vcsu.edu/admissions/application-process/graduate-admissions/"
+      ],
+      [
+        "Valley City tuition and fees",
+        "https://www.vcsu.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Personalized Valley City visits",
+        "https://www.vcsu.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Place Invention and Innovation correctly",
+        "In the elementary focus, STEM ED 665 is an alternative to Building Math. In the secondary focus, 665 is required and the choice is between Building Math and Engineering the Future. Compare all four courses before registering if your teaching assignment could change during the year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check which application you need",
+        "Valley City State’s graduate checklist includes transcripts, three recommendations, a résumé and a statement of professional goals. Ask Graduate Admissions which materials apply to someone pursuing just the certificate. In your statement, describe a classroom problem you want to investigate through a design project.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Recalculate the annual tuition example",
+        "VCSU’s graduate estimate assumes 18 credits across fall, spring and summer. The STEM certificate uses four three-credit courses. Price those credits at the applicable online rate and get a fee estimate for the actual terms you plan to attend, especially if you skip summer.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan for a project team across time zones",
+        "The online certificate is open to teachers outside North Dakota. The Great Plains STEM Education Center emphasizes teamwork and engineering design. Ask whether a project needs live meetings, shared materials or testing during school hours before pairing two courses in one term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Take a draft lesson to the center",
+        "Bring an activity that asks students to build something. Ask a center instructor where students could collect evidence, revise a design and explain a tradeoff. Use that feedback to compare the inquiry course in the elementary plan with the secondary engineering course.",
+        [
+          1,
+          0
+        ]
+      ],
+      "career": [
+        "Decide what belongs on your record",
+        "The center distinguishes an endorsement on a license from a certificate on a transcript. Ask your employer which record it needs. If a master’s degree is a possibility, have a graduate adviser identify which courses could count toward that later plan before choosing your elective.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Make a Valley City visit useful for online study",
+        "Request a faculty meeting at the Rhoades Science Center when arranging a personalized campus visit. Ask to see a project that an online participant completed away from campus and find out what materials, equipment and instructor feedback were available at a distance.",
+        [
+          4,
+          1
+        ]
+      ]
+    }
+  }
+}
