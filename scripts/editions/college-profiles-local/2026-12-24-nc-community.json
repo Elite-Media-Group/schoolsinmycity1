@@ -1,0 +1,467 @@
+{
+  "198552": {
+    "name": "Forsyth Technical Community College",
+    "route": "/colleges/north-carolina/forsyth-technical-community-college/",
+    "checked": "2026-12-24",
+    "status": "complete",
+    "question": "Will a main campus tour show me where Forsyth Tech teaches race car fabrication?",
+    "answer": "Start by asking for a visit to the Transportation Technology Center on North Patterson Avenue. The regular tour begins on Miller Street, so a trip to the main campus alone may leave you without a look at the shop.",
+    "description": "Compare Forsyth Tech’s chassis certificate and race car degree, map two Winston-Salem stops and price a part-time sequence of welding classes.",
+    "sources": [
+      [
+        "Race Car Technology options",
+        "https://www.forsythtech.edu/programs/race-car-technology/"
+      ],
+      [
+        "Chassis course sequence",
+        "https://www.forsythtech.edu/program_tracks/race-car-technology-chassis-fabrication/"
+      ],
+      [
+        "Application steps",
+        "https://www.forsythtech.edu/students/apply/apply-now/"
+      ],
+      [
+        "Tuition and semester fees",
+        "https://www.forsythtech.edu/tuition-fees/"
+      ],
+      [
+        "Main campus tours",
+        "https://www.forsythtech.edu/students/apply/visit-tour/"
+      ],
+      [
+        "Career Services",
+        "https://www.forsythtech.edu/students/student-life/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the part of the car you want to build",
+        "If you want to construct a frame, look at the chassis certificate’s suggested sequence. Fall pairs MIG welding with the first fabrication course. Spring adds TIG welding, cutting and a second fabrication course. The two-year applied science degree also covers engine assembly.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Take a course number to admissions",
+        "Complete North Carolina residency determination and use the same login to apply through CFNC. If you already weld, bring your transcript and a syllabus to advising. Ask specifically whether prior coursework satisfies RCT 121 and what that would mean for taking RCT 250 this fall.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Price seven credits and eleven credits separately",
+        "The suggested fall courses add up to seven credits and spring to eleven. Forsyth Tech estimates $1,368 in resident tuition for the certificate. Add fees for each semester you attend, then request the shop supply list before deciding how many paid shifts you can give up.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Try the drive at class time",
+        "Put 4255 North Patterson Avenue into your route planner for the Transportation Technology Center. Time that trip from work on a weekday morning. Bus route 85 stops at Allman on the main campus, so verify the connection you would need for a shop class.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Test a job idea with a counselor",
+        "Use the Focus 2 Apply interest assessment to explore local jobs before committing to the longer degree. Take two job descriptions to a Career Services appointment and ask which requirements you could demonstrate after a single year of fabrication.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Describe a weld to a hiring manager",
+        "A class title gives an employer little sense of the work you did. Choose a piece from your chassis course that you have permission to discuss. Practice explaining how you read the drawing, selected a process and checked the result during a mock interview.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "Book enough time for two stops",
+        "Allow about an hour for the standard tour. Meet in the Strickland Center lobby at 1615 Miller Street, across from Lot 01. Before booking a second stop, ask whether a visitor can observe a fabrication class and what footwear the shop requires.",
+        [
+          1,
+          4
+        ]
+      ]
+    }
+  },
+  "199263": {
+    "name": "Pamlico Community College",
+    "route": "/colleges/north-carolina/pamlico-community-college/",
+    "checked": "2026-12-24",
+    "status": "complete",
+    "question": "What would I have to show an employer after studying environmental science at Pamlico?",
+    "answer": "Pamlico’s Environmental Science Technology program builds a professional portfolio. Ask to see how a student turns a set of water measurements into a conclusion that a treatment operator or a watershed manager could use.",
+    "description": "Explore Pamlico’s environmental science portfolio, compare water coursework and plan a visit to the Grantsboro campus on NC 306.",
+    "sources": [
+      [
+        "Environmental science curriculum and checklists",
+        "https://pamlicocc.edu/programs/curriculum-programs/environmental-science/"
+      ],
+      [
+        "Pamlico application steps",
+        "https://pamlicocc.edu/admissions/how-to-apply/"
+      ],
+      [
+        "Financial aid at Pamlico",
+        "https://pamlicocc.edu/admissions/financial-aid/"
+      ],
+      [
+        "Campus addresses and admissions requests",
+        "https://pamlicocc.edu/contact-us/"
+      ],
+      [
+        "Online tutoring through Moodle",
+        "https://pamlicocc.edu/student-resources/tutoring/"
+      ],
+      [
+        "Career counseling",
+        "https://pamlicocc.edu/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read two checklists side by side",
+        "Open the Water Resource Management certificate checklist alongside the Environmental Science Technology curriculum map for A20140. Highlight shared courses. If you want to study contamination, ask when the broader program introduces soil assessment and how environmental law affects the choice of a remedy.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get a decision on an earlier science lab",
+        "The application includes a North Carolina residency determination. Have official high school or equivalency records and transcripts from every previous college sent to Pamlico. Before your registration meeting, flag any biology or chemistry lab you have taken and ask where it fits on the curriculum map.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Match the aid request to the credential",
+        "Use school code 007031 on the FAFSA for your intended academic year. If you plan to start with the water certificate, get an eligibility answer for that exact option before budgeting for grants. Ask the Cashier or Bookstore how to use an award for required texts.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Check which town is on the schedule",
+        "Pamlico lists its main campus at 5049 NC 306 Highway South in Grantsboro and a separate center at 701 Main Street in Bayboro. Look up each meeting location on your timetable before arranging a ride, especially when two classes meet on the same day.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Get feedback on a lab report from home",
+        "Open a current course in Moodle and follow the Tutor.com link. Pamlico offers free, round-the-clock help and a paper review option. Send a draft with a precise question, such as whether a reader can follow the argument from your table to your conclusion.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare fieldwork with laboratory work",
+        "Take one laboratory analyst posting and one watershed protection posting to Pamlico’s career counselor. Use regional labor information to compare entry requirements. Then decide which portfolio sample would best show an employer how you checked a questionable result or explained a change over time.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Arrange a portfolio conversation in Grantsboro",
+        "Use the admissions inquiry form to request a meeting with the environmental science coordinator. The department lists Room 436. Confirm the building and time first, then ask which projects involve collecting samples in person and which assignments you can finish away from campus.",
+        [
+          0,
+          3
+        ]
+      ]
+    }
+  },
+  "199324": {
+    "name": "Piedmont Community College",
+    "route": "/colleges/north-carolina/piedmont-community-college/",
+    "checked": "2026-12-24",
+    "status": "complete",
+    "question": "Which welding option should I ask about at Piedmont’s Person County Campus?",
+    "answer": "In Roxboro, compare the short Basic Welding course with the Welding Technology diploma. The short course gives beginners a chance to try cutting and joining metal. The diploma has its own advising contact for Person County.",
+    "description": "Compare Piedmont’s short welding course and diploma in Roxboro, check fees and locate evening classes and student services on the Person County Campus.",
+    "sources": [
+      [
+        "Basic Welding schedule and funding",
+        "https://piedmontcc.edu/program/short-term-basic-welding/"
+      ],
+      [
+        "Advisors by campus and program",
+        "https://piedmontcc.edu/services-and-support/advising/"
+      ],
+      [
+        "New student steps",
+        "https://piedmontcc.edu/admissions/new-students/"
+      ],
+      [
+        "Curriculum tuition and fees",
+        "https://piedmontcc.edu/how-to-pay/tuition-fees/"
+      ],
+      [
+        "Person County building map",
+        "https://piedmontcc.edu/maps/"
+      ],
+      [
+        "Piedmont Career Services",
+        "https://piedmontcc.edu/career-services/"
+      ],
+      [
+        "Schedule a campus visit",
+        "https://piedmontcc.edu/becoming-a-student/plan-your-visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the cuts you need to make",
+        "Basic Welding covers equipment setup and practice cutting metal with oxy-fuel and plasma equipment. If you already handle those tasks at work, show the diploma advisor a list of processes you know and ask where the diploma takes you beyond that starting point.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Follow the right enrollment process",
+        "For WLD-3106M, use the registration link on the short course page. For a first diploma application, follow Piedmont’s online application and residency steps through CFNC. Choose the Person County welding advisor when asking about prior training because Caswell has a separate diploma listing.",
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare a course fee with a semester bill",
+        "The short course listing shows a $196 fee and points eligible applicants to Pacer Promise. Confirm the price for your section. For comparison, the 2026–27 fall and spring curriculum table puts six in-state credits at $548 including listed fees. Request a separate estimate for protective gear.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Find F101 before an evening start",
+        "The published Basic Welding section lists F101 on the Person Campus. Both F and G have welding space, so check your room assignment before unloading equipment. If you need supplies first, the campus store is on the lower level of Building E.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Leave time for math help in Building H",
+        "The Gordon P. Allen Learning Commons and tutoring share Building H. Take a measurement problem from your coursework and ask about help converting fractions or checking dimensions. Find out when a tutor is available before counting on a session just ahead of an evening lab.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Read local job requirements line by line",
+        "Search Piedmont’s Career Coach for jobs near Roxboro. Mark every process or test named in an opening. Compare those requirements with the short course outcomes and ask an instructor which skills you would still have to demonstrate in an employer’s shop test.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask to walk the route with an instructor",
+        "Contact Admissions to schedule a Person County tour at 1715 College Drive. Request a look at the welding spaces in F and G. Ask where students store gear, which entrance stays open for evening sections and how missed practice time can be made up.",
+        [
+          4,
+          6
+        ]
+      ]
+    }
+  },
+  "199634": {
+    "name": "Sandhills Community College",
+    "route": "/colleges/north-carolina/sandhills-community-college/",
+    "checked": "2026-12-24",
+    "status": "complete",
+    "question": "How much time should I reserve for work experience in Landscape Gardening at Sandhills?",
+    "answer": "Sandhills describes 500 hours of work-based learning opportunities with local companies. Ask how those hours are distributed across the Pinehurst program before committing to a second job or arranging summer housing.",
+    "description": "Plan for Landscape Gardening at Sandhills in Pinehurst with a look at greenhouse training, placement hours, equipment costs and two Airport Road stops.",
+    "sources": [
+      [
+        "Landscape Gardening training and expenses",
+        "https://www.sandhills.edu/programs/agriculture/landscape-gardening.html"
+      ],
+      [
+        "Agriculture certificates",
+        "https://www.sandhills.edu/programs/agriculture/index.html"
+      ],
+      [
+        "Sandhills application choices",
+        "https://www.sandhills.edu/apply/index.html"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.sandhills.edu/financial-aid/index.html"
+      ],
+      [
+        "Kelly Tutoring Center",
+        "https://www.sandhills.edu/student-services/tutoring/index.html"
+      ],
+      [
+        "Pinehurst campus tours",
+        "https://www.sandhills.edu/about/campus-tours.html"
+      ],
+      [
+        "Garden visitor information",
+        "https://www.sandhills.edu/horticultural-gardens/visitor-information.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide between growing, building and designing",
+        "Sandhills lists separate certificates for greenhouse growers, landscape construction and landscape design. The longer Landscape Gardening program combines plant identification and soil science with business operations. Consider whether you want to draw a planting plan, install it or manage the nursery supplying the plants.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Select the application that matches your plans",
+        "Choose New & Returning if you intend to earn a Sandhills certificate, diploma or degree. A student taking a few courses back to another college has a Visiting option. In that case, secure approval for the specific landscape course from your home department before registering.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Keep optional travel separate from required supplies",
+        "The two-year expense estimate allows $650 to $900 for textbooks and $120 for supplies, with optional travel listed separately at up to $1,000. Take your proposed credit load to Stone Hall 221. Ask how a lighter placement semester would affect the six-credit scholarship minimum.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Use the right Airport Road entrance",
+        "Start with the Pinehurst virtual tour to locate your campus stops at 3395 Airport Road. For a garden map, use the Ball Garden Visitors’ Center at 3245 Airport Road. Check seasonal closing hours if you plan to explore after an afternoon appointment.",
+        [
+          5,
+          6
+        ]
+      ],
+      "support": [
+        "Turn a site sketch into a tutoring question",
+        "A planting plan can look right on paper and still call for too many plants. Bring the scale and spacing calculation to the Kelly Tutoring Center in Logan Hall 115. Ask which math sessions cover area conversions and whether you should reserve a time.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Compare placements by season",
+        "Ask a greenhouse supervisor and a landscape contractor which tasks a student could practice during the same month. Find out how Sandhills awards credit, whether a particular position pays and who evaluates the work. Include travel to the company when you compare weekly schedules.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pair a garden walk with a program visit",
+        "Arrange a college tour separately from your garden walk. Ask faculty whether you can see one of the five teaching greenhouses. Pick a plant from the public gardens and ask how students decide when to propagate it and where it will thrive.",
+        [
+          0,
+          5,
+          6
+        ]
+      ]
+    }
+  },
+  "199856": {
+    "name": "Wake Technical Community College",
+    "route": "/colleges/north-carolina/wake-technical-community-college/",
+    "checked": "2026-12-24",
+    "status": "complete",
+    "question": "How can I see Wake Tech’s culinary teaching space without winning a lunch reservation?",
+    "answer": "Look for a Culinary Arts information session at Flavors on Southern Wake Campus. The department uses the restaurant for prospective student meetings, while the lottery is for guests coming to dine.",
+    "description": "Visit Wake Tech’s culinary program in Raleigh, compare evening and daytime options and plan a trip to Flavors in Building L on Southern Wake Campus.",
+    "sources": [
+      [
+        "Culinary Arts pathways and sessions",
+        "https://www.waketech.edu/programs-courses/credit/culinary-arts"
+      ],
+      [
+        "Wake Tech admissions and transcripts",
+        "https://www.waketech.edu/admissions"
+      ],
+      [
+        "Financial aid and tuition payment options",
+        "https://www.waketech.edu/financial-aid"
+      ],
+      [
+        "Flavors restaurant and parking",
+        "https://www.waketech.edu/flavors"
+      ],
+      [
+        "Academic advising teams",
+        "https://www.waketech.edu/student-services/advising"
+      ],
+      [
+        "Campus tours and information sessions",
+        "https://www.waketech.edu/recruiting-and-outreach/visit-wake-tech"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build a schedule beyond the first kitchen class",
+        "Wake Tech offers entry classes every semester and lists daytime and evening instruction. Choose a certificate, diploma or applied science degree to investigate. Ask for the next two terms of lab times so you can see when a restaurant shift might conflict with class.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Give previous coursework time to arrive",
+        "Along with your application, request official records from high school or your equivalency program and any colleges you attended. If your earlier training included food service, bring course outlines to the department and ask which requirements remain before you can enter the next kitchen course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Plan for purchases before the first service",
+        "Wake Tech offers a payment plan that divides semester tuition and fees among multiple payments. Ask the culinary department for a current list of clothing, tools and other purchases. Confirm which items you must pay for separately and when aid would become available for them.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Find the restaurant on Southern Wake Campus",
+        "Use 9101 Fayetteville Road in Raleigh and look for the visitor lot at the campus entrance. Flavors is in the Student Services Building, marked L. Leave enough time to walk from the lot and find the restaurant before your session begins.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find the team that advises culinary students",
+        "Select Hospitality & Personal Services on the advising page to reach the relevant care team. Take your weekly work roster to the meeting. Ask an advisor to identify a general education class you could move if a required lab fills your only free evening.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Watch how the kitchen and dining room connect",
+        "Culinary Arts, Baking & Pastry Arts and Hospitality Management students all help run Flavors. Ask who times the handoff between courses and how instructors assess service. If catering interests you, ask how the same team would adapt its preparation for an off-site event.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Book the right kind of visit",
+        "The department describes an in-person session lasting about an hour. Confirm the next date with Culinary Arts. For questions about enrollment or transfer, add a college information session and use the virtual tour to identify other campus services you want to see.",
+        [
+          0,
+          5
+        ]
+      ]
+    }
+  }
+}
