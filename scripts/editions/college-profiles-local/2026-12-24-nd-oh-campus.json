@@ -1,0 +1,1011 @@
+{
+  "200208": {
+    "name": "Cankdeska Cikana Community College",
+    "route": "/colleges/north-dakota/cankdeska-cikana-community-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan an engineering transfer from Cankdeska Cikana in Fort Totten. Check calculus placement, Dakota language coursework, semester costs and what to bring on tour.",
+    "question": "What could delay an engineering transfer from Cankdeska Cikana?",
+    "answer": "Your starting math course can change when you take physics and other prerequisites. Work backward from the engineering discipline you want to enter, even if you plan to stay in Fort Totten for two years.",
+    "sources": [
+      [
+        "Pre-Engineering AS course sequence",
+        "https://www.littlehoop.edu/academics/pre-engineering/"
+      ],
+      [
+        "CCCC application choices",
+        "https://www.littlehoop.edu/student_services/how-to-apply/"
+      ],
+      [
+        "Semester costs in Fort Totten",
+        "https://www.littlehoop.edu/student_services/cost-of-attendance/"
+      ],
+      [
+        "Dakota Language Certificate curriculum",
+        "https://www.littlehoop.edu/academics/dakota-language/"
+      ],
+      [
+        "Fort Totten tour request",
+        "https://www.littlehoop.edu/visit-our-campus/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the calculus sequence",
+        "The Pre-Engineering AS lists College Algebra and Trigonometry together or Pre-Calculus as preparation for Calculus I. Take your math record to advising. If you need an extra course first, have the adviser mark which later science classes would move with it.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use the right entry point",
+        "A high school junior or senior can start with the Early Entry application. If you have already taken classes that way, ask which form to use after graduation. Cankdeska Cikana lists separate applications for first-time, returning and transfer students.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the first term you can actually take",
+        "The college uses twelve credits as the full-time threshold for tuition and prorates part-time charges. If a prerequisite leaves you below twelve, request a revised estimate. Keep travel to Fort Totten and child care in your budget even if tuition drops.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Find room for Dakota language",
+        "Dakota Language I and Dakota Culture and History appear on both the engineering plan and the language certificate. Highlight them on each sheet. If you want both credentials, check how the registrar would apply those credits before adding another language class.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Get advice from both engineering departments",
+        "North Dakota State University is the stated transfer focus. Share the Fort Totten plan with an adviser in your intended NDSU department and ask which classes will satisfy major requirements. Repeat that check if you switch disciplines.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Look past the course title",
+        "The program describes hands-on work with software and hardware. Ask a student to show a design they changed after testing it. Finding out whether you prefer building, modeling or explaining the results can help narrow your choice of engineering field.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a proposed schedule on tour",
+        "Enter Pre-Engineering as your intended major on the campus visit form. Request a chance to see where lab classes meet and bring two possible schedules, one starting in calculus and one starting earlier. Ask which works with the next term’s offerings.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "200466": {
+    "name": "Sitting Bull College",
+    "route": "/colleges/north-dakota/sitting-bull-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore environmental science at Sitting Bull College in Fort Yates. Compare degrees, check scholarship eligibility and plan a Standing Rock transit connection.",
+    "question": "Can I study environmental science beyond an associate degree at Sitting Bull College?",
+    "answer": "Yes. Sitting Bull lists associate, bachelor’s and master’s degrees in environmental science. If you want to work after the bachelor’s, ask faculty how your course choices would differ from preparation for graduate research.",
+    "sources": [
+      [
+        "Sitting Bull College degrees and schedules",
+        "https://sittingbull.edu/academics/"
+      ],
+      [
+        "Environmental Science BS and faculty contact",
+        "https://sittingbull.edu/academics/programs/environmental-science-bachelor-of-science/"
+      ],
+      [
+        "Sitting Bull admissions policy",
+        "https://sittingbull.edu/admissions/apply/"
+      ],
+      [
+        "Tuition bands and waiver information",
+        "https://sittingbull.edu/tuition-and-aid/"
+      ],
+      [
+        "Standing Rock Public Transit routes",
+        "https://sittingbull.edu/sitting-bull-college/community/transport/routes-and-schedules/"
+      ],
+      [
+        "Fort Yates tours and outreach",
+        "https://sittingbull.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare three stopping points",
+        "Start with the college’s list of environmental science degrees and the current class schedule. Circle the courses you could take next term and ask which would count toward both the AS and BS. Check whether moving between programs requires a separate application.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "What open admission covers",
+        "Sitting Bull names an accredited high school diploma or GED as routes into the college. If you are still completing the GED, read the limited first-semester provision with admissions. It carries testing and enrollment conditions that can change your first science schedule.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Ask about the year after a waiver",
+        "Recent high school graduates and GED recipients may qualify for a year of tuition relief through Build Your Brighter Future. Have financial aid price your second year too. Compare the fall and spring twelve-to-eighteen-credit tuition band with the cost of a lighter load.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Trace the return trip to Selfridge",
+        "Route 3 lists Porcupine, Selfridge and Fort Yates. Route 7 covers travel in town. Look at the return timetable before accepting an afternoon class, then confirm where you would change vehicles if you need the local route.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Make time for academic coaching",
+        "The environmental science page links to tutoring and academic coaching. Bring the hours you expect to spend on campus between rides. Ask whether a standing appointment would fit one of those gaps during a demanding science term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Choose a question for the faculty contact",
+        "The BS prepares students for employment or further study. Pick a local environmental question you would like to investigate and ask the listed faculty contact what evidence a graduate would need to collect to answer it on the job.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Preview the Fort Yates campus",
+        "Use the virtual tour to pick two places to see in person. Arrange the visit through outreach and specify Fort Yates. If you are arriving by transit, ask to start at the entrance nearest the stop and time the walk to class.",
+        [
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  "200484": {
+    "name": "Trinity Bible College and Graduate School",
+    "route": "/colleges/north-dakota/trinity-bible-college-and-graduate-school/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare Pack Your Bags credits, travel charges and scholarship rules at Trinity Bible College in Ellendale. Plan a visit around classes and time away.",
+    "question": "How does travel fit into a college year in Ellendale?",
+    "answer": "Pack Your Bags combines classes, mentoring and ministry trips over eight months. You spend part of that time at Trinity. Ask for the calendar before taking a local job or committing to regular weekends at home.",
+    "sources": [
+      [
+        "Pack Your Bags program overview",
+        "https://www.packyourbagstbc.org/"
+      ],
+      [
+        "Trinity program applications",
+        "https://trinitybiblecollege.edu/apply/"
+      ],
+      [
+        "Application survey and trip schedule",
+        "https://www.packyourbagstbc.org/faq"
+      ],
+      [
+        "Pack Your Bags cost and credit breakdown",
+        "https://www.packyourbagstbc.org/cost-credits"
+      ],
+      [
+        "Trinity visits and College Days",
+        "https://trinitybiblecollege.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build a degree plan alongside the travel plan",
+        "Start with the program’s full-time example and get the actual titles of the courses for your year. Mark each one as a requirement, elective or undecided on a possible Trinity degree plan. An undecided course is worth discussing before registration.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Choose the travel program application",
+        "Trinity lists Pack Your Bags separately from its regular undergraduate option. First-time Trinity students complete a survey that helps the team match them with a track. Describe the kind of community work you have tried and where you still want guidance.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Count the travel charge twice",
+        "The published breakdown puts a travel fee in each semester. Room and meals reflect time on campus. Ask for a personal award estimate for both part-time and full-time study because dropping below twelve credits changes which institutional scholarships are available.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Mark when you will be away",
+        "The FAQ describes a fall team-building trip and a longer international experience. Get confirmed departure and return dates for your group before purchasing a ticket home. Leave room between your return and any shifts you promise an employer in Ellendale.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Find out how mentoring works on the road",
+        "One-on-one discipleship is part of the program. Ask who checks in with you during travel and who helps if coursework starts slipping. A useful follow-up is how students reconnect with instructors when they return to campus.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Ask what a team member actually does",
+        "Pick one ministry setting from the FAQ. Ask a returning participant what the host community requested, what responsibility the student had and what changed after feedback. The answers can help you judge whether you want to pursue ministry beyond this year.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "See a class during your visit",
+        "College Days includes an overnight experience. If your dates fall outside that event, request a custom visit and ask to sit in on a class. A virtual meeting can also help you compare academic expectations before making the trip to Ellendale.",
+        [
+          4
+        ]
+      ]
+    }
+  },
+  "200527": {
+    "name": "Turtle Mountain Community College",
+    "route": "/colleges/north-dakota/turtle-mountain-community-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare Turtle Mountain College’s AA and AS in Belcourt. Check transfer requirements, plan science labs and track state and Tribal funding deadlines.",
+    "question": "Does a Turtle Mountain AS guarantee a place in my next major?",
+    "answer": "No. The catalog distinguishes lower-division general education at North Dakota state institutions from entry to a particular major. A department may still require a separate application and a competitive GPA.",
+    "sources": [
+      [
+        "Turtle Mountain AS requirements",
+        "https://tm.smartcatalogiq.com/en/2026-2027/academic-catalog/associate-of-science-degrees/associate-of-science-degree"
+      ],
+      [
+        "Turtle Mountain AA requirements",
+        "https://tm.smartcatalogiq.com/en/2026-2027/academic-catalog/associate-of-arts-degrees/associate-of-arts-degree"
+      ],
+      [
+        "Belcourt admissions and documents",
+        "https://www.tm.edu/admissions/"
+      ],
+      [
+        "Turtle Mountain financial aid checklist",
+        "https://www.tm.edu/financial-aid/"
+      ],
+      [
+        "Campus appointments and virtual visits",
+        "https://www.tm.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare what fills the credits",
+        "The general AA requires at least 61 credits and the AS at least 62. Look beyond that one-credit difference. Put the science electives in the AS sample plan next to the AA electives and mark the courses your destination department expects before junior year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Separate the online form from the paperwork",
+        "Read the admissions requirements before opening the application. Turtle Mountain directs applicants to send remaining documents to the admissions officer in Belcourt after submitting online. Keep a list of items sent and ask which are still outstanding before registration.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Give each funding source its own deadline",
+        "Turtle Mountain calls out state and Tribal deadlines alongside the FAFSA. Put those dates on one calendar and check which applications the college coordinates. When comparing offers, use the uncovered cost of finishing the associate degree and the likely cost after transfer.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Sketch a week with two sciences",
+        "The AS example includes multiple science courses in the same semester. It is a sample schedule. Before arranging rides to Belcourt, get actual lab and lecture times and see whether a different elective would prevent a separate trip to campus.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Use the transition course as a checkpoint",
+        "Both plans include SOCI 120 near graduation. By then, aim to have a written response from the receiving department about your credits. Take any unresolved course matches to an adviser while you can still adjust the last semester.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Test a career choice against a major",
+        "Choose a job you might want after a bachelor’s degree. Find a program that prepares students for that role and ask its department to review your intended science electives. An accepted elective may still leave a prerequisite unfinished.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the spaces you want to see",
+        "Turtle Mountain lets visitors select areas of interest for an appointment. Request a science teaching space and a conversation about transfer planning. If you start with the virtual tour, save the course numbers you want to discuss during the visit.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "200554": {
+    "name": "United Tribes Technical College",
+    "route": "/colleges/north-dakota/united-tribes-technical-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan Automotive Technology at United Tribes Technical College in Bismarck. Compare shop training, family housing, enrollment requirements and visit options.",
+    "question": "Can I combine automotive training with family housing at United Tribes?",
+    "answer": "Potentially. Start by checking your credential and class schedule with housing staff. Family housing requires a qualifying full-time degree student who attends in person, and applying for admission alone does not put you in line for a unit.",
+    "sources": [
+      [
+        "UTTC Automotive Technology",
+        "https://uttc.edu/academics/programs/automotive/"
+      ],
+      [
+        "UTTC application checklists",
+        "https://uttc.edu/admissions/enrollment/apply-to-uttc/"
+      ],
+      [
+        "Tuition, housing and meal charges",
+        "https://uttc.edu/tuition-and-aid/financial-aid-office/tuition-and-fees/"
+      ],
+      [
+        "UTTC family housing requirements",
+        "https://uttc.edu/student-life/campus-life/campus-housing/"
+      ],
+      [
+        "Bismarck campus tour options",
+        "https://uttc.edu/about-uttc/visit-our-campus/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the diploma and associate degree",
+        "UTTC lists diagnostic and repair skills for both Automotive Technology pathways. Ask an instructor to mark the first course where the diploma and AAS sequences diverge. Then check which shop credits would carry forward if you decide to keep studying.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start two applications in Bismarck",
+        "First-year applicants need official high school records or GED scores, among other documents. Send the separate housing application directly to Housing. Because assignments follow application order, confirm when your file counts as complete and keep that date handy.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Read the housing table by billing period",
+        "The fee page separates monthly family unit rates from semester figures and lists dorm meal packages elsewhere. Pick the unit size your household needs and ask how many months the agreement covers. Add groceries and any tools you must supply for shop work.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Time the trip to the Skill Center",
+        "The automotive program lists its instructor in the Skill Center. If you are considering campus housing, walk from the residential area to the training space. Allow for changing into work clothes and arranging school drop-off before an early shop session.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Check summer eligibility before cutting credits",
+        "UTTC lists twelve credits for fall and spring housing eligibility and six for summer. For families, one adult must meet the full-time degree requirement. Ask what happens to your agreement if a required class is unavailable and your load drops.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Separate graduation from certification",
+        "Degree graduates qualify to take ASE exams. Ask which tests align with the diagnostic work you will practice and what else you would need for certification. A useful demonstration is how a technician explains a drivability problem to a customer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request the student tour",
+        "Choose the prospective student option and name Automotive Technology. Ask if the visit can include a housing stop and time with an instructor. Wait for staff confirmation before traveling and give at least a week’s notice if requesting dining services.",
+        [
+          4
+        ]
+      ]
+    }
+  },
+  "200800": {
+    "name": "University of Akron Main Campus",
+    "route": "/colleges/ohio/university-of-akron-main-campus/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Map paid engineering co-op rotations at Akron’s main campus. Check application choices, financial aid, work-term registration and how to plan a campus visit.",
+    "question": "Will I take regular classes during an Akron engineering co-op rotation?",
+    "answer": "Akron describes alternating periods of study and paid work. During a rotation you register for co-op and keep full-time student status for registration purposes, but you do not attend your regular classes.",
+    "sources": [
+      [
+        "Engineering co-op schedule and certificate",
+        "https://www.uakron.edu/engineering/co-op/program"
+      ],
+      [
+        "University of Akron application guide",
+        "https://www.uakron.edu/admissions/apply.dot"
+      ],
+      [
+        "Financial aid in Simmons Hall",
+        "https://www.uakron.edu/finaid/"
+      ],
+      [
+        "Office of Accessibility and STARS",
+        "https://www.uakron.edu/access/"
+      ],
+      [
+        "Main campus visits and tours",
+        "https://www.uakron.edu/admissions/undergraduate/visiting_campus/index.dot"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Draw the five-semester starting block",
+        "The College of Engineering and Polymer Science recommends five semesters in class before alternating study with employment. Aerospace Systems Engineering has a co-op requirement. Ask your department where a course offered only once a year fits if a rotation shifts.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with the main campus application",
+        "First-year students may use the UA application or Common App. If you have been away from school or attended another college, use Akron’s applicant questions to identify the right form. Send your engineering adviser a separate list of completed math courses.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a work semester separately",
+        "Take the sample rotation chart to the walk-in aid office in Simmons Hall, Suite 204. Ask how credit/no-credit registration affects each scholarship and when charges come due. Compare those dates with the first paycheck you expect from an employer.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan for a summer back in class",
+        "The sample schedule puts classes in the summer after the first work rotation. When comparing leases, mark the months you would need to be near campus and the ones when a commute to a job could matter more.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Plan the change of setting",
+        "Use STARS to manage approved classroom accommodations. Before beginning a work term, talk with the Office of Accessibility about what changes when you leave the classroom. Ask the placement team who handles a request involving equipment at a job site.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Count certificate rotations carefully",
+        "Akron describes three qualifying rotations for the cooperative education certificate. Its sample chart marks an earlier optional summer experience separately. Before accepting a summer offer, ask how it will be recorded and what work you might tackle in the next rotation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Leave room after the walking tour",
+        "A typical high school visit includes a thirty-minute presentation and ninety minutes on foot. Reserve additional time for Simmons Hall. Bring a printed co-op calendar so an aid counselor can mark the terms that deserve a closer look.",
+        [
+          4,
+          2
+        ]
+      ]
+    }
+  },
+  "200846": {
+    "name": "University of Akron Wayne College",
+    "route": "/colleges/ohio/university-of-akron-wayne-college/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore nursing at UA Wayne in Orrville. See how to select Wayne on the application, compare tuition bands and visit simulation and tutoring spaces.",
+    "question": "Would I need to move to Akron to finish a nursing degree at Wayne?",
+    "answer": "Wayne lists nursing among the bachelor’s options available locally. Ask the nursing team for a separate map of clinical assignments before deciding how far you would need to travel each week.",
+    "sources": [
+      [
+        "UA Wayne degrees and nursing labs",
+        "https://wayne.uakron.edu/academics-majors/"
+      ],
+      [
+        "Applying to the Wayne campus",
+        "https://wayne.uakron.edu/admissions/apply"
+      ],
+      [
+        "Regional campus tuition and fees",
+        "https://wayne.uakron.edu/admissions/tuition-fees.dot"
+      ],
+      [
+        "Smucker Learning and Testing Center",
+        "https://wayne.uakron.edu/learning-center/"
+      ],
+      [
+        "Wayne Student Services visits",
+        "https://wayne.uakron.edu/admissions/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look for the complete local pathway",
+        "Wayne offers both starting points for study elsewhere and degrees that students can finish in Orrville. For nursing, open the curriculum guide and ask how students enter the cohort. Find out which courses must be complete before the group starts together.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Move an existing application",
+        "If you already applied to the Akron campus, Wayne says it can transfer that application by email. New applicants select Wayne Campus under Campus Information Center. Check the term and campus in your confirmation before scheduling a nursing advising appointment.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Find the break in the fee table",
+        "The regional guarantee table shows per-credit charges through 11.5 credits and a flat amount from twelve through eighteen. The general service fee is included in the flat figure. Ask for a term estimate that also identifies any nursing expenses outside tuition.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Use the gap between lab sessions",
+        "Wayne describes nursing labs with simulators. If you have an hour between sessions, try the walk to B-117 for computer access or B-107 for tutoring. Check the center’s hours against the days you actually expect to be in Orrville.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Arrange help around a changing schedule",
+        "The Smucker center offers in-person and virtual tutoring. Ask which courses have help available before a difficult unit begins. If a clinical day changes, check whether you can keep the same tutor by switching to a virtual appointment.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Compare practice across specialties",
+        "Wayne lists maternity, mental health and gerontology among its training areas. Ask an instructor to describe how students practice the same communication skill in two different settings. Find out when students first receive feedback from someone outside the simulation lab.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Call ahead for a nursing visit",
+        "Arrange an Orrville visit through Student Services and ask whether nursing faculty can join you. Bring a weekly calendar with work commitments already marked. Use it to compare a classroom week with one that includes time away from campus.",
+        [
+          4,
+          0
+        ]
+      ]
+    }
+  },
+  "200785": {
+    "name": "Herzing University-Akron",
+    "route": "/colleges/ohio/herzing-university-akron/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore nursing at Herzing University in Akron. Confirm local skills labs, transfer credits, admissions assessments and the right campus for a tour.",
+    "question": "Which nursing options can I explore in person at Herzing Akron?",
+    "answer": "The Akron campus highlights practical nursing and associate degree study. Herzing also lists advanced options through its online division. Confirm the location for each part of your program before planning around the South Arlington campus.",
+    "sources": [
+      [
+        "Akron programs and VIP tours",
+        "https://www.herzing.edu/akron"
+      ],
+      [
+        "Herzing undergraduate admission steps",
+        "https://www.herzing.edu/admissions/undergraduate"
+      ],
+      [
+        "Tuition Wizard and prior credits",
+        "https://www.herzing.edu/tuition-cost"
+      ],
+      [
+        "Herzing disability services",
+        "https://www.herzing.edu/services-disabled-students"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start in the skills lab",
+        "Herzing describes hands-on nursing labs in Akron. Pick a skill you want to learn and ask an instructor how students progress from watching a demonstration to performing it independently. Compare that sequence in practical nursing and the associate program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Find out which assessments apply",
+        "Undergraduate admissions calls for official transcripts and advises applicants about required exams or assessments. Identify the exact nursing option when you speak with the team. Ask which steps must be complete before you can enter the first lab course.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Run the tuition estimate twice",
+        "The Tuition Wizard accounts for previous credits. If you are waiting for an evaluation, compare a conservative estimate with one that includes the classes you hope to transfer. Save both figures until Herzing confirms what applies to your chosen credential.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Separate the campus commute from clinical travel",
+        "Use the South Arlington location to estimate travel for skills practice. Then ask where students in your cohort might complete their clinical work. Check whether the earliest reporting time would work with your transportation or child care arrangements.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Describe the task that creates a barrier",
+        "Give the Student Services Specialist documentation that explains how a disability affects particular tasks. When meeting with the campus ADA coordinator, distinguish a written test from a timed lab exercise and ask how to plan for off-site requirements.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Compare two kinds of patient contact",
+        "Akron also highlights medical assisting. Ask for examples of what a recent graduate in each field does during a patient visit. Compare the pace of the work, the team members involved and the training each employer expects.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange a VIP visit on South Arlington",
+        "Call the Akron campus for a tour and request time in the nursing area. Bring the program name from your estimate. Before leaving, confirm which classes would meet here and which parts of the schedule you would complete elsewhere.",
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "201061": {
+    "name": "Art Academy of Cincinnati",
+    "route": "/colleges/ohio/art-academy-of-cincinnati/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Explore print media at the Art Academy of Cincinnati. Plan a portfolio, budget for materials and use a Jackson Street shadow day to see the presses in action.",
+    "question": "Can I combine digital artwork with traditional printing in Cincinnati?",
+    "answer": "Yes. The Print Media BFA includes digital and manual processes. A digital film printer in the screen printing lab and a letterpress type archive give you two very different ways to put a design on paper.",
+    "sources": [
+      [
+        "Print Media BFA and facilities",
+        "https://www.artacademy.edu/programs/print-media/"
+      ],
+      [
+        "AAC portfolio requirements",
+        "https://www.artacademy.edu/admissions/how-to-apply/"
+      ],
+      [
+        "Four Year Tuition Promise",
+        "https://www.artacademy.edu/money-matters/tuition/"
+      ],
+      [
+        "Tours and shadow days",
+        "https://www.artacademy.edu/visit/"
+      ],
+      [
+        "Counseling and accessibility requests",
+        "https://www.artacademy.edu/student-services/counseling-assistance/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow one image through two processes",
+        "Imagine making a small book from a drawing. Compare the texture you could get from a relief print with the layers you could build by screen printing. Ask when students learn binding so you can plan a finished edition.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose pieces that show your decisions",
+        "The academy requests eight to fifteen original works and allows a mix of art, design and creative writing. For a print portfolio, try arranging two related pieces side by side. Can a reviewer see what you learned from the first impression?",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the edition itself",
+        "The undergraduate tuition promise excludes supplies. The print facilities list inks as provided, so get specific about what remains. Price paper for test runs and final copies, then ask whether plates or binding materials add to the cost of your project.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Test the trip with a portfolio",
+        "A trip to Jackson Street feels different with a large folder under one arm. Ask the student guide about transit or parking and walk the route to the studio. Check where students leave work while prints are drying.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Prepare for a demonstration",
+        "If you need support during a fast sequence of printmaking steps, describe which part is difficult to follow. Contact the academy’s accessibility coordinator before the course begins to discuss how instructions and demonstrations could be made accessible.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare a workshop with an independent press",
+        "The academy describes careers in professional print workshops and independent presses. Ask a faculty member how the same edition would be priced in each setting. Who buys the paper, checks color consistency and absorbs the cost of misprints?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Book a shadow day in advance",
+        "The academy requires advance arrangements. A shadow day lets you join a student in class. Ask for a date when print students will be working so you can observe how they share equipment, get feedback and clean up.",
+        [
+          3
+        ]
+      ]
+    }
+  },
+  "201104": {
+    "name": "Ashland University",
+    "route": "/colleges/ohio/ashland-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Plan an actuarial science degree at Ashland University. Compare exam preparation, insurance internships, aid estimates and a faculty visit in Ashland.",
+    "question": "Does Ashland build professional actuarial exam preparation into the degree?",
+    "answer": "Ashland says its curriculum prepares students for two actuarial exams. Ask the department to mark the courses behind each exam on the degree plan and explain when students typically attempt the first one.",
+    "sources": [
+      [
+        "Actuarial Science BS at Ashland",
+        "https://www.ashland.edu/program/actuarial-science-bachelors"
+      ],
+      [
+        "Undergraduate application and transcripts",
+        "https://www.ashland.edu/undergraduate-admissions"
+      ],
+      [
+        "Cost and net price calculators",
+        "https://www.ashland.edu/financial-aid"
+      ],
+      [
+        "Campus visits and faculty meetings",
+        "https://www.ashland.edu/schedule-visit"
+      ],
+      [
+        "Student Accessibility Center procedures",
+        "https://www.ashland.edu/student-accessibility-center"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look for the business behind the math",
+        "The in-person, 120-credit BS combines probability with economics and accounting. Ask to see an assignment that starts with insurance data and ends with a recommendation. Notice how much of the work involves explaining uncertainty to someone who does not study statistics.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the transcript threshold",
+        "First-year students can use Ashland’s free application or the Common App and submit an official high school transcript. Transfer applicants with fewer than thirty semester hours also need the high school record. Ask how completed math courses affect your starting point.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Use each calculator for a different question",
+        "Ashland’s attendance calculator estimates program costs including transportation and personal expenses. The undergraduate net price tool accounts for potential grants and scholarships. Keep a separate line for professional exam fees and ask whether the department helps cover them.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Build study time into the campus walk",
+        "The visit route includes the Lyceum Cafe in Archer Library. From there, find a quiet place you could use for timed practice problems. Check how long it would take to get back to a class or a campus job.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Plan for the second housing request",
+        "Ashland requires students to renew housing accommodations for the following academic year. Ask the accessibility team how the renewal process differs from the initial intake. Put the returning-student deadline on your calendar before spring coursework and exam preparation compete for time.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask what an actuarial intern produces",
+        "Ashland lists Great American Insurance Group among previous internship hosts. Ask what a student could show an interviewer after a placement without sharing confidential data. A clear account of a model’s assumptions can be more useful than a list of software.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make the faculty meeting specific",
+        "Request a conversation with someone in actuarial science when arranging the campus visit. Bring your math history and ask where an internship could fit around exam preparation. Leave with a proposed semester for each milestone and a person to contact if it changes.",
+        [
+          3,
+          0
+        ]
+      ]
+    }
+  },
+  "201177": {
+    "name": "Aultman College of Nursing and Health Sciences",
+    "route": "/colleges/ohio/aultman-college-of-nursing-and-health-sciences/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Compare Aultman College nursing routes in Canton. Map five consecutive ASN semesters, check tuition and admissions dates and arrange a simulation lab tour.",
+    "question": "How does the nursing timeline change if I choose Aultman’s ASN?",
+    "answer": "The associate program runs for five consecutive semesters and includes precepting in the final term. Compare that calendar with the four-year BSN before making summer work plans or assuming you will have a long break.",
+    "sources": [
+      [
+        "Aultman nursing pathways",
+        "https://www.aultmancollege.edu/academic-programs/school-of-nursing"
+      ],
+      [
+        "Admissions deadlines by program",
+        "https://www.aultmancollege.edu/future-students/admission-process"
+      ],
+      [
+        "Tuition and fees by credential",
+        "https://www.aultmancollege.edu/future-students/tuition-financial-aid/tuition-fees"
+      ],
+      [
+        "Student Success Center and tutoring",
+        "https://www.aultmancollege.edu/current-students/student-services/student-success-center"
+      ],
+      [
+        "Personal visits in Canton",
+        "https://www.aultmancollege.edu/future-students/schedule-a-visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Separate entry programs from completion study",
+        "Both the ASN and the traditional BSN offer routes into nursing. Aultman’s online completion option serves registered nurses who already hold an associate degree or diploma. If you have college credit but no nursing license, start with the entry programs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your deadline to a start term",
+        "Find the ASN or BSN row for your intended semester on the admissions table. Check the separate criteria for that program and ask when all supporting items must arrive. A friend applying to radiography may have a different deadline.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate all five terms",
+        "The 2026–27 schedule uses a semester rate for twelve to eighteen ASN credits and a per-credit rate below twelve. Write the credit count beside each term, then ask for an estimate of required fees and which rates could change next year.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Try the trip before committing to a shift",
+        "Use a Canton visit to measure the journey to the simulation space. Then ask how early students report for clinical assignments and where those happen. A commute that works for a midday class may be difficult before an early shift.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Set up help between clinical days",
+        "Aultman’s Student Success Center lists both Zoom and in-person tutoring. Take a sample week to the center and ask which sessions cover your first nursing courses. Identify a backup slot for weeks when a clinical assignment changes.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Find out how precepting works",
+        "Ask a faculty member how a student is paired with a preceptor in the last ASN term. What decisions do students practice under supervision, and how do they receive feedback? Compare that experience with the leadership work described in the BSN.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use the hour on campus",
+        "The individual visit combines a guided walk through learning spaces with an admissions meeting. Ask to see how a simulated patient encounter is reviewed. Use the meeting afterward to connect what you saw with a specific course on your plan.",
+        [
+          4
+        ]
+      ]
+    }
+  },
+  "201195": {
+    "name": "Baldwin Wallace University",
+    "route": "/colleges/ohio/baldwin-wallace-university/",
+    "status": "complete",
+    "checked": "2026-12-24",
+    "description": "Prepare for the Baldwin Wallace acting BFA in Berea. Distinguish live auditions from recordings, check fees and explore the Great Lakes Theater connection.",
+    "question": "Can I use the recorded music audition option for the acting BFA?",
+    "answer": "The acting process calls for a live audition and asks for a headshot and résumé in advance. Baldwin Wallace lists Zoom as a live option. A prerecorded classical music submission follows separate instructions.",
+    "sources": [
+      [
+        "Acting BFA and Great Lakes Theater",
+        "https://www.bw.edu/academics/undergraduate/acting/"
+      ],
+      [
+        "Conservatory application process",
+        "https://www.bw.edu/undergraduate-admission/conservatory/apply/"
+      ],
+      [
+        "Audition options by discipline",
+        "https://www.bw.edu/undergraduate-admission/conservatory/auditions/"
+      ],
+      [
+        "BW financial aid resources",
+        "https://www.bw.edu/one-stop/finances/financial-aid/"
+      ],
+      [
+        "Conservatory campus visits",
+        "https://www.bw.edu/admission/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Listen for the connection between voice and movement",
+        "Acting students train in voice and movement alongside scene work. Ask a faculty member how a physical choice in rehearsal can change the way a line sounds. Look for a class where you could observe that adjustment in practice.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Reserve a live audition",
+        "First-year applicants choose the BW application or Common App. Watch the portal for the audition fee step. Dates can fill before the published cutoff, so check availability early and leave time to submit your headshot and résumé.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Distinguish the two fees",
+        "BW lists both first-year application routes as free. The conservatory has a separate audition charge and considers waiver requests. Ask about a waiver before choosing a date, then use the university’s financial aid page to plan for tuition and living costs.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Map the trip to Playhouse Square",
+        "The BFA connects students in Berea with Great Lakes Theater in Cleveland. Ask how often participating students travel for rehearsals and performances. Compare the trip home after an evening call with your options for getting to class the following morning.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Find out who follows your progress",
+        "The acting program describes individual coaching and professional mentoring. Ask a student how feedback from a movement instructor reaches the person coaching a scene. Knowing who helps reconcile different notes can tell you a lot about the training environment.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Explore the understudy opportunity",
+        "The Great Lakes Theater partnership offers chances to understudy roles. Ask how students are considered, what preparation is expected before the first rehearsal and how they keep a role ready while working on a campus production. Confirm how scheduling conflicts are handled.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the conservatory visit in Berea",
+        "The performing arts visit includes the conservatory, a campus tour and an admission counselor meeting. Request time to see a rehearsal space. If travel is difficult, start with a virtual counselor appointment and save the campus trip for questions about facilities.",
+        [
+          4
+        ]
+      ]
+    }
+  }
+}
