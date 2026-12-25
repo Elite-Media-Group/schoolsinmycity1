@@ -1,0 +1,519 @@
+{
+  "202480": {
+    "name": "University of Dayton",
+    "route": "/colleges/ohio/university-of-dayton/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I start at Sinclair and still use the University of Dayton campus?",
+    "answer": "Yes. The UD Sinclair Academy gives students access to Dayton advising, facilities and student activities while they take classes at Sinclair. The first decision is whether the Academy offers a plan for your intended bachelor’s degree.",
+    "sources": [
+      [
+        "Academy pathways and benefits",
+        "https://udayton.edu/apply/undergraduate/academy/index.php"
+      ],
+      [
+        "Dayton admission routes",
+        "https://udayton.edu/apply/index.php"
+      ],
+      [
+        "Tuition and FAFSA guidance",
+        "https://udayton.edu/tuition-aid/index.php"
+      ],
+      [
+        "Academy visits",
+        "https://udayton.edu/apply/undergraduate/academy/visit.php"
+      ],
+      [
+        "Access coordinator appointments",
+        "https://udayton.edu/success/learning-resources/disability-services/index.php"
+      ],
+      [
+        "Experiential learning guarantee",
+        "https://udayton.edu/engage/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from the Dayton degree",
+        "Write down the exact major you want at UD. Then find its approved Sinclair course sequence. If you are deciding between two majors, lay their first terms side by side and mark the courses they share before you register.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the application that fits your credits",
+        "Dayton lists Academy admission separately from regular transfer admission. If you already study at Sinclair, send your completed and current courses to the Academy team. Ask which route would let you finish the remaining prerequisites soonest.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price both parts of the degree",
+        "Build a semester budget with a line where Sinclair tuition ends and UD tuition begins. Ask which institution should receive your FAFSA each year and when a Dayton scholarship would start. Put the first payment date beside the expected aid date.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Allow time for two campuses",
+        "An activity at College Park can fit on paper and still be hard to reach after a Sinclair class. Pick a club meeting you would attend every week and try the trip from your last classroom at the actual hour you would leave.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Plan access at each school",
+        "Dayton pairs a request form with an access coordinator appointment. If you need accessible materials for a Sinclair course and access to a UD facility, describe both situations and confirm which office handles each one before classes begin.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Find room for applied learning",
+        "UD guarantees an experiential learning opportunity for undergraduates. Take your proposed transition semester to an advisor and ask which research or field experiences accept applications before that date. That matters if the project runs for a full academic year.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Reserve time after the tour",
+        "The Academy visit page describes a half-hour presentation followed by about an hour on foot. Leave extra time to locate the place you would meet your UD advisor. Bring a copy of your pathway and circle any course you might need to take out of sequence.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare UD Sinclair Academy with direct admission, plan travel between Dayton campuses and check how aid works when you switch schools."
+  },
+  "202523": {
+    "name": "Denison University",
+    "route": "/colleges/ohio/denison-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I wait until after admission to ask Denison for need-based aid?",
+    "answer": "Denison says students who skip the need-based aid application during admission cannot apply for it later as enrolled students. If your family may need help, indicate that on the admission application and follow the separate financial aid checklist.",
+    "sources": [
+      [
+        "King Center for Data & Innovation",
+        "https://denison.edu/academics/king-center"
+      ],
+      [
+        "Denison application options",
+        "https://denison.edu/campus/admission/apply-for-admission"
+      ],
+      [
+        "Need-based aid checklist",
+        "https://denison.edu/campus/admission/applying-for-financial-aid"
+      ],
+      [
+        "Granville tours and interviews",
+        "https://denison.edu/campus/admission/visit-get-to-know-us"
+      ],
+      [
+        "Handling accommodation requests",
+        "https://denison.edu/academics/accessibility-disability-services/how-to-obtain-an-accommodation"
+      ],
+      [
+        "Internship experiences and stipends",
+        "https://denison.edu/career/internships-and-experiences"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Bring a question to Knobel Hall",
+        "Denison’s King Center connects data and AI with subjects across the curriculum. Try framing a question in a field you already enjoy. A history student might ask how to compare decades of newspaper coverage and how to spot gaps in the archive.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide what an interview would add",
+        "Denison lets applicants choose whether to submit ACT or SAT results. Seniors and prospective transfers can also request an interview on campus. Think of a project where you changed your mind and practice explaining what evidence made you reconsider.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Check the portal with your family",
+        "For fall 2027, Denison lists the CSS Profile, family and asset verification, parent income documents and FAFSA among the steps for domestic applicants. Open your applicant checklist together and assign each outstanding document to the person who can obtain it.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Build a route around your interests",
+        "An arts tour can introduce you to studio spaces. If you also want to work with digital media, add a stop at Knobel Hall to your Granville itinerary. Ask where you could work on a project outside scheduled class hours.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Explain how you use a particular tool",
+        "The Academic Resource Center reviews documents before an intake conversation. A student using a screen reader could bring an example of a chart that was difficult to interpret and describe how a different format helped in a previous course.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Try a short assignment first",
+        "Denison offers paid micro-internships for rising sophomores and juniors. Use a short project to test whether you like the day-to-day tasks in a field. For a longer internship with low pay, ask about stipend eligibility before signing a housing agreement.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Choose a tour with a specific goal",
+        "Arts and athletics tours are optional additions to the general walk. If your question is about fitting a data project around practice, ask the visit team to help you speak with a student who balances both commitments.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Check Denison’s aid rules before applying, explore data projects in Knobel Hall and plan a Granville visit around your academic interests."
+  },
+  "202648": {
+    "name": "Edison State Community College",
+    "route": "/colleges/ohio/edison-state-community-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Which Edison State program fits the kind of work I want to do in a plant?",
+    "answer": "If you want to program a machine to make a part, start with Advanced Manufacturing Systems. If you would rather diagnose why a system stopped working, compare Electro-Mechanical Engineering. Ask to see an assignment from each before choosing.",
+    "sources": [
+      [
+        "Engineering and manufacturing pathways",
+        "https://www.edisonohio.edu/academics/engineering-manufacturing"
+      ],
+      [
+        "New student enrollment steps",
+        "https://www.edisonohio.edu/admissions/new-students"
+      ],
+      [
+        "Edison State tuition and scholarships",
+        "https://www.edisonohio.edu/tuition-aid"
+      ],
+      [
+        "Piqua and regional tours",
+        "https://www.edisonohio.edu/admissions/tours-admission-events"
+      ],
+      [
+        "Disability support interviews",
+        "https://www.edisonohio.edu/services-support/accessibility-disability-support-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Trace a part through production",
+        "Advanced Manufacturing Systems includes milling, turning and CNC programming. Electro-Mechanical Engineering covers installation and troubleshooting. Pick a familiar product and ask an instructor which courses would teach you to shape its components and which would teach you to maintain the equipment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Account for college work in high school",
+        "Edison State directs current College Credit Plus seniors continuing after graduation to the new student application. If you earned credits through another college, request an official transcript directly from that institution so your advisor can see which requirements you have already met.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Put a certificate beside the degree",
+        "Choose one of the manufacturing certificates and highlight courses that also count toward your preferred degree. Use the tuition schedule to price the remaining credits, then ask financial aid which campus scholarships cover students taking that course load.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Locate every lab on your timetable",
+        "Edison State serves Piqua, Greenville, Eaton and Troy. Before choosing the location nearest home, check where each required lab actually meets. For an evening section, compare the drive from work with the time you need to arrive ready for instruction.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss the task at the interview",
+        "After submitting the required paperwork, arrange a pre-service interview through Student Services. For example, if hearing instructions over equipment noise is difficult, ask how the instructor can provide the same directions visually and how to share your approved letter.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Keep the bachelor’s option open",
+        "Edison State lists three engineering technology routes with Miami University Regionals. Ask for the course map that matches the specific bachelor’s track you want. Check it against any internship semester before agreeing to a work schedule that limits class choices.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use the Piqua admissions overview",
+        "The Piqua visit combines a short admissions presentation with a walking tour. Request a manufacturing lab stop in advance. If a regional location would cut your commute, arrange that visit separately and compare which equipment you could use at each site.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare manufacturing and electro-mechanical study at Edison State, check Miami University Regionals transfer options and plan a Piqua lab visit."
+  },
+  "203085": {
+    "name": "Heidelberg University",
+    "route": "/colleges/ohio/heidelberg-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can an undergraduate work on water quality research in Tiffin?",
+    "answer": "Heidelberg’s National Center for Water Quality Research is a professional lab on campus that offers student research experience. Ask what a beginner can do there and which courses would prepare you to take responsibility for a sample or a data set.",
+    "sources": [
+      [
+        "Heidelberg research centers and conferences",
+        "https://www.heidelberg.edu/academics/research-and-centers"
+      ],
+      [
+        "Undergraduate application materials",
+        "https://www.heidelberg.edu/admission-aid/undergraduate-admission"
+      ],
+      [
+        "Scholarships and need-based grants",
+        "https://www.heidelberg.edu/admission-aid/financial-aid"
+      ],
+      [
+        "Individual visits in Tiffin",
+        "https://www.heidelberg.edu/admission-aid/schedule-a-visit"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://inside.heidelberg.edu/departments-offices/accessibility"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a sample from collection to conclusion",
+        "Ask a professor to walk you through a recent water quality study. Where did the sample come from, how did the lab check its measurements, and what did the team conclude? Listen for the step you could learn during your first year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide what to send beyond a transcript",
+        "Heidelberg requires a transcript for undergraduate review and gives you the choice of including test scores and an essay. If a science fair project matters to your application, an essay could describe how you caught an error and repeated the experiment.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate renewable awards from wages",
+        "Heidelberg lists renewable academic and talent scholarships for entering students. Get the renewal conditions for each award in writing. If your package includes work-study, make a separate spending plan for those earnings and check how much you owe before your first paycheck.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Try a week with a long lab",
+        "Use a class visit to find out when a typical lab starts and ends. Ask a student how much time they reserve afterward for recording results. If you commute to Tiffin, include that extra time before scheduling the start of a shift.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Describe the lab setup during intake",
+        "Campus Center 314 is one place to start an accessibility request. Bring a description of the task that concerns you, such as working at a fixed-height bench, and ask who will coordinate any approved adjustments with the lab instructor.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Work toward a spring presentation",
+        "Students present faculty-guided work at Heidelberg’s Minds At Work conference. Look for a project in a subject you might pursue, then ask its mentor when a student would need to begin collecting evidence to have results ready by spring.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request a professor when you register",
+        "A weekday visit includes a tour and time with an admissions counselor. A class observation or professor meeting depends on availability and requires advance notice. Mention the water center in your request so the visit team knows which conversation would help.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore water research at Heidelberg in Tiffin, prepare a test-optional application and plan a professor meeting around a weekday visit."
+  },
+  "203368": {
+    "name": "John Carroll University",
+    "route": "/colleges/ohio/john-carroll-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "How can I compare an internship with campus research at John Carroll?",
+    "answer": "John Carroll lists internships that last a semester, a summer or a year. Faculty research can lead to a presentation at DISCOVER. Compare the time commitment and the work you could show a future employer before choosing between them.",
+    "sources": [
+      [
+        "Internships, research and clinical experience",
+        "https://www.jcu.edu/student-experience/learning-here/internships"
+      ],
+      [
+        "JCU undergraduate admissions",
+        "https://www.jcu.edu/admission-aid/undergraduate/"
+      ],
+      [
+        "Net price and cost guidance",
+        "https://www.jcu.edu/admission-aid/cost-aid/"
+      ],
+      [
+        "Daily and personalized visits",
+        "https://www.jcu.edu/admission-aid/visit-schedule/"
+      ],
+      [
+        "Student Accessibility Services and AIM",
+        "https://www.jcu.edu/offices-and-services/student-accessibility-services/"
+      ],
+      [
+        "Grasselli Library and academic support",
+        "https://www.jcu.edu/student-experience/learning-here/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find out who arranges the placement",
+        "Education students should ask about student teaching, while health science students may need clinical experience. Take a sample degree plan to the department and mark where the supervised work falls. Ask which placements the department organizes and which you would seek independently.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with the right admission checklist",
+        "JCU separates visiting students, transfers and returning students in its admission selector. If you left John Carroll to study elsewhere and now plan to come back, check with admission about the readmission route before assembling materials for a transfer application.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Adjust the estimate for your commute",
+        "John Carroll’s calculator uses costs and awards from a previous year for similar students. Check the housing and meal assumptions against your plans for University Heights. Then add transportation to a possible internship site to see what your own monthly budget would require.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Find a place to work between commitments",
+        "Grasselli Library and the Breen Learning Center offer study space and research assistance. If you expect to return from a placement between classes, try that route and find a spot where you could write up notes while the details are fresh.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Check the recipient list in AIM",
+        "After registration with Student Accessibility Services, students use AIM in myJCU to send accommodation letters each semester. A clinical supervisor may have a different role from the instructor listed on your schedule. Ask SAS how arrangements reach the person supervising you on site.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask to see a DISCOVER presentation",
+        "A previous student’s research presentation can tell you what work a mentor entrusts to an undergraduate. Ask which part of the investigation the student designed, how the team reviewed the findings and what the student would do differently next time.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make a personalized visit count",
+        "JCU offers personalized visits for seniors and prospective transfers alongside its daily visits. Bring two programs from the Interest Explorer and ask to compare their first required courses. For a transfer, mark courses you hope will count toward both options.",
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "description": "Plan an internship or research semester at John Carroll, compare aid with actual expenses and tailor a University Heights visit to your major."
+  },
+  "203535": {
+    "name": "Kenyon College",
+    "route": "/colleges/ohio/kenyon-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Could I spend a summer in Gambier doing research with a professor?",
+    "answer": "Kenyon offers summer research programs that include a stipend and campus housing. Start with a question you would like to investigate, then ask a potential faculty mentor which program suits the work and what you need before applying.",
+    "sources": [
+      [
+        "Kenyon student research projects",
+        "https://www.kenyon.edu/academics/student-research/"
+      ],
+      [
+        "Application options and updates",
+        "https://www.kenyon.edu/admissions-aid/apply-to-kenyon/"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.kenyon.edu/admissions-aid/financial-aid-scholarships/"
+      ],
+      [
+        "Kenyon specialty tours",
+        "https://www.kenyon.edu/admissions-aid/visit-kenyon/"
+      ],
+      [
+        "SASS intake and documentation",
+        "https://www.kenyon.edu/offices-and-services/student-accessibility-and-support-services/accommodations/how-to-register-with-sass/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the science building",
+        "Kenyon students have investigated insects in local orchards and made visual resources for people learning American Sign Language. Compare the methods behind those projects. Would you enjoy repeated outdoor observations, or would you rather plan a shoot and edit material for learners?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep two application tasks separate",
+        "Kenyon accepts the Common App and Coalition App and considers applicants automatically for merit awards. If you also want need-based assistance, read the college’s current instructions for financial documents. A submitted admission application alone tells you little about the status of those materials.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Translate the offer into a payment plan",
+        "Kenyon can combine grants, loans and campus work to meet demonstrated need. Highlight the grants first. Then use a separate line for money you would borrow and estimate how many hours of paid work you would need for personal expenses during the term.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Picture Gambier after the semester ends",
+        "Summer housing is included in Kenyon’s featured research programs. Ask when you could move in, which meals you would cover and how you would get to a field site. A project in an orchard has different travel needs from one in a campus laboratory.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Prepare for the intake conversation",
+        "New students can begin the SASS process through the Accommodate survey once enrolled. Check the documentation guidance before uploading files. If a course includes field observations, explain how access differs between a classroom and an outdoor site during your interview.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Choose a skill you could demonstrate",
+        "One Kenyon summer scholar made molecules for a plastics recycling investigation while preparing for medicinal chemistry. Ask a mentor to identify a specific technique you could learn and what evidence of proficiency you could share in a later lab interview.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Add a second perspective to the walk",
+        "Kenyon offers arts, STEM and athletics tours as additions to a campus visit. A student interested in scientific photography could use the arts stop to ask about equipment access, then ask a lab student how images become part of a research record.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore Kenyon’s funded summer research, compare grants with campus earnings and choose a specialty tour in Gambier that fits your interests."
+  }
+}
