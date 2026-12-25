@@ -1,0 +1,685 @@
+{
+  "201867": {
+    "name": "Cincinnati College of Mortuary Science",
+    "route": "/colleges/ohio/cincinnati-college-of-mortuary-science/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "How much college do I need before starting mortuary science at CCMS?",
+    "answer": "Cincinnati College of Mortuary Science expects at least 30 transfer semester credits for the associate route and 60 for the bachelor’s. Pull out your transcript first. A missing prerequisite can change your start date even if you have enough credits.",
+    "sources": [
+      [
+        "Transfer credit worksheet and requirements",
+        "https://www.ccms.edu/admissions/admission-requirements/"
+      ],
+      [
+        "Bachelor of Mortuary Science sequence",
+        "https://www.ccms.edu/academics/degree-programs/bachelor-of-mortuary-science/"
+      ],
+      [
+        "CCMS attendance budgets",
+        "https://www.ccms.edu/admissions/costs-and-financial-aid/cost-of-attendance/"
+      ],
+      [
+        "Admitted student checklist",
+        "https://www.ccms.edu/admissions/admitted-students/admitted-students/"
+      ],
+      [
+        "CCMS directions",
+        "https://www.ccms.edu/directions/"
+      ],
+      [
+        "Xavier campus tours",
+        "https://www.ccms.edu/admissions/visit-ccms/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Count four semesters in Cincinnati",
+        "The bachelor’s program includes the associate degree within its 62 credits. Those four semesters run through the year. If you already have a degree elsewhere, ask which courses satisfy entry requirements and how much of the clinical sequence you still need.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check chemistry before adding electives",
+        "Mark accounting, anatomy and physiology, chemistry, psychology and communication on the transfer worksheet. CCMS specifies at least a C in each required course and a cumulative 2.5 GPA. Send admissions the description of any course whose title leaves its content unclear.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Budget beyond the first two terms",
+        "The aid office publishes both a single-term estimate and a two-term budget. Neither covers the entire bachelor’s sequence. Draw up four columns, enter tuition and fees for each term, then add rent for the months between aid payments.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Practice the trip to Victory Parkway",
+        "Use 3800 Victory Parkway for directions. Before agreeing to a regular work shift, find out when your weekly lab assignment will be confirmed. Time the trip from your job to the lab entrance, including the walk from parking.",
+        [
+          4,
+          3
+        ]
+      ],
+      "support": [
+        "Separate registration from access arrangements",
+        "The registrar handles first-semester class enrollment. You still have a separate checklist to complete. If you need an adjustment for a lab demonstration, describe the particular task on the accommodation request and ask who will follow up before orientation.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Match clinical training to your destination",
+        "Choose a state where you might work and take its education requirements to your adviser. Ask which experiences in the embedded associate program you can document for that state and what additional steps follow the bachelor’s degree.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Book the Xavier visit early",
+        "CCMS asks for a week’s notice for personal tours. Request directions to the exact meeting point on the Xavier campus. Ask whether you can see a teaching space and talk with someone about how the clinical schedule changes across terms.",
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "description": "Compare CCMS transfer requirements, year-round clinical work and aid periods, then plan a visit to the Xavier campus on Victory Parkway.",
+    "visit_address": {
+      "street": "3800 Victory Parkway",
+      "city": "Cincinnati",
+      "zip": "45207",
+      "source": "https://www.ccms.edu/directions/"
+    }
+  },
+  "201928": {
+    "name": "Cincinnati State Technical and Community College",
+    "route": "/colleges/ohio/cincinnati-state-technical-and-community-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "When should I start preparing for a paid co-op at Cincinnati State?",
+    "answer": "Work backward from your preferred first work term. Cincinnati State lists orientation sessions for students planning to start in a later semester. Your program may also require a preparation course before you can begin.",
+    "sources": [
+      [
+        "Co-op preparation by major",
+        "https://www.cincinnatistate.edu/cooperative-education-students/"
+      ],
+      [
+        "Employer assignments",
+        "https://www.cincinnatistate.edu/co-op"
+      ],
+      [
+        "Cincinnati State applicant types",
+        "https://www.cincinnatistate.edu/admission"
+      ],
+      [
+        "Tuition and cooperative education charges",
+        "https://www.cincinnatistate.edu/tuition-fees"
+      ],
+      [
+        "Clifton visits and program sessions",
+        "https://www.cincinnatistate.edu/future-students/visit/"
+      ],
+      [
+        "Disability Services forms",
+        "https://www.cincinnatistate.edu/disability-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find the right preparation course",
+        "The college lists BUS 190, CIT 190 and HUM 190 as examples of preparation courses. Bring your major’s degree plan to advising and circle the one that applies. Check what must come before it, especially if you plan to attend part time.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check admission to the major",
+        "Start with the applicant category that fits your previous enrollment. If you are transferring, take your credit evaluation to the program adviser. Confirm that you have entered the major and cleared any co-op prerequisites before booking interviews.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Check co-op charges and residency",
+        "Cincinnati State lists a cooperative education course fee and explains when registration charges for co-op credits come due. Ask for the number of credits your major requires. If you live in Kentucky or Indiana, check reciprocity eligibility before estimating tuition.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Try a week with a work assignment",
+        "Sketch a 15-week assignment on your calendar. Include the trip from Clifton to an employer and leave time to get back for any evening course. Ask the coordinator which local positions offer part-time hours in your field.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Check Surge mail after submitting records",
+        "Disability Services asks for supporting documents and rules out photos and screenshots. Save an accessible digital copy from your provider. Watch your college inbox for follow-up and ask separately how to arrange access at an employer’s site.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Prepare for the employer’s screening",
+        "The general co-op guidance lists a 2.0 GPA and warns that employers can set a higher threshold. Take a sample posting to your coordinator. Identify one skill you can demonstrate with a class project before applying through the program.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the Clifton session",
+        "Select the Clifton information session and tour for a look at the Central Parkway location. Aviation, culinary and health programs have separate session options. Check where your practical classes meet before using the commute to one campus to judge the whole program.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Plan a Cincinnati State co-op from Clifton. Check prerequisites, registration charges, regional tuition eligibility and program visits."
+  },
+  "201973": {
+    "name": "Clark State College",
+    "route": "/colleges/ohio/clark-state-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can a regular Clark State class count toward Honors distinction?",
+    "answer": "Yes, with an agreed Honors project. A student, instructor and Honors coordinator plan an extension to a regular course. Four completed Honors courses earn the program distinction at graduation.",
+    "sources": [
+      [
+        "Honors eligibility and projects",
+        "https://www.clarkstate.edu/programs/honors-program/"
+      ],
+      [
+        "Clark State admissions paths",
+        "https://www.clarkstate.edu/admissions/"
+      ],
+      [
+        "Tuition components and scholarships",
+        "https://www.clarkstate.edu/tuition-financial-aid/"
+      ],
+      [
+        "Springfield locations and maps",
+        "https://www.clarkstate.edu/community/locations/"
+      ],
+      [
+        "Accessibility Services",
+        "https://www.clarkstate.edu/student-life/student-supports/accessibility-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a question from class",
+        "Pick an assignment that left you curious. For example, could you test a conclusion from a paper against a second set of local data? Bring the idea to your instructor and the coordinator before committing to an Honors project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check how prior English credit counts",
+        "Transfer applicants should ask how earlier English work appears on the Clark State record. Honors requires completion of, or testing out of, ENG 1111 or ENG 2211, a 3.5 cumulative GPA and enrollment in at least six credits per semester. Applications open at the start of fall and spring.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Keep two scholarship options separate",
+        "The Foundation offers scholarships to part-time and full-time students. Honors awards depend on how a panel judges completed presentations. Build your initial budget with the instructional, general and technology charges for your credit load before counting any project award.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Distinguish the two Springfield stops",
+        "The main campus on Leffel Lane houses the bookstore and many student services. EMS and criminal justice students should also locate the Brinkman Educational Center downtown. Check the building on each course listing before arranging a ride between classes.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Plan access for the presentation",
+        "Clark State invites students to explain barriers in their own words alongside supporting records. If you use assistive technology, describe how you advance slides and take questions. Discuss arrangements for the panel presentation while planning the project with faculty.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Turn your project into an interview example",
+        "The short slide presentation includes reflection on what you learned. Keep a version that shows the initial question, a setback and the change you made. Ask the instructor which results you can share with an employer or transfer department.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Start at 570 East Leffel Lane",
+        "Use the main campus map to plan a walk between a likely classroom, the bookstore and student services. For a second stop at Brinkman, look for visitor parking behind the building at High and Limestone streets.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore Clark State Honors in Springfield, from English eligibility and project presentations to scholarships and the Leffel Lane campus."
+  },
+  "202046": {
+    "name": "Cleveland Institute of Art",
+    "route": "/colleges/ohio/cleveland-institute-of-art/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "How can I tell whether Drawing at CIA fits a mixed-media portfolio?",
+    "answer": "Cleveland Institute of Art’s Drawing major combines physical and digital tools. Bring two interpretations of one subject to a portfolio review and ask how you could develop both versions in the major.",
+    "sources": [
+      [
+        "Drawing studios and exhibitions",
+        "https://www.cia.edu/majors/drawing/"
+      ],
+      [
+        "CIA portfolio criteria",
+        "https://www.cia.edu/portfolio-tips/"
+      ],
+      [
+        "Tuition, housing and meal plans",
+        "https://www.cia.edu/financial-aid/tuition-fees/"
+      ],
+      [
+        "Studio tours and reviews",
+        "https://www.cia.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow an idea across materials",
+        "Start with one drawing you would like to keep changing for a semester. Ask a Drawing professor how you might take a charcoal study into a digital process, then return to paper. Listen for where students get to choose their own methods.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Edit the set down to 12–20 pieces",
+        "CIA looks at technique, ideas and how you handle materials. Spread the images out and cover the captions. If several works solve the same visual problem, consider replacing one with a piece that reveals a different decision.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the studio year separately",
+        "The published undergraduate tuition band covers 12 to 18 credits. Ask for the supply list for your intended courses and price the paper, printing and mounting you expect to use. Compare that total with your aid offer and your chosen housing and meal options.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Picture the change in sophomore year",
+        "Individual Drawing studios begin in the second year. Think about your largest piece and how you will carry it during the first year. Once you have a studio, ask where wet work can dry and how students store fragile pieces.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Ask for feedback on a specific problem",
+        "CIA describes its Visual Arts professors as practicing artists. Bring a work you stopped halfway through. Ask who could help you decide whether to change scale, switch media or leave a portion of the surface untouched.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Learn what happens before opening night",
+        "Drawing students can work on a group exhibition as a capstone. Ask to see how a recent group selected pieces, contacted partners and promoted the show. Which of those responsibilities could you document for a future gallery application?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Select the main campus tour",
+        "CIA lists the Interactive Media Lab separately from the main tour. Choose the studio visit for Drawing and bring your portfolio. Ask a current student to show you the path from a workspace to a critique room with a large drawing in hand.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare CIA Drawing studio access, portfolio choices, tuition and exhibition practice before touring the Cleveland campus."
+  },
+  "202134": {
+    "name": "Cleveland State University",
+    "route": "/colleges/ohio/cleveland-state-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I start a Washkewicz engineering co-op as soon as I transfer?",
+    "answer": "Plan for coursework at Cleveland State first. The engineering college requires transfer students to complete at least eight credits in Washkewicz before their first assignment, in addition to meeting the program’s other conditions.",
+    "sources": [
+      [
+        "Washkewicz co-op guidelines",
+        "https://engineering.csuohio.edu/coop/co-op-program-guidelines"
+      ],
+      [
+        "CSU transfer and undergraduate admissions",
+        "https://www.csuohio.edu/admissions"
+      ],
+      [
+        "Bursar fee schedules",
+        "https://www.csuohio.edu/bursar/current-academic-year-tuition-and-fees"
+      ],
+      [
+        "Disability and Testing Services FAQ",
+        "https://www.csuohio.edu/disability/disability-and-testing-services-faq"
+      ],
+      [
+        "Cleveland State tours",
+        "https://www.csuohio.edu/admissions/visit-csu"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Plot the work terms first",
+        "The Fenn office illustrates two ways of alternating classes and employment. Both sample plans extend into a fifth year. Mark the terms when you expect to work, then check when the department next offers each prerequisite for your senior courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring two credit counts",
+        "Use the transfer option at CSU admissions. Take your evaluation to Washkewicz and separate credits that advance your degree from courses taken in the college itself. Check where ESC 130 fits, since co-op participation requires a satisfactory result in that orientation.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the engineering line on your bill",
+        "CSU lists a per-credit engineering fee among its miscellaneous charges. Send the bursar your planned course numbers and ask which ones carry it. Request a second estimate for a work semester so you know how much to reserve between paychecks.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Walk between two different addresses",
+        "The university’s mailing address on Euclid Avenue can be misleading for a meeting. Washkewicz lists room 305 at 2300 Chester Avenue. Time the walk there from your tour check-in point and identify a backup route for a winter morning.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Revisit AIM after a work term",
+        "When you return to classes, open the AIM Student Portal and request accommodations for that term. If your next courses involve a new kind of timed lab, contact Disability and Testing Services about any change in support before the first assessment.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Keep records across employers",
+        "Graduating from the engineering co-op program takes at least three semesters of experience. Students also meet formally with a faculty mentor each semester. Bring an example of a new responsibility and ask what to seek in the next assignment.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pair the student walk with a Fenn appointment",
+        "Register for a weekday information session and campus tour. Ask your student guide where commuters work between labs. Arrange a separate conversation with the co-op office to compare your intended first work term with the department’s recruiting calendar.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Map a Cleveland State engineering transfer around credits earned at Washkewicz, co-op terms, engineering fees and downtown visits."
+  },
+  "202170": {
+    "name": "Columbus College of Art & Design",
+    "route": "/colleges/ohio/columbus-college-of-art-and-design/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can unfinished work help my CCAD application?",
+    "answer": "Yes. Columbus College of Art & Design welcomes sketches and rough drafts alongside finished pieces in an undergraduate portfolio. Choose a draft that explains a decision someone would miss by looking only at the final image.",
+    "sources": [
+      [
+        "First-Year Experience and facilities",
+        "https://www.ccad.edu/academics/first-year-experience"
+      ],
+      [
+        "Undergraduate portfolio requirements",
+        "https://www.ccad.edu/apply"
+      ],
+      [
+        "CCAD tuition and housing",
+        "https://www.ccad.edu/admissions/tuition-aid"
+      ],
+      [
+        "Campus visit calendar",
+        "https://www.ccad.edu/visit"
+      ],
+      [
+        "Creative Careers and Collaboration",
+        "https://www.ccad.edu/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "See how a first-year assignment develops",
+        "Look for Trash Pandas in the first-year gallery. The student describes building depth through foreground, middle ground and background. Try explaining how you would solve that same problem with a different material. That exercise gives you something concrete to discuss in a critique.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Sequence eight to fifteen pieces",
+        "Use the first-year and transfer instructions on the application page. Try placing a draft directly beside its finished version. If the pair shows a change in composition or purpose, it may tell the reviewer more than another polished image would.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Avoid counting meals twice",
+        "CCAD’s first-year Schottenstein shared room figure includes the Gold Meal Plan. Mark that on your comparison sheet before adding any separately listed meal costs. Commuters and residents also have different tuition deposits, so compare what comes due before classes begin.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Follow a model through the Fab Lab",
+        "Imagine building a small set for an animation. The Tad Jeffrey Fab Lab lists laser cutters, 3D printers and CNC equipment. Ask how first-year students learn each tool and how long to allow for a second attempt before critique.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Use the library before the first sketch",
+        "Take a visual question to Packard Library, such as how illustrators suggest distance without changing color. Ask for help finding examples outside your usual medium. Bring two references to class and explain which approach you tried and why.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Save something from each revision",
+        "CCAD’s Office of Creative Careers and Collaboration connects students with freelance work and internships. Ask how to turn a class project into a short explanation for a client. Keep the original brief and a record of what changed after feedback.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Plan a visit around moving materials",
+        "Check the campus calendar for an open date and use its parking information and map together. Walk the route with your usual portfolio case in mind. Ask where a commuter could leave a bulky model between morning and afternoon classes.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Build a CCAD portfolio with drafts, explore first-year critiques and the Fab Lab, and compare Columbus housing and commuter costs."
+  },
+  "202222": {
+    "name": "Columbus State Community College",
+    "route": "/colleges/ohio/columbus-state-community-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Which Columbus State civil engineering technology option fits someone interested in surveying?",
+    "answer": "Start with the Survey Track in the Civil Engineering Technology associate degree. Columbus State also lists a Civil Track and shorter surveying certificates. Compare the first technical courses before choosing how much time to commit.",
+    "sources": [
+      [
+        "Engineering pathway and surveying credentials",
+        "https://www.cscc.edu/academics/engineering-manufacturing/"
+      ],
+      [
+        "Columbus State application routes",
+        "https://www.cscc.edu/admissions/apply.shtml"
+      ],
+      [
+        "Financial aid in Workday",
+        "https://www.cscc.edu/services/financial-aid/"
+      ],
+      [
+        "Access Advisor intake",
+        "https://www.cscc.edu/services/disability/register.shtml"
+      ],
+      [
+        "Columbus State sessions and events",
+        "https://www.cscc.edu/admissions/visit.shtml"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare a certificate with the Survey Track",
+        "Put the Bridge to Fundamental Surveying certificate next to the Survey Track associate degree. Highlight overlapping classes and ask which count in both programs. If you already work on a survey crew, identify the first class that teaches something new to you.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the application for your enrollment",
+        "First-time undergraduate applicants, including students visiting from another college, use the free standard application in Workday. If you plan to take one technical class back to your home institution, get its course equivalency in writing before registering.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Read the award before accepting a loan",
+        "After filing the FAFSA, look in Workday for your aid offer. The system lets you modify loan amounts. If a short certificate is your goal, ask Student Central to confirm eligibility for that particular credential before relying on an estimate for an associate degree.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Check where the practical sessions meet",
+        "Write down the actual meeting location for each section you want. A Columbus campus tour can help you find student services, but ask a program representative whether any surveying exercises begin elsewhere and how students transport equipment on those days.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Prepare a fieldwork example for intake",
+        "Describe one task that creates a barrier, such as reading an instrument display outdoors. Check your college email for a request for more information or a meeting invitation. Bring the course outline to help your Access Advisor understand the setting.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Test the transfer plan against a real degree",
+        "Columbus State describes the applied science degree as preparation for employment with select transfer options. Pick a destination bachelor’s program and ask which surveying credits replace required classes. Count how many semesters of math would remain after transferring.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick Columbus on the event calendar",
+        "Look for a CState information session with a campus tour. The calendar also lists registration workshops at both Columbus and Delaware. Confirm which campus is hosting before traveling and ask whether a program spotlight will cover engineering technology.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Compare Columbus State surveying certificates and civil technology degrees, check Workday aid and plan a Columbus campus visit."
+  },
+  "202356": {
+    "name": "Cuyahoga Community College District",
+    "route": "/colleges/ohio/cuyahoga-community-college-district/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Where would I train for restaurant service at Tri-C?",
+    "answer": "A downtown teaching kitchen and a working restaurant can mean different trips. Tri-C lists a Hospitality Management Center at Public Square and places its student-run Alere restaurant at the Jerry Sue Thornton Center.",
+    "sources": [
+      [
+        "Culinary Arts options",
+        "https://www.tri-c.edu/programs/hospitality-management/culinary-arts/index.html"
+      ],
+      [
+        "Tri-C kitchen and restaurant locations",
+        "https://www.tri-c.edu/programs/hospitality-management/state-of-the-art-facilities.html"
+      ],
+      [
+        "Tri-C application checklists",
+        "https://www.tri-c.edu/apply/index.html"
+      ],
+      [
+        "Payment deadlines and aid",
+        "https://www.tri-c.edu/paying-for-college/index.html"
+      ],
+      [
+        "Student Accessibility Services FAQ",
+        "https://www.tri-c.edu/student-accessibility-services/frequently-asked-questions.html"
+      ],
+      [
+        "Tri-C campus events",
+        "https://www.tri-c.edu/get-started/visit-tri-c.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide how far to take the cook sequence",
+        "Tri-C lists a four-month Culinarian/Cook short-term certificate and a nine-month certificate of proficiency alongside its Culinary Arts associate degree. Ask which kitchen skills are assessed at each exit point and how completed credits would apply if you continued.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your application to the kitchen term",
+        "Tri-C accepts applications for multiple semesters. Find the first available section of the culinary course you want and compare its start term with the one on your application. Returning and transfer students have separate enrollment checklists to follow.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Protect a late registration",
+        "After the payment deadline, Tri-C expects payment or an arrangement when you register. If you get a place in a kitchen class late, check Student Self-Service that day. Ask how pending aid affects your balance before the college removes unpaid registrations.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Make a map for each assignment",
+        "The department describes kitchens at Public Square, Eastern Campus and the Jerry Sue Thornton Center. Use the location on your section schedule to test a commute at the actual start time. Leave room for changing clothes and setting up a station.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Arrange access before the first service",
+        "Tri-C explains that accommodations apply going forward. Discuss a timed kitchen task with a Student Accessibility Services adviser early. After approval, request the letter through the portal each semester and check that it reaches the instructor who oversees practical work.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask what you will run at Alere",
+        "The restaurant gives students practice operating a food service business. Ask a chef instructor how students rotate through a shift. Find out who estimates portions before service, checks orders during the rush and reviews waste after the kitchen closes.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Confirm what the tour covers",
+        "Choose a campus event and contact the hospitality department about visiting a teaching kitchen. Ask whether observing restaurant service requires a separate trip. The district’s Carnegie Avenue listing alone will not tell you where to meet your culinary host.",
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "description": "Explore Tri-C culinary certificates, Cleveland teaching kitchens, Alere restaurant shifts, tuition deadlines and the right campus to visit."
+  }
+}
