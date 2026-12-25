@@ -1,0 +1,925 @@
+{
+  "201371": {
+    "name": "Bluffton University",
+    "route": "/colleges/ohio/bluffton-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I stay in Bluffton for a social work master’s after my bachelor’s?",
+    "answer": "Bluffton describes a five-year route that pairs undergraduate social work with an accelerated MSW. The graduate year combines remote instruction with in-person fieldwork, so where you can travel matters as much as where you can log in.",
+    "sources": [
+      [
+        "Social work placements and 4+1 plan",
+        "https://www.bluffton.edu/swk/index.aspx"
+      ],
+      [
+        "Bluffton application steps",
+        "https://www.bluffton.edu/admissions/apply/index.aspx"
+      ],
+      [
+        "Undergraduate tuition bands",
+        "https://www.bluffton.edu/admissions/financialaid/tuition.aspx"
+      ],
+      [
+        "Learning Resource Center",
+        "https://www.bluffton.edu/academiclife/development/disability/index.aspx"
+      ],
+      [
+        "Personal visit options",
+        "https://www.bluffton.edu/admissions/visit/personal/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Map the two degrees separately",
+        "Start with the undergraduate field placement. Bluffton lists more than 40 possible sites and emphasizes social justice in its coursework. Ask which placements involve the population you hope to serve and what additional experience the accelerated master’s would give you.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring prior coursework to the department",
+        "Bluffton takes its own application or the Common App and reviews applications on a rolling basis. The department says most transfers can finish the major in two academic years. Get a term plan showing when your credits let you enter fieldwork.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Watch both edges of the tuition band",
+        "The undergraduate table groups 12 through 18 hours per semester together. If you plan a lighter course load during a placement, have student accounts price that semester by the credit and financial aid explain any change in your award.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Try a week with a placement",
+        "Block off travel to a potential agency and a full shift before fitting in paid work. For the graduate year, distinguish recorded lessons you can replay from weekly Zoom classes you need to attend and field hours you must complete in person.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Locate College Hall before classes begin",
+        "The disability services counselor works in the Learning Resource Center in College Hall. If you expect to need access arrangements both in a seminar and at an agency, describe each setting and ask who coordinates with the field supervisor.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Choose an agency by the work you will do",
+        "Bluffton identifies schools, rehabilitation clinics and children’s services among its graduates’ workplaces. Ask for examples of what an undergraduate intern actually does in two settings, who reviews case notes and how often students meet individually with a supervisor.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Build a personal visit around a class",
+        "Request a weekday appointment at least 48 hours ahead. Along with the admissions meeting, ask to sit in on a social work class and talk to a professor about how students without cars reach their assigned placements.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Explore Bluffton University’s social work 4+1 option. Compare field placements, travel, transfer credits and tuition before arranging a class visit."
+  },
+  "201432": {
+    "name": "Bowling Green State University-Firelands",
+    "route": "/colleges/ohio/bowling-green-state-university-firelands/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Does admission to BGSU Firelands give me a sonography seat?",
+    "answer": "Diagnostic Medical Sonography has its own selective application. Start with the Huron campus application, then check the program requirements and observation paperwork before you plan a semester around the imaging lab.",
+    "sources": [
+      [
+        "Firelands sonography AAS",
+        "https://www.bgsu.edu/firelands/majors-and-programs/diagnostic-medical-sonography.html"
+      ],
+      [
+        "Huron application options",
+        "https://www.bgsu.edu/firelands/admissions/apply.html"
+      ],
+      [
+        "Firelands semester costs",
+        "https://www.bgsu.edu/firelands/admissions/cost-summary.html"
+      ],
+      [
+        "BGSU access applications",
+        "https://www.bgsu.edu/accessibility-services/students"
+      ],
+      [
+        "Huron tours and appointments",
+        "https://www.bgsu.edu/firelands/admissions/campus-visit.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the ultrasound equipment",
+        "The Associate of Applied Science covers abdominal, obstetric and gynecologic, and vascular imaging. Ask an instructor to walk you through one lab exercise from explaining the procedure to a patient through deciding whether the image gives enough information.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep two application files",
+        "Firelands groups first-year and transfer applicants together and offers a separate guest option for trying a class. For the degree, keep the program application, observation form and requirements alongside your campus record. Ask which items must arrive before selection begins.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Use the associate degree column",
+        "The Firelands cost summary separates associate and bachelor’s rates and gives full-time estimates by semester. Start with the associate row for your residency, then request the additional program fees and add travel to clinical sites to your working budget.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan for a day away from Huron",
+        "A short trip to One University Drive tells you little about a clinical morning. Get a list of recent rotation locations and typical arrival times. Check the earliest one against your transportation options before you commit to a work shift.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Find the right office in Mylander Hall",
+        "The Firelands access contact is in George Mylander Hall, room 106B. BGSU says review can take several weeks. Once you have university credentials, explain the lab tasks involved and ask how to coordinate approved accommodations during rotations.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Ask how students progress to patient care",
+        "Clinical rotations give students practice in healthcare settings. Ask what a supervisor expects you to demonstrate before scanning with a patient, how feedback reaches the campus instructor and what happens if a particular skill needs another attempt.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pair a virtual meeting with a lab request",
+        "Use an individual online appointment to check your application sequence. When registering for an in-person visit in Huron, ask whether the sonography lab is available and whether someone can show you a typical first-term practice schedule.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Plan for diagnostic medical sonography at BGSU Firelands in Huron. Check selective admission, semester fees, clinical travel and campus visits."
+  },
+  "201441": {
+    "name": "Bowling Green State University-Main Campus",
+    "route": "/colleges/ohio/bowling-green-state-university-main-campus/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Where do I start at Bowling Green if I’m choosing between majors?",
+    "answer": "The Deciding Student Program gives you an academic home at the Radbill Center. You can try out interests in a one-credit course, meet a Life Design coach and work with an advisor on courses that count toward a degree.",
+    "sources": [
+      [
+        "Deciding Student Program",
+        "https://www.bgsu.edu/admissions/undecided.html"
+      ],
+      [
+        "BGSU applicant categories",
+        "https://www.bgsu.edu/admissions/apply-now.html"
+      ],
+      [
+        "Bowling Green cost estimates",
+        "https://www.bgsu.edu/financial-aid/estimate-costs.html"
+      ],
+      [
+        "Learning community room selection",
+        "https://www.bgsu.edu/content/bgsu/en/housing/future-students/new-student-housing-guide/new-learning-community-housing.html"
+      ],
+      [
+        "Campus and department visits",
+        "https://www.bgsu.edu/admissions/visit-bgsu.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Give BGSU 1910 a specific question",
+        "Bring two fields you like and one thing you want to find out about each. The one-credit BGSU 1910 course focuses on choosing a major. Ask how a class assignment could help you test the difference between those fields.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count attempts after graduation",
+        "Bowling Green’s freshman guidance includes students who have attempted 12 or fewer credits since high school. If you withdrew from a course, send admissions the dates and attempted hours so they can confirm which application fits before you submit it.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build a housing estimate you can use",
+        "Select the new or transfer student view in the cost tool. The estimate breaks out food, housing and a nonresident charge. Substitute the price of the room and meal plan you expect to choose before comparing your offer with a commuter option.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Check the room block with your roommate",
+        "Some communities have specific living requirements. Find out whether your preferred roommate needs membership too and whether the two of you can choose together. Check your BGSU email for the selection time before making plans for that day.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Use both meetings at the Radbill Center",
+        "Bring your interests and doubts to the Life Design coach. Take the resulting shortlist to your academic advisor for a different conversation about degree requirements. Ask which introductory class keeps both choices open for a second semester.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Test a career idea before declaring",
+        "If two majors seem to lead to the same job, ask your coach to help you compare the actual tasks. Try a small sample of each kind of work and bring back the part that held your attention longest.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange time with a department",
+        "Choose the high school or transfer visit that matches your situation. Contact your BGSU representative ahead of time to arrange a department appointment. Bring a sample first semester and ask which class a deciding student could realistically join.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Starting at Bowling Green without a major? See how BGSU 1910, Life Design coaching, housing choices and department visits fit your first semester."
+  },
+  "201548": {
+    "name": "Capital University",
+    "route": "/colleges/ohio/capital-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Do I need an audition to study music technology at Capital?",
+    "answer": "The Bachelor of Music requires a voice or instrument audition. The Professional Studies BA offers the same music technology training without an entrance audition and makes room for a complementary minor outside music.",
+    "sources": [
+      [
+        "Capital music technology degrees and auditions",
+        "https://www.capital.edu/academics/majors-and-minors/music-technology/"
+      ],
+      [
+        "First-year admissions",
+        "https://www.capital.edu/admission-aid/first-year-students/"
+      ],
+      [
+        "Financial aid and net price",
+        "https://www.capital.edu/admission-aid/office-of-financial-aid/"
+      ],
+      [
+        "Capital Accessibility Services",
+        "https://www.capital.edu/about/accessibility-services/"
+      ],
+      [
+        "Capital campus visits",
+        "https://www.capital.edu/admission-aid/schedule-a-visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the courses around the studio",
+        "Capital pairs the Bachelor of Music with the Conservatory core. On the BA side, consider what you could do with a minor such as marketing or computer science. Lay out both schedules and mark the work you would want to keep doing after rehearsal.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check your status page after acceptance",
+        "Start with Capital’s first-year process. For the Bachelor of Music, academic admission opens the next step. Use the reply form on your status page to submit an audition application and register for a date. Check repertoire requirements before picking one.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate an estimate from an award",
+        "The calculator uses earlier institutional aid data. Save your result and compare it with the offer that follows your FAFSA review. If verification is outstanding, ask the aid office in Yochum Hall which figures could still change before committing.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Make time for recording partners",
+        "Capital describes five studios for hands-on practice. A session may need an engineer and performers free at the same time. Ask how new students reserve space, what access they have outside class and when they can finish a mix independently.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Describe the actual listening or recording task",
+        "For an access request, outline the room setup and what happens during a timed listening exercise or a long recording session. Use the intake meeting to discuss the barrier and confirm how instructors will receive arrangements before the first project.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Work backward from seven weeks in the field",
+        "A seven-week internship is required. Compare a theater assignment with a recording studio placement by asking how much time interns spend setting up, editing or working with clients. Find out what work you can retain for a portfolio.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Add a studio question to the student tour",
+        "The high school and transfer visit pairs an admission session with a student-led walk. Ask ahead for time with a music technology student. Have them explain how a first-year project moves from a booking request to a finished track.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Compare Capital University’s two music technology degrees in Columbus, including auditions, studio access, internship timing, aid and campus visits."
+  },
+  "201645": {
+    "name": "Case Western Reserve University",
+    "route": "/colleges/ohio/case-western-reserve-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I start a graduate engineering degree while finishing college at Case Western Reserve?",
+    "answer": "CWRU describes a five-year engineering route with master’s coursework beginning in senior year. If you also want a paid co-op, have the department sketch both on one calendar before relying on that timeline.",
+    "sources": [
+      [
+        "Combined degrees at Case Western Reserve",
+        "https://case.edu/admission/academics/combined-bachelorsmasters-programs"
+      ],
+      [
+        "First-year applicant guidance",
+        "https://case.edu/admission/apply/first-year-applicants"
+      ],
+      [
+        "CWRU cost of attendance",
+        "https://case.edu/admission/cost-and-aid/tuition-and-costs"
+      ],
+      [
+        "Sears think[box] policies",
+        "https://case.edu/thinkbox/about/policies/makerspace-policies"
+      ],
+      [
+        "Research and co-op opportunities",
+        "https://case.edu/admission/academics/internships-and-co-ops"
+      ],
+      [
+        "University Circle visit schedule",
+        "https://case.edu/admission/visit/person-visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Identify the first graduate course",
+        "Find out which senior-year course would count toward the engineering master’s and what you must finish before taking it. Compare its prerequisites with the regular bachelor’s plan to spot a lab or sequence that might limit your flexibility.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate applicant type from credit evaluation",
+        "Case treats students beginning college for the first time as first-year applicants even with college credits earned in high school. Keep the syllabi from those classes and ask the department whether any can move you ahead in the engineering sequence.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the transition to graduate work",
+        "Case includes transportation, books and personal spending alongside tuition and housing in its estimates. Ask the aid office when a combined student starts paying graduate rates and whether an undergraduate grant covers any of the fifth year.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Time a second trip through University Circle",
+        "After the campus walk, trace the route you would take from a class to think[box]. Machine availability can change. Decide where you could revise a design while waiting and how you would handle a second trip before a deadline.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Bring a drawing and a quantity",
+        "A student club making a device for every member could exceed the makerspace’s usual limits quickly. Ask staff which parts to prototype on campus and when to seek a commercial quote. Bring dimensions and the number of copies needed.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Compare two ways to test a design interest",
+        "CWRU describes research starting as early as first year and paid co-ops. Ask a faculty member what a beginner contributes to a lab project, then ask a co-op student which technical decisions they handled independently at work.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Choose a tour or an open house",
+        "Allow 30 minutes for the admission presentation and 75 for the student-led walk. If the key question is whether a department can fit research around a combined degree, consider an open house where you can meet faculty.",
+        [
+          5
+        ]
+      ]
+    },
+    "description": "Plan an engineering degree at Case Western Reserve in Cleveland. Explore combined study, paid co-ops, prototype limits and University Circle tours."
+  },
+  "201654": {
+    "name": "Cedarville University",
+    "route": "/colleges/ohio/cedarville-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Is aerospace engineering a separate degree at Cedarville?",
+    "answer": "Cedarville offers aerospace as a concentration within its mechanical engineering BS. Compare the courses devoted to flight with the broader mechanical requirements, then ask how early students can contribute to an aircraft or rocket team.",
+    "sources": [
+      [
+        "Cedarville mechanical engineering BS",
+        "https://www.cedarville.edu/academics/programs/mechanical-engineering"
+      ],
+      [
+        "Application choices",
+        "https://www.cedarville.edu/admissions/apply-now"
+      ],
+      [
+        "Residential costs and scholarships",
+        "https://www.cedarville.edu/admissions/undergraduate/costs-scholarships"
+      ],
+      [
+        "Cedarville visit formats",
+        "https://www.cedarville.edu/admissions/visit"
+      ],
+      [
+        "Disability documentation",
+        "https://www.cedarville.edu/academics/offices/academic-enrichment/disabilities/documentation"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the degree title and the concentration together",
+        "Start with the mechanical engineering plan and highlight each course that deals with aircraft or spacecraft. Ask which of those classes also count toward the base degree and when choosing aerospace would start changing your semester schedule.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Select the undergraduate application",
+        "The free Cedarville Priority Application works for residential undergraduates. First-time freshmen can also use the Common App. If you are transferring, use the university route and ask how previous calculus and physics labs will be evaluated for engineering.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check the renewal condition each year",
+        "Use the residential cost estimate for an on-campus engineering plan. Cedarville ties renewal of its fall 2027 freshman academic scholarships to a required GPA. Ask which GPA applies to your offer and when the university checks it.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Picture a regular weekday with chapel",
+        "Cedarville puts chapel at the center of its daily Christian campus life. On a personalized visit, ask to see how it fits alongside a morning lecture and an afternoon lab. Leave enough time to try the walk yourself.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Explain what happens during a lab",
+        "If you used accommodations in high school, document how your needs affect current activities such as reading an instrument or completing a timed calculation. Ask Disability Services how an approved arrangement works during both individual exams and team exercises.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare the aircraft and rocket teams",
+        "Cedarville lists SAE Aero Design and a NASA Rocket Team among student competitions. Ask each group to describe a recent test that failed, what they changed and whether a new member could help collect data or fabricate the next version.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request a look at work in progress",
+        "Choose a personalized visit if an engineering project is your deciding factor. Ask whether you can meet a mechanical engineering student and see an unfinished design, then ask how much of the build happened in class and how much outside it.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Cedarville’s aerospace concentration within mechanical engineering. Compare scholarships, design teams and personalized campus visits."
+  },
+  "201672": {
+    "name": "Central Ohio Technical College",
+    "route": "/colleges/ohio/central-ohio-technical-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Did Central Ohio Technical College replace its semiconductor degree in Newark?",
+    "answer": "COTC renamed the program Electromechanical Engineering Technology beginning in summer 2026. The Newark degree still covers semiconductor manufacturing, with a capstone that can take the form of a workplace experience or a project.",
+    "sources": [
+      [
+        "Newark electromechanical program update",
+        "https://www.cotc.edu/degrees-certificates/electromechanical-engineering-technology-degree"
+      ],
+      [
+        "First-time COTC students",
+        "https://www.cotc.edu/first-time-college-students"
+      ],
+      [
+        "Tuition schedule and payment rules",
+        "https://www.cotc.edu/tuition-and-fees"
+      ],
+      [
+        "COTC accommodation letters",
+        "https://www.cotc.edu/post/aim"
+      ],
+      [
+        "Newark campus tours",
+        "https://www.cotc.edu/visit-campus"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Trace a wafer through the curriculum",
+        "The 65-credit course of study follows the processing of semiconductor wafers into integrated circuits. Ask for the current plan and mark where you practice following a standard operating procedure and where you have to diagnose why a process went wrong.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start as a first-time student after CCP",
+        "COTC includes students whose only college classes were through College Credit Plus in its first-time group after high school. The degree lists open enrollment. Take your prior credits to advising and check which technical requirements still need a Newark lab.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare twelve credits with eleven",
+        "COTC’s autumn 2026 in-state table caps tuition from 12 through 18 hours. Have Student Financial Services quote your actual term with course fees, then compare two schedules before dropping a lab that might move you below full time.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Build your commute around lab blocks",
+        "The degree lists on-campus instruction in Newark. Ask for a recent schedule showing when students need to be physically present. A single evening lab on a separate day can change your weekly mileage more than adding another lecture on campus.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Make AIM part of registration",
+        "Once you have your new section numbers, use AIM to request that semester’s letters. Both you and the instructor receive them. Follow up with the lab instructor about implementing arrangements at the workstation before the first assessed exercise.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Compare a capstone project with a work placement",
+        "Ask for an example of each route. In a workplace, who assesses whether you followed the process correctly? On a project, how do you demonstrate troubleshooting to a hiring manager? Ask how the listed NIMS credential fits into either plan.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Register for the Newark tour",
+        "COTC welcomes prospective students and support people on its registered tours. Ask to see where electromechanical students work and bring the name from any older semiconductor materials so staff can direct you to the current department.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Find COTC’s renamed semiconductor degree in Newark. Check electromechanical coursework, enrollment, credit costs, capstone options and tours."
+  },
+  "201690": {
+    "name": "Central State University",
+    "route": "/colleges/ohio/central-state-university/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Which Central State agricultural education degree leads to teaching in Ohio schools?",
+    "answer": "The agriscience licensure pathway prepares teachers for grades 7–12 and includes a sustainable agriculture minor. The extension pathway focuses on adult education and youth leadership without the teaching license.",
+    "sources": [
+      [
+        "Agriscience licensure and field sequence",
+        "https://www.centralstate.edu/programs/agricultural-education-agriscience-licensure-pathway"
+      ],
+      [
+        "Extension education pathway",
+        "https://www.centralstate.edu/programs/agricultural-education-extension-pathway-nonlicensure"
+      ],
+      [
+        "Wilberforce campus applications",
+        "https://www.centralstate.edu/admissions-aid-options-apply/undergraduate-campus"
+      ],
+      [
+        "Marauder Tuition Guarantee and costs",
+        "https://www.centralstate.edu/admissions-aid/tuition-and-costs"
+      ],
+      [
+        "CSU documentation guidelines",
+        "https://www.centralstate.edu/student-services-health-services-office-academic-empowerment-and-accessibility/guidelines"
+      ],
+      [
+        "Wilberforce campus tours",
+        "https://www.centralstate.edu/admissions-aid/tour-campus"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare what fills the same 120 hours",
+        "Both degree pages specify a minimum of 120 credit hours. Put the licensure plan beside the extension plan and highlight the teaching methods and placement terms. Ask which courses you could take first while still considering both settings.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Track admission to teacher preparation separately",
+        "Use the on-campus undergraduate application for Wilberforce. Once enrolled, watch the educator preparation milestones. Central State lists 32 college hours and a 2.75 minimum GPA among its requirements. Ask an advisor when to begin the permit process.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Build a budget beyond guaranteed tuition",
+        "The Marauder Tuition Guarantee covers tuition for four consecutive years. The cost table lists general and athletic fees separately. Use the calculator with your housing plans, then add supplies and an allowance for travel during the field semesters.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Plan a school day away from campus",
+        "The licensure sequence progresses from observation to methods and then 12 to 15 weeks of student teaching. Ask the field director about placement locations and start times before promising an employer the same weekday availability in your final year.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Prepare a concrete example for intake",
+        "Central State includes a student account of the barrier in its intake process. If a classroom arrangement works on campus but might be harder at a placement, describe both environments and ask who can help coordinate access with the host.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Try teaching the same topic to two audiences",
+        "Sketch a lesson about sustainable agriculture for a secondary classroom and a shorter demonstration for adults. Ask faculty how students practice evaluating learning in each setting. The version you want to teach again may help you choose a pathway.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Choose a guided or independent walk",
+        "Register for an individual Marauder-led visit if you want a student’s account of life around the Student Center. Groups of ten or more have a separate registration option. For a self-guided visit, use the university’s map and points of interest.",
+        [
+          5
+        ]
+      ]
+    },
+    "description": "Compare Central State’s agriscience teaching and extension pathways in Wilberforce. Plan for fieldwork, educator preparation, fees and visits."
+  },
+  "201885": {
+    "name": "University of Cincinnati-Main Campus",
+    "route": "/colleges/ohio/university-of-cincinnati-main-campus/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I assume my Cincinnati engineering co-op will be near campus?",
+    "answer": "Keep a relocation option open. UC’s mandatory program expects students to consider positions across the continental United States or abroad. Before signing a lease, find out when your major sends students out for their first work term.",
+    "sources": [
+      [
+        "Mandatory co-op requirements",
+        "https://www.uc.edu/campus-life/career-co-op-support/gain-experience/co-op/mandatory.html"
+      ],
+      [
+        "UC campus applications",
+        "https://www.admissions.uc.edu/apply.html"
+      ],
+      [
+        "Uptown tuition and aid",
+        "https://www.admissions.uc.edu/tuition-aid.html"
+      ],
+      [
+        "Guided tours and college sessions",
+        "https://www.admissions.uc.edu/visit/in-person-tour.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find your first alternating term",
+        "UC names engineering and applied science, design and planning, and information technology among the participating fields. Ask for the rotation plan for your exact major. Mark the last prerequisite before the first work term and when that course next runs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the campus before applying",
+        "UC directs first-year applicants to submit a single campus application. Look for Uptown if your selected program starts here. If you are deciding between Uptown and a regional start, ask admissions to compare the two routes before you submit.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate tuition from the cost of moving",
+        "Ask the bursar about program charges and what you pay during a work semester. Then build a second budget for deposits, travel and rent before your first paycheck. Check whether scholarships follow your academic calendar or the employer’s dates.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Try planning a move between terms",
+        "Map out the gap between final exams and an employer’s start date. If you keep a Cincinnati room, check the lease for subletting rules. If you move out, decide where your belongings could stay until classes resume.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Identify both people who clear your search",
+        "Your home college and co-op faculty must give permission to begin looking for a job. Ask your academic advisor when to enroll in the professional development course and who checks that you remain in good academic standing.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Use the introductory course to rehearse",
+        "Choose a job description you might actually pursue. Take one class project to résumé practice and turn it into a short interview answer about a decision you made. Ask what evidence an employer would want before trusting you with a similar task.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Reserve a college session with your walk",
+        "UC requires advance registration and does not take walk-ins for the guided visit. Allow 90 minutes for walking after the welcome. Look for a college information session where you can ask a student how they handled housing between rotations.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Plan for mandatory co-op at UC Uptown in Cincinnati. Check major eligibility, job search clearance, moving costs and college visit options."
+  },
+  "201946": {
+    "name": "University of Cincinnati-Clermont College",
+    "route": "/colleges/ohio/university-of-cincinnati-clermont-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I begin flight training as soon as UC Clermont admits me?",
+    "answer": "Aviation Technology admits a limited fall cohort through a separate selection process. Review the FAA medical certificate and financial acknowledgment requirements before applying. Flight training takes place through Sporty’s Academy at Clermont County Airport.",
+    "sources": [
+      [
+        "UC Clermont Aviation Technology",
+        "https://www.ucclermont.edu/academics/academic-departments/mcgp/mcgp-degree-programs/aviation.html"
+      ],
+      [
+        "Clermont freshman checklist",
+        "https://www.ucclermont.edu/admissions/apply/freshmen.html"
+      ],
+      [
+        "Aviation charges and financial aid",
+        "https://www.ucclermont.edu/admissions/tuition-and-fees/tuition-aviation.html"
+      ],
+      [
+        "Clermont accessibility resources",
+        "https://www.ucclermont.edu/students/accessibility-resources.html"
+      ],
+      [
+        "Batavia information sessions",
+        "https://www.ucclermont.edu/admissions/visit.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect ground study with flight time",
+        "The associate program combines subjects such as weather and navigation with pilot training. Ask for a sample week that pairs a ground topic with its flight exercise. Find out which work you can advance if weather postpones the flying portion.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Confirm the intake year first",
+        "Clermont’s freshman checklist covers the application, fee and school records. Aviation lists December 1 for fall admission and a minimum cumulative GPA of 2.5. Confirm which cycle is open with the coordinator before paying for application requirements. Capacity can limit offers.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Stress-test the flight account",
+        "Aircraft use and individual instruction add costs beyond tuition. Ask for a written estimate that includes extra training and the required account balance. Compare payment dates with aid disbursement. Clermont specifically flags this aviation program as ineligible for VA benefits.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Try both destinations in Batavia",
+        "Sporty’s Academy is based at the county airport less than a mile from campus. Get the actual check-in location for a lesson and time the trip from your last classroom. Include preflight preparation when deciding whether two activities fit back to back.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Direct each document to the right office",
+        "Ask Accessibility Resources about access to lectures and course materials. Separately, use the aviation program checklist to confirm how to document the FAA medical requirement. Keep track of which office has acknowledged each item before the selection deadline.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Compare flying jobs by their schedules",
+        "Clermont describes options ranging from cargo flights to aerial surveying and instruction. Ask a faculty member to compare the early career steps for two roles, including which certificates and flight experience you would still need after the associate degree.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Split the campus visit and airport questions",
+        "Reserve a Clermont information session for the tour and financial aid overview. Contact the aviation coordinator separately about seeing the airport operation. Bring your flight cost estimate and ask what a student pays when a lesson needs repeating.",
+        [
+          4,
+          0,
+          2
+        ]
+      ]
+    },
+    "description": "Explore Aviation Technology at UC Clermont in Batavia. Check fall selection, flight account costs, airport travel and campus tour options."
+  },
+  "201955": {
+    "name": "University of Cincinnati-Blue Ash College",
+    "route": "/colleges/ohio/university-of-cincinnati-blue-ash-college/",
+    "checked": "2026-12-25",
+    "status": "complete",
+    "question": "Can I start at UC Blue Ash before I qualify for Dental Hygiene?",
+    "answer": "Yes. Pre-health professions lets you work toward the minimum requirements with an advisor. Entry to the Dental Hygiene cohort is selective, so check your science record before counting on a start date.",
+    "sources": [
+      [
+        "Dental Hygiene selection criteria",
+        "https://www.ucblueash.edu/admissions/selective/requirements/dental-hygiene.html"
+      ],
+      [
+        "Blue Ash teaching clinic",
+        "https://www.ucblueash.edu/about/community/clinic.html"
+      ],
+      [
+        "UC Blue Ash tuition by cohort",
+        "https://www.ucblueash.edu/admissions/financial/tuition.html"
+      ],
+      [
+        "Communication access at Blue Ash",
+        "https://www.ucblueash.edu/students/services/accessibility-resources.html"
+      ],
+      [
+        "Blue Ash visit registration",
+        "https://www.ucblueash.edu/about/visit/schedule.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look at the clinic alongside the degree plan",
+        "The two-year Associate of Applied Science combines classroom instruction, laboratory work and supervised care for the public. Ask when students move from practicing individual techniques to completing an evaluation and preventive treatment with a patient.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Check the date beside your biology grade",
+        "The program considers a year of high school biology with lab, a C or better and a six-year window. If your course falls outside that window, ask the pre-health advisor to review the listed college biology alternatives before registration.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Include preparation time in the estimate",
+        "Blue Ash lists separate tuition figures for Ohio residents, qualifying Indiana and Kentucky metropolitan residents and other nonresidents. Confirm your cohort and residency, then price any preliminary science classes alongside the two years you expect to spend in the program.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Allow time for returning patients",
+        "The teaching clinic warns patients that appointments may last up to four hours and treatment may take more than one visit. Ask how student schedules accommodate follow-up care and how early you need to arrive to prepare a station.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Start in Muntz Hall for communication access",
+        "Accessibility Resources lists room 112L in Muntz Hall. Describe how a demonstration differs from a lecture, particularly when you need to watch a procedure and follow instructions at once. Ask how to schedule communication support for both settings.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Ask how clinical feedback works",
+        "Faculty observe students as they provide preventive care. Ask a current student to describe a time an instructor paused treatment to coach a technique. Find out how students explain that process to a patient and document progress afterward.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Reserve the walk and ask about clinic access",
+        "The student-led Blue Ash walk lasts about 30 minutes and requires advance registration. Ask whether you can meet a dental hygiene representative separately. A patient appointment serves a different purpose from a prospective student visit.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Plan for UC Blue Ash Dental Hygiene. Review biology credit, selective entry, cohort tuition, patient appointments and a student-led tour."
+  }
+}
