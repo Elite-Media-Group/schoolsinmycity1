@@ -1,0 +1,814 @@
+{
+  "207236": {
+    "name": "Murray State College",
+    "route": "/colleges/oklahoma/murray-state-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How can a distance veterinary nursing student complete large-animal skills at Murray State?",
+    "answer": "For eligible classes, the Fast Track Lab at Murray State in Tishomingo brings several clinical skills together in one place. It covers groups including cattle, small ruminants, horses and exotic animals. The college designs the lab to take about three days, an option for students who would otherwise need to arrange their own clinical site.",
+    "sources": [
+      [
+        "Distance veterinary nursing lab options (PDF)",
+        "https://www.mscok.edu/_resources/pdf/vet-nursing/MSCVNDL%20Fast%20Track%20Laboratory%20Option.pdf#page=1"
+      ],
+      [
+        "Admissions records and campus visits",
+        "https://www.mscok.edu/admissions/Admissions"
+      ],
+      [
+        "Financial aid and disbursements",
+        "https://www.mscok.edu/admissions/financial-aid/index"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose where to complete each skill",
+        "Start with the animal groups your current class covers. A clinic near home might handle horses but rarely see exotic animals. Compare the tasks you could complete there with the ones Murray State offers together at its Tishomingo lab.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Coming back after a break",
+        "Murray State requires a new admission application if you break consecutive fall and spring enrollment. If you studied elsewhere during that gap, have the college send current official transcripts directly to Murray State. Confirm your veterinary nursing placement separately.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the trip before reserving a room",
+        "Travel and lodging are the student’s responsibility. Compare the cost of getting to Tishomingo and staying through the final skill check with repeated drives to clinical sites near home. Allow for changes in aid disbursement dates when booking.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Leave room around the lab days",
+        "The college estimates about three days for a lab. Get the first reporting time and the last possible dismissal time before arranging shifts at your home clinic. A morning start could mean arriving the night before.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "How instructors check your work",
+        "An instructor observes and signs off on essential skills at the lab, saving participants the work of submitting video evidence for those tasks. Ask how to review your completed checklist with the instructor before leaving town.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Build a record of animal handling",
+        "Pick two tasks involving different species and keep notes on what changed about preparation and handling. Ask the instructor which techniques you should continue practicing under supervision when you return to your regular clinic.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Confirm the veterinary nursing entrance",
+        "Admissions has contacts in Ardmore and Tishomingo. The lab guide specifies Tishomingo. When arranging a campus visit, request directions to the veterinary nursing check-in point and find out whether visitors can see the training space between labs.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "description": "Plan a veterinary nursing lab trip to Murray State College in Tishomingo. Compare clinical sites, skill checks, travel costs and returning student steps."
+  },
+  "207670": {
+    "name": "Rose State College",
+    "route": "/colleges/oklahoma/rose-state-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "What does Rose State’s Simulation Technology Foundations badge cover?",
+    "answer": "The course introduces how simulation systems fit together in aerospace and health care. Students learn the roles of different subsystems and the terminology used in operations and maintenance. Rose State links enrollment through workforce education, making this a place to start if you want to understand the equipment behind a simulator.",
+    "sources": [
+      [
+        "Simulation Technology Foundations badge",
+        "https://rose.edu/program/simulation-technology-foundations/"
+      ],
+      [
+        "Admissions, records and advising",
+        "https://rose.edu/admissions/admissions-records/"
+      ],
+      [
+        "Tuition and student billing",
+        "https://rose.edu/affordability/tuition-fees/"
+      ],
+      [
+        "Individual and group visits",
+        "https://rose.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What happens inside a simulator?",
+        "Imagine that an aircraft simulator displays the right instrument readings but the wrong view outside the cockpit. Use that example to ask how the course teaches the connections among subsystems and where a technician would start tracing the problem.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the enrollment route for your goal",
+        "Follow the course link on the badge page for workforce enrollment. If you also want an associate degree, take the badge description to Academic Advisement and ask which degree requirements, if any, the training would satisfy.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Request a price for the badge itself",
+        "Rose State explains how college students use their schedule bill and check balances in OASIS. Before using credit tuition to estimate this course, get the workforce registration price and ask whether it includes every assessment needed for the credential.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Find the classroom before planning a commute",
+        "An individual tour covers the main campus in about an hour. Get the actual meeting location and format for the simulation course first so you can judge whether that walk covers the place you would attend in Midwest City.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Bring a proposed sequence to advising",
+        "Rose State describes its microcredentials as stackable. Sketch the next certificate or degree you want and ask an adviser to distinguish skills that prepare you for another course from credit that actually shortens your degree.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Compare two technical settings",
+        "A health care simulation and an aviation exercise can both depend on a system responding correctly to operator input. Ask for an example from each field and find out how much practice students get explaining a failure to a maintenance team.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Add a workforce conversation to the tour",
+        "The Jeanie Webb Student Union is one stop you can explore on a general visit. Arrange a separate conversation with the course contact to see an example of the work that earns the badge and discuss any equipment access.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Explore Rose State College’s simulation badge in Midwest City. Check workforce enrollment, course pricing and how the training could fit a degree."
+  },
+  "207722": {
+    "name": "University of Science and Arts of Oklahoma",
+    "route": "/colleges/oklahoma/university-of-science-and-arts-of-oklahoma/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "What courses outside psychology count toward the science and arts university’s psychology degree?",
+    "answer": "The psychology BS checksheet at the University of Science and Arts of Oklahoma lists a 44-hour Interdisciplinary Studies component. It includes physical and life sciences, a lab, writing, and courses on American civilization and political and economic systems. Students can plan those shared requirements alongside psychology courses on the same checksheet.",
+    "sources": [
+      [
+        "Psychology BS checksheet (PDF)",
+        "https://usao.edu/academics/images-docs/documents/current-checksheets/Psychology-Degree-Checksheet.pdf#page=1"
+      ],
+      [
+        "First-year and transfer admissions",
+        "https://usao.edu/future-students/index.html"
+      ],
+      [
+        "Financial aid and award status",
+        "https://usao.edu/financial-aid/index.html"
+      ],
+      [
+        "Chickasha tours and accommodations",
+        "https://usao.edu/future-students/admissions-visit-and-events.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a focus within psychology",
+        "The major pairs 15 hours of required work with 21 hours of approved psychology electives. One early choice is between studying development through adolescence and studying adulthood and aging. Use that choice to start a conversation about related electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Give transfer credits a place on the sheet",
+        "Use USAO’s transfer admissions route if you are bringing college work to Chickasha. Take descriptions of both your statistics and math classes. The checksheet lists Contemporary Math in interdisciplinary studies and Elementary Statistics in the major, in separate places.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the actual sequence",
+        "Map remaining hours by trimester before estimating how long your aid must last. Use USAO’s financial aid status link after filing the FAFSA. If a required class would leave you with a light final trimester, ask how that affects your award.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Fit a one-hour lab into a real week",
+        "Foundations of Science Lab carries one credit alongside separate physical and life science courses. Check the actual length of a lab meeting and mark it on your calendar before agreeing to a recurring afternoon shift.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Prepare for elective approval",
+        "Bring two possible sets of psychology electives to an advising conversation. The degree sheet calls for adviser approval. If you need accommodations for the campus walk, USAO asks you to email Admissions after booking your visit.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Connect statistics with research design",
+        "Ask a professor to show how a student moves from choosing a question in developmental psychology to analyzing the results. Find out when to take Elementary Statistics in relation to Research Methods and what work you might keep as a writing sample.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use both parts of the Chickasha visit",
+        "Save transcript questions for the half-hour admissions presentation. On the hour-long student-led walk, ask your guide what it feels like to balance a science lab with the reading and writing in World Thought and Culture.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Map a psychology BS at USAO in Chickasha. Compare development courses, plan the science lab and use a student-led tour to test your trimester schedule."
+  },
+  "207847": {
+    "name": "Southeastern Oklahoma State University",
+    "route": "/colleges/oklahoma/southeastern-oklahoma-state-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where does Southeastern Oklahoma State house its aviation briefing rooms and simulators?",
+    "answer": "The Aerospace Sciences Institute uses the operations terminal at Durant Regional Airport. Southeastern reports that its renovated facility includes classrooms, briefing rooms and several flight simulators. Make the airport a separate stop when planning a campus visit focused on aviation.",
+    "sources": [
+      [
+        "Durant airport teaching facilities",
+        "https://www.se.edu/2026/10/ribbon-cutting-celebrates-renovations-at-aerospace-sciences-institute/"
+      ],
+      [
+        "Undergraduate and transfer information",
+        "https://www.se.edu/undergraduate/"
+      ],
+      [
+        "Tuition and additional service fees",
+        "https://www.se.edu/financial-aid/tuition-costs/"
+      ],
+      [
+        "Southeastern campus visits",
+        "https://www.se.edu/admission/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a lesson through the terminal",
+        "Southeastern’s renovated airport terminal puts briefing rooms, classrooms and simulators in the same facility. Ask an instructor to trace a typical lesson from the initial briefing through simulator practice and explain what students review afterward.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring two records to a transfer discussion",
+        "Southeastern directs students with prior college credits to its admissions office for help using them. Bring a transcript to that discussion. If you have previous flight training, ask the Aerospace Sciences Institute who evaluates that experience and what documentation they need.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate university charges from training costs",
+        "Start with the undergraduate tuition table and its student services, health and infrastructure fees. Check the additional academic service fees, then request a term estimate for your aviation courses that identifies any simulator, aircraft or equipment charges separately.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Time the trip to Durant Regional Airport",
+        "Build a sample day with one appointment on the university campus and a second at the operations terminal. Include the walk to your vehicle and time to find the correct airport entrance when deciding how closely to schedule classes.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Ask a student about changes to the day",
+        "The admissions visit gives you a chance to speak with current students and recruiters. Request an aviation student if possible. Ask who communicates schedule changes and where students study when a training session moves later in the day.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Look for feedback after a simulation",
+        "A tour can tell you what equipment is available. An instructor can explain how students learn from it. Ask how a student’s decisions during a simulated flight are recorded and which skills the instructor expects to see improve on the next attempt.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make two arrangements before traveling",
+        "Register for the university tour through Admissions. Check directly with the institute about visitor access to the airport teaching spaces before setting your return time. Ask which parts of the operations terminal are open during scheduled instruction.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Plan an aviation visit to Southeastern Oklahoma State University in Durant. Check transfer credit, training expenses and travel to the airport terminal."
+  },
+  "209490": {
+    "name": "Oregon Health & Science University",
+    "route": "/colleges/oregon/oregon-health-and-science-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How do I get between OHSU’s South Waterfront and Marquam Hill campuses?",
+    "answer": "The Portland Aerial Tram links the two campuses in about five minutes. OHSU identifies transit stop 12760 at South Waterfront and stop 5028 as the central public transit stop on Marquam Hill. Use those locations when coordinating a campus appointment with a bus or tram journey.",
+    "sources": [
+      [
+        "Marquam Hill transit and parking",
+        "https://www.ohsu.edu/visit/marquam-hill-campus"
+      ],
+      [
+        "Program admissions directory",
+        "https://www.ohsu.edu/education/academics-and-admissions"
+      ],
+      [
+        "Financial aid eligibility and costs",
+        "https://www.ohsu.edu/education/financial-aid"
+      ],
+      [
+        "Nursing locations and virtual tour",
+        "https://www.ohsu.edu/education/locations-and-virtual-tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which nursing location fits your plans?",
+        "OHSU’s nursing choices extend beyond Portland to places including Ashland, La Grande and Monmouth. Compare the specific pathway offered at each location. Ask where your skills training and clinical assignments could take you before deciding where to live.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "Find the application that governs your deadline",
+        "Each school handles its own admissions. Choose Nursing in the OHSU program directory, then identify the entry route that matches your education. Put its prerequisite completion dates next to the application deadline so you can spot a missing course early.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Include the trip up the hill",
+        "Confirm your program appears among those eligible for financial aid before estimating what you can borrow. Build a commuting budget alongside the school estimate. OHSU limits free patient parking to qualifying visits, so price a permit for an ordinary campus trip.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Measure the whole connection",
+        "The five-minute tram ride is only part of a trip between buildings. Time the walk from stop 12760 to the South Waterfront boarding area, the wait for a cabin and the walk on Marquam Hill toward your destination near stop 5028.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Get help before changing locations",
+        "If a regional nursing option would let you stay near family, bring both living arrangements to the Financial Aid Office. Ask which housing and transportation assumptions went into your estimated costs and how to document a different commute.",
+        [
+          2,
+          3
+        ]
+      ],
+      "career": [
+        "Look inside the Portland skills labs",
+        "Pause the nursing virtual tour at a practice space and identify a skill you want to learn there. Ask faculty how students get feedback in the lab and how that exercise connects to supervised work in a clinical setting.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Start with a building name",
+        "Check the meeting address on your invitation before choosing a transit stop. If your appointment is on the waterfront, ask whether you need to go uphill at all. Use the virtual tour to preview spaces outside your scheduled visit.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare OHSU nursing locations, find the right application and plan a Portland visit between Marquam Hill and South Waterfront using the aerial tram."
+  },
+  "209506": {
+    "name": "Oregon Institute of Technology",
+    "route": "/colleges/oregon/oregon-institute-of-technology/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I study renewable energy engineering at either Oregon Tech campus?",
+    "answer": "Oregon Tech lists its bachelor’s in renewable energy engineering in both Klamath Falls and Wilsonville’s Portland-Metro campus. But the table lists the combined renewable energy engineering and environmental sciences option only in Klamath Falls. Check the precise degree combination against the campus before planning a move.",
+    "sources": [
+      [
+        "Engineering degree combinations by location",
+        "https://www.oit.edu/academics/engineering-technology-management/eere"
+      ],
+      [
+        "Applicant routes and placement",
+        "https://www.oit.edu/admissions"
+      ],
+      [
+        "Tuition by major and campus",
+        "https://www.oit.edu/college-costs/tuition-fees"
+      ],
+      [
+        "Klamath Falls and Portland-Metro visits",
+        "https://www.oit.edu/admissions/general-info/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Two ways to pair renewable energy with another field",
+        "Oregon Tech lists an electrical engineering pairing at both campuses. The environmental sciences pairing narrows your choice to Klamath Falls. Ask which courses would let you explore both options before committing to the second degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring the full degree combination to Admissions",
+        "Select the first-year or transfer route that fits your background. Give the counselor both degree titles and the campus you intend to attend. If you are bringing calculus or physics credits, request a review against each proposed course sequence.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Read past the base tuition table",
+        "Engineering appears under differential rates. Compare the Klamath Falls and Portland-Metro rows in that section using the same residency category. The published annual example assumes three terms of 15 credits each, so use the calculator if your planned load differs.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Check which evenings would actually work",
+        "The department offers evening and remote options for many courses. Take a sample term and mark which meetings require equipment on campus. A remote lecture may still leave a daytime lab to fit around work in Klamath Falls.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Combine two appointments on campus",
+        "Oregon Tech lets you tailor a Klamath Falls daily visit. Ask a counselor about placement before meeting financial aid staff so you can discuss the cost of any additional math coursework in the same trip.",
+        [
+          1,
+          3
+        ]
+      ],
+      "career": [
+        "Compare projects by the question they answer",
+        "Ask to see two renewable energy projects. For one, find out how students tested an electrical component. For the other, ask how site conditions influenced the design. Which part of the work would you want to spend another year studying?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the right campus calendar",
+        "Use the Klamath Falls visit listing for the environmental sciences combination. Request time with the engineering department and ask to see where students do lab work. If Wilsonville is still an option, compare its facilities on a separate visit.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Oregon Tech engineering options in Klamath Falls and Wilsonville, check differential tuition and plan a visit around renewable energy labs."
+  },
+  "209612": {
+    "name": "Pacific University",
+    "route": "/colleges/oregon/pacific-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "When can I apply for Pacific University’s guaranteed optometry admission pathway?",
+    "answer": "You can apply once you commit to Pacific as an undergraduate or transfer student, or during your junior year. Incoming students can ask their admissions counselor for the application code. Review the bachelor's degree, GPA and recommendation requirements before choosing your first term’s classes because the held seat depends on completing those conditions.",
+    "sources": [
+      [
+        "Guaranteed optometry admission conditions",
+        "https://www.pacificu.edu/optometry-od/admissions/optometry-guaranteed-admission"
+      ],
+      [
+        "Doctor of Optometry admissions",
+        "https://www.pacificu.edu/optometry-od/admissions"
+      ],
+      [
+        "Optometry costs by year",
+        "https://www.pacificu.edu/optometry-od/tuition-financial-aid"
+      ],
+      [
+        "Undergraduate visits in Forest Grove",
+        "https://www.pacificu.edu/admissions/undergraduate-admissions/plan-visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from the optometry start date",
+        "Students who satisfy the guaranteed pathway’s conditions may begin immediately after graduation or take a break. Pacific requires enrollment within two years of finishing the bachelor’s degree. Mark that limit before considering a job or a gap year.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Two different answers to the GPA question",
+        "Pacific lists no minimum GPA for regular OD admission. Its guaranteed route requires at least a 3.2 cumulative GPA and a Pacific bachelor’s degree in good standing, along with prerequisites, qualifying scores and recommendations. Check the rules for your particular route.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Make a separate budget for professional school",
+        "Pacific lists tuition and fees for each of the four OD years. For standard enrollment in 2026–27, the first-year figure is $54,168. Compare it with the complete attendance budget and request a fresh estimate for your likely entry year.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Map the undergraduate years in Forest Grove",
+        "A transfer visit is a good time to bring your previous science schedule. Ask which remaining prerequisites involve labs and when they run. Put those meetings on a weekly calendar alongside any travel to observe an optometrist.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Plan for detailed recommendations",
+        "The guaranteed pathway specifies a strong endorsement without reservations. Read the professional program’s recommendation instructions too, then ask your counselor which people should evaluate you at each stage and when their letters must arrive.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Make observation time useful",
+        "Pacific strongly encourages ten hours of optometrist observation. Try to see how two settings differ in patient flow and follow-up work. Afterward, write down one decision you saw the optometrist make and a question you still have about the profession.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Ask for the code at the right point",
+        "On an undergraduate tour, identify the counselor who handles your application. Once you commit to Pacific, request the access code for the guaranteed pathway. Confirm whether the visit includes any time with the College of Optometry before traveling.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Pacific University’s guaranteed and regular optometry routes in Forest Grove, including GPA rules, observation, tuition and the timing of a gap year."
+  },
+  "210146": {
+    "name": "Southern Oregon University",
+    "route": "/colleges/oregon/southern-oregon-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I study backstage theatre work at Southern Oregon University in Ashland?",
+    "answer": "Yes. Theatre students can study costuming, scenery, lighting, sound, makeup and management as well as performance. The program describes working relationships with the Oregon Shakespeare Festival, Oregon Cabaret Theatre and Ashland New Plays Festival, useful context when considering the local theatre community.",
+    "sources": [
+      [
+        "Theatre production and Ashland partnerships",
+        "https://sou.edu/academics/theatre/about/"
+      ],
+      [
+        "Transfer review and scholarships",
+        "https://sou.edu/admissions/"
+      ],
+      [
+        "Raider Student Services aid guidance",
+        "https://sou.edu/financial-aid/"
+      ],
+      [
+        "Ashland tours with student ambassadors",
+        "https://sou.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find out who makes the design decisions",
+        "SOU stages productions that students often design and largely carry out themselves. If you are choosing between lighting and scenery, ask to follow one production from the first design discussion to the finished stage and identify what each student decided.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate transfer credit from production experience",
+        "Admissions counselors help review courses and explain how credits transfer. Bring syllabi for technical theatre classes to that appointment. Save photographs, drawings or cue sheets for a faculty conversation about which production responsibilities you are ready to take on.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Account for weeks with fewer paid shifts",
+        "SOU lists departmental scholarships among possibilities for first-year and transfer students. Check with Raider Student Services about application steps and compare your aid offer with a budget that allows for fewer work hours during the busiest part of a show.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Build a calendar around a performance",
+        "Ask a stage manager to sketch the week before opening night. Mark when sets, lighting and sound come together, then add your daytime classes and trip home. A backstage role can look very different on that calendar than during early rehearsals.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Ask how a first assignment is supervised",
+        "SOU describes close collaboration between faculty and students on productions. Ask who reviews a first costume fitting or a lighting cue list and when a beginner can expect to revise the work before an audience sees it.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Explore the Ashland theatre connections",
+        "The program names the Oregon Shakespeare Festival, Oregon Cabaret Theatre and Ashland New Plays Festival as local partners. Request an example of a recent collaboration involving a backstage student and ask how students were selected for that opportunity.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Leave time beyond the ambassador tour",
+        "The 75-minute student-led walk includes academic spaces, the student union and dining. Arrange any theatre conversation separately. Ask your guide where students can eat between afternoon classes and an evening call, then try that route yourself.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore backstage theatre at Southern Oregon University in Ashland. Plan a transfer review, budget for production weeks and ask about student design work."
+  },
+  "210155": {
+    "name": "Southwestern Oregon Community College",
+    "route": "/colleges/oregon/southwestern-oregon-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How do meals work for students living on Southwestern Oregon Community College’s campus?",
+    "answer": "A meal plan comes with a single or double room, and students use a Laker Card to pay for meals. The 110-meals-per-term option uses a declining balance, so students should budget the number of meals they use. Dining staff prepare meals with help from Oregon Coast Culinary Institute students.",
+    "sources": [
+      [
+        "Dining services and meal plans",
+        "https://www.socc.edu/explore-swocc/student-housing/dining-services/"
+      ],
+      [
+        "Oregon Coast Culinary Institute training",
+        "https://www.socc.edu/programs-classes/occi/"
+      ],
+      [
+        "College admissions counseling",
+        "https://www.socc.edu/get-started/admissions/"
+      ],
+      [
+        "Tuition and program fees",
+        "https://www.socc.edu/get-started/pay-for-college/tuition-fees/"
+      ],
+      [
+        "Coos and Curry campus visits",
+        "https://www.socc.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "From knife skills to cold kitchen work",
+        "Oregon Coast Culinary Institute describes training that starts with knife skills and reaches advanced garde manger work. Ask a chef instructor to show how students progress from cutting ingredients consistently to assembling a complete cold dish for service.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Confirm both starting dates",
+        "Southwestern’s counselors can help you explore career and transfer programs. When you apply to the college, ask whether the culinary sequence has its own entry steps and which term you can first take a kitchen class.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Add the culinary fee before comparing offers",
+        "Southwestern lists an Oregon Coast Culinary Institute program fee per credit. Confirm which credits carry that charge. For a housing quote, check which meal plan comes with the room so you count food once when comparing it with an off-campus rental.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Make 110 meals last through the term",
+        "Dining Services describes the term plan as roughly ten meals a week. If you use two meals each weekday, plan another way to cover weekends. Compare the posted service hours with your kitchen schedule before choosing which meals to buy elsewhere.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Plan meals around apartment life",
+        "Coos Campus offers apartment-style housing. Ask housing staff what cooking and food storage facilities come with the unit. Take any dietary questions to Dining Services and check how to monitor the remaining balance on your Laker Card.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "See how the campus kitchen serves customers",
+        "Culinary students help dining staff prepare meals on campus. Ask which duties students handle during a busy service and how instructors evaluate timing, consistency and teamwork when several dishes must leave the kitchen together.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Book the Coos Campus visit",
+        "Southwestern offers visits at Coos and Curry. Choose Coos Bay for the residential experience and contact the culinary institute about seeing its teaching kitchens. Walk from housing to the kitchen entrance and dining area before deciding how early to start your day.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Plan culinary studies in Coos Bay at Southwestern Oregon Community College. Check kitchen training, per-credit fees, apartment living and Laker Card meals."
+  },
+  "210270": {
+    "name": "Umpqua Community College",
+    "route": "/colleges/oregon/umpqua-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can a Umpqua student learn to manage a tasting room as well as a vineyard?",
+    "answer": "Yes. The college’s wine program covers tasting room and cellar management alongside grape growing, sensory evaluation and marketing. The Southern Oregon Wine Institute has a tasting room and event center where students can learn the visitor-facing side of a winery operation.",
+    "sources": [
+      [
+        "Wine Making and Viticulture certificates",
+        "https://umpqua.edu/academics/find-your-path/wine-making-viticulture/"
+      ],
+      [
+        "Orientation and academic advising",
+        "https://umpqua.edu/become-a-student/getting-started/"
+      ],
+      [
+        "Financial aid appointments",
+        "https://umpqua.edu/become-a-student/financial-aid/"
+      ],
+      [
+        "Campus tours and orientation",
+        "https://umpqua.edu/become-a-student/visit-campus/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the part of the winery you want to run",
+        "Umpqua lists three certificates. Vineyard Management focuses your questions on the vines, Wine Production on cellar work and Winery/Tasting Room Management on visitors and sales. Ask which introductory courses they share if you want to try two areas.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get ready to choose credit classes",
+        "Apply to UCC and complete orientation online through Canvas or in person. Use the college’s placement steps before academic advising. Bring the exact certificate title so the adviser can identify courses that apply to the credential you want.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check funding for the specific certificate",
+        "Book a phone, video or in-person financial aid appointment. Ask whether your selected certificate and planned credit load qualify for assistance. Get a list of any supplies or field gear you would need before the first aid payment.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Match vineyard work to your calendar",
+        "The program includes a five-acre vineyard and a winemaking facility. Ask which terms offer the field tasks you most want to learn and how an outdoor session changes when weather affects the work planned for that week.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Bring a second choice to your adviser",
+        "If you start in production but might move toward tasting room management, ask your assigned adviser to mark the first course that differs between the plans. Find out when changing direction would add a term to your schedule.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Explain a cellar decision to a visitor",
+        "The Southern Oregon Wine Institute has a tasting room and event center. Ask how students practice turning a sensory evaluation into a clear explanation for a visitor and whether they also learn to plan staffing for an event.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange access to the institute",
+        "Choose a campus tour if you are still deciding whether to apply. UCC lists orientation separately for admitted students getting started. Before driving to Roseburg, confirm whether the tour reaches the vineyard and which teaching areas will be open.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Umpqua Community College’s vineyard, wine production and tasting room certificates in Roseburg. Plan advising, aid questions and an institute visit."
+  }
+}
