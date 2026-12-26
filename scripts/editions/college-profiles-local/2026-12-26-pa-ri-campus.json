@@ -1,0 +1,1056 @@
+{
+  "215239": {
+    "name": "Community College of Philadelphia",
+    "route": "/colleges/pennsylvania/community-college-of-philadelphia/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "When should I file a dual admissions form in Philadelphia?",
+    "answer": "Check with your intended university before you reach 30 graded college credits. Many CCP partners set an early credit limit for the intent form. Waiting until your associate degree is almost finished can close off a transfer agreement.",
+    "sources": [
+      [
+        "Transfer agreements and degree types",
+        "https://www.ccp.edu/student-services/academic-support-services/transfer-opportunities"
+      ],
+      [
+        "CCP application paths",
+        "https://www.ccp.edu/admission-aid/admissions/admissions-process"
+      ],
+      [
+        "Catto eligibility and coaching",
+        "https://www.ccp.edu/admission-aid/paying-college/scholarships/octavius-catto-scholarship"
+      ],
+      [
+        "Campus tours and registration events",
+        "https://www.ccp.edu/admission-aid/admissions/admissions-events"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from the bachelor’s major",
+        "Pick one major at a partner university and look at its junior courses. CCP designs its AA and AS degrees for transfer. If an applied science degree interests you, identify which courses the university will count toward that particular major.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring credits from both directions",
+        "Someone arriving at CCP with college coursework already has two decisions to make. Use the admissions instructions for your background, then ask the university partner how it counts previous coursework toward the limit for filing intent.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Check a second credit limit",
+        "Catto considers transfer applicants with up to 30 credits earned elsewhere. Its other conditions include Philadelphia residency for at least a year and full-time study. Qualifying for a transfer partnership alone tells you little about scholarship eligibility.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Fit twelve credits into a week",
+        "Lay out a possible full-time Catto schedule on a map. CCP offers separate tours of Main Campus, Northeast Regional Center and the Career and Advanced Technology Center. Time the trip to the location you would use most often.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Take two questions to two people",
+        "The Counseling Center helps students explore transfer possibilities. Once you have a destination in mind, bring its requirements to a program coordinator or academic advisor and mark the courses that satisfy specific requirements there.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Keep a job option open",
+        "If you may work after two years, compare the skills in an AAS with those in the transfer curriculum. Catto Scholars can also use career workshops and internship opportunities to test a field before committing to further study.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Choose the right reservation",
+        "A campus tour gives you time with admissions. Accepted students attending college for the first time can also book a registration event for advising and enrollment help. Take your proposed transfer schedule to that appointment. Walk-ins cannot attend.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare CCP transfer degrees, dual admissions paperwork and Catto eligibility before choosing courses or reserving a Philadelphia campus tour."
+  },
+  "215585": {
+    "name": "Reading Area Community College",
+    "route": "/colleges/pennsylvania/reading-area-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can manufacturing training at Reading count toward an associate degree?",
+    "answer": "Yes. Reading Area Community College says each of its three AMIST components earns college credit applicable to an associate degree. Ask for a degree plan showing exactly where your chosen component fits before paying for training.",
+    "sources": [
+      [
+        "AMIST training formats at Schmidt",
+        "https://racc.edu/academics/advanced-material-integrated-systems-technology-amis"
+      ],
+      [
+        "Degree admission and placement",
+        "https://www.racc.edu/admissions/degree-seeking"
+      ],
+      [
+        "Financial Aid Lab in Berks Hall",
+        "https://www.racc.edu/admissions/financial-aid"
+      ],
+      [
+        "Reading virtual tour and information sessions",
+        "https://www.racc.edu/admissions/virtual-campus-tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a fault you want to fix",
+        "Imagine a production line that stops moving. Are you most curious about the pneumatic equipment, the electrical control circuit or the programmable controller? Use that distinction to compare the mechanical, electrical and PLC components with an instructor.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide when to apply for the degree",
+        "RACC offers a free application for degree seekers and several ways to establish placement, including prior college transcripts. Ask how to coordinate those steps with AMIST registration if you intend to start with a single training component.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate the two funding questions",
+        "Take the price of the training and the proposed associate degree schedule to the Financial Aid Lab in Berks Hall, Room 107. Check whether aid covers the initial training itself and when any degree funding could begin.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Reserve your hands-on hours",
+        "Internet lessons are available around the clock in the mixed format. The assessment still happens on industry equipment at Schmidt. A second-shift worker should confirm a workable assessment window before choosing when to start the online material.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Choose how you want feedback",
+        "Both formats give you access to instructors with industry experience. If you learn best by testing a circuit immediately after studying it, ask how often you could move between instruction and equipment during an entirely on-site session.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Describe one repair in detail",
+        "Use a hydraulic troubleshooting exercise to practice explaining your work to a potential employer. Record the symptom, the readings you took and how you ruled out a competing explanation. Ask your instructor which evidence would make the diagnosis stronger.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Turn the virtual tour into a lab visit",
+        "Follow the Reading campus tour with an information session. Request directions to the Schmidt Training and Technology Center and ask whether a prospective trainee can observe a skills assessment for the component that interests them.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Compare RACC’s mechanical, electrical and controller training, plan lab time at Schmidt and check how manufacturing credits apply toward a degree."
+  },
+  "216287": {
+    "name": "Swarthmore College",
+    "route": "/colleges/pennsylvania/swarthmore-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Who examines Swarthmore Honors students at graduation?",
+    "answer": "Outside specialists evaluate written and oral work at the end of senior year. Students prepare through faculty collaboration, seminar discussions and individual projects. If you enjoy defending an idea in conversation, ask to hear how an oral exam unfolds.",
+    "sources": [
+      [
+        "Honors seminars and external exams",
+        "https://www.swarthmore.edu/honors-program"
+      ],
+      [
+        "Swarthmore application review",
+        "https://www.swarthmore.edu/admissions-aid/apply-to-swarthmore"
+      ],
+      [
+        "Need-based aid and applicant checklist",
+        "https://www.swarthmore.edu/financial-aid"
+      ],
+      [
+        "Swarthmore campus and rail access",
+        "https://www.swarthmore.edu/admissions-aid"
+      ],
+      [
+        "Guided visits and information sessions",
+        "https://www.swarthmore.edu/admissions-aid/campus-tours-and-virtual-visits"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try a seminar question at home",
+        "Take an argument you made in a recent paper and give a friend the strongest evidence against it. How does your interpretation change after talking it through? That exchange offers a small taste of the collaborative thinking Swarthmore describes in Honors.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Show how curiosity changed your work",
+        "Swarthmore includes intellectual curiosity in application review. Think of a question you kept pursuing after a class ended. A specific account of the extra reading or experiment can help a reader understand what sustained your interest.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Use the applicant checklist for aid",
+        "Swarthmore commits to meeting demonstrated need. Check the financial aid office’s current document instructions in the applicant portal before submitting family records. Ask how the college calculated your contribution if the estimate differs from what your family can pay.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Walk uphill from the train",
+        "The station at the foot of campus connects Swarthmore with Philadelphia. Try arriving by train and timing the walk to Parrish Hall, where Admissions is on the second floor. Leave room for the return walk when booking a tour.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Ask about feedback before finals",
+        "With outside examiners at the end of the process, the feedback you get during a seminar matters. Ask a student to describe a point when classmates challenged an interpretation and how a faculty member helped them revise it.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Practice explaining a project to a stranger",
+        "Choose a senior project you would enjoy discussing with someone outside your department. Prepare a brief explanation of your method, its limitations and the evidence that could change your conclusion. That exercise also works well for research interviews.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Reserve the admissions portion separately",
+        "A walk through the gardens leaves plenty of questions about academic life. Register ahead for a guided tour and information session, where space is limited. Groups of ten or more should use the group tour process.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Explore Swarthmore Honors seminars and outside examinations, then plan a train trip to campus, an admissions session and a financial aid review."
+  },
+  "216825": {
+    "name": "Westmoreland County Community College",
+    "route": "/colleges/pennsylvania/westmoreland-county-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where can I compare Westmoreland’s additive manufacturing diploma and degree?",
+    "answer": "The Advanced Technology Center in Mount Pleasant lists both the diploma and the associate in applied science. Its Thursday admissions session covers programs taught at the center. Bring a work schedule and compare the lab requirements term by term.",
+    "sources": [
+      [
+        "Mount Pleasant labs and admissions sessions",
+        "https://westmoreland.edu/about/locations/advanced-technology-center.html"
+      ],
+      [
+        "Pathway advising and tour preparation",
+        "https://westmoreland.edu/admissions_aid/campus-tours/index.html"
+      ],
+      [
+        "Residency rates and semester fees",
+        "https://westmoreland.edu/admissions_aid/tuition-and-fees/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the first unfinished part",
+        "Ask an instructor to show you a part midway through production. Which steps would a diploma student learn to handle independently? Use the same example to find out what additional planning or inspection work the associate degree covers.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare for a Pathway Advisor",
+        "Westmoreland asks students to submit the application and official transcripts and to complete ALEKS math placement unless exempt before meeting a Pathway Advisor. Include college classes taken during high school when discussing whether you need placement.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the transition to full time",
+        "Westmoreland lists flat tuition for 12 through 18 credits and separates students by residency. Compare eleven credits with twelve at your own rate, then add the general fee per credit. A small schedule change can alter the calculation considerably.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Test the evening drive",
+        "Use the former Sony plant at RIDC-Westmoreland as your destination for a practice commute. The center has free parking and offers evening instruction. Confirm which labs actually meet after work before relying on that option for an entire credential.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Use time between lab sessions",
+        "The center offers tutoring and academic counseling on site. If you have a gap between classes, ask when a tutor can work through a measurement problem with you and whether that time overlaps your regular lab day.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Connect a credential to a job posting",
+        "Bring a local manufacturing job description to Mount Pleasant. Highlight each reference to drafting, fabrication or inspection and ask which lab exercises address it. Compare the answers with the applied engineering technology certificate also offered at the center.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick a tour that includes your equipment",
+        "The college’s general enrollment program includes a campus tour. For questions about a specific machine, contact the Advanced Technology Center about its Thursday session and request a lab walk-through when arranging the visit.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "description": "Plan a Mount Pleasant lab visit, compare Westmoreland additive manufacturing credentials and check tuition, placement and advising before enrollment."
+  },
+  "217013": {
+    "name": "Wilson College",
+    "route": "/colleges/pennsylvania/wilson-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Which Wilson path fits someone who wants to teach riding?",
+    "answer": "Teaching and Training is a concentration within Equine Studies. Wilson also offers Equine-Facilitated Therapeutics as a separate major. Compare the students you hope to teach and the supervision you want in the arena before choosing between them.",
+    "sources": [
+      [
+        "Equine majors and mentored teaching",
+        "https://www.wilson.edu/equine-studies"
+      ],
+      [
+        "Wilson transfer evaluations",
+        "https://www.wilson.edu/transfer-students"
+      ],
+      [
+        "Annual financial aid application",
+        "https://www.wilson.edu/financial-aid"
+      ],
+      [
+        "Chambersburg visit options",
+        "https://www.wilson.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the responsibility you want",
+        "Picture the hour before a riding lesson. Would you rather organize the facility and staff or design an exercise for a rider? Equine Management and Teaching and Training offer different ways to build a career around the same barn.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Map prior courses onto stable work",
+        "Wilson prepares an individual credit evaluation after receiving the required transfer materials. Send your transcripts, then ask which remaining equitation or teaching courses must happen in sequence. A large credit total can still leave several terms of practical work.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Cost out the remaining terms",
+        "Wilson sends transfer applicants an aid package alongside the credit evaluation. Compare the remaining terms with that offer and remember to file the FAFSA annually. Request a separate estimate for riding equipment and any course expenses before accepting.",
+        [
+          2,
+          1
+        ]
+      ],
+      "daily": [
+        "Time the change from classroom to arena",
+        "Wilson students ride and work with horses at the on-campus equestrian center. Walk the route from an academic building and allow time for changing clothes and preparing a horse. Ask what your first responsibility would be on arrival.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Look for a useful teaching critique",
+        "Mentored teaching gives you a chance to improve the instructions you give riders. Ask how a mentor would help if a rider misunderstood a cue and how soon you could try a revised explanation in another lesson.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare English and western experience",
+        "Wilson offers equitation in English and western disciplines. Ask which classes would help you demonstrate the skills a particular employer expects. If you want to train green horses, discuss how students progress toward work with less experienced animals.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange the barn stop in advance",
+        "Wilson publishes a parking map for admissions visitors and offers guided walks in Chambersburg. Request time at the equestrian center when scheduling and ask whether you can speak with someone who has completed a mentored lesson.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Compare teaching, management and therapeutic riding at Wilson College, review transfer credits and plan a visit to the Chambersburg equestrian center."
+  },
+  "217156": {
+    "name": "Brown University",
+    "route": "/colleges/rhode-island/brown-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How can I test whether Brown’s Open Curriculum suits me?",
+    "answer": "Build a sample semester around a question that crosses two fields, then sketch a second semester that takes one subject deeper. Brown gives undergraduates considerable choice, but they also need to develop a focused concentration.",
+    "sources": [
+      [
+        "Brown’s Open Curriculum",
+        "https://www.brown.edu/academics/undergraduate/open-curriculum"
+      ],
+      [
+        "First-year application and essays",
+        "https://admission.brown.edu/first-year"
+      ],
+      [
+        "Brown Promise and cost estimator",
+        "https://www.brown.edu/admission/tuition-aid"
+      ],
+      [
+        "Student-led Providence visits",
+        "https://www.brown.edu/about/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a question across departments",
+        "Suppose you want to understand why some Providence streets feel hotter than others. You might start with environmental science and urban history. Which methods would you need next to investigate your question independently? Use that answer to explore possible concentrations.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Read the Brown questions early",
+        "First-year applicants complete the Common Application and the Brown Member section online. Read Brown’s essay prompts before outlining the main essay so you can decide where to describe a particular academic interest and where to introduce another side of yourself.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Interpret a loan-free offer",
+        "Brown describes undergraduate university aid packages that meet demonstrated need without including loans. Use its College Cost Estimator to examine what your family could still owe. Check how that figure compares with what you can contribute without borrowing.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Fit a meal into the walk",
+        "Brown offers student-led tours on most weekdays. As the guide discusses dining and residential life, trace the distance between a likely lunch stop and an academic building. Would the gap in your sample schedule actually work?",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find out who challenges a course choice",
+        "Ask your guide about a time they dropped a promising idea after talking with someone on campus. Who helped them see a gap in their preparation, and how did they find a course that filled it?",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Name the method you learned",
+        "An employer may be less familiar with a self-designed combination of subjects than you are. Practice describing your concentration through a single problem, the evidence you collected and the tools you learned to use in another field.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take two versions of your plan",
+        "Bring one schedule that leaves room for exploration and another that starts a possible concentration immediately. Ask a current student which decisions proved easy to reverse and which delayed access to a later course.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Test a sample Open Curriculum schedule at Brown, understand the Brown Promise and plan questions for a student-led walk through Providence."
+  },
+  "217305": {
+    "name": "New England Institute of Technology",
+    "route": "/colleges/rhode-island/new-england-institute-of-technology/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where would I commute for New England Tech’s automotive associate degree?",
+    "answer": "The automotive program identifies the Access Road Campus at 110 Access Road, number 65, in Warwick. Use that destination for a practice drive and confirm the locations of your other courses separately.",
+    "sources": [
+      [
+        "Automotive AS location and class schedules",
+        "https://www.neit.edu/academics/associate-degrees/automotive-technology-as"
+      ],
+      [
+        "New England Tech transfer requirements",
+        "https://www.neit.edu/transfer"
+      ],
+      [
+        "FAFSA and financing assistance",
+        "https://www.neit.edu/admissions-aid/financial-aid-scholarships"
+      ],
+      [
+        "Personalized day visits",
+        "https://www.neit.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the repair itself",
+        "NEIT combines work on vehicles with instruction in how their systems operate. Ask for an example of a fault that could have either a mechanical or an electrical cause. How would a student choose the first diagnostic test?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get credit decisions before classes repeat",
+        "Transfer candidates must supply official college transcripts. If a course on your first schedule looks familiar, flag it immediately. NEIT’s policy sets a transcript deadline tied to the second class meeting, so waiting for several labs could complicate review.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Make room for equipment in the budget",
+        "Ask the automotive department for a list of tools you must supply and when you need them. Then take that list to Financial Aid for help comparing grant money, scholarships and the amount you would need to borrow.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Leave a fourth evening available",
+        "NEIT describes an average of three evenings of technical classes each week, sometimes four. Liberal arts classes also fit around the technical schedule. Ask for a complete sample term before promising an employer the same night every week.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Ask a mentor to review your reasoning",
+        "Automotive faculty serve as mentors as well as instructors. After a lab, try explaining why you rejected a possible cause of the malfunction. Ask what additional reading from the diagnostic equipment would have strengthened that conclusion.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Practice a service handoff",
+        "Turn one lab exercise into a short service record. Describe what the driver noticed, the test result that isolated the problem and how you verified the repair. Ask which technical details a second technician would need to reproduce it.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request the Access Road stop by name",
+        "An admissions officer can help arrange a personalized day visit. Specify the Warwick automotive labs when booking and confirm where to check in. Try the trip again near your expected start time if you intend to study evenings.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Plan the Warwick drive for NEIT automotive labs, compare day and evening commitments and check transfer timing before starting the associate degree."
+  },
+  "217402": {
+    "name": "Providence College",
+    "route": "/colleges/rhode-island/providence-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Which class should I schedule first at Providence College?",
+    "answer": "For students taking Development of Western Civilization, the program generally opens registration before the regular course window. Secure your section and then fit the rest of your courses around it. Your previous section does not carry over automatically.",
+    "sources": [
+      [
+        "Development of Western Civilization registration rules",
+        "https://western-civilization.providence.edu/registration-facts/"
+      ],
+      [
+        "Providence application options",
+        "https://admission.providence.edu/apply/"
+      ],
+      [
+        "Harkins Hall financial aid and estimator",
+        "https://financial-aid.providence.edu/"
+      ],
+      [
+        "Providence tours and information sessions",
+        "https://admission.providence.edu/visits/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Check where you enter the sequence",
+        "Providence lists 101, 102 and 201 for first-year transfers and 101 and 102 for sophomore transfers. Have the program confirm your classification before using a friend’s curriculum as a model. Exceptions go to the director for consideration.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide what the optional essay adds",
+        "Providence uses the Common App and offers an optional supplement. Read your main application through once and identify an experience it leaves out. If discussion changed your thinking about a difficult text, explain what prompted you to reconsider.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Find your share of the cost",
+        "Start with the net price calculator and bring your estimate to the financial aid office in Harkins Hall. Ask which lines represent merit awards, which depend on financial need and which require employment or repayment.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Build a backup around the fixed class",
+        "A full Western Civilization section rules out simply adding another seat. Mark two workable time slots before registration opens. Test each against a required lab, practice or shift and identify the first conflict you would need to resolve.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Direct an exception to the right person",
+        "The regular sequence and Honors Civ have different contacts. Send an Honors question to the Honors director. For a transfer appeal in the regular sequence, gather your course descriptions and ask the program director what additional evidence would help.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Translate a colloquium into an interview example",
+        "When you reach the fourth-semester colloquium, save an example of how you evaluated competing accounts of an event. Practice explaining which evidence mattered most. That gives you a concrete answer when an interviewer asks about making a difficult judgment.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use a self-guided walk to test the gaps",
+        "After an information session, use the on-campus self-guided option to retrace part of a sample day. Include the Ruane Center for the Humanities, where the program lists its director, and check how long the next walk takes.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Plan a Providence College schedule around Western Civilization, check transfer placement and use a campus visit to compare class times and aid."
+  },
+  "217475": {
+    "name": "Community College of Rhode Island",
+    "route": "/colleges/rhode-island/community-college-of-rhode-island/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Does getting into CCRI reserve a dental hygiene place in Lincoln?",
+    "answer": "No. CCRI has open college admission, but Dental Hygiene uses a separate performance-based Health Sciences application. The program directs applicants to list General Studies first and DHYG second on the initial enrollment application.",
+    "sources": [
+      [
+        "CCRI Dental Hygiene AAS admissions",
+        "https://www.ccri.edu/programs/dental-hygiene-aas/"
+      ],
+      [
+        "Open admission to CCRI",
+        "https://www.ccri.edu/onestop/admissions/"
+      ],
+      [
+        "Tuition tables and First Day Complete",
+        "https://www.ccri.edu/bursar/tuitionfees/"
+      ],
+      [
+        "CCRI interactive campus map",
+        "https://www.ccri.edu/virtual-tour/"
+      ],
+      [
+        "Public dental clinic appointments",
+        "https://www.ccri.edu/dental/clinic"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose between two dental roles",
+        "CCRI offers a Dental Assisting certificate as well as the Dental Hygiene associate degree. If you want to provide preventive care as a licensed hygienist, examine the associate curriculum and its preparation for board examinations before choosing the shorter option.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Organize two application checklists",
+        "Start with the free college application. Then make a separate list of the Dental Hygiene academic and documentation requirements. Meeting the minimum conditions lets you submit the Health Sciences application but leaves the selection decision open.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Separate course materials from clinic expenses",
+        "Check the bursar’s tuition table for your intended semester and review First Day Complete, which supplies course materials. Ask the department which clinical supplies and health requirements you will need to pay for separately and when those costs arise.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Navigate to Lincoln for clinical work",
+        "The institution’s directory address is in Warwick. Dental Hygiene students use the clinic at the Flanagan Campus in Lincoln. Select that campus on the interactive map and time a weekday trip there before scheduling work around clinic hours.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Ask for a placement review",
+        "The program describes several measures for assessing readiness, including transcripts and test scores. Bring past math and writing results to an advising conversation. Identify any preparation you must complete before your planned Health Sciences application window.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Think through a return appointment",
+        "The teaching clinic explains that a cleaning can take more than one visit. Ask an instructor how students document unfinished work and explain the return plan to a patient. That conversation reveals a communication skill you can practice alongside technique.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Distinguish a patient visit from a tour",
+        "Use the virtual tour to orient yourself, then contact the department about a prospective student visit. The clinic’s public appointment instructions are for people seeking care. Ask what teaching spaces an applicant can see while protecting patient privacy.",
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "description": "Distinguish CCRI enrollment from dental hygiene selection, plan travel to the Flanagan Campus in Lincoln and check clinic and course material costs."
+  },
+  "217484": {
+    "name": "University of Rhode Island",
+    "route": "/colleges/rhode-island/university-of-rhode-island/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How do I choose between landscape architecture and geosciences at URI?",
+    "answer": "Imagine a Kingston path that floods after a storm. Would you rather investigate what happens to the water underground or redesign the path and planting around it? URI houses both fields together but keeps their curricula distinct.",
+    "sources": [
+      [
+        "URI Landscape Architecture BLA",
+        "https://www.uri.edu/programs/program/landscape-architecture-b-l-a/"
+      ],
+      [
+        "Geosciences and landscape architecture",
+        "https://web.uri.edu/espd/"
+      ],
+      [
+        "Undergraduate application and merit review",
+        "https://web.uri.edu/admission/"
+      ],
+      [
+        "URI financial aid and FAFSA sessions",
+        "https://web.uri.edu/financial-aid/"
+      ],
+      [
+        "Kingston visits and audio tour",
+        "https://web.uri.edu/admission/visit-us/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Sketch two responses to a wet site",
+        "Draw the slope, paved area and lowest point of a familiar site. Add a second sketch showing how you would change it. URI’s landscape architecture degree combines art, science and technology to guide decisions about land and water.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Coordinate three first-year decisions",
+        "URI’s undergraduate office describes a priority window for scholarship and Honors consideration. Check that date alongside the Common Application instructions. If you are exploring both environmental fields, ask how to indicate an initial preference and when you can change it.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the additional year separately",
+        "URI lists an optional five-year bachelor’s to master’s path. Request a breakdown showing when graduate charges start and whether undergraduate awards still apply. Incoming families can also use URI’s FAFSA completion sessions for individual help with the form.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Start the walk at Upper College Road",
+        "The Robert J. Higgins Welcome Center is at 45 Upper College Road in Kingston. Pick up the audio tour map outside the center. Follow a stretch between stops and notice how grades and crossings shape the route.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Meet people from both curricula",
+        "Look for major-specific sessions in the visitor portal. Ask faculty how two students interested in coastal change might collaborate while still completing different degree requirements. Request an example of a first course that would help you decide.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "Match the project to the employer",
+        "URI lists government agencies, design firms and construction companies among career settings. Take a park restoration proposal and imagine what each would need from a landscape architect. Which drawings or written recommendations would demonstrate that skill?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a design observation back to the visit",
+        "Choose one crossing from the audio tour and note what a pedestrian sees approaching it. At an information session, ask when landscape architecture students first learn to turn observations like yours into a scaled proposal.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Compare URI’s landscape architecture and geoscience paths, explore a five-year degree option and use the Kingston audio tour to study a site."
+  },
+  "217493": {
+    "name": "Rhode Island School of Design",
+    "route": "/colleges/rhode-island/rhode-island-school-of-design/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can a RISD applicant get feedback on work before submitting a portfolio?",
+    "answer": "RISD lists portfolio reviews alongside its first-year information sessions and campus tours. Choose a review event if you want to discuss your work. A tour is useful for seeing the campus but serves a different purpose.",
+    "sources": [
+      [
+        "Nature Lab collections and imaging",
+        "https://www.risd.edu/academics/campus-resources/nature-lab"
+      ],
+      [
+        "First-year admissions and portfolio reviews",
+        "https://www.risd.edu/admissions/first-year"
+      ],
+      [
+        "Undergraduate aid and student expenses",
+        "https://sfs.risd.edu/financial-aid/undergraduate"
+      ],
+      [
+        "RISD campus tour calendars",
+        "https://www.risd.edu/admissions/schedule-tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Study how a structure works",
+        "Pick a seed pod that opens under tension. A microscope could reveal how its seams fit together, while a high-speed camera could show the order in which they release. RISD’s Nature Lab supports both kinds of observation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Give a reviewer a specific decision",
+        "Take two versions of a project to a portfolio review if the event guidelines allow. Explain what you changed between them and ask which version communicates your idea more clearly. Save the submission requirements for a separate final check.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate the cost of a second attempt",
+        "Use Student Financial Services’ annual cost estimate as a starting point. Price a small model twice, allowing for a failed first build. Ask how supplies fit into the expense allowance and when any work-study earnings would become available.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Locate the stops in your process",
+        "On a Providence tour, ask where students would go after examining an object at the Nature Lab. Think through how you would carry a fragile mockup, store it between sessions and return for another observation.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Find help with an unfamiliar instrument",
+        "A drawing may raise a question you cannot answer by eye. Ask what training a first-year student needs before using imaging equipment and who can help choose a magnification that captures the detail without losing its context.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Show the design decision in a portfolio",
+        "For a biomimicry project, pair an observation with a practical result. A close view of a hinge beside a folding paper mechanism can show a future collaborator exactly which principle you borrowed and how you tested it.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use the calendar for your entry point",
+        "RISD separates undergraduate, transfer and graduate events on the tour page. If you already attend another college, select the transfer options first and confirm whether your chosen portfolio event addresses applicants with previous studio credit.",
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    "description": "Choose a RISD portfolio review, test a design question using Nature Lab resources and budget for the materials behind a first-year project in Providence."
+  },
+  "217518": {
+    "name": "Roger Williams University",
+    "route": "/colleges/rhode-island/roger-williams-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Do business students at Roger Williams work with actual investments?",
+    "answer": "Students participating in Gabelli’s Center for Advanced Financial Education manage two real portfolios through a trading account. Ask how students earn a place in the center and which analytical courses prepare them for that responsibility.",
+    "sources": [
+      [
+        "Gabelli business competitions and investment portfolios",
+        "https://www.rwu.edu/academics/schools/gsb/experiential-education"
+      ],
+      [
+        "First-year application review",
+        "https://www.rwu.edu/undergraduate/admission-aid/first-year-applicants"
+      ],
+      [
+        "Undergraduate resident and commuter budgets",
+        "https://www.rwu.edu/admission/financial-aid/undergraduate-cost-attendance"
+      ],
+      [
+        "Bristol campus and Showcase Tours",
+        "https://www.rwu.edu/undergraduate/admission-aid/visit-rwu"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose between two kinds of analysis",
+        "Gabelli describes both collegiate analytics competitions and securities analysis through its finance center. Would you rather deliver a recommendation to competition judges or revisit a portfolio decision as conditions change? Ask to see the work behind each.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Give your responsibilities some context",
+        "RWU reviews the Common Application in light of your school and local circumstances. If you kept accounts for a club or helped with a family business, describe a decision you made and the information you had available.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Read past the commuter total",
+        "The undergraduate table separates direct charges for residents, commuters and students living off campus. Housing and food appear in the resident column. Add your own rent, meals and trips to Bristol before comparing the other two options.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Make room for a team meeting",
+        "Use a campus walk to time the trip from a residence hall to the business school. If you plan to commute, ask when competition teams usually rehearse and how often you would need to return after your last class.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Ask who reviews the recommendation",
+        "The Center for Advanced Financial Education gives students experience in portfolio management. Ask how a new participant gets feedback on a written analysis and what happens when two students draw different conclusions from the same company information.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare an internship with a competition",
+        "Gabelli describes internship settings that include nonprofits, businesses and government organizations. Ask which experiences involve explaining findings to a client. An interview example becomes stronger when you can describe how someone used your recommendation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request a closer look at Gabelli",
+        "RWU offers area-specific Showcase Tours alongside general student-led visits. Check the available subjects before booking. If finance is your priority, request a look at the analyst workstations and ask whether a current participant can discuss the selection process.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Gabelli investment and analytics opportunities at Roger Williams, compare Bristol living costs and plan a focused business school visit."
+  },
+  "217536": {
+    "name": "Salve Regina University",
+    "route": "/colleges/rhode-island/salve-regina-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How can I combine museum work with architectural history at Salve Regina?",
+    "answer": "Salve offers a double major in Cultural and Historic Preservation and art history for students interested in museums. The preservation program includes archival investigation, measured drawings and collaborative exhibition work that can connect a building with the stories told inside it.",
+    "sources": [
+      [
+        "Cultural and Historic Preservation fieldwork",
+        "https://salve.edu/academics/find-your-program/cultural-and-historic-preservation-major"
+      ],
+      [
+        "Salve undergraduate admissions",
+        "https://salve.edu/admissions"
+      ],
+      [
+        "Financial aid counselors and planning",
+        "https://salve.edu/admissions/financial-aid"
+      ],
+      [
+        "Newport tours at Ochre Court",
+        "https://salve.edu/admissions/visit-campus"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose an object or a building",
+        "Start with a historic doorway. An architectural survey might document its dimensions and alterations. A museum project might trace who used it and why. Salve’s mix of curation, archaeology and preservation planning lets you explore both questions.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Describe what you investigated",
+        "Salve considers preparation, interests and involvement together in undergraduate review. If you volunteered with a historical society, describe one puzzle you helped solve. Explain how a photograph, a map or a visitor’s question changed your account of the site.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build a fieldwork budget with your counselor",
+        "Salve assigns students a financial aid counselor. Bring a proposed double-major schedule and ask how your grants and scholarships would apply over that timeline. Include possible transportation and drawing supplies when estimating the cost of an internship.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Use the tour entrance in Newport",
+        "Guided visits begin at Ochre Court, 16 Ochre Point Avenue. Save that location for arrival. If you have time before check-in, look at the building from two public viewpoints and record which architectural details become visible from each.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find out how teams divide the research",
+        "A museum exhibition can depend on several people interpreting the same evidence. Ask how Salve students working together check one another’s labels against archival sources and how faculty help resolve a disagreement about an object’s history.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Try a measured drawing as a work sample",
+        "Pick a small architectural feature you have permission to measure. Pair a photograph with your drawing and annotate one detail the photograph obscures. Ask a preservation instructor what an internship supervisor would look for in that documentation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take a field question to Ochre Court",
+        "During a guided visit, ask which Newport sites students have recently documented through coursework and which require an internship. Follow up with the department about the earliest point when you could contribute to a survey or exhibition.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Explore historic preservation and art history at Salve Regina, compare Newport fieldwork with museum projects and plan a walk from Ochre Court."
+  }
+}
