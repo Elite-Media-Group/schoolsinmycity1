@@ -1,0 +1,354 @@
+{
+  "202806": {
+    "name": "Franklin University",
+    "route": "/colleges/ohio/franklin-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I finish an accounting degree online after starting at Columbus State?",
+    "answer": "Franklin offers an online accounting bachelor’s degree and has a 3+1 partnership with Columbus State. Before choosing a third year of community college courses, ask both schools to mark exactly which requirements each class would satisfy.",
+    "sources": [
+      [
+        "Accounting degree and audit simulation",
+        "https://www.franklin.edu/degrees/bachelors/accounting"
+      ],
+      [
+        "Columbus campus and 3+1 partnership",
+        "https://www.franklin.edu/about-us/locations/ohio/columbus"
+      ],
+      [
+        "Undergraduate transcript instructions",
+        "https://www.franklin.edu/admissions/undergraduate-students"
+      ],
+      [
+        "Franklin tuition and fees",
+        "https://www.franklin.edu/tuition-financial-aid/tuition-fees"
+      ],
+      [
+        "Accessibility registration and intake",
+        "https://www.franklin.edu/about-us/policy-information/office-accessibility-services"
+      ],
+      [
+        "Franklin online open house",
+        "https://www.franklin.edu/admissions/online-open-house"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find the courses that would shorten your degree",
+        "Franklin lists 124 credits for accounting. Start with the courses you still need in tax, auditing and cost management. If a proposed bridge course counts only as an elective and your electives are full, taking it could add a term without advancing your graduation date.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Keep a transcript checklist after applying",
+        "With your permission, Franklin can request some transcripts for you. The application identifies which ones it can pursue. Save that list and follow up on any school that hasn’t responded, especially if a course there could clear a prerequisite.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Price the difference between two transfer plans",
+        "At Franklin’s published standard undergraduate rate of $398 per credit for 2026–27, three credits cost $1,194 in tuition. Compare that figure with the cost of completing the equivalent course at Columbus State. Include fees on both sides and verify which rate applies to you.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Try a six-week calendar on paper",
+        "The online accounting program uses six- and twelve-week courses. Mark your busiest days at work, then pencil in a group meeting and a deadline for each week. If you work through month-end close, ask how much advance notice teams get for shared assignments.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Arrange access before the first short course",
+        "Franklin’s accessibility office works with the Learning Commons and Testing Center. Accommodations cannot be applied retroactively. Use the intake conversation to walk through an online exam and a shared spreadsheet exercise so you know how to request help with each.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Practice explaining a correction",
+        "In the final accounting class, student audit teams investigate financial statements, correct them and present their findings. Ask how the team divides the work. You’ll want to be able to explain which discrepancy you spotted and what changed because of it.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose between a virtual introduction and a trip downtown",
+        "The online open house covers employer tuition reimbursement and other funding options. For a personal billing question, arrange an appointment before heading to South Grant Avenue. Student Financial Services lists Friday as virtual only, and the Columbus page includes a parking map.",
+        [
+          5,
+          1,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Franklin’s online accounting degree with the Columbus State transfer route, calculate remaining tuition and plan a visit to downtown Columbus."
+  },
+  "203599": {
+    "name": "Lakeland Community College",
+    "route": "/colleges/ohio/lakeland-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I earn a welding certificate at Lakeland and return for the degree?",
+    "answer": "Yes. Lakeland lets students earn welding certificates one at a time and count them toward the Welding and Fabrication Technology associate degree. Choose the first certificate with a particular shop job and the next course in mind.",
+    "sources": [
+      [
+        "Welding certificates, degree and equipment",
+        "https://www.lakelandcc.edu/welding"
+      ],
+      [
+        "Lakeland admissions checklists",
+        "https://www.lakelandcc.edu/web/about/admissions-departments"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://lakelandcc.edu/web/about/financial-aid-departments"
+      ],
+      [
+        "Student Accommodation Center",
+        "https://www.lakelandcc.edu/web/about/student-accommodation-center"
+      ],
+      [
+        "Kirtland tours and information sessions",
+        "https://www.lakelandcc.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work backward from a job posting",
+        "Bring a local fabrication or repair opening to the program director. Some Lakeland certificates can be completed in one semester. Ask which one covers the processes the employer names and where the remaining courses would fit into the associate degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match your application to your history",
+        "A former Lakeland student coming back to finish a certificate has a returning student route. Someone bringing coursework from another college can use the transfer checklist and session. If both describe you, ask Admissions how to reopen your record and submit the new coursework.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Make a first-day shopping list",
+        "Lakeland requires a helmet, protective clothing and hand tools at the first technical welding class. Price the required items separately from the optional grinder. Use the scholarship application in myLakeland and ask whether any award can cover equipment before your first lab.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the trip from work to the welding shop",
+        "Try the drive to Clocktower Drive at the hour your shift ends. Leave time to carry a tool bag from the lot and change into boots and a welding jacket. Check with the department about storage before you count on leaving gear in Kirtland.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Discuss both the classroom and the booth",
+        "The Student Accommodation Center encourages early appointments and lists adaptive technology and alternative testing among its services. Describe how you read a drawing, follow a demonstration and complete a written assessment. Ask which arrangements need coordination with a welding instructor.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Find out what the advanced exam certifies",
+        "Lakeland embeds American Welding Society qualification exams in advanced courses. Passing an exam earns a portable credential. Ask which process and position your course tests, then compare those details with what a prospective employer expects you to demonstrate.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick a session that answers a scheduling question",
+        "Lakeland’s adult and returning student session includes a walk and a discussion of balancing school with work and home. Bring your shift rotation. Request a separate look at the welding area if seeing the equipment is central to your decision.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Plan a welding certificate at Lakeland in Kirtland, check first-day tool costs and compare the campus sessions for new, returning and transfer students."
+  },
+  "203678": {
+    "name": "James A. Rhodes State College",
+    "route": "/colleges/ohio/james-a-rhodes-state-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where do Rhodes State nursing students practice in Lima?",
+    "answer": "The nursing lab is in the Borra Center for Health Sciences at 8 Town Square in downtown Lima. The college also has a campus on Campus Drive. Check the building on each class listing before planning a commute.",
+    "sources": [
+      [
+        "Associate degree nursing curriculum",
+        "https://www.rhodesstate.edu/academic-programs/nursing/"
+      ],
+      [
+        "Borra Center labs, parking and entry",
+        "https://www.rhodesstate.edu/rhodes-state-college-borra-center-for-health-sciences/"
+      ],
+      [
+        "Rhodes State enrollment steps",
+        "https://www.rhodesstate.edu/admissions/"
+      ],
+      [
+        "FAFSA appointments",
+        "https://www.rhodesstate.edu/financial-aid/"
+      ],
+      [
+        "Accommodative Services intake",
+        "https://www.rhodesstate.edu/testing-center-and-accommodative-services/accommodative-services-for-students/"
+      ],
+      [
+        "Campus tours and Career Discovery",
+        "https://www.rhodesstate.edu/about/visit-rhodes-state-college/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Sketch the five semesters of nursing",
+        "Rhodes State describes a five-semester associate program that leads to eligibility to take the RN licensing exam. Get a sample sequence and mark where clinical experiences begin. Ask which semester would be your first if you still have preparatory courses to finish.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Confirm the nursing start separately",
+        "The college enrollment checklist covers applying, submitting documents, checking email and attending orientation. Nursing has limited fall and spring admissions. Ask a Success Navigator which notice confirms a nursing seat before arranging a change in your work schedule.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Bring a clinical budget to the aid appointment",
+        "Rhodes State offers individual FAFSA help even before you become a student. Bring estimated travel costs for clinical days and ask about the Choose Ohio First opportunity highlighted by Nursing. Check eligibility and timing before including any scholarship in your budget.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Practice the downtown arrival",
+        "Students need a Rhodes State ID to enter Borra. The college directs students who need an ID to Security on the main campus. If you plan to use the Civic Center garage, check the seasonal dates, second-floor restriction and parking sticker instructions first.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Allow an hour to discuss lab access",
+        "The accommodation intake takes about an hour. Bring any records you have and describe the difference between working at a bed in the nursing lab and participating in a simulated emergency. Ask how to coordinate arrangements at the downtown building.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Follow a skill from simulation to patient care",
+        "Borra has rooms for reviewing simulated cases, and the nursing capstone includes a preceptorship. Ask a faculty member how students use feedback from a simulation during their next clinical assignment and how a preceptor measures readiness for more responsibility.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Reserve the right tour for your question",
+        "A general walking tour includes a Success Navigator presentation and access to financial aid counselors. Nursing links to a Borra visit separately. If you want to see the simulation rooms, confirm the downtown stop before booking your trip to Lima.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Map Rhodes State nursing classes across Lima, compare the Borra Center with the main campus and plan for clinical work, financial aid and orientation."
+  },
+  "204024": {
+    "name": "Miami University-Oxford",
+    "route": "/colleges/ohio/miami-university-oxford/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I start research in my first year at Miami’s Oxford campus?",
+    "answer": "The Dean’s STEMM Scholars Program offers first-year research courses and a residential research community in Oxford. Selection is competitive and depends in part on your primary major in the College of Arts and Science.",
+    "sources": [
+      [
+        "STEMM Scholars eligibility and research",
+        "https://miamioh.edu/cas/inclusive-excellence/leads-institute/stemm.html"
+      ],
+      [
+        "Miami campus application choices",
+        "https://miamioh.edu/admission-aid/"
+      ],
+      [
+        "Undergraduate costs and aid types",
+        "https://miamioh.edu/admission-aid/costs-financial-aid/"
+      ],
+      [
+        "Miller Center services and SAM portal",
+        "https://miamioh.edu/academic-programs/resources-services/student-disability-services/"
+      ],
+      [
+        "Oxford visits for prospective and admitted students",
+        "https://miamioh.edu/visit-miami/oxford-campus/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Check which department owns your major",
+        "A minor or co-major in the College of Arts and Science alone won’t qualify you for STEMM Scholars. If you’re weighing two science programs with similar names, ask which college awards each degree and whether the primary major meets the program’s criteria.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Trace the invitation back to the Oxford application",
+        "Choose the Oxford application for this residential program. Miami uses the university admission application to select eligible students who confirm enrollment. Review the full eligibility rules, including the LSAMP restriction. Transfer students should ask about vacancies because entry depends on available seats.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Keep research funding separate from tuition aid",
+        "Miami distinguishes grants and scholarships from earnings and loans. STEMM also offers opportunities to seek stipends for research. Build your first-year budget with confirmed awards, then ask what project expenses a stipend could cover and when funds would arrive.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Put the residential commitment on your calendar",
+        "Incoming first-year scholars must live in the STEMM Scholars FYRE living learning community. The program also includes activities before the semester begins. Check arrival dates before accepting a late summer shift or making plans to move in with friends.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Plan for a team project and a residence hall",
+        "The Miller Center develops individual access plans and links students to the SAM portal. Talk through the different settings in the research community, from a faculty-led group activity to an evening program in the hall. Ask who coordinates each arrangement.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Give each mentor a different question",
+        "An upper-level STEMM student can explain how the first research team chose a problem. Ask a faculty mentor how that question could grow into an independent study. Then ask the program director which Career Trek opportunities would let you see similar work outside academia.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use the Oxford visit that fits your decision",
+        "Miami offers separate visit options for prospective and admitted students. Before applying, ask how a first-year research course fits around introductory labs. After admission, request a chance to walk from the living learning community to the building where your intended department meets.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Check eligibility for Miami’s STEMM Scholars Program in Oxford, explore first-year research and compare housing, funding and campus visit options."
+  }
+}
