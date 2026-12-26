@@ -1,0 +1,895 @@
+{
+  "210605": {
+    "name": "Community College of Allegheny County",
+    "route": "/colleges/pennsylvania/community-college-of-allegheny-county/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How can an Allegheny County student seek course credit for skills learned on the job?",
+    "answer": "Use College Credit FastTrack to submit an electronic portfolio for assessment. Start with a specific CCAC course and gather evidence that your experience covers its learning outcomes. Both applicants and current students can submit a portfolio, so you can begin identifying relevant work before deciding which classes to take.",
+    "sources": [
+      [
+        "Transfer credit and prior learning at CCAC",
+        "https://www.ccac.edu/academics/registration/transfer-credit-and-prior-learning.php"
+      ],
+      [
+        "Enrollment appointments and campus tours",
+        "https://www.ccac.edu/admissions/enrollment-services.php"
+      ],
+      [
+        "Tuition structure and billing",
+        "https://www.ccac.edu/cost-and-aid/tuition-and-cost.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Which kind of evidence do you have?",
+        "A warehouse supervisor might have both a transcript from a business class and a training manual they wrote for new hires. At CCAC, the class belongs in a transfer review. The manual could support a portfolio if it demonstrates specific course outcomes.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get the transcript moving first",
+        "For coursework from another college, request an official transcript and apply for advanced standing. Bring a separate list of skills learned outside class to your enrollment appointment so you can identify any remaining gaps before starting a portfolio.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Would fewer credits change your bill?",
+        "CCAC limits flat-rate tuition to fall and spring. Have the billing office price your schedule with and without the class under review. An assessment that saves classroom hours might leave tuition unchanged if both schedules fall within the same price range.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Choose a meeting that fits your shift",
+        "CCAC lists enrollment specialists by location, including Allegheny, Boyce and North. If you work across town from your preferred classes, check which steps you can finish with a specialist near work and which require a separate trip.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "When a test makes more sense",
+        "Students in good standing can petition for credit by examination. Before committing to a test date, check the course restrictions and ask how the exam differs from a portfolio review. CCAC sets a testing window once permission arrives.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Show what you decided at work",
+        "For that warehouse example, pair a training outline with an explanation of how you spotted an error and changed a procedure. Remove employer and customer identifiers. Ask the assessor which learning outcomes still need evidence of independent work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Try the Allegheny route on a workday",
+        "Select an Allegheny campus tour if you plan to study in Pittsburgh. Time the walk to the enrollment office and ask a current student how much time they allow between an evening class and their ride home.",
+        [
+          1
+        ]
+      ]
+    },
+    "description": "Compare CCAC portfolio credit, exams and transcript review in Pittsburgh. See how to check fees, choose a campus and plan a term around pending credit."
+  },
+  "211079": {
+    "name": "Community College of Beaver County",
+    "route": "/colleges/pennsylvania/community-college-of-beaver-county/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Do Beaver County air traffic control students train in an operating tower?",
+    "answer": "Yes. Students train in the college’s control tower at Beaver County Airport under the supervision of experienced controllers. The associate degree covers tower operations as well as radar and nonradar procedures. For applicants comparing aviation tracks, the local tower experience belongs to the air traffic control program.",
+    "sources": [
+      [
+        "Air Traffic Control associate degree",
+        "https://ccbc.edu/air-traffic-control/"
+      ],
+      [
+        "College and program admission",
+        "https://ccbc.edu/admissions/"
+      ],
+      [
+        "Aviation course charges and tuition",
+        "https://ccbc.edu/tuitionfees/"
+      ],
+      [
+        "Monaca visits and showcases",
+        "https://ccbc.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow one flight from radar to tower",
+        "How does an arriving aircraft move from approach control to the person clearing it to land? Use that question to compare CCBC’s radar, nonradar and tower instruction. Ask which parts students practice before working with airport traffic under supervision.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Confirm your place in aviation",
+        "CCBC offers open general admission and identifies separate requirements for certain majors. When you apply, name Air Traffic Control and ask what confirms a seat in the first aviation course. Keep that response with your college acceptance.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Find the right lab charges",
+        "The aviation fee table lists AVIC 251 for nonradar lab and AVIC 256 for radar lab. Match those codes to your proposed terms and add the charges individually. Check the capital fee too if you live outside Beaver County.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Two destinations for a training day",
+        "The main campus visit takes you to Monaca. Tower training takes place at Beaver County Airport. Get a sample timetable and test the trip between the two, including the time needed to reach the designated airport entrance.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Ask how a controller gives feedback",
+        "Experienced controllers supervise students in the tower. Ask a faculty member to describe a typical debrief after a busy period. How would a student who missed part of a radio call practice that specific skill before taking another turn?",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Read the certificate milestones separately",
+        "CCBC lists a Certified Tower Operator Certificate and a Collegiate Training Initiative Certificate. Have an adviser mark each milestone on the curriculum sheet and explain which further steps an employer might require for terminal or enroute work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan more than a campus walk",
+        "Choose between a personal visit and an admissions showcase at 1 Campus Drive. Mention the tower when registering so admissions can check whether an aviation instructor is available and whether an airport visit requires separate arrangements.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore air traffic control at Community College of Beaver County. Compare radar lab fees, tower training at Beaver County Airport and a Monaca visit."
+  },
+  "211273": {
+    "name": "Bryn Mawr College",
+    "route": "/colleges/pennsylvania/bryn-mawr-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where do I catch the Blue Bus from Bryn Mawr to Haverford?",
+    "answer": "Go to the Pembroke Arch bus stop at Bryn Mawr. The Blue Bus and vans use Stokes Bay at Haverford, which is also where you’ll catch the return ride. Bring your Bi-Co or Tri-Co ID to show the driver. The buses have wheelchair lifts.",
+    "sources": [
+      [
+        "Blue Bus schedules and boarding rules",
+        "https://www.brynmawr.edu/inside/offices-services/transportation/blue-bus"
+      ],
+      [
+        "Application routes by school",
+        "https://www.brynmawr.edu/admissions-aid"
+      ],
+      [
+        "Financial aid office and net price tools",
+        "https://www.brynmawr.edu/inside/offices-services/financial-aid"
+      ],
+      [
+        "Undergraduate visits and interviews",
+        "https://www.brynmawr.edu/admissions-aid/visits-events"
+      ],
+      [
+        "Academic programs and undergraduate research",
+        "https://www.brynmawr.edu/academics"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with an academic pairing",
+        "Bryn Mawr’s cooperation with Haverford broadens the courses you can explore. Pick a major from Bryn Mawr’s finder and identify one subject you would like to study across campuses. Ask the department how that course would count toward your major.",
+        [
+          4
+        ]
+      ],
+      "admission": [
+        "Find the undergraduate interview calendar",
+        "Bryn Mawr has separate application routes for undergraduate, graduate and postbaccalaureate study. Rising and current high school seniors can explore interviews through undergraduate visits. Prepare a question about combining interests across the two colleges before choosing a slot.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Separate your estimate from your bill",
+        "Use the financial aid office’s net price calculator with your family, then open its billing information. Mark which expenses you expect to pay directly to Bryn Mawr and ask the office how to estimate the balance after grants and scholarships.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Work backward from a Haverford seminar",
+        "Choose the weekday on the Blue Bus timetable and read the Haverford arrival column first. Leave space to walk from Stokes Bay to class. For the return, check how long you could stay to talk with the professor.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Plan for a missed departure",
+        "The bus has a passenger limit and transportation posts service changes above the schedule. Use the student chat option to ask what riders do when a bus fills up or a late lab runs past the usual departure.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "What could become a thesis?",
+        "Many departments offer opportunities for research and senior theses. Ask a professor for an example of a first research assignment after declaring the major and how a student might turn that work into a writing sample for graduate study.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Walk to Pembroke Arch as a visitor",
+        "Use the campus map to find the bus stop from an academic building you hope to use. The service requires college identification, so plan your own transportation to Haverford if you want to visit both schools before enrolling.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Plan a Bryn Mawr College week with Haverford classes. Check Blue Bus connections, research opportunities, aid estimates and undergraduate visit options."
+  },
+  "211927": {
+    "name": "Delaware County Community College",
+    "route": "/colleges/pennsylvania/delaware-county-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "When should a Delaware County Community College student opt into the Drexel transfer agreement?",
+    "answer": "Submit the Intent to Enroll form before earning 45 college credits. The agreement connects specified Delaware County degrees with corresponding Drexel majors, so confirm your degree pairing first. Qualifying graduates enter with junior status, with up to 60 credits transferable under the agreement and full-time enrollment required at Drexel.",
+    "sources": [
+      [
+        "Drexel dual admissions terms",
+        "https://www.dccc.edu/drexel-university-dual-admissions-agreement/"
+      ],
+      [
+        "DCCC enrollment steps and tours",
+        "https://www.dccc.edu/admissions-and-financial-aid/admissions/"
+      ],
+      [
+        "Marple financial aid office and payment options",
+        "https://www.dccc.edu/admissions-and-financial-aid/financial-aid/"
+      ],
+      [
+        "Admissions events by venue",
+        "https://dccc-32224.event451.sites.451.io/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Match the degrees before choosing electives",
+        "DCCC lists both an associate in applied science in Culinary Arts and an associate in science in Engineering among eligible programs. Each leads to a specific Drexel pairing. Ask for the course map for your intended bachelor’s major before choosing electives.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Put two applications on the calendar",
+        "After enrolling at DCCC, file the Drexel intent form before reaching 45 credits. The separate Drexel admissions application comes in your final DCCC semester or within a year of graduation. The agreement rules out attending another institution in between.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check the date on scholarship figures",
+        "The scholarship table on the agreement page dates to 2017. Request current terms from Drexel before budgeting. For the DCCC portion, file the FAFSA early and compare the financial aid office’s cost of attendance with your actual payment schedule.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Could you switch to full time in fall?",
+        "Drexel typically starts these students in the fall quarter and requires full-time enrollment. If you attend DCCC part time around a job, work out when your hours would have to change and what a delayed start would mean.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Bring two questions to Marple",
+        "Financial Aid lists Founders Hall, Room 3500. Bring your projected graduation date and ask when to update your aid information. Take grade questions to a transfer adviser because some Drexel majors require more than the agreement’s minimum GPA.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Protect the courses your next major needs",
+        "Only grades of C or higher transfer toward the Drexel major under this agreement. Highlight the courses that lead into advanced work in your field and ask which one would delay a junior project if you needed to repeat it.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the Marple campus tour",
+        "The events calendar distinguishes a general Marple tour from specialized visits such as the Advanced Technology Center tour. Check the venue on Media Line Road and request a separate transfer conversation with your degree map in hand.",
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "description": "Map a Delaware County Community College degree to Drexel. Check the intent deadline, transfer grades, full-time schedule and financial aid on a Marple visit."
+  },
+  "212009": {
+    "name": "Dickinson College",
+    "route": "/colleges/pennsylvania/dickinson-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How can a Dickinson student try working at the College Farm?",
+    "answer": "Sign up for a volunteer session through EngageD or email farm@dickinson.edu by noon on Thursday. Volunteering gives you a way to spend a morning or afternoon at the farm before deciding whether to pursue a student job. The farm’s work includes growing food and managing campus compost.",
+    "sources": [
+      [
+        "Student farming and volunteer shifts",
+        "https://www.dickinson.edu/info/20058/college_farm/2017/jobs_and_volunteering"
+      ],
+      [
+        "First-year and transfer admissions",
+        "https://www.dickinson.edu/homepage/287/admissions"
+      ],
+      [
+        "Cost calculators and student employment options",
+        "https://www.dickinson.edu/homepage/281/tuition_and_aid_overview"
+      ],
+      [
+        "Guided and self-guided farm visits",
+        "https://www.dickinson.edu/info/20058/college_farm/2029/visit_the_farm"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow lunch back to the field",
+        "Dickinson’s farm grows food for the dining hall and manages campus compost. If you are considering environmental studies, ask how a class could follow a crop from planting through harvest and measure what eventually returns to the soil.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Coordinate Carlisle and farm visits",
+        "Choose first-year or transfer admission through Dickinson’s admissions page. If the farm is central to your decision, request its guided tour separately before fixing your travel plans. Staff availability depends on what needs doing in the fields.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Keep volunteer time out of your earnings",
+        "Run Dickinson’s MyinTuition estimate and compare it with the Net Price Calculator. Leave Friday volunteering out of your expected wages. If you need income during the semester, find out when paid farm positions open and how many hours they offer.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Can you make the Kaufman pickup?",
+        "For Weed n’ Feed, vans leave the Kaufman Building at 1 p.m. on Fridays during the semester. Check where your last morning class meets and allow time for lunch. Confirm the return time before scheduling an afternoon commitment.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Join a crew without farm experience",
+        "Dickinson provides transportation for farm shifts and welcomes beginners. When you sign up, describe a task you would like to try and ask what clothing to bring. A shared shift is a chance to meet experienced student farmers.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare two kinds of fieldwork",
+        "The farm combines animal husbandry with renewable energy projects. On a tour, ask how someone interested in livestock might document changes over a season and what a student working around the solar installations would learn to track.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Start at the kiosk by the gravel lot",
+        "Guided walks take about an hour and may include greenhouses, compost rows and pastures. Prospective students also have a self-guided option. Check walking conditions before leaving Carlisle, especially if mud or uneven ground could affect your route.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore Dickinson College Farm from Carlisle. Compare volunteer shifts, van pickup, farm tours, student jobs and financial aid before planning your semester."
+  },
+  "212878": {
+    "name": "Harrisburg Area Community College",
+    "route": "/colleges/pennsylvania/harrisburg-area-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "How do I make a first appointment at HACC’s teaching dental clinic in Harrisburg?",
+    "answer": "Call 717-780-2441, complete the clinic’s medical history and information forms, and return them. A student then contacts you to arrange an appointment. Visits take place in Room 102 of the Select Medical Health Education Pavilion. Allow extra time for the teaching visit, and ask about hours for the current semester.",
+    "sources": [
+      [
+        "Harrisburg Dental Treatment Facility",
+        "https://www.hacc.edu/ProgramsandCourses/Programs/HealthCareers/Dental-Treatment-Facility.cfm"
+      ],
+      [
+        "HACC application instructions",
+        "https://www.hacc.edu/Admissions/index.cfm"
+      ],
+      [
+        "Financial aid and FAFSA steps",
+        "https://www.hacc.edu/Paying/WhatisFinancialAid/index.cfm"
+      ],
+      [
+        "Campus and online appointments",
+        "https://www.hacc.edu/Admissions/Connect/visit-us.cfm"
+      ],
+      [
+        "Dental Hygiene clinical selection and expenses",
+        "https://www.hacc.edu/ProgramsandCourses/Programs/HealthCareers/Dental-Hygienist.cfm"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "From Allied Health to the treatment chair",
+        "HACC starts prospective dental hygiene students in Allied Health. Look through the Harrisburg clinic’s services, from periodontal evaluation to nutrition counseling, and ask which skills you will practice before you begin working directly with patients.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Track the clinical application separately",
+        "The general HACC application gets you started. Dental Hygiene uses a separate points review for clinical admission. Read the rubric for your intended fall entry and check how transferred science classes will count before choosing any courses to repeat.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Use the hygiene expense sheet",
+        "Open Estimated Expenses on the Dental Hygienist page alongside your FAFSA results. Ask which items you need before the first clinic meeting. If your package includes work-study, budget those earnings according to when you expect to receive a paycheck.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Allow time for a teaching appointment",
+        "Clinical courses require travel to Harrisburg. The clinic notes that teaching visits run longer than ordinary appointments. Ask for student arrival and cleanup times before arranging a ride, since the patient hours alone cannot tell you when to leave.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Send your course plan to the right person",
+        "New and transfer applicants can use start@hacc.edu for help with preclinical registration. Current students can work directly with advising. Bring a marked copy of the points rubric and identify any grades still pending.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Practice explaining a procedure",
+        "Licensed hygienists and dentists supervise services at the teaching facility. Ask how instructors evaluate a student’s explanation of an X-ray or a sealant to a nervous patient, alongside the technical steps needed to perform the service.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange a student visit to Harrisburg",
+        "Select a one-on-one campus admissions appointment and ask whether you can see the Select Medical Health Education Pavilion. Room 102 handles patient care. Confirm visitor access with admissions before heading to the treatment area.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Plan for HACC dental hygiene in Harrisburg, from Allied Health enrollment to competitive clinical admission, program expenses and the teaching clinic commute."
+  },
+  "213525": {
+    "name": "Lehigh Carbon Community College",
+    "route": "/colleges/pennsylvania/lehigh-carbon-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Who teaches the ground and flight portions of Lehigh Carbon’s professional pilot degree?",
+    "answer": "Lehigh Carbon faculty teach ground school, with in-person or online offerings. Students receive their flight training through flyGateway Aviation Institute at Lehigh Valley International Airport. When planning your week, check the format of each ground course and allow for separate trips to the airport for practical flight training.",
+    "sources": [
+      [
+        "Professional Pilot training partner and curriculum",
+        "https://www.lccc.edu/academics/programs/professional-pilot-a-a-s/"
+      ],
+      [
+        "Admissions and prior learning",
+        "https://www.lccc.edu/admissions/"
+      ],
+      [
+        "District sponsorship and tuition",
+        "https://www.lccc.edu/paying-for-college/tuition-and-fees/"
+      ],
+      [
+        "College visits and events",
+        "https://www.lccc.edu/admissions/visit-us/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Pair a theory class with a flight lesson",
+        "Start with Instrument Flight Theory on Lehigh Carbon’s course list. Ask how far you need to progress in that class before practicing the same material in an aircraft and who decides when you can advance to the next exercise.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring your logbook to the conversation",
+        "If you have flown before, start with the college’s prior learning contact. Ask for two decisions in writing. Which requirements could your experience satisfy for the associate degree, and where would flyGATEWAY place you for practical instruction?",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget by district and by flight hour",
+        "School district and Pennsylvania residency affect college charges. For the flight portion, request a quote separating instructor time, aircraft rental and possible fuel surcharges. Recalculate the term with five extra aircraft hours to understand the effect of additional practice.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Protect time for the airport",
+        "An online ground class could eliminate one campus trip while leaving your Lehigh Valley International Airport schedule intact. Compare the drive from home with the drive from Schnecksville and ask how weather cancellations affect the rest of the week.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Know who reviews training concerns",
+        "Lehigh Carbon oversees the program and reviews its flight partner’s services. Before lessons begin, get the names of the people who handle flight scheduling at the airport and academic progress at the college. Ask how they share evaluations.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare commercial and instructor preparation",
+        "The partner provides practical instruction for commercial pilot and certified flight instructor credentials. Ask an aviation faculty member to show you an example of teaching a maneuver to another learner after you have mastered flying it yourself.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request two different perspectives",
+        "At a college visit, ask faculty to walk through the first ground course. Contact the training provider separately about seeing an aircraft and locating the student reporting point at the airport. Check access before making the second trip.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Lehigh Carbon’s Professional Pilot AAS costs, ground classes and flight training at Lehigh Valley International Airport."
+  },
+  "213659": {
+    "name": "Luzerne County Community College",
+    "route": "/colleges/pennsylvania/luzerne-county-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where can a prospective Luzerne culinary student see both pastry and restaurant training spaces?",
+    "answer": "Ask about visiting the Joseph A. Paglianite Culinary Institute in Nanticoke. It has individual cooking stations, a separate pastry lab and a line kitchen connected to a dining room. The college lists the culinary department and technical services contacts, so visitors can specify which facilities they want to see.",
+    "sources": [
+      [
+        "Culinary Arts and Pastry department facilities",
+        "https://www.luzerne.edu/academics/catalog/dept.jsp?+Pastry=&a=Culinary+Arts+&m=8"
+      ],
+      [
+        "Enrollment steps and open houses",
+        "https://www.luzerne.edu/admissions/"
+      ],
+      [
+        "Tuition by county and credit load",
+        "https://www.luzerne.edu/businessoffice/tuition.jsp"
+      ],
+      [
+        "Luzerne campus tour",
+        "https://www.luzerne.edu/about/tour/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Pastry bench or restaurant line?",
+        "Imagine making a plated dessert twice. In the Gertrude Hawk Chocolate Room, you could ask about controlling temperature for chocolate work. In the line kitchen, find out how students finish multiple plates in time for dining room service.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the major before buying equipment",
+        "Luzerne’s admissions steps include choosing a major. Compare Culinary Arts with Pastry Arts Management and request the first laboratory schedule for each. Check which supplies carry over if you switch directions after the first term.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Read the county headings carefully",
+        "Luzerne separates Northumberland and Columbia residents from students in other Pennsylvania counties. Check the footnotes for your address and any capital fee. Compare the full-time band of 12 to 18 credits with the part-time cost if you work in a restaurant.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the change between kitchen and classroom",
+        "The institute has lockers, showers and student lounges. Ask what you can store between sessions and how much time students need to clean an individual station, change clothes and reach their next lecture on a busy day.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Where to take a technical question",
+        "The department lists a technical services contact alongside its faculty. Ask technical services about equipment at each station. A faculty member can explain how to use the learning resource center to prepare for the next lab.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Follow a ticket into the dining room",
+        "A connected line kitchen and dining room make it possible to ask a very specific career question. How do students learn to communicate a late order to the person serving the table, and who reviews that exchange afterward?",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask for the Nanticoke institute by name",
+        "Preview Luzerne’s campus tour, then contact admissions about an open house. Request access to the Joseph A. Paglianite Culinary Institute and check when you could see the pastry lab without interrupting a class or meal service.",
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    "description": "Explore Luzerne County Community College’s kitchens in Nanticoke. Compare culinary and pastry training, county tuition rates and visit options."
+  },
+  "213826": {
+    "name": "Marywood University",
+    "route": "/colleges/pennsylvania/marywood-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where do Marywood aviation students do flight training?",
+    "answer": "The pilot and flight operations track uses FlyGATEWAY, based at Wilkes-Barre/Scranton International Airport. If you’re arranging housing or transportation around the Scranton campus, ask Marywood how flight lessons fit around your on-campus classes.",
+    "sources": [
+      [
+        "Pilot and Flight Operations BBA and training locations",
+        "https://www.marywood.edu/academics/business/programs/aviation-pilot"
+      ],
+      [
+        "Undergraduate transcripts and applications",
+        "https://www.marywood.edu/admissions/undergraduate/"
+      ],
+      [
+        "Aviation practicum charges",
+        "https://www.marywood.edu/affordability/tuition/cost"
+      ],
+      [
+        "Marywood campus visit options",
+        "https://www.marywood.edu/admissions/visit/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Where does business fit into flying?",
+        "Marywood’s sample plan places Private Pilot Ground alongside Airline Management. Ask how the two instructors would approach the same delayed departure. One discussion might focus on the pilot’s decision while the other explores what happens to passengers and crews.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Document flight ratings and college classes separately",
+        "Marywood awards credit in corresponding areas for listed FAA ratings already earned at enrollment. Request a rating review from aviation faculty and arrange official transcripts for college work, including dual enrollment. Compare both results with the suggested first year.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Look closely at the A section",
+        "Marywood’s 2026–27 fee notes explain how it groups charges for BUS 141, 142 and 347. A later section showing zero can mean the A section carries the fee. Check your starting term and include the administrative charge on flight costs.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Choose your flight base before signing a lease",
+        "For the Scranton route, map the trip to FlyGATEWAY at Wilkes-Barre/Scranton International Airport. Marywood also describes a Blue Bell option with online business study near Philadelphia. Confirm which arrangement appears on your enrollment paperwork before comparing housing.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Build a checklist for solo flight",
+        "The program flags medical certification as a student responsibility before flying solo. Ask your adviser when documentation needs to be on file and how a delay would affect the sequence of ground classes and flight lessons.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Practice a change in cockpit workload",
+        "Marywood describes a simulator with changing light and aircraft sounds. Ask an instructor how students divide tasks during a simulated approach at dusk and what feedback they receive about communication when the cockpit gets busy.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request an aviation appointment in Scranton",
+        "Select a campus visit or open house and ask in advance about simulator access. If you hope to watch a flight briefing too, get permission and directions from the airport team before reserving your return trip.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Marywood’s Scranton aviation route with its Blue Bell option. Check BBA courses, credit for pilot ratings, practicum billing and simulator visits."
+  },
+  "214111": {
+    "name": "Montgomery County Community College",
+    "route": "/colleges/pennsylvania/montgomery-county-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where do Montgomery County Community College students learn both analog and immersive audio mixing?",
+    "answer": "The Mix Room in the Advanced Technology Center at Blue Bell includes a 56-input SSL console, analog and digital equipment, and a Dolby Atmos mixing system. Students exploring Sound Recording and Music Technology can look at the studio’s two sound booths alongside the mixing suite when considering recording and production work.",
+    "sources": [
+      [
+        "Mix Room equipment and master classes",
+        "https://www.mc3.edu/for-our-community/facilities-and-services/the-mix-room"
+      ],
+      [
+        "Montco admissions and academic services",
+        "https://www.mc3.edu/admissions"
+      ],
+      [
+        "Tuition, fees and indirect costs",
+        "https://www.mc3.edu/paying-for-college/tuition-and-other-costs"
+      ],
+      [
+        "Class visits and faculty meetings",
+        "https://www.mc3.edu/admissions/visit-us"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Hear the same take two ways",
+        "Ask a Sound Recording and Music Technology instructor how students might take a vocal recorded in a booth through the SSL console and then place it in a Dolby Atmos mix. Which choices change when listeners hear sound from above?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep your Montco ID handy",
+        "After applying, look for the email with your username and student ID. Use those details when asking for help choosing classes. Identify the recording course you want first and ask which prerequisites belong in your opening semester.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the recording course itself",
+        "Start with the per-credit total for your residency category. Montco excludes additional course charges from that total. Ask for the specific recording section’s fees and check whether you will need headphones or storage media for work outside class.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Anchor your week in Blue Bell",
+        "Montco offers classes in Pottstown, Blue Bell and online. The Mix Room sits in Blue Bell’s Advanced Technology Center. Build your timetable around sessions that need the console, then decide where to take a more flexible general education course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Plan for a second listen",
+        "Ask faculty how students get feedback on a rough mix and when they can return to make changes. If a project needs another performer, find out how partners coordinate booth access and where to get help with a recording problem.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Turn a master class into a portfolio question",
+        "Montco’s guest series has included people from recording and music rights organizations. Ask how to document your contribution to a group session and whose permission you need before sharing a finished track with a prospective employer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange to sit in on a class",
+        "With advance notice, Montco can arrange class visits and faculty meetings. Request Blue Bell and specify the Mix Room. Bring a question about how students move from the sound booths to the mixing suite during a single session.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Visit Montco’s Mix Room in Blue Bell. Compare analog and Dolby Atmos work, course fees, class locations and ways to build an audio portfolio."
+  },
+  "214379": {
+    "name": "Northampton County Area Community College",
+    "route": "/colleges/pennsylvania/northampton-county-area-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Does Northampton’s funeral service internship come before or after graduation?",
+    "answer": "The college says graduates of the associate degree can then begin the 12-month resident internship. Students prepare through on-campus lab work and courses including funeral directing, embalming theory and Pennsylvania funeral law. When planning the timeline, allow for that year of supervised experience after completing the degree.",
+    "sources": [
+      [
+        "Funeral Service Education degree and internship",
+        "https://www.northampton.edu/education-and-training/programs/funeral-services.html"
+      ],
+      [
+        "NCC admissions checklist",
+        "https://www.northampton.edu/admissions/"
+      ],
+      [
+        "Sponsoring districts and fees",
+        "https://www.northampton.edu/cost-and-financial-aid/tuition-and-fees/"
+      ],
+      [
+        "Bethlehem tours and virtual visits",
+        "https://www.northampton.edu/admissions/campus-tours-and-events.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the two Bethlehem degree maps side by side",
+        "Northampton lists six semesters for Funeral Service Education and four for Pre-Funeral Service. The shorter program covers general education components. Ask which requirements would remain before entering professional courses and where you would join the longer sequence.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use the correct application window",
+        "Start with the college enrollment checklist, then check the competitive program’s opening and closing dates. Pre-Funeral Service accepts applications throughout the year. Bring your high school biology and chemistry records so admissions can review your preparation for lab work.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Check your school district before estimating tuition",
+        "Northampton ties sponsorship to specific school districts. Look up your home district and check whether the capital fee applies. Include academic fees and ask which out-of-pocket expenses will come due in the first term with laboratory work.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan the switch to campus labs",
+        "The pre-funeral route includes an online option. Professional training uses an embalming lab on site in Bethlehem. Find the first required campus session on your plan and test whether your current job allows the trip and preparation time.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Practice a conversation with a family",
+        "Northampton teaches students to accommodate different faith practices and help families locate grief support. Ask how faculty coach a student who needs to clarify a family’s wishes while giving them time to make a decision.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Trace the paperwork into the internship",
+        "Students learn about death certificates and financial records before the resident internship. Ask which documents graduates typically prepare under supervision during their first month and how they receive feedback when a record needs a correction.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Select Bethlehem for the program visit",
+        "NCC offers virtual tours and in-person events across campuses. Choose Bethlehem and request time with the funeral service department. Ask what visitors can see of the instructional facilities and whether a faculty member can review your proposed sequence.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Northampton’s funeral service programs. Plan for competitive admission, Bethlehem labs, district fees and the resident internship."
+  }
+}
