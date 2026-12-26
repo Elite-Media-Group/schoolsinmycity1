@@ -1,0 +1,671 @@
+{
+  "206996": {
+    "name": "Connors State College",
+    "route": "/colleges/oklahoma/connors-state-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Will I actually work with young horses in Connors State’s equine program?",
+    "answer": "Yes. Connors describes daily hands-on practice starting two-year-old horses, paired with classes on subjects ranging from anatomy and nutrition to marketing. The two-year program offers both an Associate of Science and an Associate of Applied Science. Ask the equine director which route supports the specialty you want to pursue.",
+    "sources": [
+      [
+        "Equine degrees and instructors",
+        "https://www.connorsstate.edu/equine/"
+      ],
+      [
+        "First-time freshman criteria",
+        "https://www.connorsstate.edu/aar/ftf/"
+      ],
+      [
+        "Aid offers and attendance calculator",
+        "https://www.connorsstate.edu/finaid"
+      ],
+      [
+        "Warner and Port campus tours",
+        "https://www.connorsstate.edu/tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Two degrees and a daily commitment",
+        "Start with the kind of work you want to do after two years in Warner. Ask the equine director to mark the courses shared by the AS and AAS, then circle the first term when choosing a specialty would change your schedule.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count credits after high school",
+        "Connors classifies a high school graduate with fewer than seven attempted college hours as a first-time freshman, excluding concurrent and dual credit. If you took summer classes after graduation, separate those hours from your high school transcript before selecting an application.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a year in Warner",
+        "The college’s calculator estimates nine months of attendance. Get a separate estimate of your actual bill and ask which riding supplies you provide. Connors lets students accept a smaller loan amount if the full offer exceeds what they need.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Find the right arena",
+        "The virtual tour puts the rodeo arena and agriculture facilities in the Warner collection. A student commuting from Muskogee should time the drive to Warner for the first daily horse session before adding a Port Campus class to the same day.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Know which office handles each question",
+        "Bring questions about a horse assignment to the instructors in the Equine Office Building. For help interpreting an award while you’re in Warner, take the offer to Financial Aid in Gatlin Hall.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Look beyond riding technique",
+        "Connors names assistant training, breeding and management among possible jobs. Ask an instructor how students record a young horse’s progress and explain a training decision to an owner. That discussion can reveal how the marketing classes connect to barn work.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan a visit around practice",
+        "Contact the program before driving out to see whether you can observe a session. Ask a student how much time goes into preparation and cleanup, then walk from the arena toward the housing you saw on the Warner tour.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare equine degrees at Connors State College in Warner, plan a visit to the arena and check how daily horse work fits your schedule and aid."
+  },
+  "207041": {
+    "name": "East Central University",
+    "route": "/colleges/oklahoma/east-central-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can I earn ECU’s water policy master’s degree without moving to Ada?",
+    "answer": "Yes. East Central lists fully online and mixed-format options for its 30-hour Water Resource Policy and Management degree. Start with the program of study to see which courses apply, then ask the graduate school about the delivery format for your intended term before committing to a commute.",
+    "sources": [
+      [
+        "Water policy curriculum and entry requirements",
+        "https://mcnew.ecok.edu/academics/colleges-and-schools/school-graduate-studies/mswrmp.php"
+      ],
+      [
+        "Graduate application and transcripts",
+        "https://mcnew.ecok.edu/academics/colleges-and-schools/school-graduate-studies/"
+      ],
+      [
+        "ECU aid eligibility",
+        "https://mcnew.ecok.edu/current-students/paying-college/financial-aid/"
+      ],
+      [
+        "Ada campus visit request",
+        "https://mcnew.ecok.edu/future-students/take-a-tour.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Test a policy question against the curriculum",
+        "Imagine a town choosing between water conservation measures. Who pays, what happens downstream and which proposal could win public support? Use that problem to compare ECU’s water policy coursework with a technical degree focused on designing infrastructure.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check the graduate threshold",
+        "ECU lists a cumulative undergraduate GPA of 3.0 for water policy. Apply through the School of Graduate Studies and arrange official transcripts from other institutions for Admissions. Ask how the cumulative figure is calculated if you attended several colleges.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget by term and format",
+        "Sketch two ways to complete the 30 hours around work. Send both credit loads to Financial Aid and ask which graduate options apply after filing the FAFSA. Get a tuition and fee estimate for each format from the bursar.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Build a week around water policy",
+        "Mixed delivery can change the calculation for someone working outside Ada. Request a sample schedule with meeting times, required trips and any live online discussions. Put those dates alongside public meetings or field days your employer expects you to attend.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Find a reader for a thesis",
+        "ECU makes the thesis optional. Bring the program coordinator a short description of the water issue you want to investigate. Ask who could supervise it and how often an online student could meet that person during the writing term.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Plan for experience outside class",
+        "The degree has no required practicum or internship. Graduates have worked in tribal governments and environmental agencies. If you want that experience before graduation, ask how to approach a potential host with a useful project and a realistic timetable.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pair an Ada tour with advising",
+        "The campus visit contact is Admissions and Recruitment in Administration 107. Request a separate conversation with the water program coordinator. A useful outcome is a marked program of study showing which courses you can take remotely in your first year.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Explore East Central University’s water policy master’s in Ada, from graduate admission and online scheduling to thesis choices, financial aid and visits."
+  },
+  "207069": {
+    "name": "Redlands Community College",
+    "route": "/colleges/oklahoma/redlands-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Which Redlands site should I visit to see cattle facilities near El Reno?",
+    "answer": "Royse Ranch, north of El Reno, houses the Angus show herd, commercial cows and a bovine center with an artificial insemination lab. The Darlington center serves a different part of the agriculture program, with classrooms, demonstration labs and undergraduate research projects. Ask to see the location that fits your interest when arranging a visit.",
+    "sources": [
+      [
+        "Agriculture facilities and programs",
+        "https://www.redlandscc.edu/academics/departments/agriculture.php"
+      ],
+      [
+        "Enrollment and advising rules",
+        "https://www.redlandscc.edu/admissions/enrollment.php"
+      ],
+      [
+        "Course and mandatory fees",
+        "https://www.redlandscc.edu/costs-aid/tuition-fees.php"
+      ],
+      [
+        "Redlands financial aid",
+        "https://www.redlandscc.edu/costs-aid/financial-aid.php"
+      ],
+      [
+        "Main campus and Darlington tours",
+        "https://visit.redlandscc.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide what you want to measure",
+        "A student curious about feed or herd performance might want both a research project at Darlington and time evaluating livestock at Royse Ranch. Ask which introductory class would let you try each activity before settling on an agriculture specialty.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Leave time for advising",
+        "Choose the Redlands admission route that matches your current schooling. New students and students with fewer than 24 credits must meet with an advisor before registering. Bring prior coursework and ask the advisor to flag prerequisites for your first animal science class.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the agriculture schedule",
+        "Redlands lists agriculture and science course charges separately. Have the college mark which apply to each lab on your schedule, then add the per-credit portal and records fees and the semester safety and wellness fee. Use 003156 for Redlands on the FAFSA.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Map three different stops",
+        "The main tour starts on South Country Club Road. The Darlington tour lists 5005 Darlington Road Northwest. Royse Ranch is a third stop north of El Reno. Get a meeting point from the instructor before trying to connect two classes by car.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Ask who guides a research project",
+        "At Darlington, ask a faculty member to describe an undergraduate project from the first observation through the final report. Find out who trains a new student in the demonstration lab and whether a project can continue through a second term.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare two kinds of horse work",
+        "Redlands lists equine horsemanship at Royse Ranch and a partnership with Savannah Station Therapeutic Riding Program. Ask what preparation students need for each and which responsibilities involve working directly with riders as well as caring for horses.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the agriculture tour",
+        "Use the Darlington Ag Campus Tours listing to see where introductory classes meet. If the artificial insemination lab is the reason for your trip, contact Agriculture about separate access to Royse Ranch before booking travel.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Plan an agriculture degree at Redlands Community College in El Reno. Compare Darlington labs with Royse Ranch, map advising steps and check course fees."
+  },
+  "207209": {
+    "name": "Langston University",
+    "route": "/colleges/oklahoma/langston-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can a high school student explore agriculture at Langston before applying?",
+    "answer": "The Sherman Lewis School of Agriculture and Applied Sciences holds an annual high school open house. Students can spend a day on campus seeing how classes are taught and meeting students, professors and researchers. Use the school’s annual-events page for the open-house contact when arranging a school visit.",
+    "sources": [
+      [
+        "Agriculture events and research",
+        "https://langston.edu/academics/school/agriculture-and-applied-sciences/annual-events/"
+      ],
+      [
+        "Langston admissions pathways",
+        "https://langston.edu/admissions-aid/admission/"
+      ],
+      [
+        "Financial aid and scholarship contacts",
+        "https://langston.edu/financial-aid-scholarships/"
+      ],
+      [
+        "Ambassador tour and check-in",
+        "https://langston.edu/tour-langston/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a question into the lab",
+        "How does a researcher turn a goat producer’s question into a study? Look through the American Institute for Goat Research events, then use the Sherman Lewis open house to ask a student which classes helped them understand the answer.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Identify the campus on your application",
+        "Langston University teaches in Langston, Oklahoma City and Tulsa. Start with the undergraduate or transfer option that fits your record. Give Admissions the exact agriculture program you want and confirm where you would take its first science courses.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Take two lists to Page Hall",
+        "Separate scholarships you still need to apply for from aid already on your offer. The financial aid office in 222 Page Hall can help you review the difference. Ask how an additional scholarship would change the amount you need to borrow.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Start at Hale Student Success Center",
+        "For the standard walking tour, check in with Admissions in Room 201 of the William H. Hale Student Success Center. Allow about an hour for the presentation and walk. A late arrival can shorten your time with the ambassador.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Compare a student’s day with the tour",
+        "Ask your ambassador where students meet between classes. At the agriculture open house, ask someone working with a researcher how they fit project hours around meals and study groups. Compare those answers with the weekly routine you want.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Explore extension as a career",
+        "The school’s sustainable agriculture conference brings demonstrations and exhibits into the conversation about farming. Pick a topic and ask a faculty member how an undergraduate could learn to explain a research finding to producers who might use it.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose a family or school visit",
+        "The individual tour accommodates one to eight guests. A teacher planning a class trip should contact the agriculture school about its annual open house and confirm the group arrangements separately. Ask which demonstrations will run on the proposed date.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Visit Langston University’s main campus, explore agriculture research and compare an open house with an ambassador tour, admissions and scholarship advising."
+  },
+  "207263": {
+    "name": "Northeastern State University",
+    "route": "/colleges/oklahoma/northeastern-state-university/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Where have NSU American Indian Studies students done museum internships?",
+    "answer": "Northeastern State names Three Rivers Museum and the Five Civilized Tribes Museum among past internship sites. A student interested in collections or public history can use that list to start a conversation with the Cherokee and Indigenous Studies department about available placements for the coming term.",
+    "sources": [
+      [
+        "Immersive learning and past hosts",
+        "https://academics.nsuok.edu/cherokeeindigenous/ImmersionLearning/default.aspx"
+      ],
+      [
+        "Freshman and transfer information",
+        "https://offices.nsuok.edu/admissions/default.aspx"
+      ],
+      [
+        "Online application and fee",
+        "https://offices.nsuok.edu/admissions/Apply.aspx"
+      ],
+      [
+        "Student Financial Services notices",
+        "https://offices.nsuok.edu/financialaid/default.aspx"
+      ],
+      [
+        "Tahlequah campus and housing visits",
+        "https://www.nsuok.edu/AboutUs/CampusTours.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose between a site and a collection",
+        "What would you like to learn from a historic place that you could not learn from an object label? NSU’s past hosts include Spiro Mounds Archaeological Center and Murrell Home. Compare those experiences with museum work when discussing American Indian Studies.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply online and bring a course list",
+        "NSU directs applicants to its online application and lists a nonrefundable fee. Review the freshman or transfer requirements first. A transfer student can bring previous history and language course descriptions to ask which ones leave room for an internship.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Watch both student accounts",
+        "Follow the scholarship link after applying. Student Financial Services uses GreenMail and goNSU for reminders, so check both while comparing offers. Set aside a separate line for transportation if the field placement you want is outside Tahlequah.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Time a placement day",
+        "Start at your likely residence hall on the Tahlequah tour. Estimate the round trip to a prospective host and add time for a shift and your next class. Find out whether a longer weekly block would work better than several short visits.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Meet the people behind field research",
+        "The department describes past trips to southwest Oklahoma to study Kiowa culture. Ask a representative to help arrange a faculty conversation about field preparation, community expectations and how students receive feedback on their observations.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Get specific about museum responsibilities",
+        "Bring two sample tasks to an internship discussion, such as documenting an item and planning a public program. Ask which a student could actually do, who reviews the work and what permission would be needed to share a sample with future employers.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Select Tahlequah when reserving",
+        "NSU recommends reserving at least 48 hours ahead. The standard Tahlequah experience takes about 90 minutes and includes an ambassador walk. High school juniors, seniors and transfer students can also request a private tour for a closer look.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Explore American Indian Studies at Northeastern State University in Tahlequah, including museum internships, field research, aid messages and tour options."
+  },
+  "207281": {
+    "name": "Northern Oklahoma College",
+    "route": "/colleges/oklahoma/northern-oklahoma-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Do Northern Oklahoma College nursing applicants fill out two applications?",
+    "answer": "Yes. Begin with Northern Oklahoma College’s general application, then submit the nursing application. The college lists separate forms for traditional applicants, licensed practical nurses and licensed paramedics. Use the nursing requirements page to check which form fits and which prerequisites you need.",
+    "sources": [
+      [
+        "Nursing application and HESI rules",
+        "https://www.noc.edu/academics/academic-divisions/nursing-division/nursing-application/"
+      ],
+      [
+        "Nursing degree and division office",
+        "https://www.noc.edu/academics/academic-divisions/nursing-division/"
+      ],
+      [
+        "General admission to NOC",
+        "https://www.noc.edu/admissions/"
+      ],
+      [
+        "Scholarships and virtual appointments",
+        "https://www.noc.edu/students/current-students/scholarships/"
+      ],
+      [
+        "Campus visits by location",
+        "https://www.noc.edu/students/future-students/campus-tours/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the science requirement closely",
+        "For nursing, NOC lists Biology for Majors or General Biology alongside Introduction to Nursing and English Composition I. Each requires at least a C. Psychology appears as a recommendation. Ask how a course from another college matches before repeating biology.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Work back from transcript receipt",
+        "The general NOC application is free. Nursing wants official transcripts sent to Registration, with receipt a month before the admission deadline for priority consideration. Check for holds at every former college while you still have time to resolve one.",
+        [
+          0,
+          2
+        ]
+      ],
+      "cost": [
+        "Budget for the prerequisite term",
+        "The scholarship office distinguishes incoming freshmen from returning and transfer students and also lists Foundation awards. Schedule a Zoom appointment with the dates of your prerequisite and expected nursing terms. Ask which awards could cover each part of that timeline.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Find the division in Tonkawa",
+        "Choose the Tonkawa recruitment contact for this visit. The nursing division lists Renfro Center 102 at 1220 East Grand. Ask for directions from the tour meeting point and confirm someone can meet you before making a second trip.",
+        [
+          1,
+          4
+        ]
+      ],
+      "support": [
+        "Build in a testing margin",
+        "NOC schedules the HESI A2 through its Testing Center. The college permits two attempts per calendar year with three months between them. Use the optional virtual information session to check whether your testing window leaves room for another attempt.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare care settings",
+        "The associate degree prepares students for direct care in acute, extended and community settings. Ask how a student’s responsibilities change across those settings. Graduates can apply for RN licensure, so include the separate licensing steps in your plan after graduation.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Bring a calendar on the tour",
+        "Ask the Tonkawa team to help you mark the testing appointment, transcript target and nursing application deadline on one calendar. If you already hold an LPN or paramedic license, confirm the dates against the form for your license.",
+        [
+          0,
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Prepare for Northern Oklahoma College nursing in Tonkawa. Check prerequisite grades, plan HESI testing and arrange scholarship help and a campus visit."
+  },
+  "207500": {
+    "name": "University of Oklahoma-Norman Campus",
+    "route": "/colleges/oklahoma/university-of-oklahoma-norman-campus/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Can OU biology students in Norman design their own research?",
+    "answer": "Yes. Biology faculty work with undergraduates on experiments they propose, and students can also join ongoing work in areas such as animal behavior and neuroscience. Bring a question you want to investigate to a faculty meeting and ask what skills you would need to start.",
+    "sources": [
+      [
+        "Biology degree, research and tutoring",
+        "https://www.ou.edu/admissions/academics/arts-sciences/biology"
+      ],
+      [
+        "Freshman application and deadlines",
+        "https://www.ou.edu/admissions/apply/freshman"
+      ],
+      [
+        "OU tuition, scholarships and aid",
+        "https://www.ou.edu/admissions/affordability"
+      ],
+      [
+        "Norman campus visits",
+        "https://www.ou.edu/admissions/visit"
+      ],
+      [
+        "Sam Noble Museum education classes",
+        "https://samnoblemuseum.ou.edu/group-reservations-and-field-trips/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with an animal behavior question",
+        "Suppose you want to understand why animals change their activity patterns. Ask a biology advisor how organismal biology and neuroscience would approach that question differently. Use the BS checksheet to identify a first course that keeps both interests open.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose one freshman application",
+        "OU accepts its own application, the Common Application and Apply Coalition with Scoir. Pick one and stay with it. If you earned concurrent credit, add the college transcript deadline to your checklist alongside the high school materials.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Put scholarship review on its own timeline",
+        "OU lists a scholarship admission deadline earlier than the final freshman admission deadline. Check both for your entering class. Compare the undergraduate tuition estimate with the aid you expect after filing the FAFSA, keeping pending scholarships separate from confirmed awards.",
+        [
+          1,
+          2
+        ]
+      ],
+      "daily": [
+        "Allow for the full Norman walk",
+        "The student-led visit takes about two hours and includes residence halls and student gathering places. If you have a biology appointment afterward, get the tour’s ending point and leave enough time to find the department.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Try the zoology support network",
+        "Students further along in biology tutor classmates in Introductory Zoology through ZAP. Ask how to bring a difficult topic to a session. The Zoological Society offers another way to meet students who have already chosen upper-level courses.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare investigation with public education",
+        "A faculty research project and a museum education class call for different skills. Look at the Sam Noble Museum’s school programs and consider how you would explain one research finding to that audience. Ask an advisor about opportunities to practice science communication.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Request a research conversation",
+        "After reserving the campus walk, contact Biology with one question about joining ongoing work and another about proposing your own experiment. Find out when a first-year student should approach a potential mentor and what preparation the lab expects.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare biology research, peer tutoring and scholarship timing at OU in Norman. Plan a campus walk and a conversation about undergraduate lab work."
+  },
+  "207935": {
+    "name": "Tulsa Community College",
+    "route": "/colleges/oklahoma/tulsa-community-college/",
+    "checked": "2026-12-26",
+    "status": "complete",
+    "question": "Which Tulsa Community College location has the pilot and air traffic control simulators?",
+    "answer": "Use the Riverside Community Campus and Aviation Center at 112 West Beechcraft Drive. It houses the flight training simulator and a separate air traffic control simulator alongside the college’s aircraft. Riverside also offers concurrent and general education classes, which can matter when planning a student’s commute.",
+    "sources": [
+      [
+        "Riverside programs and equipment",
+        "https://www.tulsacc.edu/experience/facilities-spaces/riverside-community-campus-aviation-center"
+      ],
+      [
+        "TCC application checklist",
+        "https://www.tulsacc.edu/admission/apply"
+      ],
+      [
+        "MyTCC financial aid steps",
+        "https://www.tulsacc.edu/paying-college/apply-financial-aid"
+      ],
+      [
+        "Accessibility requests and meeting support",
+        "https://www.tulsacc.edu/support/accessibility-resources"
+      ],
+      [
+        "Aviation Center tour registration",
+        "https://www.tulsacc.edu/admission/campus-tours-events"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two views of a flight",
+        "At Riverside, a prospective pilot can look at the full-motion training simulator while a future controller has a different system to explore. Ask how the same change in weather would affect decisions made in each training environment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate college entry from flight scheduling",
+        "TCC offers free, open admission without a minimum GPA or test score. Complete the general checklist first. Then ask the aviation team what additional steps or scheduling limits apply before you can reserve time in an aircraft or simulator.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Ask for a training estimate",
+        "Take an aviation course plan to advising and request an itemized estimate for any aircraft, simulator and equipment costs. Check the MyTCC Financial Aid Dashboard for document requests and compare the timing of your award with when training charges come due.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Use Beechcraft Drive for aviation",
+        "The Boston Avenue address in the federal record can send you to the wrong place for a simulator visit. Route your trip to Riverside instead. Check whether a general education section there could save a cross-town trip between classes.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Arrange communication support early",
+        "TCC provides a student application for accommodations and a separate way to request an interpreter or captionist for individual meetings. For a Riverside visit, identify the facility and the session you plan to attend when contacting the host.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Listen for the handoff",
+        "Ask instructors in Professional Pilot and Air Traffic Control how they teach communication between cockpit and controller. A useful follow-up is how a student reviews an unclear instruction after a simulated flight and demonstrates improvement on the next attempt.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Book the aviation option",
+        "Select the Aviation Center Tour on TCC’s events page. Primary campuses have a different registration link. Before inviting family, confirm the meeting point and ask which training spaces visitors can see while classes are in session.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Find Tulsa Community College’s Riverside aviation facilities, compare pilot and air traffic control training, and plan admission, aid and the right tour."
+  }
+}
