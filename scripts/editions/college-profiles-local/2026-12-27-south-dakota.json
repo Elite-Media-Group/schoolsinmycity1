@@ -1,0 +1,935 @@
+{
+  "219046": {
+    "name": "Black Hills State University",
+    "route": "/colleges/south-dakota/black-hills-state-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Where can an undergraduate look for summer research in underground science near Black Hills State?",
+    "answer": "Black Hills State hosts an undergraduate research experience centered on the Sanford Underground Research Facility in Lead. The university describes it as a ten-week program. Read the current project and eligibility details before planning housing or other summer work in the Black Hills.",
+    "sources": [
+      [
+        "Summer research at SURF",
+        "https://www.bhsu.edu/university-resources/research/reu.html"
+      ],
+      [
+        "Spearfish visits",
+        "https://www.bhsu.edu/admissions/visit.html"
+      ],
+      [
+        "BHSU admissions counselors",
+        "https://www.bhsu.edu/admissions/index.html"
+      ],
+      [
+        "Tuition and living expenses",
+        "https://www.bhsu.edu/admissions/tuition-fees.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "What would you measure underground?",
+        "A student interested in dark matter could spend a summer testing materials that go into a detector. Another could simulate how those materials affect the result. Read the project descriptions with one question in mind. Would you rather handle samples or write code to interpret a measurement?",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep two applications separate",
+        "Talk to a Black Hills State counselor about entering college or transferring coursework. For the summer research application, line up an electronic transcript and two people who can describe your research potential. At least one recommendation must come from a professor.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Price the academic year separately",
+        "The standard undergraduate estimate assumes 30 credits a year and living on campus. The research program describes lodging and meals in the residence halls during its ten weeks. Leave that summer support out of your fall and spring housing calculation.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Trace the trip from Spearfish to Lead",
+        "Where you sleep and where you work could be different places. Ask the project lead how often your team goes to the underground facility, how students get there from the halls and when they return on research days.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Find a professor before you need a letter",
+        "Bring a lab report or a small coding project to office hours. Ask which skill would make the work more convincing. Giving a professor time to see you revise an experiment makes it easier to request a specific recommendation later.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Choose a result you can explain",
+        "The program includes outreach alongside research. Try describing to a visitor why a trace of unwanted material could complicate an experiment. Ask a prospective mentor whether students get to present their own results or demonstrate a technique to the public.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Book the right Black Hills tour",
+        "Select the Spearfish appointment if you want to see where summer students live. Rapid City has its own visit option. Request a faculty conversation when booking and keep the counselor appointment even if a researcher is unavailable.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "description": "Compare a Spearfish semester with a summer at Sanford Underground Research Facility, including applications, housing and research roles."
+  },
+  "219189": {
+    "name": "Mitchell Technical College",
+    "route": "/colleges/south-dakota/mitchell-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Does Mitchell Tech’s power line program include climbing and field lab practice?",
+    "answer": "Yes. Mitchell Tech lists pole climbing, setting poles and operating a digger derrick among fieldwork in Power Line Construction and Maintenance. Work outside the classroom accompanies coursework on how electrical distribution and transmission systems work. Check the program requirements and equipment information before you apply.",
+    "sources": [
+      [
+        "Power Line curriculum and equipment",
+        "https://www.mitchelltech.edu/programs/power-line-construction-maintenance/"
+      ],
+      [
+        "Mitchell Tech visits",
+        "https://www.mitchelltech.edu/admissions/campus-visit/"
+      ],
+      [
+        "Application and testing",
+        "https://www.mitchelltech.edu/admissions/admissions-process/"
+      ],
+      [
+        "Tuition and deposits",
+        "https://www.mitchelltech.edu/admissions/tuition-fees/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow electricity above and below ground",
+        "Look beyond the climb. Mitchell Tech students work with transformers and meters on both overhead and underground systems. Read the underground maintenance course description and ask how students learn to find a fault when they cannot see the line.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Resolve testing before registration",
+        "Send Mitchell Tech your school records and any applicable test results. The college offers its own admissions test at no charge if testing is missing or scores fall short. Ask which standard applies to Power Line before arranging a testing trip.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Separate the tool bill from tuition",
+        "Mitchell Tech charges the same tuition to residents and nonresidents. Its Power Line estimate lists books and tools separately from commercial driver training. Take a dated equipment list to the store so you can check model requirements before buying used gear.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Fit driver training around field labs",
+        "A Class A commercial driver’s license is required for graduation. The training course requires a South Dakota driver’s license. If you are arriving from another state, settle the license timeline with the program before planning your first semester in Mitchell.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Bring an existing CDL to the department",
+        "Already drive commercially? The TRAN 100 description gives students with a valid Class A license a short window to show proof and drop the course. Ask who checks the license and how to confirm the change on your schedule.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare two kinds of crews",
+        "A rural cooperative and a private contractor both appear among possible employers. Ask each how an apprentice moves from ground tasks to climbing, how much travel a new hire can expect and which skills the crew checks on day one.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request time near the training yard",
+        "Use the personal visit request to ask whether you can watch a pole-setting exercise from an approved area. Have an instructor point out what one student does on the ground while another operates the digger derrick.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "description": "Plan for Mitchell Tech’s linework labs, Class A license requirement, equipment purchases and admissions testing before your visit to Mitchell."
+  },
+  "219198": {
+    "name": "Mount Marty University",
+    "route": "/colleges/south-dakota/mount-marty-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Does Mount Marty’s nurse anesthesia direct entry let nursing graduates skip ICU experience?",
+    "answer": "No. Mount Marty’s Sioux Falls Doctor of Nurse Anesthesia Practice pathway calls for an unencumbered RN license and two years of ICU nursing by the program start, along with other benchmarks. Use the list to plan your steps after finishing the undergraduate program.",
+    "sources": [
+      [
+        "Nurse anesthesia entry benchmarks",
+        "https://admission.mountmarty.edu/portal/direct_entry_dnap"
+      ],
+      [
+        "Yankton visits and interviews",
+        "https://admission.mountmarty.edu/portal/visit_event"
+      ],
+      [
+        "Undergraduate application",
+        "https://www.mountmarty.edu/admission/"
+      ],
+      [
+        "Campus cost options",
+        "https://www.mountmarty.edu/tuition-and-aid/costs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the science calculation",
+        "Mount Marty lists separate 3.6 benchmarks for overall grades and science coursework, including nursing. Sketch both averages with an adviser. Mark where statistics or epidemiology fits so that an elective choice today helps satisfy the later academic benchmark.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply for the stage you are entering",
+        "A high school senior can use Mount Marty’s application or the Common App and submit a high school transcript. Undergraduate admission is test-optional. Keep the nurse anesthesia benchmarks in a separate file for review as you progress through nursing.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Build a budget for each campus",
+        "Choose the Yankton undergraduate figures for your first estimate. Use the graduate cost options when you model the later Sioux Falls stage. Separate the years spent earning an RN salary so you can see when you might need savings for another move.",
+        [
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Picture the time between degrees",
+        "Put a possible nurse anesthesia start date on a calendar and count back two years for intensive care work. Then leave room for graduation, the NCLEX, licensure and a job search. A delay finding an ICU position can change that start date.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Choose service you can sustain",
+        "The undergraduate benchmarks include community service and leadership. Ask a nursing faculty member in Yankton about a project you could return to across semesters. Find out how students document responsibility for a project as their clinical schedules change.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Ask what counts as ICU leadership",
+        "Mount Marty gives examples such as charge nurse and educator. When comparing intensive care positions, ask how nurses progress into those roles and gain experience with advanced monitoring. Keep the program’s certification list handy when discussing professional development with an employer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use a class visit to test the plan",
+        "An individual visit in Yankton can include a class and a faculty conversation. Bring a sample nursing schedule and ask where students usually find time for service. Arrange a separate conversation with Sioux Falls about reviewing the graduate benchmarks.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "description": "Map the steps from nursing in Yankton to Mount Marty’s Sioux Falls nurse anesthesia program, including grades, ICU work and separate budgets."
+  },
+  "219259": {
+    "name": "Northern State University",
+    "route": "/colleges/south-dakota/northern-state-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Does Northern State University require a separate WolfPACT application?",
+    "answer": "Northern says WolfPACT does not require a separate application. Its award page describes review for incoming first-year students across majors and lists a March 1 priority deadline. Submit the requested admissions materials to receive an official award decision.",
+    "sources": [
+      [
+        "WolfPACT terms",
+        "https://northern.edu/financial-aid/scholarships/wolfpact"
+      ],
+      [
+        "Aberdeen visit formats",
+        "https://northern.edu/admissions/visit"
+      ],
+      [
+        "Northern programs",
+        "https://northern.edu/degrees"
+      ],
+      [
+        "Tuition and net price",
+        "https://northern.edu/financial-aid/tuition-costs"
+      ],
+      [
+        "Financial aid application",
+        "https://northern.edu/financial-aid/apply"
+      ],
+      [
+        "Northern admissions",
+        "https://northern.edu/admissions"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "How much accounting do you want to study?",
+        "Northern lists both a certificate and a bachelor’s in accounting. If you want to try the subject before committing to a degree, ask which introductory course the two share and whether certificate credit would apply to the bachelor’s requirements.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Check what Northern has on file",
+        "WolfPACT is for incoming first-year students. Northern publishes a test-optional award table and also lists scores among the materials for an official notice. If you applied without scores, ask admissions to confirm your file is ready for scholarship review.",
+        [
+          0,
+          5
+        ]
+      ],
+      "cost": [
+        "Read the table across four years",
+        "An award shown as $8,000 over four years contributes $2,000 per year in equal installments. Compare that annual amount with one year of costs. Check whether the net price estimate already includes scholarship aid before subtracting the award yourself.",
+        [
+          0,
+          3
+        ]
+      ],
+      "daily": [
+        "Decide whether Saturday is enough",
+        "Northern’s Saturday option pairs an hour on campus with an admissions meeting. A customized weekday visit allows up to two academic or support selections. Make the weekday trip to Aberdeen if you need both an accounting conversation and help interpreting an award.",
+        [
+          1
+        ]
+      ],
+      "support": [
+        "Watch two March deadlines",
+        "WolfPACT lists March 1 as its priority deadline. Northern also gives priority consideration for supplemental grants and federal work-study to FAFSA applications submitted before March 1. Put the aid filing on your calendar even if your admissions file is complete.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Work backward from a job description",
+        "Bring an entry-level accounting posting to a department meeting. Highlight one task you would like to practice and ask where students first do it independently. Compare that point in the bachelor’s plan with what you would finish in the certificate.",
+        [
+          2,
+          1
+        ]
+      ],
+      "visit": [
+        "Ask about a difficult semester",
+        "Take the published 3.0 renewal requirement to your aid meeting. Ask when Northern checks grades and what happens if a repeated class changes your average. Write down the answer beside the amount you hope to carry into sophomore year.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "description": "Estimate a year of WolfPACT support and plan an Aberdeen visit around accounting courses, financial aid and the requirements for renewal."
+  },
+  "219277": {
+    "name": "Oglala Lakota College",
+    "route": "/colleges/south-dakota/oglala-lakota-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Do Oglala Lakota College students have to use one campus for all academic support?",
+    "answer": "Oglala Lakota College describes nine college centers across the Pine Ridge Reservation. Use the center directory to find nearby staff and services. Ask where your required classes meet before settling on a regular ride or childcare arrangement.",
+    "sources": [
+      [
+        "College center directory",
+        "https://www.olc.edu/student-life/college-centers/"
+      ],
+      [
+        "Admissions and assessment",
+        "https://www.olc.edu/admissions-aid/admissions-process/"
+      ],
+      [
+        "Fees and childcare",
+        "https://www.olc.edu/admissions-aid/cost/"
+      ],
+      [
+        "OLC departments",
+        "https://www.olc.edu/admissions-aid/degree-programs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a major before choosing a route",
+        "Oglala Lakota College asks applicants to declare one major at a time. If you are considering both education and Lakota Studies, bring the two course lists to your center. Find out which first course would help you explore both interests.",
+        [
+          3,
+          1
+        ]
+      ],
+      "admission": [
+        "Understand what open admission covers",
+        "College admission leaves some decisions open. Individual programs can have their own entry rules, and the college uses a reading assessment to determine access to college coursework. Ask how preparatory classes would affect the first term of your chosen major.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Get a price for the actual section",
+        "Technology fees follow credit hours while lab fees vary by course. Give student accounts the section numbers you intend to take. If you need childcare, ask which arrangements are included and whether space is available at the center during those class hours.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan around a center’s calendar",
+        "The directory includes Rapid City and Eagle Butte as well as the Pine Ridge Reservation centers. Start with the calendar for the site you can reach regularly. Mark the days you would need a different ride for labs or advising elsewhere.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Combine errands at Piya Wiconi",
+        "The administration complex southwest of Kyle houses the registrar, financial aid office, bookstore and Woksape Tipi library. Call your center first to see which paperwork staff can handle locally. Take any remaining records along when you go for books.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Connect an interest to a local placement",
+        "For a student considering social work, the location of supervised experience could matter as much as the class location. Ask the department which organizations near your center have hosted students and who helps arrange supervision when travel is limited.",
+        [
+          3,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring one real week to the center",
+        "Choose a week with a childcare pickup or a work shift you cannot move. Ask staff to mark class locations and any required stops at Piya Wiconi on that calendar. Check the return trip before you commit to an evening section.",
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    "description": "Choose a college center, plan for placement and decide which registration, library and aid questions need a trip to Piya Wiconi near Kyle."
+  },
+  "219347": {
+    "name": "South Dakota School of Mines and Technology",
+    "route": "/colleges/south-dakota/south-dakota-school-of-mines-and-technology/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can a high school student try paleontology at South Dakota Mines before college?",
+    "answer": "The Museum of Geology lists summer field camps in paleontology and geology for high school students. That gives a prospective student a field-based option alongside a museum visit. Check the camp information for the appropriate age group and available session before booking travel to Rapid City.",
+    "sources": [
+      [
+        "Museum of Geology",
+        "https://www.sdsmt.edu/student-life/campus-points-of-interest/museum-of-geology/index.html"
+      ],
+      [
+        "Mines undergraduate timeline",
+        "https://www.sdsmt.edu/admissions-aid/undergraduate-admissions/index.html"
+      ],
+      [
+        "Tuition and funding",
+        "https://www.sdsmt.edu/admissions-aid/tuition-and-fees/index.html"
+      ],
+      [
+        "Geology department",
+        "https://www.sdsmt.edu/academics/academic-departments/geology-and-geological-engineering/index.html"
+      ],
+      [
+        "Rapid City visit options",
+        "https://www.sdsmt.edu/admissions-aid/visit-mines/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with two different questions about rock",
+        "How did this formation develop? Would it support a structure? Take both questions to the department that houses the geology and geological engineering bachelor’s degrees. Ask to see how students in each program would investigate the same Black Hills site.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "Match scholarship dates to your start term",
+        "Mines publishes different priority dates for merit consideration. Its fall entry calendar points to December 1 and its spring calendar to November 1. Confirm the year and file requirements with admissions, especially if you are switching entry terms or transferring credits.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Find the field expenses in the estimate",
+        "Start with undergraduate costs and check whether your home state qualifies for the South Dakota Advantage rate. Then ask the department to price one field session, including transport, lodging and equipment, and identify which expenses already appear in the university estimate.",
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Compare a lab week with field season",
+        "The department operates the Black Hills Natural Sciences Field Station. Ask for a recent schedule from a local field session. Note departure times and consecutive days away before deciding whether a regular summer shift in Rapid City would be practical.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find the next step after a museum visit",
+        "If fossil preparation catches your attention, ask about the James E. Martin Paleontology Laboratory. Find out what training a beginning student needs to work with specimens and whether there is a way to observe that work early in college.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Check the degree level for paleontology",
+        "Mines lists paleontology at the master’s level alongside undergraduate options in geology and geological engineering. Ask a faculty member to identify the undergraduate biology, mapping and research experience that would make a student ready to apply for graduate study.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Leave time for the collection",
+        "Request a personalized academic visit and decide separately whether you want a guided museum tour. The museum asks for at least a day’s notice for tours and two weeks for groups larger than 25. Confirm both reservations before bringing a group.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Compare geology and geological engineering at South Dakota Mines, then plan a Rapid City visit around fieldwork, lab access and museum collections."
+  },
+  "219356": {
+    "name": "South Dakota State University",
+    "route": "/colleges/south-dakota/south-dakota-state-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Where can visitors buy South Dakota State’s student-made ice cream in Brookings?",
+    "answer": "Visit the Dairy Bar at Alfred Dairy Science Hall, 1224 Medary Avenue, beside the Davis Dairy Plant. The university points visitors to the parking lot north of the bar. For a group order, check the Dairy Bar page for container sizes and use its separate wholesale contact to discuss the quantity you need.",
+    "sources": [
+      [
+        "Dairy Bar directions",
+        "https://www.sdstate.edu/dairy-food-science/sdsu-dairy-bar"
+      ],
+      [
+        "Brookings campus visits",
+        "https://www.sdstate.edu/admissions/plan-your-visit"
+      ],
+      [
+        "Dairy and food science programs",
+        "https://www.sdstate.edu/dairy-food-science"
+      ],
+      [
+        "SDSU admissions routes",
+        "https://www.sdstate.edu/admissions"
+      ],
+      [
+        "Tuition categories",
+        "https://www.sdstate.edu/admissions/tuition-fees"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow milk from the herd to the freezer",
+        "If you want to improve the milk coming in, look at Dairy Production and its focus on breeding, nutrition and herd management. If the question that interests you is how to turn that milk into consistent batches of ice cream, start with Dairy Manufacturing.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Bring technical coursework to the right appointment",
+        "SDSU lists a dairy technology associate degree alongside its other dairy programs. If you already have college credits, choose the transfer admissions path and bring course outlines. Ask where an earlier technical lab fits in the specific credential you want.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Compare credits at your own rate",
+        "The Brookings tuition table separates resident, South Dakota Advantage and other undergraduate categories. Have admissions identify the line that applies to you. Multiply that rate by the credits in your proposed first term, then check fees and other expenses separately.",
+        [
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Navigate by the building name",
+        "The Dairy Bar’s visitor directions point to Alfred Dairy Science Hall and parking to the north. Save the location map before driving to Brookings. Check where your admissions tour begins so you can allow time to walk between the two stops.",
+        [
+          0,
+          1
+        ]
+      ],
+      "support": [
+        "Get help planning a change of direction",
+        "Ask a departmental adviser to mark the first semester when production and manufacturing students take different courses. If you are still deciding, use that point to choose when to visit a farm operation or a processing facility before registering again.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Look for the decision behind the product",
+        "During a Davis Dairy Plant tour, ask what students check before a batch can leave the plant. Follow one example from a measurement to a decision about quality. Then ask which class teaches students to interpret that result on their own.",
+        [
+          2,
+          0
+        ]
+      ],
+      "visit": [
+        "Make two bookings in Brookings",
+        "Register for the campus visit that fits your admission category and use the department’s separate request for a plant tour. Secondary school teachers bringing students under 18 should use the school tour option. Wait for confirmation before setting the group itinerary.",
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "description": "Explore dairy production, manufacturing and technology at SDSU in Brookings. Plan a plant tour and compare tuition and transfer options."
+  },
+  "219408": {
+    "name": "Sisseton Wahpeton College",
+    "route": "/colleges/south-dakota/sisseton-wahpeton-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "How can I check whether a Sisseton Wahpeton College course will transfer?",
+    "answer": "Start with the college’s Transfer Information disclosure and ask your intended receiving institution about the individual course. Bring the number, credits and syllabus when you can. Use the destination’s answer when choosing your remaining classes at Sisseton Wahpeton.",
+    "sources": [
+      [
+        "Credit transfer disclosure",
+        "https://www.swcollege.edu/newswcollege/about-us/documentation/consumer-disclosures/transfer-information/"
+      ],
+      [
+        "Admissions, placement and fees",
+        "https://www.swcollege.edu/newswcollege/admissions/"
+      ],
+      [
+        "Tour requests",
+        "https://www.swcollege.edu/newswcollege/about-us/contact-us/request-a-tour/"
+      ],
+      [
+        "Academic programs",
+        "https://www.swcollege.edu/newswcollege/academics/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with a classroom experience",
+        "Early Childhood Development includes practical experience in classrooms. If a bachelor’s degree is your destination, get a description of that experience from Sisseton Wahpeton College. Ask the receiving education department whether it recognizes those hours toward its own field requirements.",
+        [
+          3,
+          0
+        ]
+      ],
+      "admission": [
+        "Separate returning from transferring",
+        "Former SWC students have a readmission application. Students arriving with coursework from elsewhere should gather official college transcripts and check whether they have met the English and mathematics requirements. Ask about assessment before choosing a day to come in for registration.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Choose the right tuition column",
+        "SWC illustrates a twelve-credit semester separately for ISC-funded and other students. Ask the office which category applies to you and have it recalculate the example for your load. Include books and trips to a classroom placement in your own estimate.",
+        [
+          1,
+          3
+        ]
+      ],
+      "daily": [
+        "Map the week beyond campus",
+        "A block in an early childhood classroom could fall between two college courses. Find out where students report, how long they remain there and how far they travel afterward. Try the drive at the time you would actually need to make it.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Keep a record your next adviser can use",
+        "Save a syllabus and a description of assessed work while each instructor is still available. Review the destination college’s requirements with your SWC adviser and put written decisions beside the corresponding courses. Flag anything accepted only as elective credit.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare two milestones in early education",
+        "Ask a prospective employer which classroom responsibilities a graduate of the associate program can take on. Then ask the university which positions its bachelor’s pathway prepares students for. Use those answers to decide when you want to start working or transfer.",
+        [
+          3,
+          0
+        ]
+      ],
+      "visit": [
+        "Give your tour a specific purpose",
+        "The college takes inquiries for individual visits and groups. Mention Early Childhood Development in the request and ask if someone can walk through a sample transfer plan. Bring the destination school’s course requirements so you can compare them together in Sisseton.",
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "description": "Plan a transfer from Sisseton Wahpeton College with an early childhood classroom example, placement questions and a semester cost comparison."
+  },
+  "219426": {
+    "name": "Southeast Technical College",
+    "route": "/colleges/south-dakota/southeast-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "What work commitment comes with Southeast Tech’s Build Dakota Scholarship?",
+    "answer": "Southeast Technical College says recipients agree to work in their field in South Dakota for at least three years after graduation. A sponsored student agrees to work for their sponsor. Review that commitment alongside the scholarship’s tuition, books and equipment coverage before accepting.",
+    "sources": [
+      [
+        "Build Dakota agreement",
+        "https://www.southeasttech.edu/costs-financial-aid/scholarships/build-dakota.php"
+      ],
+      [
+        "Sioux Falls visits",
+        "https://www.southeasttech.edu/apply/visit/index.php"
+      ],
+      [
+        "Application records",
+        "https://www.southeasttech.edu/apply/index.php"
+      ],
+      [
+        "Aid options",
+        "https://www.southeasttech.edu/costs-financial-aid/"
+      ],
+      [
+        "Paramedic Science",
+        "https://www.southeasttech.edu/programs/healthcare/paramedic-science/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the route that fits your credentials",
+        "Southeast Tech describes a five-semester Paramedic Science program and a degree completion option for experienced paramedics. Already certified? Take your current credentials to the department for a prior learning review before using the full sequence to estimate graduation.",
+        [
+          4
+        ]
+      ],
+      "admission": [
+        "Track the last transcript",
+        "A senior can start with a partial high school transcript and follow it with the final official record after graduation. Transfer applicants also need an official college transcript. Check with Paramedic Science about further program steps once admissions receives the school records.",
+        [
+          2,
+          4
+        ]
+      ],
+      "cost": [
+        "Budget beyond the scholarship list",
+        "Build Dakota lists Paramedic Science as eligible and covers tuition, fees, books, technology and tools for recipients. Make a second list for living costs and transportation to clinical sites. Discuss remaining expenses with financial aid before you decide how much to borrow.",
+        [
+          0,
+          4,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan for a change in training sites",
+        "Hands-on practice begins early in Sioux Falls. The program describes nearly a year of skills work before clinical experience and includes both hospital and prehospital settings. Ask how shift lengths and travel change when you move from simulations into those settings.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Get feedback on a practice call",
+        "Use the virtual lab view to pick a piece of equipment you want to understand. Ask an instructor how students review a simulated emergency afterward and where someone who needs more repetitions can arrange additional practice before a clinical rotation.",
+        [
+          1,
+          4
+        ]
+      ],
+      "career": [
+        "Read the sponsor line carefully",
+        "A sponsored recipient commits to working for the sponsor. Ask a potential employer which station, shift and role the agreement covers. Compare that offer with the statewide work obligation for an unsponsored award before you choose where to begin your career.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Walk through a handoff",
+        "Request a campus visit focused on Paramedic Science. Ask staff to describe a scenario that starts in the field and ends at the hospital. Find out which parts students practice in the lab and which they first observe on a clinical shift.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Explore Southeast Tech’s five semesters of paramedic training, compare scholarship commitments and plan a Sioux Falls lab visit."
+  },
+  "219471": {
+    "name": "University of South Dakota",
+    "route": "/colleges/south-dakota/university-of-south-dakota/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can University of South Dakota students visit the National Music Museum for free?",
+    "answer": "Yes. The museum lists free admission for USD students, faculty and staff, as well as museum members. Find it at East Clark and Yale streets on the Vermillion campus. Look at the exhibition calendar before going if you’re hoping to see instruments from a particular place or period in the collection.",
+    "sources": [
+      [
+        "National Music Museum visitor details",
+        "https://www.usd.edu/academics/colleges-and-schools/college-of-fine-arts/south-dakotan-fine-arts/~/link.aspx?_id=CF2CE13D137140E78B9F36020B74D49E&_z=z"
+      ],
+      [
+        "Vermillion visit formats",
+        "https://www.usd.edu/Admissions-and-Aid/Visit-USD"
+      ],
+      [
+        "Undergraduate admissions",
+        "https://www.usd.edu/Admissions-and-Aid/Undergraduate-Admissions"
+      ],
+      [
+        "Tuition and costs",
+        "https://www.usd.edu/Admissions-and-Aid/Tuition-and-Costs"
+      ],
+      [
+        "Music degrees and auditions",
+        "https://www.usd.edu/Academics/Undergraduate-Programs/Music"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide how music fits your degree",
+        "USD offers industry and technology, music education, performance and musical arts options in Vermillion. Start with the work you want to spend a semester doing. Compare the requirements for that specialization with a music minor alongside a different major.",
+        [
+          4
+        ]
+      ],
+      "admission": [
+        "Coordinate admission and the audition",
+        "Start the university application through undergraduate admissions. Music majors also audition for entry. USD says the scholarship audition meets that requirement, so students seeking music funding should ask for the scholarship schedule before arranging a separate entrance audition.",
+        [
+          2,
+          4
+        ]
+      ],
+      "cost": [
+        "Price a semester with rehearsals",
+        "Use the undergraduate cost of attendance for the Vermillion campus and check housing and dining separately against your choices. Bring a list of instrument upkeep, sheet music and travel expenses to the department and ask which items students typically cover themselves.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Fit museum time into the week",
+        "The National Music Museum is at East Clark and Yale. The university lists daytime hours Tuesday through Friday and a shorter Saturday window. Look for a gap between classes long enough to return to a collection several times during a project.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Ask about playing outside the major",
+        "If you are leaning toward a minor, bring a week of required classes from your intended major to the music department. Ask which lessons or ensembles you could join, what preparation they expect and how students handle conflicts with rehearsal times.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Take one instrument in two directions",
+        "Pick an instrument in the collection. Ask a performance instructor how a musician would approach its repertoire and an industry instructor how someone might record its sound. Compare the projects students produce in each program before picking a specialization.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Reserve a department conversation",
+        "USD’s individual weekday visit offers an optional meeting with an academic department. Request music when booking. A Tuesday through Friday appointment may let you see the museum on the same trip. Check visitor charges before assuming the student benefit applies to guests.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "description": "Plan an audition, compare music degrees and pair a Vermillion campus visit with time at the University of South Dakota’s National Music Museum."
+  },
+  "219480": {
+    "name": "Western Dakota Technical College",
+    "route": "/colleges/south-dakota/western-dakota-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can I take an EMT course at Western Dakota Tech before pursuing a longer program?",
+    "answer": "Western Dakota Technical College offers a Rapid City EMT specialty course that prepares students for the National Registry exam. Its course page lists application steps. If you plan to continue into paramedicine or another program, ask which prerequisites or separate applications come next.",
+    "sources": [
+      [
+        "EMT specialty course",
+        "https://www.wdt.edu/specialty-courses/emergency-medical-technician-emt/"
+      ],
+      [
+        "Rapid City tours",
+        "https://www.wdt.edu/future-students/tour/"
+      ],
+      [
+        "Paramedic entry checklist",
+        "https://www.wdt.edu/degree-programs/paramedic/"
+      ],
+      [
+        "Admissions office",
+        "https://www.wdt.edu/future-students/admissions-process/"
+      ],
+      [
+        "Student cost estimates",
+        "https://www.wdt.edu/paying-for-school/cost/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide what you need to finish first",
+        "The EMT specialty course prepares students for the National Registry exam. The paramedic checklist asks for evidence of current certification. Put course completion, exam arrangements and receipt of certification on separate lines before choosing when to apply for paramedic training.",
+        [
+          0,
+          2
+        ]
+      ],
+      "admission": [
+        "Use the specialty course instructions",
+        "Western Dakota Tech tells EMT applicants to select Program Prep. The course page limits the placement testing requirement to Program Prep students interested in taking math or English. If that applies to you, ask admissions to check whether prior scores qualify for a waiver.",
+        [
+          0,
+          3
+        ]
+      ],
+      "cost": [
+        "Request two estimates in Rapid City",
+        "Ask for the specialty course total separately from the cost of the paramedic program. Include testing and the background check at the stage where each applies. Confirm aid eligibility for the course itself before using a college aid estimate to plan payment.",
+        [
+          0,
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Leave room for clinical travel",
+        "WDTC counts transportation among indirect costs. Ask the paramedic director where recent clinical assignments took students and when shifts began. Compare the cost of driving to those sites with your ordinary trip to Mickelson Drive, especially if you share a vehicle.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "Take records to the front entrance",
+        "At 800 Mickelson Drive, admissions is just inside on the left. Bring a list of records already submitted for EMT and ask which must be updated later. A video meeting is available if the paperwork question is your only reason to travel.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Distinguish school checks from licensing",
+        "Western Dakota Tech explains that its background check serves the college’s purposes. Before committing to the longer program, identify the licensing authority where you intend to work and ask how it evaluates applicants. Keep that response with your training plan.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Start online and finish in the lab",
+        "Open the paramedic lab tour before arranging an in-person visit. Pick a task you saw in the space and ask which part an EMT student practices and which part belongs to paramedic training. Request a demonstration if the lab schedule permits.",
+        [
+          1,
+          2,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Western Dakota Tech’s EMT specialty course with paramedic entry in Rapid City, including testing, credentials and clinical travel."
+  }
+}
