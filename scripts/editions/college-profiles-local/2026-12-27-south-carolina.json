@@ -1,0 +1,678 @@
+{
+  "217615": {
+    "name": "Aiken Technical College",
+    "route": "/colleges/south-carolina/aiken-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Does living in Georgia always mean paying out-of-state tuition at Aiken Tech?",
+    "answer": "No. For 2026–27, Aiken Tech lists the same per-credit tuition for residents of Richmond and Columbia counties in Georgia as for Aiken County residents. Confirm your county classification before comparing offers.",
+    "sources": [
+      [
+        "Nuclear credentials at Aiken Tech",
+        "https://www.atc.edu/schools/areas-study"
+      ],
+      [
+        "New student enrollment checklist",
+        "https://www.atc.edu/admissions/new-student"
+      ],
+      [
+        "County rates and fees",
+        "https://www.atc.edu/tuition-aid/tuition-fees"
+      ],
+      [
+        "Graniteville building maps and access",
+        "https://www.atc.edu/student-life/campus-map"
+      ],
+      [
+        "WORC fields and student coaching",
+        "https://www.atc.edu/tuition-aid/scholarships-grants-assistance/worc-grant"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two radiation protection credentials",
+        "Aiken Tech lists both a certificate and an associate in applied science in Radiation Protection Technology. Ask for both course sequences. Mark the first class where they differ and find out whether finishing the certificate first would extend your degree timeline.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply after dual enrollment",
+        "If your only college experience came during high school, Aiken Tech directs you to the new student application. Watch the email account you used to apply. An identity check may require a trip to Enrollment Services before you can register.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price a twelve-credit semester",
+        "At the published 2026–27 rates, twelve credits cost $2,484 in tuition for an Aiken County resident and $2,988 for a South Carolina resident from another county. Add the technology fee and check course charges before subtracting aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan two stops in Graniteville",
+        "Building A houses Enrollment Services and the cashier. The bookstore is in the Gregg-Graniteville Student Activities Center, Building B. Check the college’s construction updates before choosing a parking lot, especially if you have a fixed advising appointment.",
+        [
+          1,
+          3
+        ]
+      ],
+      "support": [
+        "Bring the exact program name to a coach",
+        "WORC lists both Nuclear Fundamentals and Radiation Protection Technology among its focus areas. Ask whether your particular credential qualifies and how to arrange coaching if your work hours change during the semester. Scholarship eligibility needs a separate check.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare jobs at nearby nuclear sites",
+        "The college points to Savannah River Site, V.C. Summer and Plant Vogtle as regional sites to investigate. Bring a current job posting to an instructor and mark which duties a graduate practices in class and which require employer training.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Leave with a workable registration plan",
+        "At the Enrollment Services Center, ask an advisor to sketch your first week, including any long lab blocks. Then locate the classroom entrance on the building map and check where to pick up your parking decal and student ID.",
+        [
+          1,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Aiken Tech’s nuclear credentials, check county tuition across the Georgia line and plan a Graniteville visit around enrollment and advising."
+  },
+  "217873": {
+    "name": "Claflin University",
+    "route": "/colleges/south-carolina/claflin-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Which Claflin degree should I explore if I want to teach art or design for clients?",
+    "answer": "Claflin offers separate bachelor of arts degrees in Art Education and Digital Design. Bring one piece of your work to a department conversation and ask how students in each program would develop it for different audiences.",
+    "sources": [
+      [
+        "Claflin degree directory and catalog",
+        "https://www.claflin.edu/divisionofacademicaffairs/programs-of-study"
+      ],
+      [
+        "Undergraduate application and documents",
+        "https://www.claflin.edu/admissions-aid/how-to-apply"
+      ],
+      [
+        "Presidential Scholars and Honors awards",
+        "https://www.claflin.edu/admissions-aid/scholarships-and-grants"
+      ],
+      [
+        "Orangeburg tour and counselor meetings",
+        "https://www.claflin.edu/admissions-aid/plan-a-visit"
+      ],
+      [
+        "Experiential learning options",
+        "https://www.claflin.edu/divisionofacademicaffairs/experiential-learning"
+      ],
+      [
+        "Arthur Rose Museum history",
+        "https://www.claflin.edu/student-life/life-on-campus/arts-culture/arthur-rose-museum"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Read the two art plans side by side",
+        "Use the undergraduate catalog linked from Claflin’s directory to trace the sequence for each degree. Circle the first required course unique to Art Education or Digital Design. That gives you a concrete point to discuss if you might change majors.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Build the right document list",
+        "Claflin uses a common admissions process for first-year, international and transfer applicants. The online undergraduate application is free. Ask Admissions which records must come from your previous school and how to confirm that those documents reached your file.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate Honors candidacy from the award",
+        "The Presidential Scholars Program requires Alice Carson Tisdale Honors College candidacy and has its own academic criteria. Claflin lists other Honors scholarships with varying amounts. Check your actual offer for housing, books and meals before budgeting for art supplies.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Trace a change of buildings in Orangeburg",
+        "The student walk includes the library. Ask your guide to point out the former library that became the Arthur Rose Museum, then time the route from there to the Campus Center to judge how much fits between classes.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Find someone to review a field experience",
+        "A service project and a field placement can involve similar work with very different supervision. During the counselor meeting, ask for a faculty contact who can explain how students get feedback when they work with an Orangeburg community partner.",
+        [
+          3,
+          4
+        ]
+      ],
+      "career": [
+        "Ask to see work from a placement",
+        "Claflin includes internships among its practical learning options. Ask a Digital Design instructor for an example of what a student produced for an organization and whether the student could show the finished piece in a portfolio after graduation.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Check museum access separately",
+        "Claflin lists academic buildings and the University Chapel on its walking tour. If seeing the Arthur Rose Museum matters to your decision, arrange that stop directly and confirm exhibition hours before choosing a date for the admissions tour.",
+        [
+          3,
+          5
+        ]
+      ]
+    },
+    "description": "Explore Art Education and Digital Design at Claflin University, compare Honors funding and plan a student-led walk through the Orangeburg campus."
+  },
+  "217882": {
+    "name": "Clemson University",
+    "route": "/colleges/south-carolina/clemson-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Do credits from high school count toward Clemson’s 30-hour transfer requirement?",
+    "answer": "Clemson excludes AP, IB and dual-enrollment credits from that threshold. Count transferable work completed after graduation first. Then check separately which earlier credits might satisfy a course requirement in your intended major.",
+    "sources": [
+      [
+        "Creative Inquiry teams and mentors",
+        "https://www.clemson.edu/centers-institutes/watt/creative-inquiry/"
+      ],
+      [
+        "Transfer requirements and course equivalencies",
+        "https://www.clemson.edu/admissions/undergraduate-admissions/apply/transfer.html"
+      ],
+      [
+        "Clemson aid and employment options",
+        "https://www.clemson.edu/financial-aid/types-of-aid/"
+      ],
+      [
+        "Nieri Center and departmental visits",
+        "https://www.clemson.edu/admissions/undergraduate-admissions/visit/choose-your-tour/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Fit a research team into a shorter degree plan",
+        "Creative Inquiry teams work across multiple semesters. Draw your likely Clemson semesters beside the prerequisites for your major. Ask a mentor when newcomers can join and whether you can stay through the part of the project that interests you.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Track transcripts even for a withdrawal",
+        "Clemson asks for final official transcripts from every college attended, including terms you left without final grades. Follow up with each registrar early. Clemson reviews completed transfer files as they arrive and can close admission when space fills.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check what transfers financially",
+        "Start with Clemson’s scholarship section for continuing and transfer students. Separate any confirmed grants from money you expect to earn through student employment. Ask how much is due before your first paycheck if you plan to work on campus.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Start a self-guided route at Nieri",
+        "Pick up the map at the Nieri Alumni and Visitors Center. Walk from your intended department to a second building where you expect to take a required course, allowing for a realistic change of classes during the day.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Bring one uncertain course to a department",
+        "The Transfer Course Equivalency List shows how earlier coursework has transferred. If your science course included a separate lab, bring both descriptions to the department and ask whether the pair meets the requirement for your next course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "career": [
+        "Find out who trains new researchers",
+        "Faculty, postdoctoral researchers and graduate students mentor Creative Inquiry teams. Ask who would check your first attempt at a task and what evidence of independent work you could later discuss with an employer or graduate program.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Book a closer look at the facilities",
+        "Many Clemson departments offer their own information sessions or facility tours. Check those times before committing to a general visit. If travel is difficult, use a guided virtual tour to ask a current student about moving between buildings.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Plan a transfer to Clemson, separate eligible credits from advanced standing and fit a multi-semester Creative Inquiry project into your remaining terms."
+  },
+  "217961": {
+    "name": "Converse University",
+    "route": "/colleges/south-carolina/converse-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can I practice diplomacy at Converse before applying for an internship?",
+    "answer": "Converse runs International Model NATO and Model Arab League as competitive simulations. Delegates draft and debate resolutions. Ask how a new participant prepares for a first committee assignment and when students begin speaking in sessions.",
+    "sources": [
+      [
+        "Converse diplomatic simulations",
+        "https://www.converse.edu/academics/liberal-arts-sciences/model-programs/"
+      ],
+      [
+        "Undergraduate admissions and testing",
+        "https://www.converse.edu/admissions/undergraduate/"
+      ],
+      [
+        "Undergraduate tuition and aid",
+        "https://www.converse.edu/admissions/undergraduate/financial-aid/costs/"
+      ],
+      [
+        "Campus visits and Preview Day",
+        "https://www.converse.edu/admissions/visit/"
+      ],
+      [
+        "Petrie School audition instructions",
+        "https://www.converse.edu/academics/school-of-the-arts/petrie-school-of-music/audition-requirements/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Try drafting a resolution",
+        "Choose an international issue and write one action you want a committee to take. Bring it to a Model Programs conversation and ask how representing a particular delegation would change the wording. That exercise gives you a taste of seminar preparation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Distinguish testing from an audition",
+        "Converse makes ACT and SAT submission optional for undergraduate admission. If you also want to sing in an ensemble, review Petrie’s audition instructions early enough to ask a music teacher for a recommendation while school is in session.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Compare the same starting tuition",
+        "Converse lists the same undergraduate tuition for residents and students from outside South Carolina. Compare your own state aid eligibility and ask Financial Planning how an academic scholarship would combine with a talent award before estimating the balance.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Put two rehearsal calendars together",
+        "If you want to debate and perform music, request a sample conference week from a delegate and rehearsal times from the ensemble director. Look for travel days that coincide with a performance before committing to both activities in Spartanburg.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Use the student panel for practical questions",
+        "Preview Day brings students, faculty and Financial Planning into the visit. Ask a student how they caught up after traveling for a competition, then ask a professor how to arrange missed work before a team leaves campus.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Look behind the committee table",
+        "Converse serves as the permanent secretariat for International Model NATO in Washington, DC. Ask which conference responsibilities students can take on and how a delegate might move from presenting resolutions to organizing sessions or communicating with participating schools.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Choose a visit around your interests",
+        "A regular Converse visit includes an admissions session and tour. Request time with a Model Programs participant separately. If the team is away, use a virtual information session to ask about the next opportunity to observe preparation on campus.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Model NATO and Model Arab League at Converse in Spartanburg, check test and audition requirements and plan questions for Preview Day."
+  },
+  "218070": {
+    "name": "Furman University",
+    "route": "/colleges/south-carolina/furman-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can a Furman student work on sustainability in the Upstate during summer?",
+    "answer": "Yes. The Shi Institute’s summer 2027 program invites current undergraduates from any major to apply for ten weeks of work on campus or with a local partner. Selected fellows receive a stipend and can request reduced-rate campus housing.",
+    "sources": [
+      [
+        "Shi Institute fellowship details",
+        "https://www.furman.edu/shi-institute/student-fellows/"
+      ],
+      [
+        "Furman application options",
+        "https://www.furman.edu/admissions-aid/apply/"
+      ],
+      [
+        "Net price and award information",
+        "https://www.furman.edu/financial-aid/"
+      ],
+      [
+        "Weekday and Saturday visits",
+        "https://www.furman.edu/admissions-aid/visit-furman/"
+      ],
+      [
+        "Internship funding opportunities",
+        "https://www.furman.edu/internships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the kind of sustainability work you want",
+        "A campus project and a placement with a local government can both fit the Shi Institute program. Decide whether you want to change a practice at Furman or work with residents beyond campus. Search the Furman Internship Database for “Shi Institute” and compare the project descriptions before writing your statement.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Request an estimate before choosing a deadline",
+        "Furman allows Early Decision applicants to request an early financial aid estimate. Ask when you would receive it and what family documents the office needs, particularly if your ability to attend depends on a specific level of assistance.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Build separate school-year and summer budgets",
+        "Use Furman’s net price calculator for the academic year. For the 2027 Shi fellowship, compare the published $4,000 stipend with ten weeks of housing, meals and travel. Request the reduced housing rate in dollars before estimating summer savings.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Check the distance to a community placement",
+        "During a weekday tour, locate the dining facilities and ask which services operate over summer. A project with an Upstate nonprofit may mean leaving campus each morning. Ask for a likely work address before deciding whether you need a car.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Spend lunch with a student",
+        "Furman lists lunch with current students and class visits as optional weekday activities. Ask a student how they met the professor who advised their first project and what they did when their original idea proved too ambitious.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Bring an outside offer to the internship office",
+        "Furman also describes a Summer Internship Fellowship for full-time work with little or no pay. If you find your own position, take the employer’s dates, weekly hours and compensation to the office and check the next funding cycle.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Choose a weekday or Showcase Saturday",
+        "A Saturday visit offers a student-led tour and presentations on academic and residential life. If you want to watch a class before choosing between majors, request the weekday option and confirm availability before booking a trip to Greenville.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare Furman’s Shi Institute summer fellowship with internship funding, estimate aid before Early Decision and plan a weekday visit in Greenville."
+  },
+  "218113": {
+    "name": "Greenville Technical College",
+    "route": "/colleges/south-carolina/greenville-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Is applying to Greenville Tech enough to enter a Tech Scholars program?",
+    "answer": "No. BMW applicants must work through Greenville Tech’s Experiential Learning Office. Michelin requires a passing result on its own test before application. Find out when that test runs before setting your semester schedule.",
+    "sources": [
+      [
+        "Employer requirements for Tech Scholars",
+        "https://www.gvltec.edu/academics_learning/exp_learning/scholars_programs.html"
+      ],
+      [
+        "Greenville Tech application and verification",
+        "https://www.gvltec.edu/admissions_aid/enrollment_steps/apply.html"
+      ],
+      [
+        "Foundation scholarship matching",
+        "https://www.gvltec.edu/admissions_aid/financial_aid/scholarships/index.html"
+      ],
+      [
+        "Tours and career events",
+        "https://www.gvltec.edu/why_GTC/open_house.html"
+      ],
+      [
+        "Northwest courses and services",
+        "https://www.gvltec.edu/about_greenvilletech/campus_locations/northwest_campus/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare work arrangements alongside degrees",
+        "BMW combines part-time plant work with tuition assistance toward an associate degree. Michelin describes training on the job and a work schedule adapted to classes. Ask each employer which majors qualify and how a change of major affects participation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check which verification process applies",
+        "Greenville Tech includes lawful presence verification in online applications submitted from October 28, 2026 onward. If you applied earlier and paused enrollment, check the separate form and identification instructions before assuming your older file is ready for registration.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Look beyond employer assistance",
+        "The Greenville Tech Foundation matches applicants with scholarships using criteria that can include community involvement and personal challenges. Gather examples from work or school, then confirm the current application window and how any award would interact with employer tuition support.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Map classes from Berea or Travelers Rest",
+        "Northwest offers general education and university transfer coursework alongside programs such as Medical Laboratory Technician. Mark the sections you could take close to home. Verify the location of every remaining lab before calculating a weekly commute to work.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Use the neighborhood campus for enrollment",
+        "Northwest can help you through admissions. For a BMW application, make a separate appointment with Experiential Learning. Take a proposed schedule to that conversation so you can identify any classes that conflict with a potential shift.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Protect the Michelin testing window",
+        "Greenville Tech says Experiential Learning offers the Michelin test once a semester. Ask about registration and preparation before the term begins. If you miss the session, ask which courses will still move you toward an eligible credential while you wait.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick an event that answers a work question",
+        "Look at the career events calendar as well as campus tours. Check whether a participating employer will be there and ask a representative what a scholar does during a first shift and how performance is evaluated before graduation.",
+        [
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare BMW and Michelin scholar routes at Greenville Technical College, plan for employer testing and check which classes you can take at Northwest."
+  },
+  "218140": {
+    "name": "Horry-Georgetown Technical College",
+    "route": "/colleges/south-carolina/horry-georgetown-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Should I tour Conway or Myrtle Beach to see Horry-Georgetown Tech’s culinary bakery?",
+    "answer": "Choose Grand Strand in Myrtle Beach and visit the bakery first. The bakery lists a 2 p.m. closing time on Tuesdays and Thursdays, just as the campus tour leaves Building 200 on Hemlock Avenue. Confirm kitchen hours before you go.",
+    "sources": [
+      [
+        "Transfer and bridge agreements",
+        "https://www.hgtc.edu/academics/university-transfer/index.html"
+      ],
+      [
+        "New student enrollment and placement",
+        "https://www.hgtc.edu/admissions/newstudents.html"
+      ],
+      [
+        "Tuition thresholds and fees",
+        "https://www.hgtc.edu/admissions/financialaid/tuition_and_fees/index.html"
+      ],
+      [
+        "Tour locations and reservations",
+        "https://www.hgtc.edu/future_students/campus-tours.html"
+      ],
+      [
+        "International Culinary Institute bakery",
+        "https://www.hgtc.edu/events/public/ici-bakery.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Identify the agreement for your major",
+        "HGTC lists Coastal Carolina University in its bridge options and among statewide transfer partners. Ask which route covers your intended bachelor’s program. Check where an applied science course will count before choosing it over a general education requirement.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep two admissions files straight",
+        "Under the bridge arrangement, students apply to HGTC and the senior institution for admission and advising. Start a checklist for each office. At HGTC, ask how your high school record or GED results will affect the first courses you can take.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate the price of three more credits",
+        "For Horry or Georgetown County residents in 2026–27, twelve credits cost $2,172 in tuition. Fifteen reach the semester rate of $2,715. Compare the $543 difference with your aid and required fees before changing your course load.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Avoid a trip to the wrong reception desk",
+        "Conway tours start on the first floor of Building 1100. Grand Strand groups leave from Building 200 in Myrtle Beach. Both currently list the same afternoon start time on the same weekdays, so plan separate visits to compare them.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Check a proposed withdrawal with both schools",
+        "If a class is going poorly, take the course number to your advisor before dropping it. Check whether it affects the degree or grade requirements of your transfer agreement and have Financial Aid explain the effect on your award.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Watch a student kitchen handle demand",
+        "The International Culinary Institute bakery weighs custom requests against kitchen capacity and student schedules. Ask an instructor how students plan production for the counter and special orders, and how they learn to estimate labor for a large request.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Arrange Georgetown directly",
+        "For a Georgetown appointment, email by noon the day before your visit. For Conway or Grand Strand, HGTC asks visitors to register by 3 p.m. the preceding day. Confirm your chosen campus on the reservation before arranging transportation along the coast.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Plan a Coastal Carolina transfer from Horry-Georgetown Tech, compare tuition at 12 and 15 credits and choose the right campus for your tour."
+  },
+  "218229": {
+    "name": "Lander University",
+    "route": "/colleges/south-carolina/lander-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Should I apply to Lander as a transfer if I left college without earning credits?",
+    "answer": "Yes. Lander bases transfer status on attending a postsecondary institution after completing high school, even when you earned no credit. Ask Admissions which records it needs to evaluate your time there.",
+    "sources": [
+      [
+        "Lander transfer classifications",
+        "https://www.lander.edu/admissions/undergraduate/transfer-students.html"
+      ],
+      [
+        "Transfer and departmental scholarships",
+        "https://www.lander.edu/admissions/tuition-financial-aid/scholarships/index.html"
+      ],
+      [
+        "Burton Center facilities",
+        "https://www.lander.edu/athletics/equestrian-center/facilities.html"
+      ],
+      [
+        "Internship credit and stipends",
+        "https://www.lander.edu/academics/workforce-career-development/student-services/internships.html"
+      ],
+      [
+        "Greenwood daily visits",
+        "https://www.lander.edu/admissions/campus-visits/daily-visits.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Explore therapeutic horsemanship alongside a major",
+        "Lander’s Therapeutic Horsemanship minor uses the equestrian facility at the Burton Center. Ask the department to put a sample course sequence beside the requirements for your major and identify which terms involve travel away from Stanley Avenue.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Count hours after high school separately",
+        "Lander distinguishes applicants with at least twelve semester hours of college work after high school. Label any dual enrollment on your transcript and list every institution attended so Admissions can explain which academic record it will evaluate.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Take proof of Phi Theta Kappa membership",
+        "Active members transferring with at least twelve post-high-school credits should send Financial Aid a copy of their active membership card for scholarship review. Also check whether your academic department has a separate award application to complete before enrollment.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Make a second stop in Greenwood",
+        "The university’s main address will take you to Stanley Avenue. For riding activities, confirm directions to the Burton Center facility and permission to visit. Time that trip on a weekday if you expect to return for another class.",
+        [
+          2,
+          4
+        ]
+      ],
+      "support": [
+        "Ask about support before accepting unpaid work",
+        "Lander’s Office of Workforce and Career Development describes a stipend initiative for unpaid internships. Send the office the expected hours and start date. Ask when funding decisions arrive so you know whether you can afford to accept a placement.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Agree on what earns internship credit",
+        "At Lander, the department, student and work supervisor need to agree on learning outcomes for internship approval. Write down a skill you want to demonstrate and how the supervisor could evaluate it. Check EYE credit eligibility separately with the university.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Use the counselor meeting after the walk",
+        "Allow about an hour for the student-guided campus tour, then bring your transcript questions to the admissions counselor. Put any request for a meeting about the minor on the registration form and confirm it before driving to Greenwood.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Prepare for transfer to Lander University, check Phi Theta Kappa scholarship documents and plan visits to Stanley Avenue and the Burton Center in Greenwood."
+  }
+}
