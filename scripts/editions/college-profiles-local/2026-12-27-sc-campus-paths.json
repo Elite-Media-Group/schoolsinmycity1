@@ -1,0 +1,922 @@
+{
+  "218520": {
+    "name": "Piedmont Technical College",
+    "route": "/colleges/south-carolina/piedmont-technical-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "How early should I start preparing for Piedmont Tech’s veterinary technology program?",
+    "answer": "Start before you apply to the major. You need time for prerequisite courses and ten hours of observation across at least two settings. The catalog lists a competitive fall intake of 24 students.",
+    "sources": [
+      [
+        "Veterinary technology degree and selection",
+        "https://catalog.ptc.edu/academic-programs/health-care-division/veterinary-technology-curricula/major-veterinary-technology-aas-vets3/"
+      ],
+      [
+        "PTC applicant categories",
+        "https://www.ptc.edu/admissions"
+      ],
+      [
+        "County tuition and fees",
+        "https://www.ptc.edu/cost-financial-aid/tuition-fees"
+      ],
+      [
+        "Newberry services and tours",
+        "https://www.ptc.edu/about/locations/newberry"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Work back from the fall cohort",
+        "Piedmont counts five semesters of major coursework after acceptance. Write the fall you hope to enter at the top of your plan, then fit in the six prerequisite courses. The catalog allows either college algebra or probability and statistics for the math slot.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check two kinds of eligibility",
+        "If dual enrollment was your only previous study at Piedmont, follow its new applicant instructions. For veterinary technology, calculate your GPA using just the specified prerequisites. You need at least a C in each and a 3.0 across that group.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Calculate the county difference",
+        "For 2026–27, Piedmont’s twelve-credit example is $2,430 for Newberry County residents and $2,700 for Laurens County residents. Both include the technology fee. If you add a thirteenth credit, budget for another credit at your rate.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Keep Friday off the testing calendar",
+        "A Friday morning stop on Wilson Road may work for a campus errand during fall or spring. The testing center and library both list Friday closures, though. Choose an earlier weekday if you need to use either service.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Handle registration close to home",
+        "Newberry offers financial aid help, career counseling and registration. Take your proposed schedule there and ask which science sections you can complete locally. You can also buy books and pay fees on this campus.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Choose contrasting observation sites",
+        "The catalog describes work in emergency medicine and laboratory animal care among other settings. Ask which sites qualify before arranging your hours. Keep notes on how the technician works with a veterinarian in each place and which responsibilities appeal to you.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Tour with a clinical schedule in hand",
+        "Use the Newberry campus page to arrange a visit. Bring the course numbers for the two preceptorships, VET 180 and VET 181, and ask where recent students traveled for each so you can estimate time away from campus.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Plan for Piedmont Tech’s competitive veterinary technology intake, price your credits by county and check which errands you can handle in Newberry."
+  },
+  "218539": {
+    "name": "Presbyterian College",
+    "route": "/colleges/south-carolina/presbyterian-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "When would I apply to pharmacy school on Presbyterian’s traditional route?",
+    "answer": "PC directs students to use PharmCAS during their final year of pre-pharmacy coursework. That year depends on how quickly you finish the prerequisites and whether you plan to earn a bachelor’s degree along the way.",
+    "sources": [
+      [
+        "Pre-pharmacy routes and advising",
+        "https://www.presby.edu/programs/pre-pharmacy/"
+      ],
+      [
+        "First-year application materials",
+        "https://www.presby.edu/admissions/first-year-students/"
+      ],
+      [
+        "Merit scholarship rules",
+        "https://www.presby.edu/costs-and-aid/scholarships/"
+      ],
+      [
+        "Clinton visit options",
+        "https://www.presby.edu/admissions/visit-us/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build two science calendars",
+        "Put general chemistry and organic chemistry on a term calendar alongside biology, physics and microbiology. Have a pre-pharmacy advisor mark the earliest feasible start for each course. Then see where a longer undergraduate plan would let you spread out labs.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with the Clinton undergraduate application",
+        "First-year applicants can choose PC’s application or the Common App. Have your high school transcript ready and review the college’s separate lists of required, recommended and optional items before deciding what else to send.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Mark the last semester of merit funding",
+        "PC automatically considers incoming first-year applicants for merit awards using high school GPA. The stated maximum is eight semesters or graduation, whichever comes first. Ask for a separate estimate for the professional years if you intend to enter pharmacy school early.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Trace a day from residence hall to lab",
+        "PC’s virtual tour includes residence halls and academic buildings. Pick a possible starting point and a classroom building before visiting Clinton. On the student walk, check where you could stop for lunch between a morning lecture and an afternoon lab.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Save room for public speaking",
+        "The program includes communication and social science coursework alongside the sciences. Take any dual-credit English, psychology or economics records to your advising meeting. Ask how each course fits the pharmacy prerequisites and your potential bachelor’s major.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Test an interest in patient care",
+        "PC lists shadowing and internships as ways to explore the profession. Ask how early you can observe a pharmacist working with patients and what preparation a host expects. Consider whether you enjoy explaining medication choices as much as studying chemistry.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Split questions between two hosts",
+        "A daily visit starts with an information session and continues with a student guide. Ask staff how to arrange a pre-pharmacy advising conversation. Save a question about finding quiet study space after a long lab for the student leading the walk.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare Presbyterian College’s pre-pharmacy timelines, plan a PharmCAS application and ask how undergraduate merit aid works when you move into the PharmD."
+  },
+  "218645": {
+    "name": "University of South Carolina Aiken",
+    "route": "/colleges/south-carolina/university-of-south-carolina-aiken/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can I take USC Aiken’s College to Career course in my first semester after transferring?",
+    "answer": "That depends on your credit evaluation. ASUP 410 requires 75 credit hours. Ask how many hours Aiken will recognize before registration and whether the course is available for your first term.",
+    "sources": [
+      [
+        "Transfer review and credit evaluation",
+        "https://www.usca.edu/admissions/admission-types/transfer/"
+      ],
+      [
+        "Aiken aid calendar",
+        "https://www.usca.edu/departments/financial-aid/"
+      ],
+      [
+        "Campus and Saturday tours",
+        "https://www.usca.edu/admissions/visit/"
+      ],
+      [
+        "Aiken Career Services",
+        "https://www.usca.edu/departments/career-services/"
+      ],
+      [
+        "ASUP 410 course details",
+        "https://www.usca.edu/departments/career-services/student-services/college-to-career-asup-410/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find your place in the degree",
+        "Aiken’s Registrar handles transfer course evaluations. Bring the list of courses you expect to use for your major and ask an advisor to identify the first unmet prerequisite. Compare that answer with the total hours on your evaluation.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Distinguish a transfer from a summer visit",
+        "If you plan to return to your home institution after one regular semester or two summer terms at Aiken, check transient admission. For a permanent move with fewer than twelve attempted semester hours, review freshman requirements alongside the transfer criteria.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Match summer to the right aid year",
+        "Aiken places summer 2027 on the 2026–27 FAFSA and fall 2027 on the 2027–28 form. If you intend to start in summer and continue in August, ask the aid office to check both records before you commit to a course load.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Walk the classroom and dining route",
+        "An ambassador leads a 75-minute walk covering classrooms, housing and dining. Take a sample class schedule and time the trip from a possible morning class to lunch. Leave space around the walk for the admissions presentation and follow-up.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Use a local opening to guide counseling",
+        "Search Aiken’s Handshake listings for a position in the community you could reach between classes. Take the posting to an individual career counseling appointment and ask which parts of your previous college experience show the employer what you can do.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Keep the first half of term open",
+        "ASUP 410 earns one credit and runs during the first half of the semester. Put its job search assignments on the same calendar as your major courses to see how much work falls before midterms.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Bring a transfer question on Saturday",
+        "Aiken offers Saturday tours with a chance to speak to staff afterward. If your transcript includes a course you attempted without earning credit, ask how to report it and who can confirm whether freshman materials are needed.",
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    "description": "Check USC Aiken’s transfer requirements, match your entry term to the right FAFSA and plan when to take its one-credit career course."
+  },
+  "218654": {
+    "name": "University of South Carolina Beaufort",
+    "route": "/colleges/south-carolina/university-of-south-carolina-beaufort/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Will a tour in Bluffton show me where USC Beaufort teaches hospitality?",
+    "answer": "Arrange a Hilton Head Island stop to see the hospitality setting. USCB houses the program there in a working conference and event center with classrooms, a demonstration kitchen and a beverage lab.",
+    "sources": [
+      [
+        "Hilton Head Island facilities",
+        "https://www.uscb.edu/admissions/visit-campus/our-campuses/hilton-head-campus/index.html"
+      ],
+      [
+        "First-year checklist and Fins Up",
+        "https://www.uscb.edu/admissions/apply/freshmen/index.html"
+      ],
+      [
+        "Hospitality tuition reimbursement",
+        "https://www.uscb.edu/academics/business-communication/hospitality/tuition-and-scholarships/index.html"
+      ],
+      [
+        "Summer internships",
+        "https://www.uscb.edu/academics/business-communication/hospitality/internships/index.html"
+      ],
+      [
+        "USCB campus visits",
+        "https://www.uscb.edu/admissions/visit-campus/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow an event through the building",
+        "Think of a wedding or conference you would like to help run. Ask the hospitality faculty which classes cover food service, guest arrival and room setup, and how students get to observe those jobs during events on the island.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep the Fins Up portal handy",
+        "USCB’s first-year checklist calls for an online application, a nonrefundable $40 fee and a high school transcript. Check Fins Up for your status, then return after acceptance for instructions on the next steps toward enrollment.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare two restaurant work schedules",
+        "USCB lists a SERG tuition reimbursement benefit for students working at the group’s restaurants. Its semester thresholds are 100 hours for $250 and 200 hours for $500. Verify eligible shifts and the reimbursement date with the employer before counting on the money.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan around the last shift",
+        "Hospitality students may need to travel to an island classroom and a separate resort workplace. When comparing places to live, estimate the trip home from each location at the hour you expect to finish work, including weekends.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Ask a counselor about competing dates",
+        "USCB offers virtual counselor meetings. Have your Fins Up checklist open and ask which housing steps you can complete while waiting for aid information. The first-year page lists separate priorities for financial aid, housing and the enrollment deposit.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Choose a job function before a resort",
+        "USCB works with an approved partner and the student to shape each internship. If you want event management experience, ask what portion of the summer involves client meetings, setup and guest service. Compare the proposed duties with your career goal.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Confirm the island portion of your tour",
+        "Use the Hilton Head Island campus visit link and ask whether the demonstration kitchen is available on your date. The building hosts private functions, so check which teaching areas you can enter before planning a second campus stop.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Plan a USC Beaufort hospitality visit on Hilton Head Island, compare restaurant tuition benefits and budget travel for a summer resort placement."
+  },
+  "218672": {
+    "name": "University of South Carolina-Lancaster",
+    "route": "/colleges/south-carolina/university-of-south-carolina-lancaster/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can I finish a bachelor’s degree while staying in Lancaster?",
+    "answer": "USC Lancaster lists several bachelor’s completion options through Palmetto College. Check the requirements for your intended degree before choosing an associate program, especially if you are weighing staying local against moving to another USC campus.",
+    "sources": [
+      [
+        "Lancaster degrees and research",
+        "https://view.sc.edu/about/system_and_campuses/lancaster/study/degree_programs_areas_of_study/index.php"
+      ],
+      [
+        "Lancaster application routes",
+        "https://view.sc.edu/about/system_and_campuses/lancaster/apply/index.php"
+      ],
+      [
+        "Tuition schedule and course fees",
+        "https://view.sc.edu/about/system_and_campuses/lancaster/apply/tuition_and_fees/index.php"
+      ],
+      [
+        "Native American Studies Center",
+        "https://view.sc.edu/about/system_and_campuses/lancaster/study/student_opportunities/native_american_studies_center/index.php"
+      ],
+      [
+        "Weekday tour instructions",
+        "https://www.sc.edu/about/system_and_campuses/lancaster/apply/campus_tour_request/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two business starting points",
+        "Lancaster lists both an Associate in Science and a business version. Put the two curricula beside the requirements for the bachelor’s program you want. Identify which first-year math and business courses will count toward that destination before enrolling.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Classify earlier USC work",
+        "Students whose college work ended with dual enrollment in high school use the new freshman application and submit official college transcripts. Someone enrolled at another USC campus in the most recent semester should check the change of campus instructions instead.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Add class fees to the resident rate",
+        "The 2026–27 Lancaster schedule lists full-time resident undergraduate tuition of $3,579. A schedule with MATH 141 and one science lab can add $60 and $40 respectively in lab fees. Check your bill for parking, orientation and other applicable charges.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Use the South Main Street address",
+        "The Native American Studies Center is at 119 South Main Street, separate from the Hubbard Drive campus address. Thursday hours extend to 7 p.m. Check availability for your particular collection before relying on an evening visit for research.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Start an archive search with a question",
+        "The center holds oral histories, photographs and a collection of Catawba pottery. Choose one object or historical topic and ask staff which interviews or images could help you understand its context and what permission you need to use them.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Turn a gallery visit into a research proposal",
+        "Lancaster points students toward Magellan Scholars for research. If you are considering museum or archival work, ask a faculty member whether a small project comparing exhibit descriptions with primary sources could fit the program and how to find a mentor.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Allow time for two appointments",
+        "Admissions gives campus tours on weekdays. Check your inbox and spam folder for confirmation immediately after submitting the request. If the center is also on your list, remember that Monday access there requires an appointment.",
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "description": "Explore USC Lancaster associate and bachelor’s options, calculate course fees and combine a Hubbard Drive tour with research on South Main Street."
+  },
+  "218724": {
+    "name": "Coastal Carolina University",
+    "route": "/colleges/south-carolina/coastal-carolina-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Does a Coastal Carolina campus tour include a meeting with marine science faculty?",
+    "answer": "Arrange the department appointment separately. CCU asks visitors to book academic meetings in advance. The marine science program lists undergraduate contacts in Douglas Hall, a useful starting point for questions about research and field courses.",
+    "sources": [
+      [
+        "Marine science courses and fieldwork",
+        "https://www.coastal.edu/marine/"
+      ],
+      [
+        "Transfer admission criteria",
+        "https://www.coastal.edu/admissions/transfer/"
+      ],
+      [
+        "Merit consideration and scholarships",
+        "https://www.coastal.edu/admissionsaid/scholarships/"
+      ],
+      [
+        "CCU visit logistics",
+        "https://www.coastal.edu/admissions/visits/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare field observations with lab analysis",
+        "CCU uses Waties Island for coursework and student research. Ask how a class might connect changes along the shoreline with measurements in a chemistry lab. The answer can help you choose between coastal geology and marine chemistry as an emphasis.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count transferable hours before applying",
+        "A student with 23 transferable credits still has to meet freshman admission requirements at Coastal. At 24 or more, the transfer criteria specify at least a 2.0 GPA and good standing at the last institution. Verify which hours count before planning around that threshold.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Plan for an admission decision",
+        "CCU ties automatic merit consideration for incoming undergraduates to acceptance by published priority dates. Find the date for your entry term, then allow time for transcripts to reach Conway and for the university to review your file.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Separate housing research from the walk",
+        "The admissions tour excludes campus housing. Review living options in advance and mark Douglas Hall and a potential residence on the map. Ask how students reach departure points for field activities if they live on campus without a car.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Bring one water quality question",
+        "Faculty and students at the Burroughs & Chapin Center for Marine and Wetland Studies work on watershed and environmental quality. Ask the undergraduate contact how students learn to collect samples and when they can join a project.",
+        [
+          0
+        ]
+      ],
+      "career": [
+        "Compare an aquarium with a state park",
+        "The department cites past internships at Ripley’s Aquarium and Huntington Beach State Park. Ask Career Services about current openings, then compare public education duties, outdoor hours and data collection before deciding which experience to pursue.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Reserve a buffer in Conway",
+        "Allow 60 to 90 minutes for the tour and arrive at least fifteen minutes ahead for check-in. If you are bringing prior college work, look at CCU’s transfer events as a second opportunity to discuss your transition.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore Coastal Carolina marine science fieldwork on Waties Island, check transfer thresholds and arrange a Conway department meeting alongside a walking tour."
+  },
+  "218733": {
+    "name": "South Carolina State University",
+    "route": "/colleges/south-carolina/south-carolina-state-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "What facilities should a prospective nuclear engineering student ask about at SC State?",
+    "answer": "Ask about the applied radiation sciences laboratory and the NuScale Energy Exploration Center. One gives students experience with measurement instruments. The other uses a simulated control room to teach plant operations.",
+    "sources": [
+      [
+        "Nuclear engineering facilities and courses",
+        "https://scsu.edu/academics/programs/nuclear-engineering.php"
+      ],
+      [
+        "SC State application portal",
+        "https://apply.scsu.edu/apply/"
+      ],
+      [
+        "Aid and tuition discounts",
+        "https://scsu.edu/financial-aid/index.php"
+      ],
+      [
+        "Orangeburg tour policy",
+        "https://scsu.edu/sc_state_about/visit.php"
+      ],
+      [
+        "Stanback Museum programs",
+        "https://www.scsu.edu/stanback_museum/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare two kinds of engineering practice",
+        "SC State describes a face-to-face program. When reviewing the curriculum, mark where students first collect and interpret experimental data and where they tackle team design work. Ask a professor for a recent example of how students communicated results to a wider audience.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the application by entering term",
+        "SC State groups fall, spring and summer in a single application year. A summer 2027 start belongs with fall 2026, while an August 2027 start belongs with fall 2027. Select the undergraduate application for a bachelor’s degree.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check for a nonresident adjustment",
+        "SC State describes a resident tuition option for students from Georgia or North Carolina with at least a 3.5 GPA. It also lists a legacy discount involving a parent or grandparent who graduated here. Request an eligibility review before comparing aid offers.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Put housing on the tour request",
+        "Residence hall access depends on availability and requires a request when scheduling. If you expect to live in Orangeburg, ask which hall you would see and how far it is from the rooms used for your first engineering courses.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find a second science community",
+        "The Stanback Museum hosts an amateur astronomy club as well as planetarium programs. Ask when students can join a meeting and whether beginners can participate. The museum’s documentary screenings offer another way to meet people beyond your major.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Prepare for a visiting engineer",
+        "SC State brings guest engineers to the program and highlights American Nuclear Society connections. Take a question about the skills expected of a first internship applicant and ask which undergraduate project would give you a useful example to discuss.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Check the age rule before traveling",
+        "SC State’s tour page sets a minimum visitor age of sixteen. Check with admissions before bringing younger family members. The walk usually takes about an hour and weather can shorten it, so confirm plans before a long drive.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Explore SC State’s nuclear engineering facilities, check nonresident tuition options and reserve a residence hall visit before traveling to Orangeburg."
+  },
+  "218742": {
+    "name": "University of South Carolina-Upstate",
+    "route": "/colleges/south-carolina/university-of-south-carolina-upstate/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Will an associate degree cover general education at USC Upstate?",
+    "answer": "Upstate says an AA or AS from a regionally accredited technical college can satisfy its general education credit-hour requirements. If you hold an applied associate degree, the Spartanburg Community College page directs you to separate advising.",
+    "sources": [
+      [
+        "Spartanburg Community College pathways",
+        "https://uscupstate.edu/admissions/transfer-student/transfer-credit-evaluation/spartanburg-community-college-transfer-students/"
+      ],
+      [
+        "Transfer requirements and credit limits",
+        "https://uscupstate.edu/admissions/transfer-student/"
+      ],
+      [
+        "Upstate scholarships",
+        "https://uscupstate.edu/tuition-and-financial-aid/scholarships/"
+      ],
+      [
+        "Transfer Tuesday and visit directions",
+        "https://uscupstate.edu/admissions/visit-campus/"
+      ],
+      [
+        "Student services and pantry",
+        "https://uscupstate.edu/student-experience/student-services-resources/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Check the manufacturing route by name",
+        "Upstate’s Spartanburg Community College page lists Advanced Manufacturing Management and Engineering Technology Management among its degree completion options. Bring a list of your technical courses and ask which would satisfy requirements in each program. Compare the first remaining math class in both plans.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Count the credits that fit your major",
+        "Upstate can accept up to 90 semester hours from regionally accredited institutions. Ask for two totals after your transcript review, one for all accepted hours and another for credits applied toward graduation. Build your remaining semesters around the second figure.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Sort awards by application process",
+        "Upstate generally considers university applicants for scholarships automatically unless an award specifies another process. Check the Foundation list for opportunities connected to your intended field. Keep outside awards separate so you can follow the university’s submission instructions.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Verify the office before leaving home",
+        "The visit page reports a temporary move of Enrollment Management to 924 Milliken Road during renovations. Check the meeting location in your confirmation before driving to University Way, particularly if you plan to combine a campus walk and financial aid appointment.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Find help between paychecks",
+        "Spartan Pantry provides food and other necessities to students. If work hours will drop when you start upper-level courses, check the pantry’s access instructions and hours against your class days. The student services directory also links to counseling and accessibility resources.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Use a job description to compare degrees",
+        "Bring a local manufacturing job description to your transfer advising conversation. Highlight duties involving production management and those involving technical analysis. Ask which remaining courses in each degree would let you demonstrate those particular skills to an employer.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Bring three questions to Transfer Tuesday",
+        "Upstate offers individual conversations with admissions, financial aid and advisement staff at Transfer Tuesday. Ask who still needs your final transcript, how your planned hours affect funding and which required course you should reserve first.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Map a Spartanburg Community College transfer to USC Upstate, compare applied and general degrees and prepare for individual Transfer Tuesday meetings."
+  },
+  "218964": {
+    "name": "Winthrop University",
+    "route": "/colleges/south-carolina/winthrop-university/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Which college handles tuition and aid during Winthrop’s Bridge program?",
+    "answer": "Bridge students remain York Technical College students during that stage. They pay York Tech tuition and seek aid through York Tech while using selected Winthrop resources in Rock Hill.",
+    "sources": [
+      [
+        "York Tech and Winthrop Bridge",
+        "https://www.winthrop.edu/admissions/winthrop-bridge-programs.aspx"
+      ],
+      [
+        "Transfer Credit Evaluator",
+        "https://www.winthrop.edu/admissions/transfer/index.aspx"
+      ],
+      [
+        "Rock Hill visit and parking options",
+        "https://www.winthrop.edu/visit.aspx"
+      ],
+      [
+        "Cultural Events credit rules",
+        "https://www.winthrop.edu/culturalevents/frequently-asked-questions.aspx"
+      ],
+      [
+        "Career Center resources",
+        "https://www.winthrop.edu/career-center/"
+      ],
+      [
+        "Winthrop scholarship applications",
+        "https://www.winthrop.edu/finaid/scholarships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a York Tech credential",
+        "Winthrop’s Bridge supports students pursuing a University Studies Certificate or an associate degree before transferring. Ask the York Tech advisor to compare both course lists against your intended Winthrop major. Find the point where extending your time at York would change your graduation date.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Distinguish Bridge selection from direct transfer",
+        "York Tech admission comes first for Bridge applicants, followed by a separate selection process. If you already have college coursework, try Winthrop’s Transfer Credit Evaluator and save the estimate to discuss with a counselor before choosing a route.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the two aid offers",
+        "The Bridge page lists a transfer application fee waiver and a scholarship after successful transfer. Ask when the scholarship would appear on your Winthrop bill and check whether your new department requires a separate scholarship application.",
+        [
+          0,
+          5
+        ]
+      ],
+      "daily": [
+        "Practice the College 101 trip",
+        "York Tech faculty teach College 101 at Winthrop for Bridge students. Use the visitor parking and accessibility maps to plan a trial trip. Check with the program about student parking rules for the days you attend class in Rock Hill.",
+        [
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Put your Winthrop ID to work",
+        "Bridge students have access to Dacus Library, the Writing Center and Cultural Events. Ask how to confirm that attendance recorded during Bridge carries forward. Once your transfer credits are approved, look up your individual event requirement in Degree Works through Wingspan.",
+        [
+          0,
+          3
+        ]
+      ],
+      "career": [
+        "Rehearse an explanation of your transfer",
+        "Winthrop’s Career Center offers mock interviews and résumé help. Pick an internship from Handshake, then practice describing how a York Tech project prepared you for work in your Winthrop major. Ask for feedback on the specific skills an interviewer would hear.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Compare visit formats in Rock Hill",
+        "Winthrop lists Transfer Tuesdays alongside weekday and Saturday visits. Choose a date when you can discuss your credit estimate with admissions and leave time to walk from your intended academic building to the library.",
+        [
+          2
+        ]
+      ]
+    },
+    "description": "Compare Winthrop’s York Technical College Bridge with direct transfer, locate Rock Hill study spaces and plan for Cultural Events credit."
+  },
+  "218973": {
+    "name": "Wofford College",
+    "route": "/colleges/south-carolina/wofford-college/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "Can a January internship count as an independent research project at Wofford?",
+    "answer": "Wofford separates the two experiences. Independent research requires a faculty mentor and a final project. For workplace experience with academic credit during January, explore the competitive Terrier INTERIMships.",
+    "sources": [
+      [
+        "January Term catalog requirements",
+        "https://catalog.wofford.edu/degree-program-requirements/interim-requirements/"
+      ],
+      [
+        "Independent research proposals",
+        "https://www.wofford.edu/academics/interim/independent-research-interim"
+      ],
+      [
+        "Terrier INTERIMships",
+        "https://www.wofford.edu/academics/interim/terrier-interimships"
+      ],
+      [
+        "Common App and teacher evaluation",
+        "https://www.wofford.edu/admission/apply"
+      ],
+      [
+        "Institutional scholarship review",
+        "https://www.wofford.edu/admission/scholarships"
+      ],
+      [
+        "Visit FAQ and All Access",
+        "https://www.wofford.edu/admission/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Plan a project for three weeks",
+        "Wofford devotes January Term to one full-time undertaking. For an independent project, describe the finished work you expect to show at the end of week three. Ask a potential mentor whether the research question is small enough to answer in that time.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Give your teacher both tasks",
+        "Wofford uses the Common App exclusively. The teacher or school official completing the evaluation also supplies a written recommendation. Ask the same person to complete both parts and arrange for the school to submit the evaluation.",
+        [
+          3
+        ]
+      ],
+      "cost": [
+        "Price the January experience separately",
+        "Applying to Wofford puts you in the running for merit aid. Filing the FAFSA also enables consideration for Wofford Grant funding. Check the expenses listed for individual INTERIMships and ask how travel and accommodation would fit your aid budget.",
+        [
+          4,
+          2
+        ]
+      ],
+      "daily": [
+        "Start at the Hugh S. Black Building",
+        "Coming through the front gates, take the first left for the parking lot serving admission. Expect roughly thirty minutes of information followed by ninety minutes on foot. Use the residence hall stop to picture a morning trip to class.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Give your mentor time to respond",
+        "You are responsible for finding your own research mentor. The faculty member completes a portion of the proposal after you submit yours. Agree on an internal handoff date and bring an outline of your intended final project to the first conversation.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "Write for a specific placement",
+        "Terrier INTERIMships require a résumé and personal essay for each application. Choose one workplace question you want to investigate. Students enroll in an associated course and send written reflections to a Wofford supervisor throughout the experience.",
+        [
+          2
+        ]
+      ],
+      "visit": [
+        "Request classroom time as a senior",
+        "High school seniors can request a class observation or professor meeting through All Access. Ask how students identify January projects in that discipline. For a separate one-on-one admissions conversation, contact your counselor before the trip.",
+        [
+          5
+        ]
+      ]
+    },
+    "description": "Compare Wofford’s independent research and Terrier INTERIMships, plan your teacher recommendation and reserve time for a Spartanburg class visit."
+  },
+  "485698": {
+    "name": "American College of the Building Arts",
+    "route": "/colleges/south-carolina/american-college-of-the-building-arts/",
+    "checked": "2026-12-27",
+    "status": "complete",
+    "question": "How many summers should I leave open for ACBA training?",
+    "answer": "Reserve one summer between the two associate degree years or three summers after the first three bachelor’s years. Most externships last eight to ten weeks in June and July, and compensation varies.",
+    "sources": [
+      [
+        "Building Arts degree requirements",
+        "https://acba.edu/arts-and-sciences"
+      ],
+      [
+        "Admissions and open houses",
+        "https://acba.edu/admissions"
+      ],
+      [
+        "Tuition and payment options",
+        "https://acba.edu/financial-aid-1"
+      ],
+      [
+        "Externship schedule and responsibilities",
+        "https://acba.edu/externships"
+      ],
+      [
+        "Prospective student tours",
+        "https://acba.edu/campus-tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare how the degrees teach woodwork",
+        "The associate program combines fundamentals of architectural carpentry and timber framing in one option. The bachelor’s program lists them as separate specializations. Ask to see a finished project from each route and compare the joinery skills students practice.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check your inbox before applying",
+        "A tour request or open house registration may have generated a Blackbaud account. Search your email before opening another one. ACBA reviews applications on a rolling basis and limits seats by craft, so ask about availability in the shop you want.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the summer away",
+        "ACBA charges the same rate to in-state and out-of-state students and describes an interest-free tuition plan lasting up to twelve months. Put any summer installments alongside externship housing and travel costs before assuming that summer earnings will cover them.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Sketch a week at Meeting Street",
+        "Admissions links to a sample first-year schedule. Mark the trade classes, then find the gaps around general education courses. On your Charleston visit, check how long it takes to put away materials and get from the shop to the next classroom.",
+        [
+          1,
+          0
+        ]
+      ],
+      "support": [
+        "Bring a short list to a faculty member",
+        "ACBA puts students in charge of initiating externship arrangements with faculty. Make a list of two techniques you want to practice and three potential hosts. Ask which sites could offer appropriate supervision for someone at your stage of training.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Compare restoration work with new construction",
+        "Past ACBA placements have included historic window repairs and work with master blacksmiths abroad. Use those examples to ask potential hosts what you would actually make, which tools you would need and whether you could document the work for a portfolio.",
+        [
+          3,
+          0
+        ]
+      ],
+      "visit": [
+        "Choose the prospective student tour",
+        "ACBA recommends an open house for applicants and families. If the Saturday dates do not work, email admissions for a weekday visit. The general visitor calendar serves a different audience. Request time to discuss your preferred craft when arranging the tour.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Compare Charleston craft specializations, plan one or three summer externships and check how to reserve a visit at the American College of the Building Arts."
+  }
+}
