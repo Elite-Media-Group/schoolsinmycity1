@@ -1,0 +1,944 @@
+{
+  "219000": {
+    "name": "Augustana University",
+    "route": "/colleges/south-dakota/augustana-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Can Augustana University applicants tour nursing facilities before choosing the BSN?",
+    "answer": "Request an academic appointment when arranging a weekday campus visit. Augustana describes a simulation center and weekly clinical experience in Sioux Falls; ask which parts of that training can be seen by a prospective student.",
+    "sources": [
+      [
+        "Nursing degree and clinical training",
+        "https://www.augie.edu/academics/undergraduate-programs/nursing"
+      ],
+      [
+        "Augustana admission requirements",
+        "https://www.augie.edu/admission-aid/admission-requirements"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.augie.edu/admission/financing-your-education"
+      ],
+      [
+        "Sioux Falls visit reservations",
+        "https://admission.augie.edu/portal/visit"
+      ],
+      [
+        "2026–27 nursing handbook",
+        "https://www.augie.edu/sites/default/files/documents/2026-08/UndergraduateStudentNursingHandbook2026-27.pdf#page=13"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the classroom",
+        "The BSN combines a liberal arts education with professional nursing study. Augustana describes simulated patient situations and clinical work in Sioux Falls. Compare that combination with your preferred way of learning, particularly if you are choosing between a traditional degree and accelerated nursing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate the two applications",
+        "A university offer does not complete the professional nursing admission process. The nursing handbook outlines different early entry criteria for incoming students, transfers and those changing majors. Take your science transcripts to the nursing office and request a course-by-course plan before committing.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Keep track of renewals",
+        "Augustana's financial aid page explains that most scholarships begin with admission and depend on continued good standing and full-time attendance. Make a worksheet spanning pre-nursing and upper-division years, then add clinical travel, supplies and any extra terms you might need.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Plan travel across the city",
+        "Clinical instruction takes place in Sioux Falls health care settings, not solely in university classrooms. Before counting on a walkable schedule, ask the nursing department where placements could be assigned, when students receive schedules and whether transportation arrangements are the student's responsibility.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Plan for clinical expectations",
+        "Read the BSN handbook alongside the degree page. Its prerequisite and progression rules matter if you need to balance a job with science labs. Ask what academic help is available when a required science course does not go as planned.",
+        [
+          0,
+          4
+        ]
+      ],
+      "career": [
+        "Practice before professional work",
+        "Simulation, decision-making exercises and leadership practicums are part of the nursing curriculum. Ask how students progress from simulated cases to patient-facing assignments and how faculty provide feedback. Find out which experiences can help you explore community health, hospital practice or future graduate study.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pick a visit that matches your goal",
+        "An individual visit includes an ambassador-led tour and an admissions meeting. Saturday options have a more limited schedule and no faculty appointments. Reserve a weekday if speaking with a nursing professor is central to your decision, and coordinate that request before departing.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Compare Augustana's nursing entry, Sioux Falls clinical training, scholarship renewal and personalized campus visits."
+  },
+  "219240": {
+    "name": "Kairos University",
+    "route": "/colleges/south-dakota/kairos-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "How should a Sioux Falls applicant prepare for Kairos University's mentor-based degree?",
+    "answer": "Identify people who could serve as personal and vocational mentors, and review the program options with a Kairos enrollment adviser. The university assigns the faculty mentor; the other two are selected by the student.",
+    "sources": [
+      [
+        "Kairos tuition and planning",
+        "https://kairos.edu/tuition/"
+      ],
+      [
+        "Mentor team",
+        "https://kairos.edu/academics/mentors/"
+      ],
+      [
+        "Degree pathways",
+        "https://kairos.edu/academics/programs/"
+      ],
+      [
+        "Sioux Falls campus contact",
+        "https://kairos.edu/engage/contact/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Match the degree to your context",
+        "Kairos lists bachelor's, master's and doctoral pathways as well as certificates. Ministry and counseling degrees are not interchangeable. Decide what you need the credential to do, then ask the university to explain how your selected program adapts to your local work or church.",
+        [
+          2
+        ]
+      ],
+      "admission": [
+        "Begin with a program conversation",
+        "The degree directory invites applicants who have not yet chosen a program to request information. Explain your educational background and career or ministry priorities first. Ask which records, references and program-specific evaluations are needed before assembling an application.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Budget for a subscription",
+        "Kairos uses program-specific monthly subscriptions and says it does not participate in federal Title IV financial aid programs. Estimate the number of months you might need, rather than assuming that the lowest monthly amount determines your full cost. Ask about other assistance separately.",
+        [
+          0
+        ]
+      ],
+      "daily": [
+        "Distinguish campus from study setting",
+        "Kairos identifies 2100 South Summit Avenue as its Sioux Falls campus and lists other offices in its network. The program model is designed around a student's own context. Confirm where advising, any scheduled in-person learning and assessments would actually take place.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Design a workable mentor team",
+        "The university appoints a faculty mentor, while students select personal and vocational mentors. Discuss realistic meeting times and responsibilities with the people you are considering. A mentor whose work schedule allows regular contact is more valuable than a prominent name available only occasionally.",
+        [
+          1
+        ]
+      ],
+      "career": [
+        "Show what you can do",
+        "Kairos describes a portfolio-based approach that connects learning to the student's vocation. If your goal involves a new role, ask what evidence of competence you will produce, who evaluates it and whether the degree meets any credential requirements for that role.",
+        [
+          1,
+          2
+        ]
+      ],
+      "visit": [
+        "Arrange a local conversation",
+        "Use the Sioux Falls campus contact before assuming you can drop in for a conventional college tour. Ask whether an appointment with enrollment staff or faculty can demonstrate the learning model. Remote students should ask for an equivalent way to see how meetings work.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Understand Kairos University's mentor-based programs, monthly tuition, local Sioux Falls campus contact and study arrangements."
+  },
+  "219374": {
+    "name": "Sinte Gleska University",
+    "route": "/colleges/south-dakota/sinte-gleska-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "How can a Sinte Gleska University student plan classes if they live away from Mission?",
+    "answer": "Start with the transportation directory and registration schedule. Sinte Gleska serves communities across the Rosebud reservation; ask which route and class location work together before finalizing your timetable.",
+    "sources": [
+      [
+        "Lakota Studies degrees",
+        "https://www.sintegleska.edu/lakota-studies"
+      ],
+      [
+        "Registration and student forms",
+        "https://www.sintegleska.edu/registration"
+      ],
+      [
+        "Transportation",
+        "https://www.sintegleska.edu/transportation"
+      ],
+      [
+        "Financial aid and loan policy",
+        "https://www.sintegleska.edu/financial-aid"
+      ],
+      [
+        "Academic counseling",
+        "https://www.sintegleska.edu/academic-counseling-corner"
+      ],
+      [
+        "Mission campus map",
+        "https://www.sintegleska.edu/contact-campusmap-address"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the right Lakota Studies credential",
+        "Sinte Gleska's department lists certificates, associate degrees and bachelor's pathways spanning language, history and cultural resource management. Compare the required credit sequences and the kinds of community work you want to do, rather than choosing on the length of the credential alone.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Bring the correct registration records",
+        "The registration site provides an application, checklist and registrar links. Academic counseling describes official high school or GED documentation and placement testing for undergraduates, as well as tribal documentation for members. Confirm the current term's requirements before making the trip to student services.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Understand what aid can cover",
+        "SGU lists federal grants and work-study, state and tribal resources, but says it does not offer federal Direct Loans. Ask financial aid to estimate your remaining balance and expenses after confirmed awards. Include transportation and course materials in the estimate.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Check the shuttle before enrolling",
+        "The university describes buses and vans linking local communities with campus sites. Its coverage listing includes Rosebud, St. Francis and Parmelee among other areas. Submit the transportation interest form and verify the times against your actual class schedule before relying on a ride.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Use advising to prevent lost credits",
+        "Academic counseling offers individual degree planning, progress checks and help with transfer questions. Bring your intended credential and previous coursework to an advising appointment. Arrange a follow-up if taking classes at multiple locations makes it difficult to complete prerequisites in sequence.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Connect study with community work",
+        "The Lakota Studies department works on preserving language, history and heritage, including education beyond the classroom. Ask which current projects or courses allow you to practice those skills in the community and how your adviser can connect that work to longer-term career plans.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Find the correct building",
+        "The map page identifies the Mission address at Antelope Lake Circle. Bring your class location and advising appointment details when planning the visit because university transportation serves multiple sites. Ask student services which building handles your registration and whether weather alerts might affect travel.",
+        [
+          5,
+          2,
+          1
+        ]
+      ]
+    },
+    "description": "Plan Lakota Studies and other Sinte Gleska programs with Mission-area transportation, academic advising and financial aid."
+  },
+  "219602": {
+    "name": "Austin Peay State University",
+    "route": "/colleges/tennessee/austin-peay-state-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Where should prospective Austin Peay State University STEM students begin a Clarksville campus tour?",
+    "answer": "The O'Malley Family Welcome Center is the starting point for the regular weekday tour. Request an academic appointment at least seven business days ahead if you want to discuss a STEM program; faculty meetings depend on availability.",
+    "sources": [
+      [
+        "College of STEM research centers",
+        "https://www.apsu.edu/costem/centers/"
+      ],
+      [
+        "APSU admissions",
+        "https://www.apsu.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.apsu.edu/student-account-services/tuition_and_fees/"
+      ],
+      [
+        "Welcome Center location and parking",
+        "https://www.apsu.edu/admissions/visit/welcome-center.php"
+      ],
+      [
+        "Tour and academic appointment instructions",
+        "https://www.apsu.edu/admissions/visit/schedule-tour"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare field and technical learning",
+        "The university's STEM centers include GIS, field biology and the Farm and Environmental Education Center. Think about the problems you want to investigate: mapping community data, southeastern biodiversity or hands-on agriculture. Ask the department which undergraduate courses connect to the specific center.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Select the appropriate entry route",
+        "The admissions hub distinguishes first-time, transfer, military-affiliated, international and dual-enrollment students. A prospective student near Fort Campbell should identify their intended study location and category when contacting a counselor. Do not rely on a general university checklist for specialized transfer documents.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Read the Clarksville fee schedule",
+        "APSU's 2026–27 rates separate tuition by level, campus service fees and special course fees. The Fort Campbell schedule is treated separately. Add your own housing and books, and ask about lab and online charges when calculating the cost of a particular STEM timetable.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Use the visitor entrance",
+        "The Welcome Center at 317 College Street has adjacent visitor parking and accessible spaces. It is different from the general university mailing address. Use the tour confirmation for Saturday arrangements because the check-in location may change; plan time for the walking portion.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Ask about support along your route",
+        "The regular tour involves considerable walking, and admissions provides contact information for accommodation requests. If mobility, military duties or a commuting schedule influence your plans, explain this before booking. Ask how academic and student support appointments can be arranged around a typical class day.",
+        [
+          4,
+          1
+        ]
+      ],
+      "career": [
+        "Explore work beyond the lecture room",
+        "APSU's GIS Center works on tasks for local government and businesses, and the biology center combines field and laboratory approaches. Ask whether undergraduates can participate through a class, supervised research or another opportunity, and what foundational skills would make you a strong candidate.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a specific research question",
+        "Academic meetings require advance notice and depend on instructor availability. State which center interests you rather than requesting a general STEM meeting. Ask to see an example of student work, learn which introductory course prepares students for it and find out how they apply.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Austin Peay's Clarksville STEM centers, undergraduate application routes, campus fees and academic visits."
+  },
+  "219639": {
+    "name": "Baptist Health Sciences University",
+    "route": "/colleges/tennessee/baptist-health-sciences-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Is Baptist Health Sciences University's medical imaging sciences degree the same as entry-level medical radiography?",
+    "answer": "No. Its imaging sciences completion route is intended for already credentialed radiologic technologists. Medical radiography has a separate selection process for students preparing to enter that profession.",
+    "sources": [
+      [
+        "Medical radiography selection requirements",
+        "https://www.baptistu.edu/academics/medical-radiography/applying-program"
+      ],
+      [
+        "Medical imaging sciences degree completion",
+        "https://www.baptistu.edu/medical-imaging-sciences"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.baptistu.edu/tuition-financial-aid/tuition-fees"
+      ],
+      [
+        "Access Services and accommodation requests",
+        "https://www.baptistu.edu/campus-life/student-services/access-services"
+      ],
+      [
+        "Memphis campus information sessions",
+        "https://www.baptistu.edu/admissions/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare entry and completion pathways",
+        "The imaging sciences bachelor's completion route recognizes eligible professional credentials and requires additional general education and professional study. A student who does not yet hold radiography certification needs to examine the separate entry-level program. Ask for a written transcript evaluation rather than assuming transfer credit.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Track selection as well as admission",
+        "General acceptance to Baptist University does not guarantee entry into the radiography cohort. Its selection page specifies pre-program credits, grades, forms and published deadlines. Arrange to review your completed science and general education courses with admissions, especially if transferring from another Tennessee college.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Account for the costs of clinical education",
+        "The published tuition schedule identifies different rates by program and additional fees. It also lists costs such as uniforms, health screenings, transportation and professional examinations. Build a budget for the clinical portion of the program instead of using only the per-credit tuition figure.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "See the Memphis learning spaces",
+        "Baptist U's admissions page offers campus information sessions covering labs and technology, and invites prospective students to arrange other options. Ask which facility your selected program uses, what students need to bring to laboratories, and how clinical schedules could change your commute.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Discuss accommodations before clinical enrollment",
+        "Access Services describes a request form, supporting documentation and an intake meeting. If you need accommodations in labs or other experiential settings, identify your concerns before selecting a cohort. Ask how the accommodations process coordinates with program technical standards and clinical requirements.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Plan your next professional step",
+        "For a working technologist, the imaging degree's professional coursework may support new career goals; clinical rotations are not universally required on that completion route. Ask which electives or practical experiences align with the role you want and how these can fit your work schedule.",
+        [
+          1
+        ]
+      ],
+      "visit": [
+        "Use an information session strategically",
+        "Prepare two questions for your Memphis visit: which requirements must be met before a selection interview, and what happens if admission to the university precedes an offer of a program seat. Request the latest written timeline before paying for classes solely on the expectation of selection.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Baptist Health Sciences' medical radiography selection and imaging degree completion with clinical expenses and Memphis visits."
+  },
+  "219709": {
+    "name": "Belmont University",
+    "route": "/colleges/tennessee/belmont-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Where are Belmont University songwriting classes based, and how should families plan a visit?",
+    "answer": "The program identifies its Music Row location at 34 Music Square East, separate from Belmont's general campus address. Arrange an admissions tour and ask whether the songwriting program's facilities can be included.",
+    "sources": [
+      [
+        "Songwriting program and portfolio instructions",
+        "https://www.belmont.edu/academics/majors-programs/songwriting/"
+      ],
+      [
+        "Belmont admissions and visits",
+        "https://www.belmont.edu/admissions/"
+      ],
+      [
+        "First-year tuition and financial aid",
+        "https://www.belmont.edu/admissions/first-year/tuition-aid.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide which songwriting degree fits",
+        "Belmont distinguishes its Curb College Songwriting BA or BS from the Commercial Music songwriting emphasis. Compare the combination of writing, music business, recording and performance training in each pathway. If you mainly want to write for other artists, discuss which curriculum best fits that goal.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare the supplemental portfolio",
+        "In addition to the university application, the songwriting program asks for a performance video and lyric files. Review the submission instructions before recording. Leave time to introduce yourself, perform the required original work and check that the files meet the published technical specifications.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget beyond tuition and housing",
+        "The first-year aid page provides estimated housing and meal costs, but notes that course fees and books are extra. Scholarship consideration and renewal can involve separate conditions. Make an estimate for your recording-related supplies as well, then review the amount with the financial services office.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Look at Music Row as a second destination",
+        "Belmont describes co-writing spaces and recording-related facilities on Music Row. Ask how often your schedule would take you there from your residence hall or another classroom and whether late sessions have particular access rules. Don't assume every activity takes place at the main campus.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Build a collaboration routine",
+        "Co-writing is central to the program. Ask how collaborative assignments are organized and whether students can get feedback on work from outside their regular writing partners. Admissions can help you connect with the academic department before committing to a particular major.",
+        [
+          1,
+          0
+        ]
+      ],
+      "career": [
+        "Treat the recorded catalog as a career asset",
+        "The curriculum includes publishing, copyright and business study alongside writing and demo production. Ask how students document their contributions to collaborative work, choose songs for pitches and prepare for internships. Those questions are important even if you prefer writing behind the scenes.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Compare tours with a practical checklist",
+        "Belmont provides both in-person and virtual visits. Use an admissions appointment to understand the university, then request information about visiting the songwriting spaces. If you are traveling to Nashville, verify whether faculty or student writers are available and whether a separate appointment is required.",
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    "description": "Plan Belmont's Nashville songwriting BA or BS, portfolio, Music Row study, financial aid and campus visit."
+  },
+  "219718": {
+    "name": "Bethel University",
+    "route": "/colleges/tennessee/bethel-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Can a Bethel University student in McKenzie participate in performing arts while pursuing another major?",
+    "answer": "Bethel's Renaissance program offers participation in vocal, theater, instrumental and production activities alongside other majors. Its visit calendar includes performing arts auditions; check participation expectations and any scholarship terms for your intended group.",
+    "sources": [
+      [
+        "Bethel admissions and Renaissance program",
+        "https://www.bethelu.edu/admissions"
+      ],
+      [
+        "Degree directory by delivery format",
+        "https://www.bethelu.edu/academics/degrees-and-programs"
+      ],
+      [
+        "McKenzie campus visits",
+        "https://www.bethelu.edu/admissions/visit"
+      ],
+      [
+        "Bethel financial aid",
+        "https://www.bethelu.edu/sfs/financial-aid"
+      ],
+      [
+        "Career services",
+        "https://www.bethelu.edu/current-students/career-services"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Check the delivery format of your major",
+        "Bethel's directory distinguishes on-campus, online and hybrid learning and covers undergraduate as well as graduate credentials. Filter results by delivery mode before comparing degree names; two apparently similar business or criminal justice options may belong to different academic divisions and serve different schedules.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the admissions team for your needs",
+        "Bethel separates traditional first-year and transfer students from adult and graduate applicants. If you are transferring from a two-year school and want to participate in campus life in McKenzie, explain both your credits and preferred delivery mode before asking for an application checklist.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Match financial aid timing to enrollment",
+        "The financial aid office publishes different FAFSA priority guidance for in-person undergraduates and other learners. For McKenzie undergraduates, check both the spring and fall deadlines for the relevant year. Save your aid estimate and clarify whether a performing arts award has additional participation requirements.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Experience campus during a weekday",
+        "Regular visits combine an admissions session, campus tour and lunch. If you are interested in Renaissance or athletics, the visit calendar also has separate options designed for those interests. Coordinate your availability with the program to avoid making two trips across western Tennessee unnecessarily.",
+        [
+          2
+        ]
+      ],
+      "support": [
+        "Plan activities around your degree",
+        "The Renaissance experience encourages students to perform while earning their chosen degree. Ask a faculty member how rehearsals, performances and production commitments interact with lab courses or other required sessions. Use the dedicated audition visit to discuss workload, rather than assuming every major offers the same scheduling flexibility.",
+        [
+          0,
+          2
+        ]
+      ],
+      "career": [
+        "Find the right career adviser",
+        "Bethel provides resume resources, workshops, career fairs and internship information. Its career services site distinguishes the College of Professional Studies career center from general campus assistance. Ask which team supports your program and whether opportunities are available to students early in their degree.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Combine two parts of the visit",
+        "If you are undecided between an on-campus program and a hybrid one, use the weekday tour or virtual information session to examine the practical differences. Ask to compare a sample schedule and confirm how often contact with faculty and fellow students happens in McKenzie.",
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "description": "Choose among Bethel University's McKenzie degree formats, Renaissance performing arts, aid deadlines and campus visits."
+  },
+  "219790": {
+    "name": "Bryan College-Dayton",
+    "route": "/colleges/tennessee/bryan-college-dayton/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "How can a Bryan College-Dayton applicant compare the costs of engineering and another residential major?",
+    "answer": "Use the residential undergraduate degree plans and current tuition schedule alongside the net price estimator. Engineering, science and some other courses have extra charges; ask financial aid to include the fees that apply to your chosen plan.",
+    "sources": [
+      [
+        "Residential net price estimator",
+        "https://www.bryan.edu/admissions/financial-aid/financial-aid-estimator/"
+      ],
+      [
+        "Bryan admissions process",
+        "https://www.bryan.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.bryan.edu/admissions/tuition-fees/"
+      ],
+      [
+        "Residential undergraduate degree plans",
+        "https://www.bryan.edu/academics/registrar-transcripts/residential-undergraduate-degree-plan-search/"
+      ],
+      [
+        "Dayton visit booking",
+        "https://visit.bryan.edu/"
+      ],
+      [
+        "Calling and career development",
+        "https://www.bryan.edu/academics/student-resources/calling-career-development/"
+      ],
+      [
+        "Academic Resource Center",
+        "https://www.bryan.edu/academics/student-resources/academic-resource-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the four-year course sequences",
+        "Bryan publishes residential undergraduate degree plans by field and catalog year. Start with the latest plan for the major you want, such as a biology or engineering option. Compare required courses in sequence so you can identify semesters with laboratories or other scheduling constraints.",
+        [
+          3
+        ]
+      ],
+      "admission": [
+        "Request transcript review before registration",
+        "The admissions process outlines requirements for new, visiting and transfer students, and notes that some applications need additional records. If you have college credit already, request official transcripts from every institution and ask which courses satisfy the current degree plan before reserving a schedule.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Distinguish the residential estimate",
+        "The cost page separates main-campus tuition, room and board, housing alternatives, required fees and course charges from online tuition. Run the residential estimator using your expected living arrangement. Compare its results with the fee schedule and ask financial aid about expenses not included in the estimate.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Use the location on your reservation",
+        "Bryan's visitors can book personal campus visits through its official calendar. The booking page identifies 500 Landes Way for visit events, while the college directory gives Bryan Drive. Use the event confirmation for check-in and request instructions if your visit includes a separate departmental meeting.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan help early in the semester",
+        "Explore the Academic Resource Center before the first set of exams, particularly if your degree plan begins with mathematics, science or writing-intensive classes. Ask which services complement your required coursework and how students can make appointments when they are commuting to Dayton.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Translate the major into next steps",
+        "Bryan's career development service can help students connect their field of study with vocational planning. Bring two prospective roles to an advising conversation and ask what experiences would demonstrate relevant skills. Review the degree plan for places where you could build those skills before graduating.",
+        [
+          5,
+          3
+        ]
+      ],
+      "visit": [
+        "Make the visit useful for budgeting",
+        "After booking a personal campus visit, request an academic and financial conversation if available. Compare the residential housing options against your likely course requirements and commuting plans. Bring a degree plan and written cost estimate so the discussion can focus on your actual decision.",
+        [
+          4,
+          2,
+          3
+        ]
+      ]
+    },
+    "description": "Plan Bryan College's Dayton residential degree, transfer review, cost estimate and personal campus visit."
+  },
+  "219806": {
+    "name": "Carson-Newman University",
+    "route": "/colleges/tennessee/carson-newman-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Can a Tennessee community college graduate bring an associate degree to Carson-Newman University?",
+    "answer": "Carson-Newman describes accepting eligible AA or AS degrees toward its liberal arts core, with three university-specific classes excepted. Have a transfer counselor confirm the courses still needed for your intended bachelor's program.",
+    "sources": [
+      [
+        "Appalachian Cultural Center",
+        "https://www.cn.edu/life-at-c-n/appalachian-cultural-center/"
+      ],
+      [
+        "Transfer admission and course evaluation",
+        "https://www.cn.edu/admissions-and-aid/transfer-admissions/"
+      ],
+      [
+        "2026–27 costs and aid",
+        "https://www.cn.edu/admissions-and-aid/financial-aid/"
+      ],
+      [
+        "Jefferson City visit planning",
+        "https://www.cn.edu/admissions-and-aid/visit-carson-newman/"
+      ],
+      [
+        "Career development and coaching",
+        "https://www.cn.edu/student-success/career-development/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect the region with your studies",
+        "The Appalachian Cultural Center promotes traditional and contemporary art, literature and music, community stewardship and research. A student interested in Appalachian history could explore how the center's programming relates to a major while reviewing the transfer pathway for the required academic courses.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Compare an associate degree with loose credits",
+        "Carson-Newman describes receiving qualifying AA and AS degrees in full toward most liberal arts core requirements; students without such a credential receive individual evaluation. Request a dated degree plan that shows the remaining university-specific classes and the requirements of your intended major.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget with your remaining terms in mind",
+        "The 2026–27 full-time cost table includes tuition, room, meal plan and a residential fee. Transfers should estimate how many terms remain after credit evaluation and specify their living arrangements. Ask which merit and need-based awards apply to that enrollment plan before comparing offers.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Leave time for the humanities building",
+        "The Appalachian Cultural Center lists its director in the Henderson Humanities Building. A campus tour can be paired with a separate request about upcoming exhibits or a faculty conversation. Ask about current public programming rather than assuming an event will coincide with your visit.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Use coaching around other commitments",
+        "Carson-Newman's career development office describes online evening coaching for undergraduates as well as major exploration and graduate-school preparation. If commuting or job shifts limit your campus time, ask about the current schedule for online support and how it can complement an in-person adviser.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Develop a regional career angle",
+        "A student interested in regional culture might explore a local research, community or writing project alongside the career office's resume and interview services. Ask which opportunities are currently available and how to present the skills involved to potential employers or graduate programs.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Request the meetings in advance",
+        "Individual campus visits may include admissions, financial assistance, faculty or a coach and a student-led tour; class visits depend on session dates. The university asks for advance notice. Request your Jefferson City visit early enough to accommodate a transfer review and academic discussion.",
+        [
+          3
+        ]
+      ]
+    },
+    "description": "Plan Carson-Newman's transfer routes, regional culture opportunities, aid and Jefferson City campus visit."
+  },
+  "219833": {
+    "name": "Christian Brothers University",
+    "route": "/colleges/tennessee/christian-brothers-university/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Can a Christian Brothers University prospective student discuss engineering before deciding on a major?",
+    "answer": "Use CBU's undergraduate program directory to identify the engineering options that interest you, then arrange a personalized visit. Ask whether a department meeting is available and what introductory coursework would help you compare those fields.",
+    "sources": [
+      [
+        "CBU admissions and affordability",
+        "https://www.cbu.edu/admissions-aid/"
+      ],
+      [
+        "Undergraduate programs directory",
+        "https://www.cbu.edu/academics/undergraduate-programs/"
+      ],
+      [
+        "2026–27 tuition and room options",
+        "https://www.cbu.edu/admissions-aid/financial-aid/tuition-fees/"
+      ],
+      [
+        "Personalized campus visits",
+        "https://admissions.cbu.edu/portal/visit-cbu"
+      ],
+      [
+        "Memphis career services",
+        "https://www.cbu.edu/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Distinguish engineering fields",
+        "CBU lists chemical, civil, electrical and mechanical engineering as well as engineering management and packaging study. Look past the general engineering label: ask which first-year classes are common, when the programs diverge and whether a change later would add semesters to your degree.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Review the admissions calendar",
+        "The admissions hub says standardized scores are optional and identifies priority application dates for admission and scholarships. Review the checklist for the year you plan to start. If you already have college coursework, ask what information a transfer counselor needs to produce a useful evaluation.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Use the correct tuition basis",
+        "The 2026–27 day-program fee table distinguishes semester tuition from part-time and overload charges and shows several residence and meal arrangements. Compare costs using the credit load required by your academic plan. Include laboratory fees or other program-specific costs before subtracting confirmed aid.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Compare campus and commuting routines",
+        "A personalized tour can help you evaluate the East Parkway South campus as a place to live or commute to. Ask to see the areas you would use most frequently and review the different room and board categories with admissions when assessing daily costs.",
+        [
+          3,
+          2
+        ]
+      ],
+      "support": [
+        "Locate career assistance in Buckman Hall",
+        "CBU's career office lists in-person and virtual counseling, resume help, networking events and student employment. Its Buckman Hall location is useful for planning an appointment around class. Ask how students with part-time jobs can use its services before they begin searching for internships.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Explore employers by field",
+        "CBU describes industry-specific career events including STEM and finance and maintains resources for jobs and internships. A prospective engineering student should ask when those events typically take place and which projects or introductory skills would help them approach employers as a first- or second-year student.",
+        [
+          4,
+          1
+        ]
+      ],
+      "visit": [
+        "Use the visitor-type filters",
+        "The visit calendar separates prospective first-year, transfer, graduate and other visitors and includes virtual options. Pick the one that matches your academic situation. For a potential full-time Memphis student, ask about class scheduling and the opportunity to speak with a current student in your program.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Christian Brothers University's engineering and other Memphis programs, published fees, campus visits and career resources."
+  },
+  "219842": {
+    "name": "Pentecostal Theological Seminary",
+    "route": "/colleges/tennessee/pentecostal-theological-seminary/",
+    "checked": "2026-12-28",
+    "status": "complete",
+    "question": "Does every Pentecostal Theological Seminary degree require attending classes in Cleveland?",
+    "answer": "No. The degree directory lists fully online options including the Master of Divinity, while the Doctor of Ministry and PhD have campus and hybrid formats. Ask about required travel, timing and program-specific arrangements before applying.",
+    "sources": [
+      [
+        "Seminary admissions",
+        "https://www.ptseminary.edu/pt-seminary-admissions.php"
+      ],
+      [
+        "Programs and delivery formats",
+        "https://www.ptseminary.edu/degrees-ptseminary1.php"
+      ],
+      [
+        "Program tuition and estimated costs",
+        "https://www.ptseminary.edu/pt-seminary-studies.php"
+      ],
+      [
+        "Financial aid by degree",
+        "https://www.ptseminary.edu/pt-seminary-financial-aid.php"
+      ],
+      [
+        "Cleveland contact information",
+        "https://www.ptseminary.edu/pt-seminary-contact.php"
+      ],
+      [
+        "Squires Library",
+        "https://www.ptseminary.edu/pt-seminary-squires-library.php"
+      ],
+      [
+        "Course schedules",
+        "https://www.ptseminary.edu/pt-seminary-course-schedules.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare ministry practice and academic research",
+        "The seminary describes its MDiv as preparation for varied ministry settings, while its PhD emphasizes advanced research and teaching. The DMin and ThM serve other goals. Decide what you need from graduate study, and ask which previous degree or ministry experience qualifies you.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Prepare academic and vocational records",
+        "The admissions page describes evaluating academic preparation along with evidence of spiritual maturity and ministry calling. Bring a clear educational history and a description of relevant ministry responsibilities. If transcripts or credentials come from an unusual institution, ask how the admissions committee reviews equivalence.",
+        [
+          0
+        ]
+      ],
+      "cost": [
+        "Use the estimate for your exact program",
+        "Published estimated costs depend on the program's credit requirement and fees, with scholarship amounts excluded. Financial aid has separate information by degree. Ask for a revised estimate that reflects your anticipated study pace, eligible assistance and any travel costs for the hybrid format.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan Cleveland travel in advance",
+        "Use the delivery format and posted course schedules together. Fully online study and hybrid doctoral study do not have identical attendance patterns. Ask the registrar which sessions require physical attendance and whether class times conflict with ministry responsibilities before reserving transportation or lodging.",
+        [
+          1,
+          6
+        ]
+      ],
+      "support": [
+        "Ask about access to study materials",
+        "Squires Library is a seminary resource for theological study. When comparing formats, ask which research databases, print collections and borrowing arrangements are accessible from your home location, and whether an on-campus research visit could help with a particular project or advanced degree.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Connect the credential to your ministry",
+        "The institution's program descriptions include pastoral and academic career paths. Before deciding on a degree, talk with the church, denomination or employer that may recognize it. Clarify any external requirements separately from seminary admission, especially if the intended role involves ordination or chaplaincy.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Confirm the visit with the seminary",
+        "Contact the Cleveland office to arrange a conversation about the degree of interest. Do not assume a routine campus tour or an in-person class is available on any particular day. Bring the published course schedule and ask which sessions a prospective student could observe.",
+        [
+          4,
+          6,
+          1
+        ]
+      ]
+    },
+    "description": "Compare Pentecostal Theological Seminary's Cleveland-based doctoral and online graduate formats, ministry preparation, aid and contact routes."
+  }
+}
