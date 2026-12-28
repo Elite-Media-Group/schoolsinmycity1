@@ -12,9 +12,9 @@
     "source_url": "https://www.k12northstar.org/enroll/school-boundary-maps"
   },
   "arizona/tucson": {
-    "heading": "Can I submit one Tucson Unified magnet application for two siblings?",
-    "text": "Tucson Unified’s open-enrollment and magnet application calls for a separate application for each student. The district directs families to register online for magnet and application schools after they receive an acceptance letter. Keep a separate record for each child, even when both are applying to the same campus.",
-    "source_label": "Tucson Unified open-enrollment and magnet application",
+    "heading": "Can Tucson siblings share a magnet school application?",
+    "text": "No. Tucson Unified’s 2026–27 form requires one application per student. On each form, list the siblings you want placed together, including those already attending a TUSD school. Before submitting, check that each child has an application of their own even if both names appear on the first one.",
+    "source_label": "Tucson Unified open-enrollment and magnet application · Checked Dec 27, 2026",
     "source_url": "https://govboard.tusd1.org/_theme/files/GovBoard/Docs/sectJ/JFB-E1%20English%20SY%2026-27.pdf#page=1"
   },
   "arizona/mesa": {
@@ -24,9 +24,9 @@
     "source_url": "https://www.mpsaz.org/page/enrollment-capacity"
   },
   "california/los-angeles": {
-    "heading": "Why would an LAUSD address lookup lead to another application?",
-    "text": "Los Angeles Unified’s Resident School Identifier shows which school or schools serve an address. Some schools in areas of enrollment choice also require an application. Use the full street address first, then read the enrollment directions for the specific school that appears.",
-    "source_label": "LAUSD Resident School Identifier guidance",
+    "heading": "Does an LAUSD address lookup complete a school application?",
+    "text": "No. The Resident School Identifier tells you which neighborhood school serves your address. Some Los Angeles Zones of Choice require another application. Keep the resident school name handy when you open the Zones of Choice or eChoices instructions, since the form may ask for it even if you want another campus.",
+    "source_label": "LAUSD Resident School Identifier guidance · Checked Dec 27, 2026",
     "source_url": "https://facilities.lausd.org/apps/pages/finder-support"
   },
   "california/san-diego": {
@@ -108,9 +108,9 @@
     "source_url": "https://www.lcps.net/page/online-registration/"
   },
   "oregon/portland": {
-    "heading": "Where can I compare Portland’s elementary focus options and immersion programs?",
-    "text": "Portland Public Schools’ K–5 options page includes a district map identifying focus options, language immersion, charter schools and early-learning sites. Start with the map, then check the lottery information for the program and school year you want before arranging a visit.",
-    "source_label": "Portland Public Schools elementary options",
+    "heading": "When is Portland’s K–5 lottery for immersion and focus options?",
+    "text": "Portland Public Schools lists February 17 through March 19, 2027 for the 2027–28 elementary lottery. Use the 2026–27 map to compare locations, then check the program list for the year your child will enter. A pin on the earlier map alone won’t tell you which options you can request.",
+    "source_label": "Portland Public Schools elementary options · Checked Dec 27, 2026",
     "source_url": "https://www.pps.net/departments/enrollment-transfer/enroll/explore-your-options/k-5-explore-your-options"
   },
   "oregon/eugene": {
@@ -132,9 +132,9 @@
     "source_url": "https://www.ogdensd.org/o/ocsd/page/registration"
   },
   "washington/seattle": {
-    "heading": "How can I see my Seattle school-choice result and waitlist status?",
-    "text": "Seattle Public Schools directs families to its Student Assignment Lookup Tool for assignments, choice results and waitlist information. Use that tool after submitting a choice application. The neighborhood address lookup answers a different question about the school serving your home.",
-    "source_label": "Seattle Public Schools assignment and waitlists",
+    "heading": "How do I check a Seattle school choice result or waitlist?",
+    "text": "Open Seattle Public Schools’ Student Assignment Lookup Tool with your student’s ID and birth date. Missing the ID? Sign in to The Source first. Check the assigned school separately from the requested program. The district says its 2027–28 waitlists expire May 31, 2027, and movement is uncertain.",
+    "source_label": "Seattle Public Schools assignment and waitlists · Checked Dec 27, 2026",
     "source_url": "https://www.seattleschools.org/enroll/find-your-school/school-assignment/"
   },
   "washington/spokane": {
