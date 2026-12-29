@@ -1,0 +1,888 @@
+{
+  "224642": {
+    "name": "El Paso Community College",
+    "route": "/colleges/texas/el-paso-community-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a prospective EPCC culinary student see what training actually involves?",
+    "answer": "Start with the Culinary Arts certificate map, then inspect the teaching kitchens at the Administrative Services Center. Ask about the culinary orientation, how students rotate through production and service roles, and what equipment you will need before the first lab.",
+    "sources": [
+      [
+        "Culinary Arts certificate and program map",
+        "https://www.epcc.edu/Academics/Catalog/program-map?programID=516"
+      ],
+      [
+        "Culinary teaching facilities",
+        "https://www.epcc.edu/Academics/CulinaryArts/Pages/Facilities.aspx"
+      ],
+      [
+        "EPCC admissions and enrollment",
+        "https://www.epcc.edu/Admissions"
+      ],
+      [
+        "Tuition and residency information",
+        "https://www.epcc.edu/Admissions/Tuition"
+      ],
+      [
+        "EPCC financial aid process",
+        "https://www.epcc.edu/Admissions/FinancialAid"
+      ],
+      [
+        "EPCC campus and building directory",
+        "https://www.epcc.edu/Contact/about-the-campuses"
+      ],
+      [
+        "Center for Students with Disabilities",
+        "https://www.epcc.edu/Services/csd"
+      ],
+      [
+        "THIRTEEN09 and Student Culinary Services",
+        "https://www.epcc.edu/Services/SCS"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "From preparation to service",
+        "The certificate in Culinary Arts is a way to start building food-service skills. EPCC describes distinct teaching spaces, including a pastry kitchen, demonstration area and restaurant. Compare the sequence of courses with the skills you want to develop: preparing dishes, producing consistent baked goods or managing service. Bring that preference to the culinary orientation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Begin enrollment before the culinary orientation",
+        "Use EPCC's application pathway for a new, returning or transfer student. The Culinary Arts map also recommends attending its separate orientation roughly four weeks before the semester. Ask which college enrollment steps and culinary orientation arrangements can be completed together, especially if you are transferring previous hospitality coursework.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Food-service training has costs beyond tuition",
+        "EPCC determines credit tuition using residence classification. Start with your category on the tuition page, then include culinary uniforms and equipment in the budget. The orientation addresses those purchases. Check your financial aid status and missing documents rather than assuming a pending application will cover lab expenses before classes begin.",
+        [
+          3,
+          4,
+          0
+        ]
+      ],
+      "daily": [
+        "Know which building you need on Viscount Boulevard",
+        "The district directory identifies Building B of the Administrative Services Center at 9050 Viscount Boulevard as the culinary location. If you take general education at another campus, map that trip separately. Visiting THIRTEEN09 can help you see the restaurant environment, but confirm when it is serving before traveling.",
+        [
+          5,
+          7
+        ]
+      ],
+      "support": [
+        "Discuss accommodations in a practical lab",
+        "Contact the Center for Students with Disabilities about the documented request process. A kitchen requires different tasks than a lecture room, so describe the specific preparation, demonstration or examination activities you expect. Ask the college which adjustments can be arranged for the particular course while maintaining its essential competencies.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Learn from the dining room as well as the kitchen",
+        "The restaurant is used for service-oriented courses, while the student market offers another production and retail setting. Ask an instructor how students advance from following individual recipes to coordinating the timing and workload of a whole service. Those are useful skills to discuss when comparing entry-level kitchen opportunities.",
+        [
+          7,
+          1
+        ]
+      ],
+      "visit": [
+        "Make the campus trip useful before enrollment",
+        "At orientation, request a walkthrough of the pastry and service spaces. Ask how the culinary schedule fits with courses at other EPCC sites, whether a uniform purchase can wait until the syllabus is confirmed, and which courses would be next if you pursue a longer credential after the certificate.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "description": "Compare El Paso Community College culinary credentials, teaching kitchens, enrollment, tuition and the campus locations you need for culinary training."
+  },
+  "224961": {
+    "name": "Galveston College",
+    "route": "/colleges/texas/galveston-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What should a Galveston College nursing applicant do before applying to the program?",
+    "answer": "Apply to the college, then plan the separate competitive nursing application and prerequisite work with an advisor. Use the department-specific tour request to ask about nursing classrooms, entrance testing and the realistic travel demands of clinical placements.",
+    "sources": [
+      [
+        "Associate Degree Nursing application and prerequisites",
+        "https://www.gc.edu/academic-career-programs/nursing/associate-degree-nursing.php"
+      ],
+      [
+        "Galveston College new student steps",
+        "https://www.gc.edu/admissions/new-students/"
+      ],
+      [
+        "Tuition and cost of attendance",
+        "https://gc.edu/admissions/calculating-tuition-fees.php"
+      ],
+      [
+        "Financial Aid Office",
+        "https://www.gc.edu/financial-aid/"
+      ],
+      [
+        "Program-specific campus visits",
+        "https://gc.edu/admissions/schedule-a-tour.php"
+      ],
+      [
+        "Student accessibility services",
+        "https://gc.edu/students/advising-and-counseling-center/students-with-special-needs.php"
+      ],
+      [
+        "Counseling and advising",
+        "https://gc.edu/students/advising-and-counseling-center/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Identify the nursing route before choosing classes",
+        "The associate degree nursing pathway prepares students for registered nursing work, and its current program page distinguishes general college admission from selection for nursing. Compare the degree requirements with any prior science credits. Ask which prerequisite grades and dates will be used when the nursing department evaluates your application.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate the two admissions decisions",
+        "Galveston College's general application is open to students across different backgrounds, but nursing has limited places. The program calls for the HESI A2 examination at an authorized testing site. Ask when to send transcripts and complete testing so the nursing application is complete; college acceptance alone does not reserve a clinical place.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Make an island-based cost estimate",
+        "Use the college's cost-of-attendance page, which distinguishes costs according to residency, credit load and living arrangements. A Galveston student commuting from the mainland should include actual transportation expenses as well as books and tuition. Check FAFSA or applicable state aid deadlines with the financial aid office before committing to a schedule.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Reserve a visit that includes your department",
+        "Choose the relevant specialty in the campus tour request rather than booking a general visit and hoping the nursing area is open. Tour reservations await an admissions confirmation. Ask whether the visit can include the spaces where nursing students study and where they prepare for practical assessments.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan support before the clinical calendar fills",
+        "The accessibility and advising offices give students contacts for discussing academic adjustments and course planning. Explain if you need testing or classroom accommodations and ask how requests are handled for off-campus clinical learning. Arrange a conversation early rather than relying on arrangements from high school.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Understand what clinical preparation requires",
+        "Ask the nursing program how placements are assigned, when students receive schedules and how previous healthcare experience fits the degree plan. The department's admissions page ties available places to clinical capacity. Build a backup course sequence with advising in case you need to apply for a later cohort rather than stop your progress.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring questions from the prerequisite checklist",
+        "Before your confirmed campus tour, print the current nursing prerequisites and entrance exam guidance. Ask what happens if a science course must be repeated, what travel is expected for clinical work and how students balance labs with employment. Request contact details for the program advisor before leaving.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Plan a Galveston College visit around the nursing admissions process, prerequisite sequence, island commuting costs, student support and financial aid."
+  },
+  "225070": {
+    "name": "Grayson College",
+    "route": "/colleges/texas/grayson-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a Denison student compare the viticulture certificate and associate degree at Grayson College?",
+    "answer": "Use the published course sequences to compare specialized growing and production courses with broader associate-degree requirements, then arrange to see the West Extension. Ask advising how the shorter credential fits your longer goals and how the additional laboratory-related tuition affects your costs.",
+    "sources": [
+      [
+        "Viticulture and enology recommended course sequences",
+        "https://www.grayson.edu/pathways/enology-viticulture-distilling/course-sequences-viticulture.html"
+      ],
+      [
+        "T.V. Munson Memorial Vineyard",
+        "https://www.grayson.edu/pathways/enology-viticulture-distilling/vineyard.html"
+      ],
+      [
+        "Enrollment steps",
+        "https://www.grayson.edu/apply/enrollment-steps.html"
+      ],
+      [
+        "Grayson tuition and differential tuition",
+        "https://www.grayson.edu/FinancialAid/tuition-and-costs.html"
+      ],
+      [
+        "Financial aid office",
+        "https://www.grayson.edu/financialaid/index.html"
+      ],
+      [
+        "West Extension campus location",
+        "https://www.grayson.edu/campuses/west-extension.html"
+      ],
+      [
+        "Accessibility Services",
+        "https://www.grayson.edu/gettingstarted/advising/accessibility-services/index.html"
+      ],
+      [
+        "Major advising and success coaching",
+        "https://www.grayson.edu/gettingstarted/advising/meet-your-advisor.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Study grape production at a working educational site",
+        "Grayson's course sequence lists an applied associate degree in viticulture and enology and a certificate, including foundational grapevine biology. The Munson vineyard preserves cultivars developed in the Denison area. Ask which coursework draws on those vines, how often students work outdoors, and which courses combine cultivation with production or evaluation.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the credential before registration",
+        "Grayson's enrollment steps direct applicants to submit records via the admissions process and address Texas Success Initiative testing or an exemption. Bring transcripts and your intended award to advising, and ask which foundational courses need to be finished first. Check section timing so a missed prerequisite does not push vineyard coursework back.",
+        [
+          2,
+          7
+        ]
+      ],
+      "cost": [
+        "Account for the program's differential rate",
+        "Grayson's tuition page explicitly identifies courses subject to differential tuition in viticulture. Include those per-credit additions when comparing the certificate with the associate degree. Check if tools, materials and travel to the West Extension are separate costs, then ask financial aid to price the award you are actually pursuing rather than a generic degree.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Find the West Extension, not just the main entrance",
+        "The viticulture site is a few miles west of the main Denison campus near North Texas Regional Airport. Work out the separate route and parking plan, especially if you combine field courses with classes on the main campus. Contact the department to ask whether a teaching activity can be observed during a visit.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Build support around hands-on classes",
+        "Grayson's Accessibility Services uses an online request and documentation process followed by coordination with the office. Ask how your approved arrangements work in field and laboratory environments as well as classroom instruction. The advising team can help you put a realistic schedule into the student planner.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Think beyond a single growing season",
+        "Review the curriculum for grapevine biology, viticulture and related production classes. During an instructor conversation, ask what students learn about selecting suitable varieties and evaluating growing conditions rather than just how to follow a procedure. Those comparisons can help you decide whether plant cultivation or production is a better fit for your career plans.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Plan one visit with two appointments",
+        "Arrange time with your success coach and ask the department about seeing the West Extension. Bring both course sequences and a budget that includes differential tuition. Find out which field courses depend on seasonal scheduling and whether the shorter sequence is a sensible stepping stone into the longer degree.",
+        [
+          5,
+          7
+        ]
+      ]
+    },
+    "description": "Compare Grayson College viticulture credentials in Denison, West Extension vineyard training, differential tuition, enrollment and advising."
+  },
+  "225371": {
+    "name": "Hill College",
+    "route": "/colleges/texas/hill-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can students interested in Texas history use Hill College as a starting point?",
+    "answer": "Compare the arts and humanities options and discuss a transfer-oriented plan with an advisor. The campus museum's Historical Research Center offers a practical reason to visit Hillsboro: explore which primary documents might support a class research project, arranging access before arrival.",
+    "sources": [
+      [
+        "Hill College arts and humanities pathway",
+        "https://www.hillcollege.edu/Courses%20and%20Programs/Arts%20And%20Humanities/Arts-Humt.html"
+      ],
+      [
+        "Texas Heritage Museum research collections",
+        "https://www.hillcollege.edu/Museum/Divisions.html"
+      ],
+      [
+        "Hill College application steps",
+        "https://www.hillcollege.edu/Admissions_Aid/ApplyNow/Index.html"
+      ],
+      [
+        "Transfer students and academic planning",
+        "https://www.hillcollege.edu/Admissions_Aid/Admissions/Transfer.html"
+      ],
+      [
+        "Tuition and required fees charts",
+        "https://www.hillcollege.edu/Business/Tuition-Fees/Tuition-Fees.html"
+      ],
+      [
+        "About Financial Aid",
+        "https://www.hillcollege.edu/Admissions_Aid/FinancialAid/About-FA.html"
+      ],
+      [
+        "Historical Research Center appointments and directions",
+        "https://www.hillcollege.edu/Museum/THM-Contact.html"
+      ],
+      [
+        "Hill College accommodation services",
+        "https://www.hillcollege.edu/Student/Advising/ADA.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect humanities classes with regional collections",
+        "Hill College's Arts and Humanities pathway includes social sciences and liberal arts alongside other disciplines. In Hillsboro, the museum's research collection supplies potential material for a project grounded in local and state history. Ask instructors how they design assignments using primary sources and whether an introductory class would suit your academic goals.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Apply and map the credits you need",
+        "Hill College uses the statewide application process. For students arriving with college credits, its transfer guidance directs them to an advisor before registration and an academic plan. Bring records from previous institutions and a tentative target university if you intend to move on after your associate studies.",
+        [
+          2,
+          3
+        ]
+      ],
+      "cost": [
+        "Check your own tuition district",
+        "The current tuition charts separate listed Hill County school districts, the Johnson County district, other Texas residents and nonresidents. Living near Hillsboro does not automatically establish the same rate for everyone. Confirm how the college classifies your address, then check the aid application steps and actual upcoming term's chart before budgeting.",
+        [
+          4,
+          5
+        ]
+      ],
+      "daily": [
+        "Leave time for a separate museum appointment",
+        "The Texas Heritage Museum is located on the Hillsboro campus, behind the outlet area. The Historical Research Center lists access by appointment. If your visit involves examining letters or other primary documents, contact that center before traveling instead of treating the research collection as an unrestricted museum gallery.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Set up an academic plan and access needs together",
+        "Hill's accommodation page explains its review and documentation approach. Discuss the particular reading, writing or exam tasks for which you need adjustments. If you are transferring, arrange the academic-plan meeting too, so you can identify manageable course combinations rather than trying to change a full schedule after registration.",
+        [
+          7,
+          3
+        ]
+      ],
+      "career": [
+        "Practice research habits for later humanities study",
+        "A student considering history, education or another humanities field could use the museum collections to practice distinguishing firsthand accounts from later interpretations. Ask an instructor how to take responsible research notes and cite archival material. Explore which related Hill College classes build writing and communication skills needed for university-level work.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask campus-specific questions in Hillsboro",
+        "Bring your possible transfer destinations and the course subjects you want to explore to Hillsboro. Confirm which required sections are offered there, how to reserve museum research time and how your intended university will treat the credits. A clear semester plan is more useful than assuming that every arts course fits your future major.",
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "description": "Explore Hill College in Hillsboro through humanities study, Texas Heritage Museum collections, transfer planning, local tuition districts and student support."
+  },
+  "225502": {
+    "name": "University of Houston-Victoria",
+    "route": "/colleges/texas/university-of-houston-victoria/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What should a student know when comparing the Victoria campus under its new name?",
+    "answer": "The former University of Houston-Victoria joined the Texas A&M University System in September 2025 as Texas A&M University-Victoria. Use the current school's own degree and admissions pages for your plans; the existing directory route preserves the earlier federal institutional record.",
+    "sources": [
+      [
+        "A&M System Victoria institutional transition",
+        "https://tamus.edu/news/2025/08/28/regents-welcome-texas-am-university-victoria-into-the-texas-am-university-system/"
+      ],
+      [
+        "Texas A&M University-Victoria majors and degrees",
+        "https://www.tamuv.edu/majors-degrees/"
+      ],
+      [
+        "First-time in college admissions standards",
+        "https://www.tamuv.edu/admissions/first-time-in-college-students/"
+      ],
+      [
+        "2026–27 schedule of charges",
+        "https://www.tamuv.edu/student-business-services/tuition-and-fees/"
+      ],
+      [
+        "Financial aid and cost tools",
+        "https://www.tamuv.edu/financial-aid/"
+      ],
+      [
+        "A&M-Victoria guided tours and campus maps",
+        "https://www.tamuv.edu/visit/"
+      ],
+      [
+        "Center for Student Success",
+        "https://tamuv.edu/student-success/"
+      ],
+      [
+        "Accessibility and Accommodations",
+        "https://www.tamuv.edu/accessibility/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow current Victoria degree requirements",
+        "Use the new university's degrees directory to find the program by subject and format. For example, computer science is listed as a bachelor's pathway in natural and applied science. Confirm the current curriculum and where required courses are taught, rather than relying on a catalog saved before the system transition.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Compare your record with the current freshman standards",
+        "The first-time-in-college page describes assured admissions criteria using academic record, class rank or testing, as well as additional review pathways. Ask which rules apply to the term you will enter, especially if you took dual credit. Obtain advice about any enrollment conditions before making a housing or employment decision.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Estimate the cost of studying in Victoria",
+        "The 2026–27 schedule separates charges by credit load and residency and notes additional fees that may apply to particular programs. Use the current financial aid page for cost and assistance estimates. Ask whether anything changed for your planned award under the institution's new name before comparing offers from other universities.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Explore the campus using its current map",
+        "A&M-Victoria offers guided campus visits and both an interactive and virtual map. Use the Victoria map to locate your intended academic building and the student service offices you expect to use. If you plan to commute or live on campus, ask which routes and housing arrangements fit your timetable.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Build a support plan early in the degree",
+        "The Center for Student Success in the Commons building provides undergraduate tutoring, writing assistance and early advising. Discuss the math or programming foundations you expect to need. If you require accommodations, use the current Accessibility and Accommodations process and ask how approved arrangements are communicated to your instructors.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Plan academic work around your career interest",
+        "Students drawn to computing can compare the computer science program with other computing-related options in the current degree directory. Ask which projects will help you demonstrate skills and check how the Center for Student Success connects students with career development. Keep samples of work from courses that reflect the abilities your intended roles require.",
+        [
+          1,
+          6
+        ]
+      ],
+      "visit": [
+        "Check the new name against older records",
+        "Bring any older UHV paperwork to your visit and ask the admissions staff how it relates to the current A&M-Victoria record. Confirm the program name, catalog year, transfer-credit evaluation and where classes meet. Use the current A&M-Victoria campus map and official guides rather than assuming another A&M campus is involved.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Find current Texas A&M University-Victoria admissions, degree options, tuition, campus visits and support on the existing University of Houston-Victoria directory route."
+  },
+  "225511": {
+    "name": "University of Houston",
+    "route": "/colleges/texas/university-of-houston/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a prospective University of Houston hospitality student evaluate practical experience?",
+    "answer": "Compare Hilton College's Global Hospitality Leadership degree with your professional goals, then visit the two Cougar Grounds coffeehouses. Ask how course scheduling and supervised hospitality employment fit the university's work-experience requirement rather than assuming all campus jobs count.",
+    "sources": [
+      [
+        "Hilton College undergraduate hospitality programs",
+        "https://www.uh.edu/hilton-college/degrees-and-programs/undergraduate/"
+      ],
+      [
+        "University of Houston undergraduate admissions and tours",
+        "https://www.uh.edu/undergraduate-admissions/"
+      ],
+      [
+        "Cougar One Stop costs and financial aid",
+        "https://www.uh.edu/one-stop/financial/"
+      ],
+      [
+        "University net price calculator",
+        "https://www.uh.edu/one-stop/financial/net-price-calculator/"
+      ],
+      [
+        "Cougar Grounds teaching coffeehouses and locations",
+        "https://www.uh.edu/hilton-college/campus-and-facilities/work-where-you-learn/cougar-grounds-coffeehouse/"
+      ],
+      [
+        "Dart Center accessibility registration",
+        "https://www.uh.edu/accessibility/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Learn business skills through a hospitality lens",
+        "The bachelor's program includes business subjects such as accounting, economics and law alongside hospitality-specific work experience and career tracks. Compare the tracks against jobs that interest you, such as operating a restaurant or a lodging business. Ask how choosing one emphasis changes electives, work placements and the order of courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply to UH while checking the academic plan",
+        "The undergraduate admissions site provides current freshman and transfer routes and notes updated standards for applicants from August 2026. Check your own path and, if transferring, obtain a major-specific evaluation rather than relying on a general credit total. Ask Hilton College how those credits fit its degree requirements.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare credit tuition with the cost of time",
+        "Cougar One Stop provides tuition estimates and a net price calculator. Price the intended major and course load, then consider travel and time for work experience when estimating your budget. Review the aid offer against actual billable charges before assuming that paid hospitality work will finance every semester.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Compare the two real teaching locations",
+        "Cougar Grounds operates a location inside Health 2 and one beside the Eric's Club Center for Student Success. Visit both if their schedules permit. Observe how the surrounding academic settings differ, and map how you would reach each from your prospective classes before discussing the experience with the program.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Ask the Dart Center about both types of learning",
+        "The Dart Center's accessibility registration involves an online portal, documentation and an appointment with a coordinator. Discuss classroom needs and any relevant concerns about the practical teaching environments. Ask how to coordinate approved arrangements when scheduled assignments involve customer-facing work.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Use the experience requirement as a planning tool",
+        "Hilton College describes 1,000 hours of industry experience in its undergraduate program. Cougar Grounds gives students opportunities in customer service and operating a small business. Ask what work is eligible, how hours are recorded and when students typically begin building the experience required for graduation.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Build a visit around the hospitality college",
+        "Book a UH campus tour and ask whether someone can introduce Hilton College's learning spaces. At Cougar Grounds, pay attention to the operations rather than judging the menu alone. Ask whether the degree can work with your current job, how student work assignments are arranged and who evaluates your practical training.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Explore University of Houston hospitality degrees, Cougar Grounds teaching facilities, application requirements, cost planning and campus accessibility."
+  },
+  "226019": {
+    "name": "Kilgore College",
+    "route": "/colleges/texas/kilgore-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Can a prospective Rangerette build a Kilgore College plan before trying out?",
+    "answer": "Yes. Choose a credible academic pathway and discuss your preferred class schedule before selection. Keep your college admission and dance tryout arrangements separate, and budget for the pre-training and travel expenses without assuming you will receive a Rangerette scholarship.",
+    "sources": [
+      [
+        "Kilgore College academic majors",
+        "https://www.kilgore.edu/academics/academic-majors/majors-a-z/"
+      ],
+      [
+        "Freshman application and enrollment",
+        "https://www.kilgore.edu/admissions/new-students/freshman/"
+      ],
+      [
+        "2026–27 tuition rates and calculator",
+        "https://www.kilgore.edu/cost-financial-aid/tuition-and-fees/"
+      ],
+      [
+        "Financial aid application and deadlines",
+        "https://www.kilgore.edu/cost-financial-aid/financial-aid-scholarships/"
+      ],
+      [
+        "Kilgore campus tours and transfer options",
+        "https://www.kilgore.edu/admissions/campus-tours/"
+      ],
+      [
+        "Accommodations and disability services",
+        "https://www.kilgore.edu/academics/support-services/accommodations-disability-services/"
+      ],
+      [
+        "Academic advising and appointments",
+        "https://www.kilgore.edu/advising-at-kc/"
+      ],
+      [
+        "Rangerettes and scholarship information",
+        "https://www.kilgore.edu/cost-financial-aid/financial-aid-scholarships/scholarships/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Pick the academic destination as well as the team",
+        "Kilgore's major list includes an Associate of Arts field of study in Business Administration and other academic and technical programs. If you plan a university transfer after Kilgore, compare the core curriculum with the receiving institution's major requirements. Put your desired subject first when structuring an academic schedule around rehearsals.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Admission is distinct from Rangerette selection",
+        "Begin the standard freshman enrollment process and follow the separate Rangerette scholarship and tryout information. Identify when your placement and college enrollment steps are due so they are not overlooked while preparing for auditions. Ask the program specifically about current tryout packet requirements before you make nonrefundable arrangements.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Separate the class bill from dance expenses",
+        "Kilgore's tuition page estimates costs by residence category, including in-district, out-of-district and nonresident rates. Make room in the budget for pre-training housing and meals, as well as regular study costs. Review general financial aid eligibility and scholarship deadlines even if you expect to audition.",
+        [
+          2,
+          3,
+          7
+        ]
+      ],
+      "daily": [
+        "See the campus on a normal school day",
+        "Kilgore's campus tour page describes the academic and technical programs as well as student resources. Ask whether your visit can include locations for the classes you expect to take. Try the route between proposed lecture rooms and the student facilities rather than judging fit solely by the performance program.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Arrange a workable course schedule and support",
+        "Academic advising offers in-person, phone and virtual appointments for course planning. Discuss which labs or lectures would be difficult to reschedule. If you need accommodations, contact Disability Services about the documented process prior to the start of classes, separately from any questions about performance participation.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Prepare for your plans after Kilgore",
+        "An advisor can help map an associate degree toward possible four-year study or work. Ask the receiving university which Kilgore courses count toward the intended major, especially if you need flexibility to fit performance commitments. Have a plan that remains productive regardless of selection at the tryouts.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask precise questions about two commitments",
+        "On the Kilgore visit, confirm where academic advising takes place and how to get current information from the Rangerettes staff. Ask separately about rehearsal demands, scholarship conditions, course-load expectations and the academic calendar. Compare both schedules before deciding whether to pursue the college and the team together.",
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    "description": "Compare Kilgore College degree and transfer choices while planning for Rangerettes tryouts, tuition, advising and campus support."
+  },
+  "226107": {
+    "name": "Lamar State College-Orange",
+    "route": "/colleges/texas/lamar-state-college-orange/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How should an Orange-area student choose between maritime certificates and short training?",
+    "answer": "Start by distinguishing the college's credit certificate sequence from noncredit marine engine repair or continuing education. Contact the maritime instructor and advising about the appropriate starting point, current availability and specific costs before paying for training.",
+    "sources": [
+      [
+        "Maritime program and certificate sequence",
+        "https://lsco.edu/programs/degrees-certificates/maritime/index.php"
+      ],
+      [
+        "Noncredit maritime training schedule",
+        "https://www.lsco.edu/programs/community-workforce-education/non-credit-maritime-program.php"
+      ],
+      [
+        "LSCO application pathways",
+        "https://www.lsco.edu/admissions/how-to-apply/index.php"
+      ],
+      [
+        "Cost of attendance and residency rates",
+        "https://lsco.edu/admissions/aid/cost/index.php"
+      ],
+      [
+        "How to apply for aid",
+        "https://www.lsco.edu/admissions/aid/how-to-apply/index.php"
+      ],
+      [
+        "Orange campus visit requests",
+        "https://www.lsco.edu/admissions/visit.php"
+      ],
+      [
+        "Accessibility Services",
+        "https://www.lsco.edu/student-life/resources-support/accessibility-services.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Distinguish deck training from other maritime work",
+        "LSCO lists an Ordinary Seaman and Basic Safety Training certificate followed by additional Ordinary Seaman certificates. It also lists noncredit maritime education and Marine Engine Repair. Ask which skills and prerequisites apply to your intended occupation and which qualifications require further steps beyond completing college coursework.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Choose the right application route",
+        "The Orange campus has an open admissions application with different instructions for previous college students, recent high-school graduates, veterans and others. Ask advising whether you need credit enrollment for your planned maritime award or a separate registration through workforce education. Bring records of any relevant courses you have completed.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Compare credit and noncredit costs separately",
+        "The 2026–27 cost information distinguishes Texas and Louisiana tuition eligibility from nonresident pricing, and Louisiana students must meet the stated conditions. Before preparing an aid budget, confirm which specific maritime training is eligible and what fees apply. Do not assume short workforce classes receive identical aid treatment to credit certificates.",
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "daily": [
+        "See training in the Orange facility",
+        "The maritime program describes simulator-based training at LSCO. Use the campus visit request to arrange an academic conversation, and ask if the instructor can show you the training environment and equipment when instruction permits. Confirm the appropriate building and appointment rather than assuming every campus visit includes technical laboratories.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access to simulator and practical tasks",
+        "The college's Accessibility Services outlines its accommodation request procedure. Explain the environment and types of activity involved in your chosen program, and ask what documentation and arrangements are needed. Confirm any training-specific expectations directly with the instructor so that your timetable accounts for both instruction and support needs.",
+        [
+          6,
+          0
+        ]
+      ],
+      "career": [
+        "Check dates against your intended work path",
+        "The noncredit maritime page currently invites inquiries when courses are not listed for upcoming dates. Speak with the instructor about the intended certificate progression or a specific noncredit class, what training documentation you would receive and what additional employer or occupational requirements to check. Avoid committing to a schedule until availability is confirmed.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Come with a specific training goal and cost questions",
+        "At the Front Street campus, request a discussion of your preferred maritime route and its credit status. Ask about the simulator sessions, progression from initial to advanced courses, current fees and any residency documentation relevant to your situation. Get an updated registration timeline before arranging time off work.",
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "description": "Explore Lamar State College Orange maritime certificates and noncredit training, admissions, Texas and Louisiana tuition considerations and campus visits."
+  },
+  "226231": {
+    "name": "LeTourneau University",
+    "route": "/colleges/texas/letourneau-university/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can prospective pilots compare LeTourneau's flight pathway and its total cost?",
+    "answer": "Review the Professional Flight degree and its aviation concentration or minor options, then see the Abbott Aviation Center at East Texas Regional Airport. Request a personalized flight-fee estimate as well as the standard residential tuition budget before deciding.",
+    "sources": [
+      [
+        "Professional Flight bachelor degree and concentrations",
+        "https://letu.edu/academics/aviation/professional-flight-bs.html"
+      ],
+      [
+        "Abbott Aviation Center facilities and airport",
+        "https://www.letu.edu/academics/aviation/abbott-aviation-center.html"
+      ],
+      [
+        "LeTourneau enrollment options",
+        "https://www.letu.edu/admissions/index.html"
+      ],
+      [
+        "Detailed 2026–27 on-campus tuition and aviation fees",
+        "https://www.letu.edu/offices/administration-finance/financial-aid/tuition-fees-trad.html"
+      ],
+      [
+        "LeTourneau financial aid steps",
+        "https://www.letu.edu/offices/administration-finance/financial-aid/index.html"
+      ],
+      [
+        "Personal visits and aviation preview",
+        "https://www.letu.edu/visit/"
+      ],
+      [
+        "Center for Student Achievement",
+        "https://letu.edu/student-life/achievement-center.html"
+      ],
+      [
+        "University accessibility support",
+        "https://www.letu.edu/student-life/disability-services.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Plan the flight degree around your intended aviation role",
+        "Professional Flight is a bachelor's program with an aviation minor or compatible concentration, including pathways oriented toward instruction and other aviation work. Training is based at the Abbott Aviation Center. Ask the department how the flight sequence and supporting academic classes change depending on the role for which you want to prepare.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Discuss admission to the university and flight sequence",
+        "The university provides a common application portal for its undergraduate applicants. Speak with enrollment staff about your selected major and tell them if you already have flight experience or coursework. Request an evaluation of how that background affects the scheduled flight courses and whether any separate program steps apply.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget flight instruction as its own expense",
+        "LeTourneau's 2026–27 detailed on-campus charges list individual flight-course fees and an airport transportation fee for students taking courses there. Add those to your tuition and living budget, checking what the estimate assumes and how extra training is handled. Ask financial aid which expenses can be included in your individual aid plan.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan for two parts of the Longview experience",
+        "The main campus is on South Mobberly Avenue, whereas the Abbott Aviation Center is at the regional airport about ten minutes away by car. Ask about travel arrangements between the two, especially if your classes begin early. A visit to the main campus alone does not reveal the daily airport routine.",
+        [
+          1,
+          5
+        ]
+      ],
+      "support": [
+        "Coordinate student support before demanding lab courses",
+        "The Center for Student Achievement lists tutoring, supplemental instruction and math and writing help. Use those contacts to plan around challenging courses and contact university accessibility support if you need adjustments. Discuss academic or lab access questions individually rather than assuming that all arrangements transfer automatically between learning environments.",
+        [
+          6,
+          7
+        ]
+      ],
+      "career": [
+        "Match training choices to future aviation work",
+        "The Professional Flight degree describes different instructional and aviation concentrations. Ask what skills and experience each builds, how progress is documented and what additional credentialing or experience may be needed for your intended aviation job. The airport-based facility also serves other aviation disciplines, so compare the work students do in those different programs.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Make an aviation-specific visit appointment",
+        "LeTourneau offers personal visits and scheduled preview days, including an engineering and aviation option. Request a conversation with the flight program and an Abbott Aviation Center visit when available. Bring the current detailed cost schedule, and ask about course ordering, transportation and how delays affect the time and money required for training.",
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "description": "Explore LeTourneau University's Professional Flight degree, airport training near Longview, aviation fees, campus visits and student support."
+  }
+}
