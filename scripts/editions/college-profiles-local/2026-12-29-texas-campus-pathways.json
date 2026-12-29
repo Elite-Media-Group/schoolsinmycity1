@@ -1,0 +1,844 @@
+{
+  "222831": {
+    "name": "Angelo State University",
+    "route": "/colleges/texas/angelo-state-university/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a San Angelo student explore science before choosing a major at Angelo State?",
+    "answer": "Start at the Vincent Building planetarium, where Angelo State teaches astronomy, geology and physical science. Pair a visit with a discussion about degree options and the science advising process, particularly if you are deciding among related disciplines.",
+    "sources": [
+      [
+        "Vincent Building planetarium and classroom",
+        "https://www.angelo.edu/departments/physics-geosciences/planetarium/"
+      ],
+      [
+        "Angelo State admissions paths",
+        "https://www.angelo.edu/admissions-and-aid/"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.angelo.edu/admissions-and-aid/paying-for-college/tuition-and-fees/"
+      ],
+      [
+        "Net price calculator",
+        "https://www.angelo.edu/admissions-and-aid/paying-for-college/tuition-and-fees/net-price-calculator.php"
+      ],
+      [
+        "San Angelo campus tours",
+        "https://www.angelo.edu/admissions-and-aid/visit/"
+      ],
+      [
+        "Student Disability Services",
+        "https://www.angelo.edu/current-students/disability-services/"
+      ],
+      [
+        "College-specific academic advising",
+        "https://www.angelo.edu/academics/advising/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Learn where science classes happen",
+        "A planetarium show can introduce the subject, but an undergraduate decision needs more detail. Ask the physics and geosciences department how the dome is used in classes, then use the college-specific advising directory to identify an advisor who can explain the first year of mathematics and science coursework.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Choose the application that fits your record",
+        "A high school senior with dual credit still follows the first-time freshman route, while a student arriving after enrollment at another college should follow the transfer steps. The admissions page separates these paths. Gather your transcripts early and ask how completed science prerequisites will be evaluated.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate two distinct costs",
+        "The 2026–27 tuition and fee table is based on 15 credits in each of two semesters. Compare it with the university's estimator using your actual load and living plans, then use the new-undergraduate net price calculator to see how estimated aid may affect your family budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "See the Vincent Building in context",
+        "The planetarium is a teaching space as well as a public attraction, so build your San Angelo itinerary around the university’s visit schedule rather than assuming a public show coincides with a weekday student tour. Check the show calendar and leave time to explore the academic buildings.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Find the office before classes begin",
+        "Science and engineering students with fewer than 46 earned credits are routed to an advisor specializing in their major. Arrange that conversation before registration if possible. Students who need classroom or housing accommodations can also review the separate Disability Services application paths.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Plan beyond the introductory science course",
+        "A student interested in physics, geology or science communication can ask an advisor which classes form a sensible foundation for later practical work. The planetarium's instructional and public outreach roles are a useful prompt for discussing how students develop both technical knowledge and the ability to explain it.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "What to ask on a Ram campus visit",
+        "Book an individual weekday tour or consider an admissions event. Before leaving home, ask whether your visit can include the building where your intended classes meet and whether a planetarium program is scheduled. Use the experience to judge learning spaces, not just the appearance of the campus.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Angelo State University in San Angelo: planetarium learning, admissions paths, tuition estimates, student support and questions for a campus visit."
+  },
+  "222983": {
+    "name": "Austin College",
+    "route": "/colleges/texas/austin-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How could Austin College's January term help a student test a career direction?",
+    "answer": "It offers three weeks to concentrate on a single course. In Sherman, the Career Study Off-Campus option gives students a way to explore work for academic credit; other JanTerm offerings include faculty-led travel and focused courses on campus.",
+    "sources": [
+      [
+        "JanTerm courses and career study",
+        "https://www.austincollege.edu/academics/janterm"
+      ],
+      [
+        "First-year application requirements",
+        "https://www.austincollege.edu/admission/apply"
+      ],
+      [
+        "Financial aid calculators and textbooks",
+        "https://www.austincollege.edu/admission/financial-aid/"
+      ],
+      [
+        "Individual campus visits in Sherman",
+        "https://admissions.austincollege.edu/portal/campus_visit"
+      ],
+      [
+        "Center for Career and Professional Development",
+        "https://www.austincollege.edu/academics/student-success/career-center"
+      ],
+      [
+        "Center for Student Success and four-year planning",
+        "https://www.austincollege.edu/academics/student-success"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Make a short term part of a larger plan",
+        "A student comparing majors may benefit from reserving one January for practical exploration and another for a course unrelated to their main subject. Austin College describes both on-campus and travel offerings. Ask a faculty mentor which January options fit the prerequisites and graduation plan you are building.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare the Sherman application",
+        "The college lists its own application, ApplyTexas and the Common Application as freshman application routes. It also requires an essay and a high school transcript. Read the current deadline details before choosing a route, and use the Student Hub to monitor materials rather than assuming that a transcript has arrived.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the January experience too",
+        "Austin College includes course books in tuition and has two tools for estimating a family's costs. Compare those estimates with your aid offer, and ask separately about the likely expenses of a travel JanTerm or a placement away from home. Do not assume that different January activities carry identical costs.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Spend a weekday in Sherman",
+        "The individual visit program offers opportunities to tour, talk with admissions, meet faculty or coaches and have lunch. During fall or spring, a classroom visit may also be possible. Choose the academic term when you can see the routine of a student rather than basing your decision only on a holiday tour.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Keep the four-year plan realistic",
+        "The Center for Student Success describes conditions for its four-year completion guarantee, including continued full-time enrollment and completion of three JanTerm or MayTerm courses. Talk through the timetable with a faculty mentor if you expect to change majors, take a semester away or arrive with transfer coursework.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Use career study as a deliberate experiment",
+        "The Career Center in Wright Campus Center helps students consider their strengths and goals as well as job or graduate application skills. Its off-campus career study program links learning to internships. Ask what assignments, supervision and academic credit are expected before selecting an experience.",
+        [
+          4,
+          0
+        ]
+      ],
+      "visit": [
+        "Compare notes with a real student",
+        "On a visit, ask for a faculty meeting in the subject you are considering and find out how students work with the Career Center to select internships. Ask a student how they balance the concentrated January course with regular fall and spring classes, and what they wish they had planned earlier.",
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "description": "Explore Austin College in Sherman through JanTerm, first-year admissions, aid, career exploration, faculty mentoring and a campus visit."
+  },
+  "222992": {
+    "name": "Austin Community College District",
+    "route": "/colleges/texas/austin-community-college-district/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Should an aspiring fashion designer at ACC begin with the college credential or the incubator?",
+    "answer": "Compare the credit-bearing fashion design program with the noncredit Designer-in-Residence opportunity for developing an emerging business. The Highland incubator helps connect designers to manufacturing technology and industry resources, but its selective residency has a different purpose from earning a degree.",
+    "sources": [
+      [
+        "Fashion design credentials and program maps",
+        "https://programs.austincc.edu/school-of-business/fashion-design-and-merchandising/"
+      ],
+      [
+        "ACC Fashion Incubator and Designer-in-Residence program",
+        "https://sites.austincc.edu/fashion-incubator/"
+      ],
+      [
+        "ACC new student enrollment",
+        "https://admissions.austincc.edu/"
+      ],
+      [
+        "Tuition and district residency rates",
+        "https://admissions.austincc.edu/tuition-costs/"
+      ],
+      [
+        "Financial aid application and status",
+        "https://students.austincc.edu/financial-aid/"
+      ],
+      [
+        "Highland fashion incubator tours",
+        "https://sites.austincc.edu/fashion-incubator/contact/"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://students.austincc.edu/student-accessibility-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the credential that matches your skills",
+        "An applicant who wants to learn garment construction can explore the certificate and associate options in ACC's Fashion Design and Merchandising program. An experienced designer with a business concept might instead investigate the incubator. Review the published program maps and clarify which coursework is taken for college credit.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Prepare to register across the district",
+        "ACC admits students through its open-admission enrollment process and accepts applications throughout the year. A degree-seeking student should follow the new-student checklist, including transcript and placement requirements. Before registration, confirm which Highland or other district sections are needed for the chosen program and when they meet.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Determine your district before comparing tuition",
+        "ACC's tuition table separates in-district, out-of-district and nonresident rates. A Central Texas address alone does not determine tuition classification, so confirm your residency. Review the aid checklist and ask the program about fabric, supplies and equipment expenses rather than budgeting solely from the listed credit-hour charge.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Locate the actual design space at Highland",
+        "The incubator's contact page identifies its space in Building 4000 at 6101 Highland Campus Drive. Its short tours can acquaint you with the facility. Verify the locations of your assigned courses separately, since enrolling at a multicampus institution does not mean every class takes place in that building.",
+        [
+          5,
+          1
+        ]
+      ],
+      "support": [
+        "Arrange lab access in advance",
+        "Students requesting disability accommodations start with a services application, documentation and a meeting about their access needs. If the fashion curriculum interests you, discuss any barriers associated with sewing stations, practical demonstrations, equipment or course materials with an accessibility advocate before the start of lab classes.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Build a portfolio for the next stage",
+        "The fashion degree emphasizes industry skills such as patternmaking, draping and manufacturing. The incubator describes separate resources for designers who are ready to develop a brand. Ask which projects from the academic program can demonstrate technical competence and what additional experience would help before applying for a residency.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Make your campus visit a working comparison",
+        "Reserve an incubator tour and speak to a program representative about course sequences, the time required for projects and the tools available to enrolled students. Bring a rough idea of whether you want production skills, commercial merchandising or a business of your own so the answers can guide your choice.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Austin Community College District's fashion design education and incubator, enrollment, district tuition, accessibility and Highland campus visits."
+  },
+  "223232": {
+    "name": "Baylor University",
+    "route": "/colleges/texas/baylor-university/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a Baylor undergraduate explore museum education in Waco?",
+    "answer": "The museum studies department offers a minor that includes options in education, collections and curation. The Mayborn Museum also welcomes Baylor student volunteers. Ask how the courses and volunteer opportunities could fit with your intended major before committing to either.",
+    "sources": [
+      [
+        "Museum Studies undergraduate minor",
+        "https://museumstudies.artsandsciences.baylor.edu/students/undergraduate-program/minor-museum-studies"
+      ],
+      [
+        "Mayborn Museum student volunteering",
+        "https://mayborn.web.baylor.edu/education/volunteer"
+      ],
+      [
+        "2027–28 first-year admissions plans",
+        "https://admissions.web.baylor.edu/admissions/incoming-freshman/application-process"
+      ],
+      [
+        "2026–27 undergraduate tuition",
+        "https://onestop.web.baylor.edu/cost-payment/tuition-other-fees/tuition"
+      ],
+      [
+        "FAFSA and aid-year updates",
+        "https://onestop.web.baylor.edu/resources-forms/fafsa-tips-and-updates"
+      ],
+      [
+        "Customizable Waco campus tours",
+        "https://apply.baylor.edu/portal/visit_experience"
+      ],
+      [
+        "Learning Commons tutoring and study skills",
+        "https://successcenter.web.baylor.edu/student-resources/learning-commons"
+      ],
+      [
+        "Mayborn field trip planning",
+        "https://mayborn.web.baylor.edu/education/field-trips"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look beyond the museum gallery",
+        "An undergraduate interested in history, science communication or education can investigate the museum studies minor alongside their main degree. Its structure draws coursework from more than one area of museum practice. Discuss prerequisites and upper-level requirements with the department instead of selecting classes solely by their interesting titles.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Compare the admission plans for your entry year",
+        "Baylor's 2027–28 freshman application information distinguishes binding Early Decision from nonbinding Early Action and Regular Decision. Read the decision and enrollment deposit terms, including scholarship considerations, before choosing a plan. A prospective museum studies student should also check how to declare the intended major.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Distinguish tuition from the whole aid package",
+        "Baylor lists full-time undergraduate tuition separately from course fees and other expenses. Use the applicable entry year's costs and financial aid instructions; One Stop notes that the CSS Profile requirement changes for undergraduates entering in fall 2027. Confirm your own aid year and compare the resulting net cost.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "See how students interact with Waco residents",
+        "At the Mayborn Museum, galleries and education programs serve school groups and community visitors. A student curious about this work can first visit the museum, observe how exhibits communicate ideas and discuss volunteer roles. A school field trip is separately scheduled and should not be confused with undergraduate coursework.",
+        [
+          1,
+          7
+        ]
+      ],
+      "support": [
+        "Take advantage of support for demanding courses",
+        "The Learning Commons in the Sid Richardson building houses tutoring and study skills services. A student combining a major with museum studies can use course planning to anticipate writing, science or other requirements and ask early which courses have tutoring available during the semester.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Practice communicating with museum audiences",
+        "The Mayborn volunteer program includes opportunities to help visitors explore topics through hands-on activities. Museum studies courses can cover educational interpretation, collections or professional practice. Ask about volunteer scheduling, training and whether any particular educational experience has a separate course-credit or internship arrangement.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Design a tour around your actual academic choices",
+        "The Waco campus visit planner lets prospective students request admissions, financial aid and housing sessions, plus academic appointments when available. Book ahead; request a meeting with the department and leave time to see the museum. Ask what introductory museum coursework fits into the first two years.",
+        [
+          5
+        ]
+      ]
+    },
+    "description": "Explore Baylor University in Waco with museum studies, undergraduate application options, tuition and aid, student support and personalized campus visits."
+  },
+  "223427": {
+    "name": "Blinn College District",
+    "route": "/colleges/texas/blinn-college-district/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How should a student distinguish Blinn's Brenham campus from the TEAM route in Bryan?",
+    "answer": "The college district's Brenham location offers residence life, while Blinn's Texas A&M TEAM co-enrollment classes take place at Bryan. TEAM selection comes through Texas A&M freshman admissions, so ordinary district admission and eligibility for TEAM are not the same.",
+    "sources": [
+      [
+        "Texas A&M–Blinn TEAM co-enrollment",
+        "https://www.blinn.edu/TEAM/index.html"
+      ],
+      [
+        "Blinn admissions and registration paths",
+        "https://www.blinn.edu/admissions/index.html"
+      ],
+      [
+        "Blinn financial aid and scholarships",
+        "https://www.blinn.edu/financial-aid/index.html"
+      ],
+      [
+        "Brenham residence life and rates",
+        "https://www.blinn.edu/housing/index.html"
+      ],
+      [
+        "Campus-specific tours and addresses",
+        "https://www.blinn.edu/future-students/campus-tours.html"
+      ],
+      [
+        "Blinn disability services by campus",
+        "https://www.blinn.edu/Disability/index.html"
+      ],
+      [
+        "Career services and location contacts",
+        "https://www.blinn.edu/career-services/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Select the location before planning courses",
+        "Brenham and Bryan serve different student routines. A student who wants a residential community college experience can investigate the Brenham facilities. Someone pursuing the Texas A&M co-enrollment arrangement needs to understand the Bryan class location and the TEAM transition requirements before making an academic plan.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Know which admissions process applies",
+        "The district's regular open-admissions process starts with the free ApplyTexas application for new students. TEAM students are selected by Texas A&M as part of freshman admissions. If you are aiming at College Station, ask whether your application is being considered for ordinary transfer or coordinated co-enrollment.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Include the housing arrangement in your budget",
+        "Blinn's Brenham campus is the district location with on-campus housing, and its rates vary with the residence category. Review aid and payment instructions before committing to a room. A TEAM student should instead confirm how housing, transportation, tuition and aid work across both institutions.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Visit the campus where you intend to live and study",
+        "Brenham tours use the visitor directions to 651 Blinn Boulevard, while Bryan has a separate tour address on East Villa Maria Road. Choose the correct campus reservation. For a prospective Brenham resident, explore the dormitory options and ask how far the classes on your planned schedule are from each facility.",
+        [
+          4,
+          3
+        ]
+      ],
+      "support": [
+        "Locate the right student-services office",
+        "The directory distinguishes the Bryan disability services location from the Brenham office in the administration building. Financial aid also has campus-specific contacts. Ask about enrollment support or accommodations at the actual teaching location, particularly if your schedule includes classes or services at more than one campus.",
+        [
+          5,
+          2
+        ]
+      ],
+      "career": [
+        "Prepare for the next transition",
+        "Career Services lists help for students exploring majors, jobs and application materials, with a Brenham contact in the Student Center. Combine that career preparation with an advising conversation about your next academic step; TEAM has its own transition conditions rather than an automatic promise of admission to Texas A&M.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Ask different questions on each tour",
+        "When visiting Brenham, ask which sections of your intended program meet there and how residence life works. If comparing Bryan for a TEAM opportunity, request details about the academic schedule shared with Texas A&M. Make separate travel and cost estimates for the two paths before deciding.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Compare the Brenham campus of Blinn College District with Bryan TEAM co-enrollment, admissions, housing, financial aid and campus-specific support."
+  },
+  "224004": {
+    "name": "Concordia University Texas",
+    "route": "/colleges/texas/concordia-university-texas/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Can an environmental studies student use Concordia Texas's preserve as a classroom?",
+    "answer": "Yes. The Environmental Studies BA describes research and field learning at the university’s preserve. Access is controlled for conservation and research purposes, so ask how approved fieldwork is arranged rather than planning to explore the land independently.",
+    "sources": [
+      [
+        "Environmental Studies BA at Concordia Texas",
+        "https://www.concordia.edu/academics/school-of-natural-and-applied-sciences/environmental-studies-ba.html"
+      ],
+      [
+        "Campus nature and wildlife preserve",
+        "https://www.concordia.edu/about/campus-directions-maps/nature-preserve/"
+      ],
+      [
+        "Concordia admissions pathways",
+        "https://www.concordia.edu/admissions/"
+      ],
+      [
+        "Tuition, housing costs and scholarships",
+        "https://www.concordia.edu/financial-aid/"
+      ],
+      [
+        "Office of Accessibility Services",
+        "https://www.concordia.edu/resources/academic-support-center/services-for-students-with-disabilities/"
+      ],
+      [
+        "Concordia campus visit options",
+        "https://www.concordia.edu/admissions/visit/"
+      ],
+      [
+        "Preserve access rules and forms",
+        "https://www.concordia.edu/about/campus-directions-maps/nature-preserve/nature-preserve-access.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Study the policy behind protected land",
+        "Concordia's Environmental Studies BA combines natural science with social science, ethics and policy. Its northwest Austin location offers a direct setting for examining conservation challenges. A prospective student should ask how field observations relate to coursework about urban development, public decision-making and environmental advocacy.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Decide which mode of study suits you",
+        "Concordia separates first-time, transfer and online undergraduate admissions. If you are coming from another Texas college, request a transfer-credit evaluation and discuss how the BA's field-learning components fit the intended schedule. Rolling admissions does not mean you can postpone arranging aid or selecting courses indefinitely.",
+        [
+          2
+        ]
+      ],
+      "cost": [
+        "Build a year-by-year cost comparison",
+        "The financial aid page separates traditional undergraduate tuition from residence hall charges, listing figures for both 2026–27 and 2027–28. Use the table matching your start date, compare housing choices and ask a counselor how scholarships or textbook arrangements affect the actual amount you would pay.",
+        [
+          3
+        ]
+      ],
+      "daily": [
+        "Respect the preserve boundary",
+        "The university's protected portion of the Balcones Canyonlands Preserve is not a walk-in recreation trail. Research and management access require approval and advance submission of the specified forms. A conventional campus tour and a field experience are different activities; verify what access a student can expect.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Arrange accommodations for varied learning environments",
+        "A student may need to plan for classroom work as well as outdoor study. Concordia’s Office of Accessibility Services reviews requests and meets with students to discuss barriers and accommodations. Contact the office before the term to discuss the individual needs that may arise in a field-based course.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Use Austin as a context for career exploration",
+        "The BA highlights community projects and internship possibilities with organizations in the Austin area. Ask the program about how students identify and apply for placements and what work they produce. Someone interested in conservation policy might compare this preparation with a more laboratory-oriented science degree elsewhere.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask about field experiences on the campus tour",
+        "Arrange an admissions visit through the university's visit page and ask specifically for information about Environmental Studies faculty and course-based research. Request an explanation of the preserve access process so you understand what is permitted for the general visitor and what requires approved academic participation.",
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "description": "Explore Concordia University Texas in northwest Austin: environmental studies, controlled preserve access, admission, tuition and campus visit planning."
+  },
+  "224110": {
+    "name": "North Central Texas College",
+    "route": "/colleges/texas/north-central-texas-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Which North Central Texas College path fits someone interested in the horse industry?",
+    "answer": "At Gainesville, Equine Science combines practical work with instruction in the physiology, behavior and business of the industry. Compare the occupational skills award and certificate routes with the associate degree, particularly if you want to continue toward a bachelor's degree.",
+    "sources": [
+      [
+        "Gainesville Equine Science curriculum and credentials",
+        "https://www.nctc.edu/programs/cte/agriculture/equine-science/"
+      ],
+      [
+        "NCTC admission steps by program",
+        "https://www.nctc.edu/admissions/"
+      ],
+      [
+        "NCTC cost of attendance and fees",
+        "https://www.nctc.edu/lions/payment/costs/"
+      ],
+      [
+        "Financial aid and scholarship resources",
+        "https://www.nctc.edu/paying-for-college/financial-aid/"
+      ],
+      [
+        "Mane Stop and Gainesville campus tour",
+        "https://www.nctc.edu/admissions/mane-stop/"
+      ],
+      [
+        "Office for Students with Disabilities",
+        "https://www.nctc.edu/lions/osd/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the level of equine training deliberately",
+        "The department describes a short occupational skills award focused on equine facility management, a certificate with reproduction and business coursework, and an associate degree with broader scientific preparation. Review the individual maps to determine whether your goal is a focused skill, an immediate credential or continued academic study.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply with the correct credential in mind",
+        "NCTC lists separate enrollment instructions for degree and certificate students, including different placement-test steps. Select your intended equine pathway before following the checklist. If you already hold credits or expect to continue into agriculture-related studies, ask how they can be applied to the degree plan.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Add the practical-course costs to the estimate",
+        "NCTC’s cost page separates tuition, residency charges, fees and books or supplies from living expenses. Ask the equine program whether any clothing, equipment or travel costs arise in your specific course sequence. Review scholarship and financial aid eligibility based on the credential, not simply your interest in horses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan your days around Gainesville classes",
+        "The equine certificate is offered face to face; the associate degree also relies primarily on in-person instruction, though some core classes can be completed elsewhere or online. Contact the Gainesville campus to clarify class locations and the timing of practical sessions before planning a commute.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Talk about access to practical instruction",
+        "The Office for Students with Disabilities assists with accommodations, academic support and referrals. For a program involving equine training activities, discuss your individual access needs with the office and relevant faculty early, including how classroom and practical components of the program are arranged.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Trace the route from skills to future study",
+        "NCTC outlines certificate coursework that can count toward the equine associate degree and describes transfer pathways to bachelor's programs. Verify the requirements with the destination institution before relying on transfer credit. For farm or ranch management, ask about the business courses and hands-on work that demonstrate useful skills.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring specific questions to the Gainesville tour",
+        "The Mane Stop lists Gainesville tour guides and recruiters. Ask whether your visit can include equine program staff and the relevant training facilities, which may require advance arrangements. Bring questions about course rotations, practical expectations, the credential sequence and the campus services you may need while studying.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Compare the North Central Texas College Gainesville equine science options, application steps, costs, campus support and practical visit questions."
+  },
+  "224147": {
+    "name": "Texas A & M University-Corpus Christi",
+    "route": "/colleges/texas/texas-a-and-m-university-corpus-christi/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What should a prospective coastal science student know about the Corpus Christi field station?",
+    "answer": "The Laguna Madre Field Station supports coastal environmental training and research. It sits on an island separate from the main Ocean Drive campus and is accessible by boat. Ask the Center for Coastal Studies about authorized course and research opportunities, not a self-guided visit.",
+    "sources": [
+      [
+        "Center for Coastal Studies Laguna Madre Field Station",
+        "https://www.tamucc.edu/science/research/ccs/lmfs.php"
+      ],
+      [
+        "Corpus Christi admissions and orientation",
+        "https://www.tamucc.edu/admissions/"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://www.tamucc.edu/cost-and-aid/cost-of-attendance.php"
+      ],
+      [
+        "Student Financial Assistance",
+        "https://www.tamucc.edu/cost-and-aid/financial-aid/"
+      ],
+      [
+        "Academic and housing accommodations",
+        "https://www.tamucc.edu/disability-services/"
+      ],
+      [
+        "Islander campus visits and events",
+        "https://www.tamucc.edu/admissions/tour/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect the Gulf Coast setting to academic work",
+        "The Center for Coastal Studies describes field training and research concerning bays, estuaries and Gulf Coast ecosystems. A student interested in coastal ecology should ask faculty which courses make use of local research settings, how students develop field skills, and whether involvement requires an approved project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Identify your entry route before planning fieldwork",
+        "TAMU-CC's admissions page distinguishes first-year, transfer and graduate applicants, including separate orientation information. Students who have taken courses at another institution should discuss their science and mathematics preparation with the appropriate advisor. Do not assume that general university admission establishes eligibility for a particular research opportunity.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for a year on the island",
+        "The published 2026–27 undergraduate attendance estimate includes housing, food, transportation and books, as well as different tuition figures for residents and nonresidents. Use the estimate that fits your enrollment and living plan, then work with financial assistance to understand what your actual award covers.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Keep the mainland and field logistics separate",
+        "Plan ordinary classes around the Ocean Drive campus, while the field station's island location requires boat transportation and a separate permission process. For a course that may use the facility, ask the instructor about transport, supervision, equipment and attendance arrangements. Do not treat the station as a public excursion destination.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Address academic and housing access separately",
+        "Disability Services provides distinct routes for academic and housing accommodations. Discuss your needs with the office before confirming a residence or class schedule. If you expect coastal practical work, ask how the relevant instructor and support staff plan accessible participation in the particular activity.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask how research experience develops over time",
+        "The station has supported both undergraduate and graduate learning, as well as research. Use that example to ask about the stages of preparation for assisting with a project: background courses, safety instruction, faculty supervision and research skills. Clarify which opportunities are currently available rather than assuming placement.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use the campus visit to test your fit",
+        "Register for a guided campus tour, Island Day or another relevant admissions event. Request an academic conversation about coastal studies and ask which facilities prospective students can see. A visit should help you assess the day-to-day campus experience as well as understand the arrangements for research away from Ocean Drive.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Evaluate Texas A&M University–Corpus Christi's coastal research opportunities, admissions, total attendance costs, student support and Islander campus visits."
+  },
+  "224323": {
+    "name": "University of Dallas",
+    "route": "/colleges/texas/university-of-dallas/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a University of Dallas student plan the Rome experience around study in Irving?",
+    "answer": "The Rome program usually fits into sophomore year and integrates courses with the Core curriculum. A fall or spring Rome semester also counts toward the university's residential requirement, unlike summer Rome, so map both your coursework and housing choices before committing.",
+    "sources": [
+      [
+        "University of Dallas Rome Experience and Core",
+        "https://udallas.edu/academics/the-rome-experience/"
+      ],
+      [
+        "University of Dallas admissions and aid",
+        "https://udallas.edu/admissions-aid/"
+      ],
+      [
+        "2027–28 undergraduate cost estimates",
+        "https://udallas.edu/admissions-aid/financial-aid/freshman-costs.php"
+      ],
+      [
+        "Residence life and residency requirement",
+        "https://udallas.edu/life-at-ud/housing-dining/residence-life/"
+      ],
+      [
+        "Disability and visitor accommodations",
+        "https://udallas.edu/offices-services/human-resources/adaaa/"
+      ],
+      [
+        "Office of Personal Career Development",
+        "https://udallas.edu/life-at-ud/student-support-resources/personal-career-development/"
+      ],
+      [
+        "Irving personal visits and open houses",
+        "https://udallas.edu/admissions-aid/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "See the Core as a sequence, not a checklist",
+        "The Rome program incorporates history, architecture, literature, philosophy and theology into study at the university's Italian campus. Ask an academic advisor how the sequence works with your intended major and its prerequisite courses, particularly if you have previous credits or hope to complete a demanding program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Begin with the right application and academic plan",
+        "The university's admissions page separates undergraduate and graduate routes and provides entry-term choices. Prospective undergraduates should discuss any college credits or advanced coursework and ask how those affect the Core. If Rome is important to your decision, clarify the program's separate application and preparation requirements.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare household budgets for Irving",
+        "The 2027–28 cost table distinguishes on-campus, off-campus and at-home expenses, including transportation and housing. Compare these scenarios only after confirming residency eligibility. Use the net price calculator and request separate current Rome cost information, since an aid estimate for Irving is not a complete study-abroad budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check where you will live each semester",
+        "The residence life policy describes a six-semester requirement for the first-year class beginning in 2024–25, with specified exemptions subject to documentation. The fall or spring abroad semester counts, while summer does not. Students who want to commute or change their Rome timing should confirm the policy in advance.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Plan for the access needs of a visit",
+        "The university provides a contact route for prospective students seeking accessibility assistance. If you need an accommodation during a campus event, the university asks visitors to make arrangements at least 72 hours ahead. Separately discuss your classroom and housing needs before enrolling or planning international study.",
+        [
+          4,
+          6
+        ]
+      ],
+      "career": [
+        "Turn liberal arts interests into professional preparation",
+        "The Office of Personal Career Development offers advising, internship registration for course credit and resources for exploration, graduate school or employment. Ask which experiences would complement your major and how to plan them around the Rome semester. The office lists its location in Cardinal Farrell Hall.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Request a visit that reflects your intended course load",
+        "The Irving personal visit includes a student-led campus tour and an admissions information session, with other activities available on request. Ask whether you can discuss the Core and the Rome semester with an appropriate program contact, and use the tour to compare campus housing and study spaces.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Explore University of Dallas in Irving: the Rome program, liberal arts Core, admissions, housing requirements, aid and career planning."
+  }
+}
