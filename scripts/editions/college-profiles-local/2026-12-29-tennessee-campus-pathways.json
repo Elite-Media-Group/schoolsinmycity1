@@ -1,0 +1,1014 @@
+{
+  "221351": {
+    "name": "Rhodes College",
+    "route": "/colleges/tennessee/rhodes-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a Rhodes biology applicant turn the Memphis location into an academic advantage?",
+    "answer": "Talk with biology faculty about projects off campus, not just classes in the catalog. The department describes partnerships with Memphis research institutions, and academic credit through those projects requires both a campus sponsor and a research mentor at the partner site.",
+    "sources": [
+      [
+        "Biology research partnerships and academic credit",
+        "https://www.rhodes.edu/academics/majors-minors/biology/research-campus"
+      ],
+      [
+        "Rhodes application information",
+        "https://www.rhodes.edu/admission-aid/apply-rhodes"
+      ],
+      [
+        "Cost, affordability and aid",
+        "https://www.rhodes.edu/admission-aid/cost-affordability"
+      ],
+      [
+        "Campus visit options",
+        "https://www.rhodes.edu/admission-aid/visit-campus"
+      ],
+      [
+        "Career and professional development",
+        "https://www.rhodes.edu/campus-life/services-support/career-professional-development"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Research beyond the classroom",
+        "An undergraduate who likes biology but is undecided between laboratory science and animal research has several local directions to investigate. Rhodes identifies opportunities connected to St. Jude, the Memphis Zoo and the University of Tennessee Health Science Center. Ask when students normally begin applying and which coursework makes them competitive for particular projects.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare an application around your interests",
+        "Rhodes uses the Common Application for undergraduates and maintains separate information for transfer students. Build a record of the science courses you have completed, then discuss any Advanced Placement or other prior credit with admissions. If you hope to pursue research, use your conversations with faculty to understand the sequence of foundational classes.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Calculate the residential budget",
+        "Use the cost and affordability page to find current tuition, aid and the net price calculator. The visit page also describes a campus visit grant for qualifying high school seniors who make an official visit. Confirm whether that award will apply to your entering class; compare gift assistance separately from work or loans.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan trips within Memphis",
+        "The North Parkway campus sits in Midtown, but an off-site research experience may take you to an entirely different part of the city. Before accepting an assignment, ask your mentor about its hours, how students get there and whether travel fits between classes. Use the visit page's neighborhood information to understand life beyond campus.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Build a network before senior year",
+        "The Center for Career and Professional Development offers counseling, alumni mentoring, a career planning course and internship resources. A first-year student interested in graduate science training could use those services to compare research interests, find an older student's perspective and start keeping a record of laboratory and communication skills.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Connect research to the next step",
+        "Find out how a particular research project contributes to a transcript, a presentation or a later recommendation rather than assuming every experience carries course credit. Bring specific research interests to a career appointment and ask how former students used their academic experiences in professional school, graduate research or employment.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Visit with a biology question ready",
+        "Schedule a guided campus visit or an admissions event and request a conversation with the biology department. Also consider spending part of the visit exploring Midtown. Ask whether research participants usually work on a project during term or summer and who helps them identify and contact potential supervisors.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Rhodes College in Memphis: plan biology research, residential life, admission, career mentoring, financial aid and visits."
+  },
+  "221397": {
+    "name": "Roane State Community College",
+    "route": "/colleges/tennessee/roane-state-community-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What distinguishes Roane State’s Vision Care Technology pathway from a general science associate degree?",
+    "answer": "It prepares students for opticianry, with professional courses at the Roane County main campus and supervised experience operating an optical clinic. Before enrolling, review the health-program application and the current sequence of required courses.",
+    "sources": [
+      [
+        "Vision Care Technology and optical clinic",
+        "https://www.roanestate.edu/?5951-Vision-Care-Technology"
+      ],
+      [
+        "Enrollment and transcript questions",
+        "https://www.roanestate.edu/?8200-Frequently-Asked-Questions"
+      ],
+      [
+        "Fall 2026 through summer 2027 tuition and fees",
+        "https://www.roanestate.edu/?9185-Tuition-and-Fee-Listing"
+      ],
+      [
+        "Harriman tour reservations",
+        "https://www.roanestate.edu/?10411-Roane-County-Campus-Tours"
+      ],
+      [
+        "Academic advising and success coach contacts",
+        "https://www.roanestate.edu/?13800-Advisor-Schedules"
+      ],
+      [
+        "2026–27 Vision Care Technology handbook",
+        "https://www.roanestate.edu/webfolders/APPLETONTM/2026-2027%20VECT%20Handbook_v2.pdf"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Learn what opticians actually do",
+        "The Vision Care Technology program trains students to work with eyewear and optical equipment. Its campus shop provides supervised practical experience. Compare opticianry with other eye-care professions and decide whether fitting and dispensing eyewear, optical laboratory work or managing an optical business is the direction you want to pursue.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Plan the separate application",
+        "Review the college application checklist and the health sciences admission steps before arranging your first semester. The program-specific handbook and application materials explain the sequence and progression rules; consult the health sciences admissions adviser if you have previously taken general education or optical courses at another school.",
+        [
+          0,
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "Budget tools and health-course charges",
+        "The published tuition table covers the 2026–27 academic year. Vision Care also lists an optical toolkit and a specialized allied health course fee among additional expenses. Ask for a term-by-term estimate that includes supplies, the applicable tuition rate and any clinical requirements before finalizing your financial plan.",
+        [
+          0,
+          2
+        ]
+      ],
+      "daily": [
+        "Learn at the Harriman location",
+        "Roane State offers classes in multiple communities, but the professional opticianry instruction is based on the Harriman campus. A campus tour starts at the Dunbar Building's One Stop. Walk the route from the arrival point to the teaching facility and ask how clinical fieldwork is scheduled.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Ask for a sequence review early",
+        "Contact your success coach through RaiderNet or the Advising Resource Center if you have not been connected with an adviser. Bring the current handbook and your transcript so you can find out which required courses are already satisfied, and what happens when a required professional class cannot be taken on schedule.",
+        [
+          4,
+          5
+        ]
+      ],
+      "career": [
+        "Plan for credentialing and optical employment",
+        "The program describes eligibility to apply for Tennessee licensing examinations after successful completion. Ask the faculty to explain how clinic practice and the course sequence prepare students to demonstrate workplace competence, then compare retail optical, medical office and laboratory settings without relying on a guaranteed job or salary.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make the tour about the clinic",
+        "Reserve a Roane County tour and ask the program director whether you can also meet instructors and see the training shop. A useful question is how students progress from demonstrations to supervised work with customers and how they get feedback on their technique before clinical rotations.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Roane State Community College in Harriman: investigate opticianry, clinical fieldwork, health program admission, program costs and campus tours."
+  },
+  "221519": {
+    "name": "The University of the South",
+    "route": "/colleges/tennessee/the-university-of-the-south/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can a prospective environmental studies student compare Sewanee’s different field-based majors?",
+    "answer": "Start with the university's environmental studies visit program, which introduces six majors and provides opportunities to learn about research facilities. The Domain's forest, trails and research sites make it a useful setting for comparing a science track with policy or humanities-focused study.",
+    "sources": [
+      [
+        "Environmental Studies at Sewanee",
+        "https://new.sewanee.edu/admission-aid/visit/on-campus-events/environmental-studies-at-sewanee/"
+      ],
+      [
+        "Application process and timeline",
+        "https://new.sewanee.edu/admission-aid/application-process/"
+      ],
+      [
+        "Cost and financial aid",
+        "https://new.sewanee.edu/admission-aid/cost-financial-aid/"
+      ],
+      [
+        "Domain recreation policies and student outing program",
+        "https://new.sewanee.edu/offices/university-offices/environmental-stewardship-sustainability/the-domain/recreation/"
+      ],
+      [
+        "Office of Undergraduate Research and Scholarship",
+        "https://new.sewanee.edu/academics/undergraduate-research/office-of-undergraduate-research-and-scholarship/"
+      ],
+      [
+        "Career Readiness resources",
+        "https://new.sewanee.edu/crss/"
+      ],
+      [
+        "Visit planning",
+        "https://new.sewanee.edu/admission-aid/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the kind of environmental work",
+        "The environmental studies program introduces paths in ecology and biodiversity, forestry, geology, natural resources, sustainability and environmental arts and humanities. Each emphasizes a different kind of question. Ask whether the courses you might take involve lab analysis, mapping, writing or field observation, and compare them with your desired career.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Set an application and aid timetable",
+        "Sewanee takes a free Common Application, with separate instructions for first-year, international, transfer and other applicants. Review the admission round that fits your decision and coordinate need-based aid documentation with it. The applicant status page is where you can track outstanding materials rather than assuming everything was received.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Check your actual aid requirements",
+        "The cost and financial aid page gives access to published charges, scholarships and need-based assistance. Check your applicant status page before assuming the CSS Profile is required: the university currently describes changes to its requirements during a College Board disruption. Request a personalized estimate and confirm what remains to be submitted.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Get oriented to the Domain",
+        "Studying on a rural campus involves more than knowing the academic buildings. Use the official recreation maps to understand how trails, field areas and access restrictions relate to campus life. Current students can explore guided outings, training and gear rental through the outing program rather than immediately buying equipment.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Learn how undergraduates find mentors",
+        "The Office of Undergraduate Research and Scholarship organizes research fellowships, workshops and forums for presenting student work. If you want to pursue environmental field research, ask when students begin approaching faculty, whether work can earn credit during the academic year and how undergraduate researchers share their findings.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Turn fieldwork into a career experiment",
+        "Sewanee's research office describes potential funding for unpaid summer research, and Career Readiness helps students explore internships and professional or graduate school options. Consider testing an environmental management role through a summer project before committing to a specific postgraduate path. Ask what support is available for applications and budgeting.",
+        [
+          4,
+          5
+        ]
+      ],
+      "visit": [
+        "Compare programs at a purposeful visit",
+        "The university's March 19, 2027 environmental studies event advertises sample classes, a faculty tour, current student conversations and optional activities. Check current availability and remember Sewanee uses Central time. Prepare questions about methods classes and field commitments, then compare the same topics when visiting another college.",
+        [
+          0,
+          6
+        ]
+      ]
+    },
+    "description": "The University of the South: explore environmental study, field research, the Sewanee Domain, application aid and career preparation."
+  },
+  "221643": {
+    "name": "Pellissippi State Community College",
+    "route": "/colleges/tennessee/pellissippi-state-community-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Is Pellissippi State’s Audio Production Engineering pathway the same experience on both Knoxville campuses?",
+    "answer": "The college lists the concentration at Hardin Valley and Magnolia Avenue. Find out which campus has the sections and equipment you would use, and ask about the degree and certificate options before building a schedule.",
+    "sources": [
+      [
+        "Audio Production Engineering concentration and curriculum",
+        "https://www.pstcc.edu/academics/areas-of-study/media-technology/ape/"
+      ],
+      [
+        "Admissions and enrollment checklist",
+        "https://www.pstcc.edu/admissions/"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://www.pstcc.edu/financialaid/coa/"
+      ],
+      [
+        "Campuses and maps",
+        "https://www.pstcc.edu/campus/"
+      ],
+      [
+        "Success coaching and orientation",
+        "https://www.pstcc.edu/services/success-center/"
+      ],
+      [
+        "Career development and internships",
+        "https://www.pstcc.edu/career-development/"
+      ],
+      [
+        "Campus-specific admissions meeting and tours",
+        "https://web2.pstcc.edu/sa/forms/admissions/meet_with_us.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide what kind of audio work interests you",
+        "The Media Technologies audio concentration covers production for recordings, broadcast, live events and other formats. A student who wants to mix music might prefer different projects from someone interested in location sound or editing film dialogue. Compare the associate degree plan and sound production certificate rather than selecting by title alone.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use your enrollment checklist to map prerequisites",
+        "Begin with the admissions application and follow the checklist specific to your educational history. Bring the Media Technologies course plan to advising so you can identify which first-term courses open up later studio work. Transfer students should ask how previously earned credits fit the concentration rather than assuming every credit applies.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Price a course plan, not a brochure",
+        "Pellissippi's 2026–27 cost of attendance includes tuition, fees and estimates for equipment, housing and transportation; it is not your actual bill. For audio production, ask the department which supplies are provided, which equipment you should purchase and whether your course load changes your financial aid eligibility.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Account for the Knoxville geography",
+        "Hardin Valley is the larger campus and includes the Bagwell Center for Media and Art. Magnolia Avenue is a separate Knoxville location with audio production among its offerings. If a section is available only at the other site, plan the travel gap before enrolling, especially if you rely on transportation from someone else.",
+        [
+          3,
+          0
+        ]
+      ],
+      "support": [
+        "Find support when the studio schedule gets busy",
+        "The Student Success Center includes success coaching, first-generation support and orientation. The audio concentration also links an Audio Production Engineering Club. Use coaching to think through workload and attend club activities to learn from peers about the local production scene and possible roles.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Build a portfolio around a role",
+        "Career Development helps learners prepare for employment and find internship opportunities, and the audio program describes work in live sound, studio recording, broadcast and post-production. Ask an adviser which training experiences might yield a portfolio piece or reference appropriate to the specific kind of production work you want.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Tour the campus you expect to attend",
+        "The college's appointment page lets visitors select a campus. Book the location where you expect to take audio courses, and ask for a chance to speak with faculty or see relevant equipment. Ask which courses might be at the other location, so the tour reflects the schedule you will actually have.",
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "description": "Pellissippi State: compare Knoxville audio production campuses, credential options, cost, student support and internship preparation."
+  },
+  "221670": {
+    "name": "Southern College of Optometry",
+    "route": "/colleges/tennessee/southern-college-of-optometry/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What should a future optometrist ask about Southern College of Optometry’s clinical education before applying?",
+    "answer": "SCO combines supervised patient care in Memphis with fourth-year clinical terms at The Eye Center, a private practice and an institutional site. Ask admissions how the training develops across the four professional years and how externship placements are assigned.",
+    "sources": [
+      [
+        "Southern College of Optometry clinical campus",
+        "https://www.sco.edu/our-campus"
+      ],
+      [
+        "Optometry admissions prerequisites and application",
+        "https://www.sco.edu/admissions"
+      ],
+      [
+        "2026–27 tuition and fee schedule",
+        "https://www.sco.edu/tuition-and-fees"
+      ],
+      [
+        "Financial aid and student budgeting",
+        "https://www.sco.edu/financial-aid"
+      ],
+      [
+        "Fourth-year clinical externship assignments",
+        "https://www.sco.edu/externship-program"
+      ],
+      [
+        "Memphis campus tour reservations",
+        "https://www.sco.edu/visit-sco"
+      ],
+      [
+        "The Eye Center appointments",
+        "https://tec.sco.edu/make-an-appointment"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow the clinical progression",
+        "At SCO, students work with experienced clinicians and can encounter clinical areas including primary care, pediatrics, contact lenses and ocular disease. Look beyond the number of services advertised: ask how responsibility grows across the professional program and how faculty evaluate clinical readiness before more advanced experiences.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Finish prerequisite planning before enrollment",
+        "SCO requires at least 90 semester hours of undergraduate work, including at least 30 from a four-year institution, and completion of its prerequisites before matriculation. Applicants can begin the rolling process earlier. Review the current OptomCAS, supplemental application and testing instructions and discuss any unusual credit history directly with admissions.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the annual bill from placement costs",
+        "Published 2026–27 tuition is $48,540 per year, with incidental charges that differ by professional year. Some students receive state contract assistance or forgivable loans, but these are limited. Compare a realistic multi-year budget, including housing and possible travel during externships, with the financial aid office rather than subtracting an unconfirmed award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Know the two Madison Avenue destinations",
+        "The school is at 1245 Madison Avenue while the Eye Center clinic lists 1225 Madison Avenue. A prospective student should arrange an admissions visit rather than calling the patient appointment desk. When planning daily travel, also ask which clinical duties might be performed at other sites during the program.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Use budgeting and clinical advising proactively",
+        "SCO's financial aid office offers individual counseling and debt-management presentations. Bring a draft budget to a meeting and ask what changes as clinical training progresses. During a conversation with instructors, find out what support exists when the student needs extra practice with a new clinical skill or difficulty balancing academic requirements.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Compare externship settings",
+        "Fourth-year students spend clinical terms in different practice environments, and SCO considers factors including student preferences and available preceptors when making assignments. Ask how students compare sites, what costs should be expected away from Memphis, and how the experience informs plans for independent practice or further residency training.",
+        [
+          4
+        ]
+      ],
+      "visit": [
+        "Schedule a professional school visit",
+        "Student ambassadors lead appointment-only campus visits that include an admissions meeting. Take the opportunity to ask about the teaching clinic, prerequisite preparation and progression into clinical practice. If Memphis travel is difficult, look at the interactive tour and arrange time later to address questions that cannot be resolved virtually.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Southern College of Optometry in Memphis: compare O.D. academic requirements, clinical education, tuition, externship logistics and campus visits."
+  },
+  "221740": {
+    "name": "The University of Tennessee-Chattanooga",
+    "route": "/colleges/tennessee/the-university-of-tennessee-chattanooga/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Can I see UTC’s engineering laboratories before choosing a mechatronics pathway?",
+    "answer": "Yes. UTC offers a separate College of Engineering and Computer Science tour that includes labs and a faculty conversation. Select the department relevant to your interests; this is not the same as a tour of the whole Chattanooga campus.",
+    "sources": [
+      [
+        "BAS Mechatronics Engineering Technology",
+        "https://www.utc.edu/engineering-and-computer-science/programs/undergraduate-programs/engineering-management-and-technology/undergraduate-programs/bas-mechatronics"
+      ],
+      [
+        "Admissions categories and tuition estimator",
+        "https://www.utc.edu/about/admissions"
+      ],
+      [
+        "Engineering and Computer Science Center for Student Success",
+        "https://www.utc.edu/engineering-and-computer-science/center-for-student-success"
+      ],
+      [
+        "Engineering department and lab tours",
+        "https://www.utc.edu/engineering-and-computer-science/center-for-student-success/tour-schedule"
+      ],
+      [
+        "University campus tour options",
+        "https://www.utc.edu/enrollment-management-and-student-affairs/admissions/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Match engineering interests to the credential",
+        "UTC's Mechatronics Engineering Technology BAS combines mechanical, electrical and computer concepts applied to automated systems. Look at its robotics, sensors and controls coursework and compare it with other engineering or computer science degrees. Ask about hands-on assignments to understand whether you want to build, maintain or develop automated equipment.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Clarify transfer credit and entry requirements",
+        "UTC distinguishes first-time, transfer, readmitted and other student categories. If you arrive with technical or community college coursework, ask how those credits fit the actual BAS plan. Bring both a transcript and course descriptions so the department can identify what you may still need in mathematics or technical subjects.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Use the right tuition estimate",
+        "The UTC admissions estimator lets families change level, class format and residency. Its estimates do not include everything, such as housing, meals, books or course expenses. For a mechatronics degree, ask whether class-specific expenses and any online course fees affect your schedule, and compare aid with actual out-of-pocket costs.",
+        [
+          1
+        ]
+      ],
+      "daily": [
+        "Navigate between labs and the wider campus",
+        "The engineering college lists its building on Vine Street, distinct from the federal directory address on McCallie Avenue. Use a regular campus tour to see student facilities and the departmental tour to locate your specialized classes. Consider the time required to travel between both areas on a typical class day.",
+        [
+          3,
+          4
+        ]
+      ],
+      "support": [
+        "Build an academic support plan",
+        "The engineering college's Center for Student Success connects students with tutoring, advising and experiential opportunities. Once you have a tentative sequence, ask which courses tend to build directly on previous ones and how to arrange support before a challenging math or laboratory assignment starts to affect progress.",
+        [
+          2
+        ]
+      ],
+      "career": [
+        "Explore practical applications before choosing a job title",
+        "The program's focus on automated systems can lead to different kinds of technical work. Talk with the Center for Student Success about employer events and job-search preparation. Use those conversations to identify the skills employers seek, then choose projects that demonstrate both problem-solving and an ability to explain your work.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Book two visits if time permits",
+        "Request an engineering lab and faculty tour to discuss the mechatronics equipment and how the academic pathway differs from mechanical or electrical engineering. Separately choose the campus visit option appropriate to your applicant type. That way you can assess student life as well as the program's specialized facilities.",
+        [
+          3,
+          4
+        ]
+      ]
+    },
+    "description": "University of Tennessee at Chattanooga: compare mechatronics teaching, transfer planning, cost, student support and engineering lab tours."
+  },
+  "221759": {
+    "name": "The University of Tennessee-Knoxville",
+    "route": "/colleges/tennessee/the-university-of-tennessee-knoxville/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "How can an undecided student at UT Knoxville make progress without choosing the wrong major?",
+    "answer": "Ask about University Exploratory advising and academic and career exploration coaching. Those resources help students investigate interests through Vol Core coursework and coaching while building a plan, rather than treating the first major choice as a final commitment.",
+    "sources": [
+      [
+        "Major and career exploration at Knoxville",
+        "https://studentsuccess.utk.edu/career/explore-majors-and-careers/"
+      ],
+      [
+        "Undergraduate and graduate admissions",
+        "https://www.utk.edu/admissions"
+      ],
+      [
+        "Tuition, costs and financial aid",
+        "https://www.utk.edu/admissions/tuition-aid"
+      ],
+      [
+        "Knoxville campus visit and map",
+        "https://www.utk.edu/visit"
+      ],
+      [
+        "Vol Success Teams and MyUTK",
+        "https://studentsuccess.utk.edu/impact-initiatives/vol-success-teams/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare exploration with transition advising",
+        "UT Knoxville distinguishes University Exploratory for students who are undecided from University Transition for those who know the major they want but are not yet eligible to declare it. Ask which applies to your situation and how each option affects prerequisite sequencing and progress toward graduation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply for the right applicant pathway",
+        "Use the university's undergraduate admissions information to determine your application type and next steps. If you are already considering a selective degree or changing institutions, discuss the difference between admission to UT and progress into a specific major. Have your earlier coursework available when you contact admissions.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Tie estimated costs to real progress",
+        "The university publishes separate affordability resources for undergraduate, graduate and online students, including Tennessee aid programs. Explore your own estimated costs rather than assuming an award is guaranteed. Ask your One Stop counselor how changes to enrollment or the timing of major prerequisites could affect financial planning.",
+        [
+          2,
+          4
+        ]
+      ],
+      "daily": [
+        "Test a regular Knoxville class day",
+        "A general tour includes campus landmarks and facilities such as Hodges Library. Use the campus map to plan a route between the places connected to your potential major, study time and residence or parking. Ask current students about how they organize time around different parts of this large campus.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Know whom to call for which question",
+        "The Vol Success Team brings together an academic adviser, coach and One Stop counselor. Use MyUTK to locate them, then distinguish a curriculum question from help with time management or a financial aid concern. Some students have additional mentors, so ask how your college's team is organized.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Investigate the work before declaring the major",
+        "Career coaching can help you identify employers, work environments and ways to gain relevant experience; ACE coaching focuses more closely on exploring academic and career choices. Bring two majors you are weighing and compare actual work tasks and the skills each requires before settling on your next academic step.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Pair your tour with an exploration question",
+        "Schedule the appropriate campus tour and make time to ask about advising for exploratory students. Use a department meeting to understand any introductory or progression courses. For a student weighing several options, a conversation about testing an interest is often more useful than visiting only the most popular building.",
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "University of Tennessee-Knoxville: explore majors, Vol Success Teams, admissions, affordability, Knoxville visits and career coaching."
+  },
+  "221847": {
+    "name": "Tennessee Technological University",
+    "route": "/colleges/tennessee/tennessee-technological-university/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Should a student interested in studio craft visit both Tennessee Tech and the Appalachian Center for Craft?",
+    "answer": "Yes, if feasible. The School of Art, Craft and Design offers several art concentrations, and its Appalachian Center for Craft is a satellite campus in Smithville. Ask which courses are taught at each location before committing to a particular medium.",
+    "sources": [
+      [
+        "School of Art, Craft and Design degrees",
+        "https://www.tntech.edu/fine-arts/art/index.php"
+      ],
+      [
+        "Tennessee Tech application options",
+        "https://www.tntech.edu/admissions/apply/index.php"
+      ],
+      [
+        "Paying for college and scholarships",
+        "https://www.tntech.edu/financialaid/payingforcollege.php"
+      ],
+      [
+        "Appalachian Center for Craft workshop information",
+        "https://www.tntech.edu/fine-arts/craftcenter/workshops.php"
+      ],
+      [
+        "College-based student success centers",
+        "https://www.tntech.edu/ssc/index.php"
+      ],
+      [
+        "Cookeville campus visit program",
+        "https://www.tntech.edu/admissions/visit/index.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose between degree and medium",
+        "The School of Art, Craft and Design lists BFA concentrations including clay, fibers, glass, metals and wood, alongside art education, design and painting. There is also a BS concentration in studio arts. Compare degree structures as well as studio media, and ask which learning experiences develop your preferred creative skills.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan admission and a portfolio conversation",
+        "Follow the application instructions for your student type. When you contact the art program, ask whether your intended concentration has additional portfolio, course placement or studio preparation expectations. Bring examples of prior work and a list of relevant courses to understand how your experience might fit the degree pathway.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget both academic and materials costs",
+        "Tennessee Tech's paying-for-college page distinguishes aid guidance for new, transfer and continuing students. Ask about scholarships and studio supply or equipment expenses in addition to tuition. Public Craft Center workshops have their own registration and lodging arrangements, so do not treat those fees as part of every art degree.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Distinguish Cookeville from Smithville",
+        "The Appalachian Center for Craft is on a different site from the Cookeville campus, near Center Hill Lake. Check which studios your chosen degree uses, where you would live and how frequently you might need to travel. A public weekend workshop can be a useful introduction without representing a full academic schedule.",
+        [
+          0,
+          3
+        ]
+      ],
+      "support": [
+        "Use the Fine Arts advising team",
+        "Student Success Centers within each college help students with academic planning and campus resources. Ask the Fine Arts center how studio sequences interact with general education requirements, especially if switching between concentrations later. Discuss the time needed for project work outside scheduled class meetings.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Explore the profession through making",
+        "The art school describes career directions in studio art, craft, design and art education. Consider a workshop in an unfamiliar medium to learn how you respond to its processes, then ask faculty about developing a cohesive portfolio for a specific professional direction. Separate occasional personal practice from preparation for paid work.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Plan a two-location visit",
+        "The Cookeville VIP visit includes admissions, a walking tour and an academic meeting when available. Request a Fine Arts conversation, then arrange a separate Smithville trip if the relevant studios are there. Ask about material access, student workspaces and class scheduling before making a transport or housing decision.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Tennessee Tech: compare art and craft degree pathways, Smithville studio location, admission, financial aid, advising and campus visits."
+  },
+  "221999": {
+    "name": "Vanderbilt University",
+    "route": "/colleges/tennessee/vanderbilt-university/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Does Vanderbilt offer ways for aspiring engineers to prototype ideas outside class?",
+    "answer": "The Wond’ry Mechanical Makerspace provides access to fabrication tools, including 3D printers and a laser cutter, and has a job request option for submitting design files. Ask how training, appointments and equipment access work alongside undergraduate engineering courses.",
+    "sources": [
+      [
+        "Wond’ry Mechanical Makerspace equipment and job requests",
+        "https://www.vanderbilt.edu/the-wondry/mechanical-makerspace/"
+      ],
+      [
+        "Undergraduate admissions paths",
+        "https://admissions.vanderbilt.edu/"
+      ],
+      [
+        "Opportunity Vanderbilt and net price planning",
+        "https://www.vanderbilt.edu/financialaid/"
+      ],
+      [
+        "Engineering undergraduate advising and support",
+        "https://engineering.vanderbilt.edu/academics/undergraduate/"
+      ],
+      [
+        "Campus visits and parking",
+        "https://admissions.vanderbilt.edu/visit/"
+      ],
+      [
+        "Engineering career workshops and recruiting",
+        "https://engineering.vanderbilt.edu/academics/undergraduate/professional-development/career-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Test an idea through physical design",
+        "Vanderbilt’s makerspace lists analog and digital tools for transforming designs into physical objects. If you are interested in mechanical engineering, compare projects that start with an engineering calculation with those that require repeated fabrication and testing. Ask the engineering school how makerspace projects complement the formal curriculum.",
+        [
+          0,
+          3
+        ]
+      ],
+      "admission": [
+        "Make the application match your educational path",
+        "Use Vanderbilt's admissions information for your correct first-year or transfer application route. A student considering engineering should identify the academic interests and courses that would support a future specialization. Transfer applicants should discuss engineering course sequencing and prior credit rather than focusing exclusively on the number of credits earned.",
+        [
+          1,
+          3
+        ]
+      ],
+      "cost": [
+        "Investigate demonstrated need",
+        "Opportunity Vanderbilt describes a commitment to meet demonstrated financial need for eligible students and to use grant assistance rather than need-based loans in undergraduate aid packages. Obtain an individualized estimate through the university's calculator, including costs beyond tuition, and confirm the applicable eligibility and asset assumptions with the aid office.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Learn the way around Midtown",
+        "Admissions lists a West End Avenue office and nearby paid parking for visitors. Engineering spaces and the Wond’ry may not be on the standard walking tour, so make time to find the relevant buildings and ask about working in labs or the makerspace outside your scheduled classes.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Find support inside the engineering school",
+        "The Office of Academic Services in Featheringill Hall provides advising and enrollment guidance, while the Office of Student Success describes STEM tutoring and other programs. Bring a draft degree schedule to ask which courses connect to one another and where you can turn for help when a course becomes difficult.",
+        [
+          3
+        ]
+      ],
+      "career": [
+        "Bring project experience into recruiting",
+        "The engineering school's professional development page describes career events and internship preparation. When developing a prototype, keep records of what you changed and why, and practice explaining the result. Ask the career office how to present those experiences for internships without implying that a single project demonstrates every engineering skill.",
+        [
+          5,
+          0
+        ]
+      ],
+      "visit": [
+        "Plan a visit that includes learning spaces",
+        "The university offers admissions tours, class visits and self-guided options. Request an engineering-related class visit or meeting and check whether the makerspace accepts prospective student visits in advance. Ask how students reserve equipment, obtain training and incorporate independent projects alongside their required courses.",
+        [
+          4,
+          3,
+          0
+        ]
+      ]
+    },
+    "description": "Vanderbilt University in Nashville: explore engineering prototyping, undergraduate admission and aid, makerspace access, advising and an engineering-focused visit."
+  },
+  "222062": {
+    "name": "Walters State Community College",
+    "route": "/colleges/tennessee/walters-state-community-college/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "Where should a Walters State applicant who wants professional kitchen experience arrange their visit?",
+    "answer": "The business AAS with a culinary arts concentration is taught at the Sevier County campus, which houses the Maples Institute for Culinary Arts. The Morristown main campus is a different location, so request your visit to the Sevierville facilities.",
+    "sources": [
+      [
+        "Business AAS culinary arts concentration",
+        "https://ws.edu/academics/programs/aas/business-culinary-arts.aspx"
+      ],
+      [
+        "College admissions and enrollment",
+        "https://ws.edu/admissions/index.aspx"
+      ],
+      [
+        "2026–27 tuition and payment",
+        "https://ws.edu/cost-aid/tuition-fees/index.aspx"
+      ],
+      [
+        "Sevier County campus facilities",
+        "https://ws.edu/campuses/sevier/"
+      ],
+      [
+        "Student Success Advising Center",
+        "https://ws.edu/student-services/success-center/index.aspx"
+      ],
+      [
+        "Campus visits and tours",
+        "https://ws.edu/senators-central/visits-tours/index.aspx"
+      ],
+      [
+        "Morristown and Sevier campus dining",
+        "https://ws.edu/student-services/campus-dining/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Understand the culinary learning environment",
+        "The culinary arts concentration is a 60-credit career-focused associate degree. Students train in areas connected to food preparation, baking and kitchen operations, including service for events. Compare that broader program with technical certificates if your immediate goal is one specialized skill rather than completing the associate degree.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Complete enrollment before building a kitchen schedule",
+        "Start with the Walters State admissions process and follow your application status portal. After admission and orientation, advising helps students choose the appropriate program and review prerequisites. Use that appointment to understand the order of culinary courses and avoid enrolling in classes that do not fit the AAS.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Calculate the whole cost of training",
+        "For 2026–27 Walters State publishes an in-state rate of $197 per credit up to 12 credits, with different charges above that threshold and other applicable fees. Ask for a program-specific estimate of equipment, uniforms or course costs as well as the payment confirmation deadline, so you do not lose your class schedule.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Put the two campuses in context",
+        "The Sevier County campus is at 1720 Old Newport Highway in Sevierville, while the federal directory identifies the college in Morristown. The Maples Institute and its dining operation are in Sevierville. Check the location of every class or student service you need, especially when arranging travel around work.",
+        [
+          3,
+          6
+        ]
+      ],
+      "support": [
+        "Start with an advising relationship",
+        "The Student Success Advising Center helps students develop an educational plan, understand courses and locate support services. After completing orientation, schedule the assigned advising appointment and ask how to balance culinary lab days with other classes. Continuing students also need advising before each semester's registration.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare professional kitchen roles",
+        "The Maples facilities include production and teaching kitchens, a bake shop and other spaces where students apply skills to food service. Ask instructors how learners rotate between preparation, baking and service, how they receive feedback, and how those experiences support kitchen employment or later restaurant management responsibilities.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Visit the workplace-like spaces",
+        "Walters State offers campus visit reservations, including Sevier County. Ask for a tour of the culinary facilities in addition to the standard campus tour. Find out whether visitors can see the different teaching kitchens and how the course schedule accounts for the time required to prepare and serve food.",
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "description": "Walters State Community College: compare Sevierville culinary training with Morristown services, admissions, advising, fees and campus tours."
+  },
+  "222105": {
+    "name": "William R Moore College of Technology",
+    "route": "/colleges/tennessee/william-r-moore-college-of-technology/",
+    "checked": "2026-12-29",
+    "status": "complete",
+    "question": "What should a Memphis worker consider when choosing Moore Tech’s evening industrial electricity certificate?",
+    "answer": "The two-year evening certificate is distinct from the daytime diploma or Associate of Applied Technology. The published evening schedule offers two possible pairs of weekdays subject to availability, so confirm a compatible cohort and ask how much hands-on practice each credential includes.",
+    "sources": [
+      [
+        "Industrial Electricity and Plant Maintenance credentials",
+        "https://www.mooretech.edu/industrial-electricity-and-plant-maintenance"
+      ],
+      [
+        "Getting Started and application steps",
+        "https://www.mooretech.edu/getting-started"
+      ],
+      [
+        "2026–27 fee schedule and trimester calendar",
+        "https://www.mooretech.edu/tuition-and-fees"
+      ],
+      [
+        "Moore Tech financial aid and grants",
+        "https://www.mooretech.edu/financial-aid-admissions"
+      ],
+      [
+        "Student Services",
+        "https://www.mooretech.edu/student-services"
+      ],
+      [
+        "Employment placement",
+        "https://www.mooretech.edu/employment-placement"
+      ],
+      [
+        "Admissions advising and campus tours",
+        "https://www.mooretech.edu/admissions-recruitment"
+      ],
+      [
+        "Main Memphis campus information",
+        "https://www.mooretech.edu/about"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the certificate with a daytime credential",
+        "Moore Tech’s industrial electricity curriculum includes programmable logic controllers, motor control, wiring and fluid power. The daytime diploma and applied technology degree include technical electives. Ask which training topics overlap, which are unique to the credential you want, and how employers view those differences before committing to a schedule.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check admissions documents and testing",
+        "Moore Tech admits students before each trimester. Its admissions process outlines proof of graduation requirements that differ for certificate and longer credential applicants, possible testing and deposit steps. Talk with your program's admissions representative about which requirements apply and when your documents must be complete to enter the evening sequence.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget by trimester and credential",
+        "The college posts a 2026–27 fee schedule alongside its trimester calendar. Ask for the full written cost of the evening certificate versus a daytime option, including any equipment or deposits. Moore Tech states that eligible students use Pell grants but it does not permit federal loans, so confirm funding before assuming a payment plan is affordable.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Allow travel time after a working day",
+        "Moore Tech’s main campus is at 1200 Poplar Avenue in Memphis. The evening program lists alternate two-night schedules subject to availability. Verify where your particular classes meet and practice the trip from work before making arrangements; traffic, meals and study time can affect your ability to attend consistently.",
+        [
+          0,
+          7
+        ]
+      ],
+      "support": [
+        "Resolve attendance and academic questions early",
+        "The Office of Student Services combines student accounts, financial aid, registration, employment and academic advising functions. If your work shift changes or you need help with a course, ask that office about your options before you miss classes. Also ask how tutoring referrals and academic support work for evening students.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Ask about jobs that use the specific skills",
+        "The employment placement office provides guidance to graduating students without guaranteeing a job. Discuss which Memphis employers recruit people with experience in motor controls, industrial wiring or automation, and ask how to document your hands-on abilities in an interview. Compare the practical work requirements with your preferred area of maintenance.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Book a tour around your career goals",
+        "Contact admissions to arrange a visit and ask to speak with the representative for industrial electricity. Request information about equipment and how evening practical sessions are organized. Ask whether the night cohort you need has space and what options exist if your work schedule changes before the trimester begins.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "William R Moore College of Technology: compare daytime and evening industrial electricity credentials, aid, admissions, job preparation and Memphis campus visits."
+  }
+}
