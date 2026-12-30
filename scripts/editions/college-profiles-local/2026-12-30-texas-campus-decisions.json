@@ -1,0 +1,583 @@
+{
+  "228468": {
+    "name": "Southwestern Adventist University",
+    "route": "/colleges/texas/southwestern-adventist-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a biology applicant explore paleontology at Southwestern Adventist University?",
+    "answer": "Compare the biological diversity emphasis with the other biology options, tour the Keene campus museum and speak with a faculty member about how field research can fit your degree. The expedition itself takes place in Wyoming, not on campus.",
+    "sources": [
+      [
+        "Biological sciences catalog and program options",
+        "https://catalog.swau.edu/biological-sciences"
+      ],
+      [
+        "First-year and transfer application guide",
+        "https://swau.edu/admissions-aid/how-to-apply/"
+      ],
+      [
+        "College cost planning tools",
+        "https://swau.edu/financial-aid/estimate/"
+      ],
+      [
+        "Financial aid guidance",
+        "https://swau.edu/financial-aid/"
+      ],
+      [
+        "Campus Dinosaur Science Museum",
+        "https://www.swau.edu/dinosaur-museum/"
+      ],
+      [
+        "Keene campus visits",
+        "https://swau.edu/admissions-aid/visit/"
+      ],
+      [
+        "Disability Services",
+        "https://www.swau.edu/campus-life/disability-services/"
+      ],
+      [
+        "2026 dinosaur field expedition announcement",
+        "https://swau.edu/news/southwestern-adventist-university-announces-2026-southwestern-dino-dig-expedition/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a biology concentration that fits your goal",
+        "The catalog distinguishes a biology B.A., which includes a minor and a language requirement, from biology B.S. routes emphasizing biological diversity or biomedical studies. Prospective conservation students should compare the diversity courses with the preparation needed for graduate study rather than assuming every biology degree includes the same laboratory work.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Send the records for your applicant category",
+        "The Keene enrollment guide asks first-year applicants for a high school transcript with graduation date. Test scores are optional but can inform placement and scholarship decisions. Transfer applicants supply college transcripts and, with fewer than 24 college credits, high school records as well. Check your admission portal for missing documents.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate the cost of a field-oriented degree",
+        "SWAU's estimate page leads to tuition, housing and fee information and a personalized net price tool. Ask financial aid how grants, campus employment and loans would apply to your actual award. If interested in a trip connected to science coursework, request a separate estimate of travel and supplies instead of assuming the regular campus budget covers them.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Visit the fossil collection in Keene",
+        "The Dinosaur Science Museum on campus documents fossil preparation and preservation, and has a searchable specimen collection. Arrange the student-led campus tour through admissions; inquire separately about museum availability. Seeing the two spaces can help you distinguish undergraduate classes and the university's research activities from a general museum visit.",
+        [
+          4,
+          5
+        ]
+      ],
+      "support": [
+        "Discuss documented needs before laboratories begin",
+        "Disability Services coordinates academic adjustments after reviewing documentation and directs students to arrange a confidential appointment. If specimen handling, outdoor work or extended periods at a laboratory bench present a barrier, describe the specific tasks when contacting the coordinator so arrangements can be discussed with relevant faculty.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Ask which research experiences carry course credit",
+        "The biology catalog includes experimental research skills, and the 2026 Wyoming expedition announcement offered credit through GEOL 240 for students who elected that course. Treat that announcement as past program evidence: ask about future opportunities, course prerequisites and who supervises participants rather than relying on the old expedition dates.",
+        [
+          0,
+          7
+        ]
+      ],
+      "visit": [
+        "Plan a conversation with a biology adviser",
+        "Combine your enrollment counselor meeting with questions about the museum, electives in the biological diversity emphasis and possible supervised research. Ask whether prospective students can observe specimen preparation, what work is available during regular semesters, and whether the program can accommodate a semester away for fieldwork.",
+        [
+          5,
+          4
+        ]
+      ]
+    },
+    "description": "Explore biology degrees, financial planning, fossil research and campus visits at Southwestern Adventist University in Keene, Texas."
+  },
+  "228705": {
+    "name": "Texas A&M University-Kingsville",
+    "route": "/colleges/texas/texas-a-and-m-university-kingsville/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "What should a student check before pursuing veterinary technology at Texas A&M University-Kingsville?",
+    "answer": "Confirm the prerequisite sequence and separate veterinary technology application first. The Kingsville program includes clinical facilities and experience with large animals, wildlife and laboratory animals, so ask about the time and transport needed for practical work.",
+    "sources": [
+      [
+        "Veterinary technology program and teaching facilities",
+        "https://www.tamuk.edu/agriculture/institutes-and-other-units/vett/about/index.html"
+      ],
+      [
+        "Veterinary technology admission requirements",
+        "https://www.tamuk.edu/agriculture/institutes-and-other-units/vett/admission/requirements.html"
+      ],
+      [
+        "Kingsville admissions and campus visits",
+        "https://www.tamuk.edu/javelinanation/index.html"
+      ],
+      [
+        "2026–27 cost of attendance",
+        "https://tamuk.edu/enrollment-management/finaid/students/cost-of-attendance.html"
+      ],
+      [
+        "Student financial aid",
+        "https://www.tamuk.edu/enrollment-management/finaid/"
+      ],
+      [
+        "Disability Resource Center services",
+        "https://www.tamuk.edu/shw/drc/about.html"
+      ],
+      [
+        "Veterinary technology practical experience",
+        "https://tamuk.edu/agriculture/institutes-and-other-units/vett/about/opportunities.html"
+      ],
+      [
+        "Veterinary technology program tour requests",
+        "https://tamuk.edu/agriculture/institutes-and-other-units/vett/about/requestatour.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare the four-year route with shorter training",
+        "The Kingsville program describes a bachelor-level veterinary technology curriculum with attention to wildlife, large animals and laboratory animal care. Its dedicated teaching facility provides surgical and radiology areas as well as classrooms. Compare the degree's science workload and practical components against your career plans before choosing a two-year or four-year path.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Apply to the university before the clinical cohort",
+        "Acceptance to TAMUK is a prerequisite for applying to veterinary technology. The program specifies 45 hours of required core and veterinary coursework, with at least a C in each and a cumulative minimum GPA of 2.85 in those courses. Students begin the cohort in spring after admission; ask which prerequisites must be finished before entry.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Work out the actual cost of attending Kingsville",
+        "The 2026–27 university estimate for a full-time Texas resident in fall and spring lists $9,097 in tuition and fees, with different living budgets for students at home, in a residence hall or off campus. Financial aid can explain your personal grants and loans; ask whether clinical apparel, instruments or externship travel require extra funds.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Distinguish the university tour from clinical facilities",
+        "The main campus sits on the northwest side of Kingsville. The veterinary program describes learning sites beyond its teaching facility, including the university farm and wildlife center. When estimating a daily schedule, establish where your actual practical classes are held and whether you need transport beyond the main classroom buildings.",
+        [
+          2,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss accommodations for animal-care tasks",
+        "The Disability Resource Center provides accommodation consultations, adaptive technology guidance and referrals, with requests assessed individually. Ask the center and the veterinary program how essential clinical functions are assessed and which arrangements might support your participation before buying equipment or committing to a schedule.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare clinical rotations with preferred practice settings",
+        "The program describes small animal, large animal and exotic species coursework, plus two externships. Students choose their own externship sites within program requirements. Ask faculty about how placements are approved, what supervision is expected and whether your preferred field has opportunities close enough to your planned housing.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Request the veterinary technology tour in advance",
+        "An ordinary campus tour and a veterinary technology facility visit are different bookings. The latter depends on faculty and staff availability and requires confirmation from the program. Bring a transcript or proposed prerequisite list and questions about clinical space, the cohort sequence, and externship arrangements before traveling to Kingsville.",
+        [
+          7,
+          2
+        ]
+      ]
+    },
+    "description": "Explore veterinary technology at Texas A&M University-Kingsville, including selective admission, clinical experience, estimated expenses and how to arrange a tour."
+  },
+  "228778": {
+    "name": "The University of Texas at Austin",
+    "route": "/colleges/texas/the-university-of-texas-at-austin/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a UT Austin biology student plan for marine fieldwork in Port Aransas?",
+    "answer": "The Marine and Freshwater Science option includes summer study at the Marine Science Institute. Before applying or transferring, map the biology prerequisites in Austin and discuss summer logistics at the coastal campus with an adviser.",
+    "sources": [
+      [
+        "Marine and freshwater biology degree plan",
+        "https://bio.cns.utexas.edu/academics/degrees/marine-science-plans"
+      ],
+      [
+        "Freshman application requirements",
+        "https://admissions.utexas.edu/apply/freshman/"
+      ],
+      [
+        "Texas One Stop tuition and cost estimator",
+        "https://onestop.utexas.edu/managing-costs/cost-tuition-rates/"
+      ],
+      [
+        "Financial aid and student financial success",
+        "https://finaid.utexas.edu/"
+      ],
+      [
+        "Marine Science Institute campus and facilities",
+        "https://catalog.utexas.edu/general-information/libraries-and-other-academic-resources/marine-science-institute/"
+      ],
+      [
+        "Disability and Access services",
+        "https://disability.utexas.edu/"
+      ],
+      [
+        "Covert Admissions Welcome Center",
+        "https://admissions.utexas.edu/explore/visit-campus/welcome-centers/"
+      ],
+      [
+        "Patton Center for Marine Science Education",
+        "https://utmsi.utexas.edu/visit/port-aransas/patton-center/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the biology degree rather than a coastal campus application",
+        "The Marine and Freshwater Science option sits within the B.S. in Biology. Students study a combination of biology, chemistry, geology and marine science, including at least one summer at the Port Aransas institute. A transcript-recognized marine science certificate is another route for students who want subject exposure without this biology option.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Make the first-choice major specific",
+        "The freshman application checklist covers an application, fee or waiver, required essays and short answers and official test scores. Prospective biologists should explain their interest in the major they select and review any college-specific requirements for that application term. Do not assume admission to UT Austin automatically grants access to every academic program.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate two different living arrangements",
+        "Texas One Stop's cost estimator allows choices including residency, school, credit load and living arrangement. Build a regular Austin academic-year estimate first. Then ask financial aid about summer enrollment, coastal accommodation, transportation and course supplies; the year-round financial literacy services are useful for comparing a realistic budget with the expected award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Know which location you are visiting",
+        "The Marine Science Institute facilities sit on Mustang Island in Port Aransas, separate from the Forty Acres. The Patton Center's public science exhibits are a way to learn about coastal ecosystems, but a visit there is not an Austin admissions tour. Plan travel to each site independently, with department contact if you want to discuss student labs.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Make fieldwork access part of initial advising",
+        "Disability and Access handles eligibility and individualized adjustments, including testing and housing needs. Students contemplating boats, shoreline fieldwork or a summer residential course should discuss the specific setting with their coordinator and program adviser early; do not presume the same arrangement works equally well in every environment.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Learn about applied aquatic research",
+        "The marine institute includes teaching laboratories and research in coastal ecosystems, fisheries and other marine topics. Ask faculty how undergraduates progress from foundational laboratory work to supervised field study and what preparation would be useful for research positions in resource management, conservation or further graduate education.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Use the Forty Acres visit to plan your course sequence",
+        "The Covert Admissions Welcome Center is on the ground floor of the Perry-Castañeda Library at the Austin campus. Check its current opening and tour schedule. Ask separately for academic advising on the marine biology option, especially how the summer requirement fits the degree timeline and any incoming transfer credits.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Explore UT Austin’s marine biology path, Austin admissions and cost planning, and the distinct Port Aransas field campus."
+  },
+  "228787": {
+    "name": "The University of Texas at Dallas",
+    "route": "/colleges/texas/the-university-of-texas-at-dallas/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "Can a student pursue computing and competitive chess at UT Dallas?",
+    "answer": "Yes, but academic admission and chess recruitment are separate. Compare computing degree routes, review chess team eligibility, and explore the campus club if you do not meet the competitive team's criteria.",
+    "sources": [
+      [
+        "Computer science and software engineering undergraduate pathways",
+        "https://cs.utdallas.edu/education/undergraduate-studies/"
+      ],
+      [
+        "Freshman and transfer admissions",
+        "https://enroll.utdallas.edu/"
+      ],
+      [
+        "UT Dallas tuition plans and costs",
+        "https://utdallas.edu/costs-scholarships-aid/costs/tuition/"
+      ],
+      [
+        "Freshman scholarships",
+        "https://enroll.utdallas.edu/affordability/freshman-scholarships/"
+      ],
+      [
+        "Richardson campus and housing tours",
+        "https://enroll.utdallas.edu/visit/tours/"
+      ],
+      [
+        "AccessAbility Resource Center",
+        "https://accessability.utdallas.edu/"
+      ],
+      [
+        "UT Dallas chess program activities",
+        "https://chess.utdallas.edu/about/"
+      ],
+      [
+        "Chess team recruitment form",
+        "https://chess.utdallas.edu/team-club/chess-team/recruitment-form/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose computing by what you want to build",
+        "The Computer Science department describes a shared foundation in algorithms, programming and operating systems across computer science and software engineering. Computer science emphasizes computational depth while software engineering emphasizes building and testing large systems in teams. Review the degree requirements for both before assuming your chess interests determine the better fit.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Separate the academic application from recruitment",
+        "UT Dallas has different freshman and transfer processes based on college study after high school. The chess team's recruiting form has its own competitive criteria. Submit the correct academic application even if you are talking with the chess program, and clarify the timeline for both decisions before accepting an offer.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Budget without counting an unconfirmed chess award",
+        "The university offers new students guaranteed and variable tuition options; program and credit load affect the estimate. Freshman merit and need-based awards have additional eligibility or timing rules. Compare the total cost including housing and transport, and leave any chess or academic scholarship out of your budget until you have a confirmed award.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan the Richardson visit around your school and residence",
+        "Prospective undergraduates can book a guided visit beginning through the Visitor Center. Housing tours are organized separately and include information on Living Learning Communities. Ask where your intended computing classes would meet and how long it takes to get from a likely residence to those buildings.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Arrange testing access before the first technical course",
+        "The AccessAbility Resource Center is located in the Administration Building, and it uses a separate portal for supporting documentation. A student who may need an adjusted exam setting or another accommodation should complete registration early and ask how approved accommodations work with laboratory assessments and team-based project courses.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Build a technical portfolio alongside chess activities",
+        "The computing degrees prepare students for different technical fields and include hands-on work. The chess program has a competitive team, an open club and educational outreach as distinct activities. Ask whether outreach or club participation fits your schedule while protecting time for substantial coding projects and technical coursework.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Ask to see the chess options as well as computing spaces",
+        "Pre-register for the campus tour, then contact the chess program to confirm whether a visit can include its activities. If you play competitively, bring tournament information; otherwise ask about the open club. Request separate advice on balancing those activities with the expected computing timetable and campus commitments.",
+        [
+          4,
+          6,
+          7
+        ]
+      ]
+    },
+    "description": "Compare computer science and software engineering, tuition choices, campus visits and chess opportunities at UT Dallas in Richardson."
+  },
+  "228875": {
+    "name": "Texas Christian University",
+    "route": "/colleges/texas/texas-christian-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a prospective TCU finance student prepare for the Educational Investment Fund?",
+    "answer": "Begin with Neeley's undergraduate progression requirements, then build relevant finance coursework and analytical skills. The fund is selective and undergraduate students apply in junior year, so admission to TCU is just the first stage.",
+    "sources": [
+      [
+        "Neeley Finance Department and degree options",
+        "https://neeley.tcu.edu/research-faculty/academic-departments/finance.php"
+      ],
+      [
+        "Undergraduate admission and progression requirements",
+        "https://neeley.tcu.edu/admissions/undergraduate/undergraduate-requirements.php"
+      ],
+      [
+        "2026–27 TCU tuition and Neeley differential rates",
+        "https://www.vcfa.tcu.edu/accounting-financial-services/student-financial-services/tuition-rates.php"
+      ],
+      [
+        "TCU financial aid office",
+        "https://financialaid.tcu.edu/"
+      ],
+      [
+        "Neeley visit and tour options",
+        "https://neeley.tcu.edu/admissions/visit.php"
+      ],
+      [
+        "Student Access and Accommodation",
+        "https://www.tcu.edu/access-accommodation/index.php"
+      ],
+      [
+        "Educational Investment Fund application and experience",
+        "https://neeley.tcu.edu/degrees-programs/graduate/experiential-learning/educational-investment-fund.php"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide which finance route matches your ambitions",
+        "Neeley's finance department connects investment analysis, valuation and risk management. It lists a BBA in finance and a finance and real estate option as separate routes. Ask an academic adviser which electives and quantitative preparation are appropriate if you are interested in portfolio management rather than property transactions.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Map the pre-business progression requirements",
+        "First-year business-intended students must complete required English, economics and mathematics coursework, earn 24 credits and meet minimum GPA requirements. Neeley also requires spreadsheet and presentation certifications. Transfer students have distinct entry criteria and still face progression requirements; bring your prior coursework for review before projecting a graduation term.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Include business differential tuition in your estimate",
+        "TCU's fall 2026 and spring 2027 undergraduate rate sheet shows $33,260 per semester in flat-rate tuition for 12–18 hours and separately lists a Neeley differential of $270 per credit hour. Confirm how that differential applies to your actual classes and compare housing, fees and your individual financial aid award before comparing net costs.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Tour the business school within the Fort Worth campus",
+        "Neeley offers prospective undergraduate visit options with campus exploration and information sessions. Its business setting connects students with the wider Dallas–Fort Worth region; determine where your classes and advising appointments would be located instead of treating an employer networking event as part of the everyday campus commute.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan for accommodations during presentations and assessments",
+        "Student Access and Accommodation provides individualized adjustments and faculty notification letters. Finance coursework and investment pitches can involve varied assessment formats, so ask the office and instructors how an approved accommodation will work in presentations, computer-based tasks or timed exams. Registered students request their accommodation letters through the stated process.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Build experience before applying to manage funds",
+        "The Educational Investment Fund asks undergraduate candidates to apply during junior year, submit a résumé and unofficial transcript, and interview if selected. Students who participate manage investments under real market conditions. Ask advisers about preparatory coursework, financial modeling practice and other applied learning if you are not admitted to the fund.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring a timeline to your Neeley visit",
+        "During the information session, discuss the sequence from first-year pre-business coursework to declaring a major. Then ask how students learn about fund application windows and what makes a strong candidate. Compare this route against your alternatives without treating a selective experience as guaranteed at enrollment.",
+        [
+          4,
+          1,
+          6
+        ]
+      ]
+    },
+    "description": "Plan a TCU finance degree in Fort Worth, from pre-business progression through tuition budgeting and student-managed investment experience."
+  },
+  "247834": {
+    "name": "Collin County Community College District",
+    "route": "/colleges/texas/collin-county-community-college-district/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "What should a prospective health sciences student clarify at Collin College in McKinney?",
+    "answer": "Confirm which nursing or allied health pathway you want and where each course is offered. The McKinney teaching campus is on West University Drive, distinct from the district directory address; start your visit and cost planning with the specific campus.",
+    "sources": [
+      [
+        "McKinney campus programs and services",
+        "https://www.collin.edu/campuses/mckinney/"
+      ],
+      [
+        "Collin admissions and enrollment categories",
+        "https://www.collin.edu/admissions/"
+      ],
+      [
+        "2026–27 residency-based tuition schedule",
+        "https://www.collin.edu/student-financial-services/tuition"
+      ],
+      [
+        "Financial aid and support",
+        "https://www.collin.edu/financialaid/"
+      ],
+      [
+        "Collin campus tours",
+        "https://www.collin.edu/explore/campus-tours"
+      ],
+      [
+        "ACCESS disability services at McKinney",
+        "https://www.collin.edu/studentresources/disabilityservices/"
+      ],
+      [
+        "Online exam and technology requirements",
+        "https://www.collin.edu/academics/elearning/online-proctored-exam"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare nursing tracks at the McKinney campus",
+        "Collin identifies McKinney as its primary nursing campus, with vocational nursing, associate degree nursing and bachelor-level nursing tracks. The Cary A. Israel Health Sciences Center also supports other health programs. Ask an adviser which route matches your current credentials and whether any prior courses satisfy the sequence.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the right application before program advising",
+        "Collin directs credit students to ApplyTexas and distinguishes first-time applicants from returning, transfer, international and dual-credit students. A prospective health sciences student should also ask the department about any additional program application or clinical prerequisites, rather than treating district admission as confirmation of a seat in a particular cohort.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Price the course by residency and enrollment hours",
+        "The 2026–27 credit tuition schedule lists $65 per hour for Collin County residents, $125 for Texas residents outside the county and $200 for out-of-state or international students, before the separate student activity fee. Ask financial aid about your award and clarify any program-specific expenses before calculating your own total.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Use the teaching campus address for the tour",
+        "The district's McKinney teaching campus is at 2200 West University Drive, with an Andrea-Mennen Welcome Center for student services. The listing's federal district address is elsewhere in McKinney. Check which entrance and classroom building apply to your visit, rather than relying on the federal district address for a nursing lab tour.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Plan your clinical and online accessibility needs",
+        "Collin's ACCESS office serves admitted students and has an office at McKinney. If a course requires online proctoring, review the instructor's syllabus and the Honorlock technical checklist in advance. Ask ACCESS about how your accommodations would apply both to online assessment and practical learning activities.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Use the tutoring and career resources while exploring health pathways",
+        "The campus website lists tutoring resources including the writing center, math lab and science den, alongside advising and career services in the Welcome Center. Prospective clinical students can ask how these resources support prerequisite science learning and preparation for their specific career route, without assuming that every training option has identical requirements.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan a focused McKinney visit",
+        "The college offers weekly tours at multiple campuses. Check the McKinney schedule and holiday closures, then arrive early if you wish to meet an adviser or financial aid representative. Ask which health training facilities a visitor can see and how often your planned classes might require traveling to another district location.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Collin College’s McKinney campus nursing and health sciences options, district tuition, accessibility and campus visit planning."
+  }
+}
