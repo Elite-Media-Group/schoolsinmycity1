@@ -1,0 +1,673 @@
+{
+  "226833": {
+    "name": "Midwestern State University",
+    "route": "/colleges/texas/midwestern-state-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How should a prospective geosciences student plan a visit to Midwestern State University?",
+    "answer": "Begin with the Wichita Falls campus and the Kimbell School's geosciences degree map. Discuss the university's West Texas research station separately so you can distinguish regular courses from optional or scheduled field experiences.",
+    "sources": [
+      [
+        "Geosciences B.S. degree map",
+        "https://msutexas.edu/academics/programs/degree-maps/science-and-math/geosciences-bs.php"
+      ],
+      [
+        "MSU Texas undergraduate application steps",
+        "https://www.msutexas.edu/admissions/"
+      ],
+      [
+        "Tuition and fees by category",
+        "https://msutexas.edu/busoffice/tuition-costs.php"
+      ],
+      [
+        "Financial aid application and deadlines",
+        "https://www.msutexas.edu/finaid/"
+      ],
+      [
+        "Wichita Falls campus visits",
+        "https://msutexas.edu/admissions/university-tours.php"
+      ],
+      [
+        "Disability Support Services",
+        "https://msutexas.edu/student-life/disability/"
+      ],
+      [
+        "Dalquest Desert Research Station",
+        "https://www.msutexas.edu/academics/scienceandmath/ddrs/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Map the geology prerequisites early",
+        "The geosciences B.S. map starts with physical and historical geology, chemistry and calculus, then brings in mineralogy and petrology. Several later geology courses rotate by semester or by odd and even years. Ask which of your previous science credits fulfill prerequisites before choosing a transfer start term.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the appropriate Mustang application",
+        "Freshmen and transfer students can use the university's application or ApplyTexas. Review the admission requirements for your category and send the required academic records before looking for a place in the science labs. Returning and international applicants should follow the separate instructions on the admissions page.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for more than science tuition",
+        "MSU Texas lists fees that vary with residency, program and university services. Build a personal semester estimate and then distinguish scholarships and grants from borrowing. Ask the financial aid office how a summer independent study or a field course outside your regular semester could affect your budget.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Distinguish the campus from the desert station",
+        "The Wichita Falls visit includes academic buildings, a residence hall, library and student center. Dalquest is in far West Texas adjoining Big Bend Ranch State Park, not a walk across the Wichita Falls campus. Plan any research station trip through the department rather than treating it as a general campus tour stop.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Discuss accommodations for practical work",
+        "Disability Support Services provides an application and guidance for supporting documentation. Review the process before starting courses, especially if laboratory and off-campus fieldwork are part of your plan. Ask separately how a requested accommodation will apply to the specific environments you expect to work in.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Connect local study to field careers",
+        "The geosciences program identifies water resources, environmental assessment and research among potential career directions. Dalquest supports studies of desert geology and ecology; access is organized through guidelines and forms. Ask faculty how undergraduates develop sample collection, mapping and analysis skills before seeking a supervised research opportunity.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Bring a fieldwork checklist to Wichita Falls",
+        "On a campus visit, request time with a geosciences adviser as well as admissions. Ask when students typically start field courses, who provides transport, how gear expenses are handled and which research experiences require an application. Check the station's safety forms separately before considering a trip.",
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Explore geology, application steps, fieldwork costs, accessibility and visits at Midwestern State University in Wichita Falls."
+  },
+  "227146": {
+    "name": "Navarro College",
+    "route": "/colleges/texas/navarro-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can students tell whether their Navarro College program is taught in Corsicana?",
+    "answer": "Start with the program finder and select Corsicana as the location. Several career pathways are taught at specific Navarro locations, so verify the course schedule and the appropriate campus before committing to a commute or housing.",
+    "sources": [
+      [
+        "Navarro program finder with locations",
+        "https://www.navarrocollege.edu/academics/index.html"
+      ],
+      [
+        "Navarro admissions and application portal",
+        "https://www.navarrocollege.edu/admissions/"
+      ],
+      [
+        "Navarro tuition and fee schedules",
+        "https://www.navarrocollege.edu/costs-aid/tuition-rates.html"
+      ],
+      [
+        "Navarro financial aid information",
+        "https://www.navarrocollege.edu/costs-aid/"
+      ],
+      [
+        "Individual campus tours and meeting point",
+        "https://navarrocollege.edu/campus-tours/individual.html"
+      ],
+      [
+        "Access and Accommodation Services",
+        "https://www.navarrocollege.edu/accessibility/index.html"
+      ],
+      [
+        "Academic advising",
+        "https://www.navarrocollege.edu/academic-advising/index.html"
+      ],
+      [
+        "Cook Education Center planetarium",
+        "https://www.navarrocollege.edu/planetarium/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose courses that actually meet in Corsicana",
+        "The Navarro program finder lists industrial maintenance, John Deere Tech and medical laboratory technology in Corsicana. Other subjects, including general studies, span several sites. Compare the location and award type before applying; ask if a particular lab or clinical component will require travel outside Corsicana.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get the student login working early",
+        "Navarro's admissions instructions refer applicants to ApplyTexas and explain how login information is sent afterward. Watch for the messages containing credentials, then check for outstanding documentation in the college's system. The Corsicana admissions office is a useful contact when you cannot determine which enrollment step is incomplete.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate the bill for your residency and courses",
+        "The fee schedule separates academic credit tuition from continuing education charges and includes program-related fees. Use the academic schedule for your intended award and ask whether a particular lab or certification adds expenses. Then work through the aid application information rather than assuming the same funding applies to a shorter noncredit course.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan an efficient Corsicana visit",
+        "For an individual campus tour, check in with recruitment in the Gooch Student Success Center, building 24. A separate stop at the Cook Education Center planetarium can help an interested family see the campus's science outreach. Confirm current program times since shows can change for maintenance or college events.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Make access requests through the designated office",
+        "Navarro provides distinct instructions for first-time requests and returning students seeking semester accommodations. If you plan a laboratory-based credential, ask the office about classroom and practice-space access before registration. Use its documentation guidance rather than waiting until the first assessment to raise a concern.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Ask for a term-by-term graduation plan",
+        "The advising office recommends talking to an adviser if classes become difficult and identifies tutoring and career and technical support as possible resources. For a technical degree, bring the program finder results and ask which general education courses can precede specialty training and whether prerequisites are offered each term.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Use the tour to test your actual schedule",
+        "Request a conversation with the program director when arranging the tour. Ask to locate the buildings your classes would use, how advising appointments are scheduled, and whether the degree fits an employer's shift pattern. Get the route to Corsicana for the specific courses you expect to take, not just for orientation.",
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Compare Corsicana campus programs, tuition, advising and visits before enrolling at Navarro College."
+  },
+  "227429": {
+    "name": "Paul Quinn College",
+    "route": "/colleges/texas/paul-quinn-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How does Paul Quinn College help students connect college study and work in Dallas?",
+    "answer": "Paul Quinn's Urban Work College model pairs academic programs with structured work experiences. Explore the degree offerings, understand the on-campus work preparation and ask about placement requirements and the financial responsibilities of your own student category.",
+    "sources": [
+      [
+        "Paul Quinn academic programs",
+        "https://paulquinn.edu/degree-programs/"
+      ],
+      [
+        "WE Over Me applicant requirements",
+        "https://paulquinn.edu/prospective-students/"
+      ],
+      [
+        "Financial aid and verification process",
+        "https://paulquinn.edu/office-of-financial-aid/"
+      ],
+      [
+        "Paul Quinn net price calculator",
+        "https://paulquinn.clearcostcalculator.com/student/default/netpricecalculator/survey"
+      ],
+      [
+        "Dallas campus tour appointments",
+        "https://paulquinn.edu/visit-us/"
+      ],
+      [
+        "TRIO Student Support Services",
+        "https://paulquinn.edu/office-of-student-support-services/"
+      ],
+      [
+        "Urban Work College program",
+        "https://paulquinn.edu/urban-work-college/"
+      ],
+      [
+        "WE Over Me Farm",
+        "https://paulquinn.edu/we-me-farm/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Select the degree alongside the work pathway",
+        "Paul Quinn lists a leadership bachelor's program with a sports management option associated with the Dallas Mavericks. Its work college program emphasizes experience and professional development alongside academics. Compare your intended degree requirements with the work obligation and identify how the two would fit into a weekly calendar.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Prepare an application that shows your strengths",
+        "The WE Over Me application asks for academic records and a professional resume. Freshman and transfer applicants can choose among supporting materials such as an interview, a video or test scores. Read the requirements for your admission category and consider which option best demonstrates your experiences and goals.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate financial aid from work expectations",
+        "Use the college's net price calculator and then compare the result with an actual award. The financial aid office describes applicable federal or Texas aid forms and verification steps. Clarify whether your anticipated work placement affects the bill, what happens if you change enrollment intensity, and any living or travel expenses not covered.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Visit the Simpson Stuart Road campus",
+        "Paul Quinn requests that visits be coordinated in advance rather than arriving at an open campus. Individual tours combine an admissions session and campus tour. Ask if your itinerary can include the WE Over Me Farm, where student work connects agriculture and neighborhood food access, instead of assuming the farm is always part of the tour.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Explore eligibility for academic support",
+        "The college's TRIO Student Support Services program lists tutoring, mentoring, financial literacy and graduate school preparation among its resources for eligible students. Review its eligibility categories and contact staff about applying. If you need a particular classroom accommodation, ask for the correct process in addition to academic support.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Understand the route toward a corporate internship",
+        "The Urban Work College describes preparation through campus placements before students pursue corporate opportunities. Partners may interview and screen students, so do not treat a particular employer assignment as guaranteed. Ask how experience on the farm or elsewhere on campus is evaluated and what skills employers expect students to demonstrate.",
+        [
+          6,
+          7
+        ]
+      ],
+      "visit": [
+        "Questions to take to a tour",
+        "Ask how class schedules accommodate internship hours, how Dallas-area transport is handled, and what alternatives exist when a placement conflicts with a required course. Arrange a conversation with the work program team as well as admissions to understand the responsibilities before accepting an offer.",
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Plan a Paul Quinn College application, work placement, aid and campus visit in southern Dallas."
+  },
+  "227757": {
+    "name": "Rice University",
+    "route": "/colleges/texas/rice-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a future Rice engineering student explore hands-on design before enrolling?",
+    "answer": "Rice offers an engineering design curriculum supported by the Oshman Engineering Design Kitchen. Register for a relevant admissions visit and review the design catalog so you can ask how project work fits within the engineering major that interests you.",
+    "sources": [
+      [
+        "Engineering design academic catalog",
+        "https://ga.rice.edu/programs-study/departments-programs/engineering/engineering-design/"
+      ],
+      [
+        "First-year domestic applicant checklist",
+        "https://admission.rice.edu/apply/first-year-domestic-applicants"
+      ],
+      [
+        "Rice financial aid office",
+        "https://financialaid.rice.edu/"
+      ],
+      [
+        "Rice estimated net cost tools",
+        "https://financialaid.rice.edu/cost-attendance/estimate-your-cost"
+      ],
+      [
+        "In-person admissions and design kitchen tours",
+        "https://admission.rice.edu/visit/in-person-visits"
+      ],
+      [
+        "Student Disability Resource Center",
+        "https://sdrc.rice.edu/"
+      ],
+      [
+        "Oshman Engineering Design Kitchen",
+        "https://oedk.rice.edu/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Use the catalog to plan design learning",
+        "Rice's engineering design catalog explains how teams define needs, account for safety and feasibility, and build and evaluate solutions. Look at the minor and design courses alongside your intended primary major. Ask when students can participate in courses that involve prototyping rather than assuming all engineering paths follow one sequence.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Assemble the first-year application materials",
+        "Rice lists an application, its writing supplement, school transcript and counselor and teacher recommendations. The first-year domestic page also explains testing guidance and different application deadlines. Review the requirements for your chosen admission plan, and prepare the recommendations early enough that school staff can send them on time.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare net costs rather than advertised tuition",
+        "Rice's financial aid office offers individual appointments to prospective students and families. Work through the university's cost estimates before your visit; ask how your household situation will be evaluated and what an offer would cover. Keep actual aid decisions distinct from estimates when comparing Houston with another college.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Visit the design space deliberately",
+        "The admission office identifies design kitchen tours among its in-person visit options. Register for the appropriate session and ask whether it is offered on the date of your campus tour. The OEDK website also lists training and access procedures; a guided visit does not necessarily authorize prospective students to use the equipment.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Discuss accommodations beyond the lecture hall",
+        "The Student Disability Resource Center addresses academic, housing and dining accommodations, assistive technology and campus access. If engineering spaces involve equipment or team projects that pose additional access concerns, speak with the center and the department before term starts. Ask which documentation and steps apply to your situation.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Investigate what project work prepares you for",
+        "Engineering design moves from problem definition through prototypes and evaluation, connecting technical knowledge to practical constraints. Ask how teams receive feedback, how their work is assessed, and whether courses involve actual client needs. Compare the available experiences with the portfolio or research goals you hope to pursue.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Make the Houston visit answer distinct questions",
+        "Book an academic information activity and an OEDK tour rather than relying on a general campus walk alone. Ask about course prerequisites, project team formation, access to the design space outside class and how faculty advise students who want to combine design with another discipline.",
+        [
+          4
+        ]
+      ]
+    },
+    "description": "Learn how to investigate Rice engineering design, Houston campus tours, admissions, aid and student resources."
+  },
+  "227979": {
+    "name": "San Jacinto Community College",
+    "route": "/colleges/texas/san-jacinto-community-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "Where should a prospective San Jacinto maritime student go for training and information?",
+    "answer": "The college's maritime facilities are in La Porte rather than at the Pasadena address in the federal directory. Attend the required credit-program information session, then plan your enrollment and travel around the Maritime Campus.",
+    "sources": [
+      [
+        "Maritime transportation credit programs and information sessions",
+        "https://www.sanjac.edu/programs/areas-of-study/manufacturing/maritime/"
+      ],
+      [
+        "San Jacinto enrollment checklist",
+        "https://www.sanjac.edu/admissions/"
+      ],
+      [
+        "Residency based tuition and costs",
+        "https://maritime.sanjac.edu/admissions/paying-for-college/tuition-costs/"
+      ],
+      [
+        "Aid and award steps",
+        "https://www.sanjac.edu/admissions/paying-for-college/financial-aid/"
+      ],
+      [
+        "La Porte Maritime Campus contact and map",
+        "https://www.sanjac.edu/about/locations/maritime/"
+      ],
+      [
+        "Accessibility application and documentation",
+        "https://www.sanjac.edu/support/accessibility/"
+      ],
+      [
+        "Maritime industry and commercial training",
+        "https://sanjac.edu/information-for/business-partners/maritime/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow the maritime credential sequence",
+        "San Jac identifies an occupational certificate, a certificate of technology and an associate of applied science in maritime transportation. Ask the maritime team to explain entry points and which coursework builds toward the next credential. Compare the curriculum with the vessel or shore-based roles you want to pursue.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Complete both admission and program orientation",
+        "The general enrollment checklist covers applying, transcripts, testing and new student orientation. Maritime credit applicants also must register for and attend an information session. Review requirements specific to your category before registering; a general application to the college does not replace the maritime program's instructions.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate tuition and training expenses separately",
+        "San Jac uses a per-credit tuition rate tied to residency status. Ask which course supplies, travel, exams or credentialing costs are outside the tuition estimate. The aid office provides FAFSA and verification guidance; confirm eligibility for the credential you have selected rather than budgeting as if all commercial training were covered.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Route your commute to the waterfront site",
+        "The Maritime Campus is at 3700 Old Highway 146 in La Porte, near Houston Harbor. It has dedicated enrollment and financial aid contacts. If you are considering classes from different locations, ask about the actual start and end times and check the trip to the waterfront before deciding on a home or work schedule.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Ask about access in a simulator and aboard vessels",
+        "San Jac's accessibility office explains documentation and applications for first-time accommodation requests. Discuss your specific lab, simulator or practical instruction needs with it and the program team in advance. The college distinguishes reasonable adjustments from changing essential course outcomes; get guidance based on your intended classes.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Distinguish credit study from commercial training",
+        "The college describes both degree pathways and Coast Guard-approved instruction for individual commercial mariners. A prospective student should compare the expected credentials, sea-time requirements and any separate application conditions for the role they want. Ask which requirements are satisfied by the courses and which must be completed independently.",
+        [
+          0,
+          6
+        ]
+      ],
+      "visit": [
+        "Spend the visit on equipment and logistics",
+        "Attend the information session, ideally in person if the facilities are what you need to evaluate. Ask to see the training dock and simulators, discuss class readiness and any credential prerequisites, then check how the weekly schedule would work around your existing responsibilities.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Explore San Jacinto's maritime credentials, La Porte training site, admission process, cost and student support."
+  },
+  "228459": {
+    "name": "Texas State University",
+    "route": "/colleges/texas/texas-state-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can an aquatic biology applicant explore Texas State's San Marcos campus?",
+    "answer": "Look at the aquatic biology degree and experiential major map, then schedule a San Marcos admissions tour. A separate trip to Spring Lake can illustrate the local aquatic environment but is not a substitute for speaking with the biology department.",
+    "sources": [
+      [
+        "Aquatic biology undergraduate program",
+        "https://www.bio.txst.edu/programs-offered/undergraduate-programs/aquatic-biology.html"
+      ],
+      [
+        "TXST admissions options",
+        "https://www.txst.edu/admissions.html"
+      ],
+      [
+        "2026–27 estimated academic year costs",
+        "https://www.admissions.txst.edu/pay-for-college/cost-of-attendance.html"
+      ],
+      [
+        "Texas State financial aid",
+        "https://www.finaid.txst.edu/"
+      ],
+      [
+        "San Marcos and Round Rock campus tours",
+        "https://www.admissions.txst.edu/visit/campus-tours.html"
+      ],
+      [
+        "Disability Services resources",
+        "https://disability.txst.edu/"
+      ],
+      [
+        "Aquatic biology experiential major map",
+        "https://majormaps.txst.edu/experiential-major-maps/aquatic-biology.html"
+      ],
+      [
+        "Meadows Center Spring Lake tours",
+        "https://www.meadowscenter.txst.edu/Education/Glass-BottomBoats.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Explore the science behind local waterways",
+        "Texas State's aquatic biology degree studies aquatic organisms and ecosystems, with facilities such as the Freeman Aquatic Building and nearby research sites. Review the experiential major map to see suggested skill development, and ask faculty how required coursework differs from optional field or research involvement.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Select San Marcos when comparing TXST options",
+        "The university's admissions site separates freshman, transfer and other application paths. Its offerings span multiple locations and delivery formats. Before enrolling, identify the exact location of your biology courses and whether previously completed science credits satisfy your chosen plan's requirements.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for the 2026–27 academic year",
+        "Texas State's estimate assumes fifteen credit hours each fall and spring semester and on-campus living, and separates tuition from housing, food, supplies and personal travel. Compare those assumptions with your own plans, then check financial aid rather than treating the published cost of attendance as the exact amount billed.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Make Spring Lake a separate visit stop",
+        "The San Marcos campus tour is organized by admissions; Meadows Center boat rides have their own tickets and parking requirements. The lake's ticket kiosk is on San Marcos Springs Drive. Confirm which location your tour begins at and allow time to travel between the academic campus and the conservation center.",
+        [
+          4,
+          7
+        ]
+      ],
+      "support": [
+        "Arrange access ahead of the walking tour",
+        "Disability Services describes accommodation requests, and the admissions tour page invites visitors with specific needs to contact the Welcome Center in advance. Ask about the routes through San Marcos and whether a particular research laboratory or field experience has access requirements distinct from those of a campus tour.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Build field and professional skills over time",
+        "The experiential map suggests undergraduate research, internships, career fairs and later capstone or career planning. Aquatic biology pathways may lead into ecological monitoring or natural resource work. Ask how faculty supervise student research, what skills are expected before applying and when students usually start practical experiences.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Bring questions about the course environment",
+        "Schedule a department conversation with your general tour if possible. Ask which courses use indoor laboratories and which involve local or distant field sites, how equipment and transportation are arranged and what students can do when fieldwork clashes with other courses. Check public boat operating times separately.",
+        [
+          4,
+          7
+        ]
+      ]
+    },
+    "description": "Plan aquatic biology study, admissions, costs, accessible tours and student opportunities at Texas State University in San Marcos."
+  },
+  "228501": {
+    "name": "Sul Ross State University",
+    "route": "/colleges/texas/sul-ross-state-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a prospective Sul Ross student investigate natural resource fieldwork in Alpine?",
+    "answer": "Review the Natural Resource Management program and contact faculty about the Borderlands Research Institute's student research opportunities. Use the Alpine campus and area maps to understand where coursework and research facilities sit.",
+    "sources": [
+      [
+        "Alpine natural resource management program",
+        "https://www.sulross.edu/nrm/"
+      ],
+      [
+        "Sul Ross undergraduate admission categories",
+        "https://www.sulross.edu/admissions/undergraduate-admissions/"
+      ],
+      [
+        "College costs and enrollment assumptions",
+        "https://www.sulross.edu/financial-aid/college-costs/"
+      ],
+      [
+        "Financial aid applications and deadlines",
+        "https://www.sulross.edu/financial-aid/"
+      ],
+      [
+        "Alpine campus and area maps",
+        "https://www.sulross.edu/about/campus-locations/"
+      ],
+      [
+        "Counseling and Accessibility Services",
+        "https://www.sulross.edu/counseling-and-accessibility-services/"
+      ],
+      [
+        "Borderlands Research Institute undergraduate research program",
+        "https://bri.sulross.edu/about-bri/undergraduate-assistants/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect the degree to West Texas ecosystems",
+        "The Alpine Natural Resource Management program covers wildlife, habitat, rangelands and conservation through coursework, research and field experience. Identify which part of that curriculum fits your intended career, and ask faculty how the available courses and practical experiences differ across resource management interests.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match the application to your previous schooling",
+        "Sul Ross directs prospective students to ApplyTexas and distinguishes first-year, transfer, non-degree and international paths. A student with college credit earned after high school should review the transfer checklist. Ask about prerequisites for your preferred natural resource courses before making a semester plan.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Plan Alpine costs and avoid an aid surprise",
+        "Sul Ross separates living arrangements and residency in its cost estimates, including transportation and supplies. Read the correct year and campus category; confirm actual rates before accepting aid. If you expect a field position or plan to take fewer credits, discuss the student's enrollment and award implications with financial aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Learn the layout beyond the academic core",
+        "The Alpine campus map locates the Warnock Science Building and Bryan Wildenthal Memorial Library. The separate Alpine area map identifies the Borderlands Research Institute and Range Animal Science Building. Use both maps to estimate your day, rather than assuming every relevant research site is next to your academic classrooms.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Ask accessibility staff about field plans",
+        "The counseling and accessibility office lists in-person or remote appointments and accommodation support. If mobility, transportation or an academic adjustment is a concern, ask about the process before signing up for remote field activities. Coordinate any program-specific requirements with the department rather than assuming all research sites have the same provisions.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Understand the research hiring process",
+        "The Borderlands Research Institute describes seasonally or annually funded undergraduate projects, a research symposium and opportunities to assist other projects as availability permits. Its instructions require student employment application materials as well as research-program materials. Check the current postings rather than counting on a paid position during your first term.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Questions for an Alpine department visit",
+        "Ask how students progress from classes to research, which projects are supervised locally and how equipment and travel are arranged. Visit the relevant science buildings and discuss the timing of applications with faculty. Find out which opportunities are course-based and which require selection before planning your schedule.",
+        [
+          0,
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Prepare for natural resource management study, costs, student support and research at Sul Ross State University in Alpine."
+  }
+}
