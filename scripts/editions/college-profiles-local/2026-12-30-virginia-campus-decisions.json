@@ -1,0 +1,836 @@
+{
+  "231420": {
+    "name": "Averett University",
+    "route": "/colleges/virginia/averett-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How should a prospective equestrian student plan a visit to Averett University?",
+    "answer": "Arrange a Danville admissions visit and ask specifically to see the equestrian campus. Discuss riding placement, the academic path you want and the difference between instructional horses and arrangements for a horse of your own before committing.",
+    "sources": [
+      [
+        "Equestrian Studies degree and experience",
+        "https://www.averett.edu/academics/majors-and-programs/undergraduate/equestrian-studies/"
+      ],
+      [
+        "Equestrian admission and riding placement",
+        "https://www.averett.edu/academics/majors-and-programs/undergraduate/equestrian-studies/equestrian-studies/"
+      ],
+      [
+        "Traditional tuition and equestrian lab fee schedules",
+        "https://www.averett.edu/financial-aid/tuition-fees/"
+      ],
+      [
+        "Financial aid and scholarships",
+        "https://www.averett.edu/financial-aid/"
+      ],
+      [
+        "Danville-area boarding directory",
+        "https://www.averett.edu/academics/majors-and-programs/undergraduate/equestrian-studies/equestrian-boarding-facilities/"
+      ],
+      [
+        "Admissions visits",
+        "https://admissions.averett.edu/prospective-students/visit-au/"
+      ],
+      [
+        "Academic support and disability services",
+        "https://www.averett.edu/academics/gfssc/disability-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build the degree around the work you want to do",
+        "Averett's equestrian B.S. combines time in the saddle with stable operations and classroom study. If your goal is to run a facility, look at the management pathway as well as riding instruction. Use the degree plan to see how business and horse care courses fit alongside horsemanship.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Expect a riding assessment in addition to admission",
+        "The department requires students in this bachelor's program to meet the university's general entry requirements and take a riding test to establish their initial Horsemastership class. Ask where that assessment occurs and whether transfer coursework in riding or equine science will affect your sequence.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate tuition from horse-related expenses",
+        "Averett publishes a traditional undergraduate fee schedule and a separate equestrian lab-fee schedule. Compare these with your own aid offer before accepting. Ask which riding courses carry additional charges and whether your grants or scholarships cover them; bringing a privately boarded horse adds another expense to consider.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan trips between lessons and boarding facilities",
+        "The department uses a dedicated equestrian campus and maintains a list of boarding options around Danville. If you are bringing a horse, sketch an actual weekday route from your residence to the facility and your classroom buildings. Confirm availability, travel time and daily care expectations directly with the barn.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Discuss accommodations in the context of horse care",
+        "Averett evaluates requests for reasonable accommodations based on documentation submitted to Academic Support. Describe not only classroom or testing needs but also any barriers during riding, stable work and movement around facilities. Ask how approved arrangements are communicated to instructors before the start of term.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Use your internship to investigate an equine career",
+        "The equestrian program includes professional internships; its examples range from training barns to riding schools and event organizations. Decide what you want to learn beyond riding technique, such as client communication or managing lesson schedules, and ask whether the department can help you identify an appropriate setting.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make the campus visit about the work itself",
+        "Book a personal campus visit through admissions and request a department conversation. Ask to observe the teaching environment and see where students care for horses as well as where they study. Bring questions about the regular weekly commitment, equipment and expectations for students with your riding background.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Averett's equestrian degree pathways, riding placement, costs, boarding and campus visits in Danville, Virginia."
+  },
+  "231536": {
+    "name": "Blue Ridge Community College",
+    "route": "/colleges/virginia/blue-ridge-community-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "Can I complete Blue Ridge's veterinary technology degree without relocating to Weyers Cave?",
+    "answer": "The part-time distance pathway may suit someone already working with a Virginia veterinary hospital, but it is not entirely remote. Review the hospital preceptorship and the required in-person laboratory sessions at Weyers Cave before choosing between it and the two-year campus option.",
+    "sources": [
+      [
+        "On-campus veterinary technology curriculum",
+        "https://catalog.brcc.edu/programs-study/veterinary-technology-on-campus-program/"
+      ],
+      [
+        "Veterinary technology entry requirements",
+        "https://www.brcc.edu/explore-programs/vettech/vet-tech-admissions/"
+      ],
+      [
+        "2026–27 tuition and fee rates",
+        "https://www.brcc.edu/tuition-financial-aid/tuition-and-fees-rate-chart/"
+      ],
+      [
+        "Blue Ridge financial aid",
+        "https://www.brcc.edu/financial-aid/"
+      ],
+      [
+        "Distance education scheduling and preceptorship",
+        "https://www.brcc.edu/explore-programs/vettech/distance-ed-details/"
+      ],
+      [
+        "Student accessibility services",
+        "https://www.brcc.edu/student/student-support-services/student-accessibility/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the schedule before choosing the coursework",
+        "The on-campus A.A.S. is a two-year full-time sequence, while distance education stretches over three years. Compare the different summer commitments and lab arrangements. The distance route is designed for students who can sustain substantial hospital work throughout their program rather than simply watching lectures from home.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Apply to the college and the selective program",
+        "General BRCC admission comes first. The department then requests program-specific materials, including a clinical observation report, transcripts and an entrance test. Compare prerequisite courses for the two formats; students applying with courses in progress need to know which completions are conditions of admission.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Account for credits and travel across multiple summers",
+        "The college publishes separate in-state and out-of-state per-credit rates for fall 2026 through summer 2027. Estimate using the number of credits in each planned term rather than dividing the total evenly. Ask about aid eligibility for summer and leave room for repeated trips to Weyers Cave if studying at a distance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Reserve real time for the campus labs",
+        "Distance students attend laboratories at BRCC approximately three times each semester, usually for a full Friday. They also need a reliable connection for scheduled instruction. Coordinate these recurring commitments with your employer and clinical supervisor before agreeing to shifts that might overlap with class time.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Raise access questions before the clinical application",
+        "Student Accessibility is the starting point for disability-related accommodations. Describe the combination of examinations, online coursework and laboratory or hospital requirements, and ask what arrangements need advance approval. Discuss any program-specific technical requirements with the veterinary technology department rather than assuming they are identical to other classes.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Prepare for professional credentialing",
+        "The catalog explains that graduates of the on-campus option may pursue the Veterinary Technician National Examination and apply for licensure. Ask faculty how the academic sequence builds toward that exam and which records you should keep from clinical experiences. Requirements for practice should be confirmed for the state where you intend to work.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Use an advising meeting to test your plan",
+        "The program admission page offers an advising appointment for transcript review. Bring an unofficial transcript, your weekly schedule and, for the distance track, details about the prospective hospital arrangement. Ask which lab days are likely to require you to travel to Augusta County and how the program evaluates prior coursework.",
+        [
+          1,
+          4
+        ]
+      ]
+    },
+    "description": "Plan Blue Ridge Community College's Weyers Cave veterinary technology pathway, selective admission, distance labs and costs."
+  },
+  "231581": {
+    "name": "Bridgewater College",
+    "route": "/colleges/virginia/bridgewater-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can Bridgewater history students explore museum and archival work?",
+    "answer": "Begin with the History major's research and internship opportunities, then ask about working with Special Collections in the Forrer Learning Commons. The former Pritchett Museum exhibits are now a research collection, so plan access with staff rather than expecting a walk-in exhibit gallery.",
+    "sources": [
+      [
+        "History major courses and experiential opportunities",
+        "https://www.bridgewater.edu/academics/divisions/history-political-science/history-major/"
+      ],
+      [
+        "First-year and transfer admission",
+        "https://www.bridgewater.edu/admissions-aid/"
+      ],
+      [
+        "2026–27 and 2027–28 published college fees",
+        "https://www.bridgewater.edu/admissions-aid/tuition-and-financial-aid/tuition-and-costs/college-fees/"
+      ],
+      [
+        "Bridgewater financial aid",
+        "https://www.bridgewater.edu/admissions-aid/tuition-and-financial-aid/financial-aid/"
+      ],
+      [
+        "Pritchett Museum collection history",
+        "https://digitalcommons.bridgewater.edu/pritchett_museum/"
+      ],
+      [
+        "Academic support and disability accommodations",
+        "https://www.bridgewater.edu/life-at-bridgewater/services-for-students/disability-services/"
+      ],
+      [
+        "Bridgewater visit options",
+        "https://www.bridgewater.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Combine historical study with evidence-based research",
+        "Bridgewater offers courses spanning early American history and world regions alongside work in historical analysis. Students interested in museums should compare research-oriented courses with those centered on a period or geographic topic. Ask how a substantial primary-source project can fit the major and what experience is expected before it begins.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Identify the correct admissions route",
+        "Bridgewater separates its entry information for first-year, transfer, graduate and international applicants. A student bringing credits from a community college should request an evaluation early enough to determine which history and general education requirements remain. Use the admissions office to clarify whether prior coursework will change your graduation timeline.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare residential and commuting budgets",
+        "The college lists separate fees for commuters and residential students, with different housing charges among residence halls. It also posts both 2026–27 and 2027–28 schedules. Use the year you actually plan to enter and compare the total with financial aid, not just the advertised base tuition.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Treat the Learning Commons as a research stop",
+        "The Pritchett Museum artifacts moved from Cole Hall to preservation storage in 2017. Their continuing role is educational and interpretive within Special Collections. If a particular object interests you, look in the online collection first and ask staff whether the physical material can be consulted and how appointments work.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan access to collections and everyday lectures",
+        "Bridgewater's Academic Support and Disability Services office accepts applications for academic, housing and dining accommodations. Explain any mobility, visual or reading-related barriers that might affect both ordinary classes and site-specific research activities. Request guidance on what documentation to prepare and whether different settings require separate coordination.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Explore employment settings beyond the classroom",
+        "The History department lists experiential work in archives, museums, law offices and historical societies as examples. Identify two different settings that might suit you and ask how students find supervisors or earn academic credit. Also investigate opportunities to present research, which can help you practice explaining evidence to an audience.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange a personalized visit with a specific research question",
+        "Personalized weekday visits include a tour and admissions conversation. Request extra time for academic interests, and bring an example of a historical topic you want to investigate. Ask whether a visit to the Learning Commons can be coordinated with the relevant staff to discuss undergraduate research access.",
+        [
+          6,
+          4
+        ]
+      ]
+    },
+    "description": "Explore Bridgewater College's history major, research collections, tuition and personalized visits in Virginia's Shenandoah Valley."
+  },
+  "231873": {
+    "name": "Mountain Gateway Community College",
+    "route": "/colleges/virginia/mountain-gateway-community-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "What should a Mountain Gateway forestry applicant know before planning a two-year schedule?",
+    "answer": "The Forest Management Technology A.A.S. follows a five-semester plan, including fieldwork in summer. Compare the regular forestry curriculum with the arboriculture and community forestry specialization, and reserve time for the required internship before choosing employment or housing commitments.",
+    "sources": [
+      [
+        "Forest management program and field experience",
+        "https://www.mgcc.edu/forest-management-technology"
+      ],
+      [
+        "New student enrollment steps",
+        "https://www.mgcc.edu/new-students"
+      ],
+      [
+        "MGCC tuition and cost of attendance",
+        "https://www.mgcc.edu/tuition-rates-fees"
+      ],
+      [
+        "College payment and financial aid resources",
+        "https://www.mgcc.edu/pay"
+      ],
+      [
+        "Student resources and disability services",
+        "https://www.mgcc.edu/resources"
+      ],
+      [
+        "Arboriculture and community forestry specialization",
+        "https://www.mgcc.edu/forest-management-technology-specialization-arboriculture-and-community-forestry"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Select a forestry path by working environment",
+        "The Clifton Forge program pairs tree identification, measurements and mapping with field experience. Compare the full forest management degree with its specialization in tree care and community forestry. Consider whether you would prefer to work with large forest tracts or the trees that are part of managed public and residential spaces.",
+        [
+          0,
+          5
+        ]
+      ],
+      "admission": [
+        "Complete the new student checklist with an adviser",
+        "After receiving acceptance, MGCC asks new students to use myMGCC, submit high school and college transcripts and resolve outstanding items in the student system. An advising meeting is part of the process. Request the recommended forestry sequence during that meeting so prerequisites and the summer term do not get overlooked.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for natural resources course charges",
+        "Starting in fall 2026, MGCC lists additional per-credit charges for identified agriculture and natural resources courses. They do not apply uniformly to every course. Ask which sections on your forestry plan are affected and what field supplies, transportation and summer expenses are included in any financial aid estimate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Get oriented to outdoor lab logistics",
+        "Forestry students use equipment for measuring trees, mapping and field assessment. Ask how often instruction moves away from regular classrooms and what transportation is arranged. Confirm what clothing or equipment you must provide to participate comfortably through changing weather across the Clifton Forge academic year.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Connect with student resources early for field learning",
+        "MGCC's student resources page links to tutoring and disability services. Before registering in field-heavy courses, describe any accessibility needs relating to terrain, tools or scheduled assessments and ask the relevant staff about how academic accommodations are coordinated with outdoor instruction. Do not assume field labs follow the same arrangement as lectures.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Plan the internship around a potential career setting",
+        "The Forestry program identifies roles that include technician work, timber procurement and conservation-related surveying. Use the required summer placement to test which work environment fits your strengths. Ask faculty when students begin looking for hosts, what duties meet the requirement and how to document the experience.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange a program-focused visit in Clifton Forge",
+        "The department welcomes prospective students to contact its program head or Student Services about visits. Request time beyond a general tour to discuss the five-term curriculum and see where equipment instruction begins. Bring a list of prior courses and ask whether any credits can satisfy general education components.",
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    "description": "Review Mountain Gateway's forest management degree, outdoor labs, summer internship, cost and Clifton Forge enrollment."
+  },
+  "231882": {
+    "name": "Danville Community College",
+    "route": "/colleges/virginia/danville-community-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "What makes Danville's integrated machining pathway different from a basic CNC course?",
+    "answer": "It combines machining, inspection, programming and production-system work across a full associate degree. Review the technical foundation, advanced coursework, internship and final production capstone if you want to develop skills that extend beyond operating a single machine.",
+    "sources": [
+      [
+        "Integrated machining degree and course sequence",
+        "https://danville.edu/integrated-machining-technology"
+      ],
+      [
+        "Enrollment services and admissions steps",
+        "https://danville.edu/enrollment-servicesadmissions"
+      ],
+      [
+        "Spring 2027 tuition and expenses",
+        "https://danville.edu/tuition-fees-and-expenses"
+      ],
+      [
+        "Danville financial aid",
+        "https://danville.edu/financial-aid"
+      ],
+      [
+        "Accessibility Services and appointment information",
+        "https://danville.edu/accessibility-services"
+      ],
+      [
+        "Danville campus tours",
+        "https://danville.edu/tours"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Learn the foundation before tackling integrated production",
+        "The degree includes computer-aided representation, programming and technical communication before progressing to more complex manufacturing tasks. Look through these foundation classes alongside the later flow-cell courses. If you have shop experience already, ask which classes remain essential for learning the college's measurement and validation methods.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan entry around the program rather than one course",
+        "Danville's Enrollment Services provides links for becoming a student, placement and new student orientation. The machining program identifies a high school diploma or equivalent as an admissions requirement. Discuss placement and prior credits with an adviser and request an actual course sequence that reaches the final technical project.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Use the correct Virginia residency and semester rates",
+        "The posted tuition page specifies spring 2027 and distinguishes applicable charges by enrollment circumstances. Multiply the actual number of credits by the appropriate rate before applying estimated aid. Include books, transportation and any personal shop supplies; ask Financial Aid when internship credits are eligible for assistance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Check how working hours fit the production sequence",
+        "Advanced coursework encompasses multiaxis setup and other precision manufacturing processes, and the program culminates in a live production exercise. Ask whether required lab sections have limited scheduling choices and whether internship time must occur during normal work hours. Use those answers when negotiating a shift schedule with an employer.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Find the accessibility office before the first lab",
+        "Danville lists its accessibility contact in the Student Services Office on the main level of the Wyatt Building. Schedule a conversation about accommodations for testing and technical coursework well before registration. Discuss the shop safety and equipment-related requirements with appropriate program staff so arrangements can be considered in that environment.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Look beyond programming toward quality and process control",
+        "The coursework includes advanced measurement, manufacturing economics and concepts from process improvement along with hands-on machining. Consider whether you want to specialize in setup, inspection or production coordination. Ask instructors how the internship and capstone let students demonstrate skills to a prospective manufacturing employer.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Ask to see the progression from basics to a flow cell",
+        "Reserve a guided tour through Danville's campus visit page. Request a conversation with machining faculty if possible and bring the published course plan. Ask where introductory instruction occurs, what access students have to advanced equipment and what they must demonstrate before the final production project.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Danville Community College's integrated machining A.A.S., production capstone, admissions, tuition and campus tours."
+  },
+  "232025": {
+    "name": "Emory & Henry University",
+    "route": "/colleges/virginia/emory-and-henry-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can an Emory & Henry applicant visit both the main campus and the riding center?",
+    "answer": "Start through undergraduate admissions and request the Intermont Equestrian Center visit in advance. Discuss how instruction at the riding facilities connects with the main campus schedule, and ask which mounted classes, competition or research experiences suit your goals.",
+    "sources": [
+      [
+        "Equine studies curriculum and research",
+        "https://www.emoryhenry.edu/academics/programs/equine-studies/"
+      ],
+      [
+        "First-year and transfer admissions options",
+        "https://www.emoryhenry.edu:443/admission/"
+      ],
+      [
+        "Equine course and boarding fee guidance",
+        "https://www.emoryhenry.edu/academics/equine-studies/degrees-requirements/equine-studies-fees/"
+      ],
+      [
+        "University cost and financial aid",
+        "https://www.emoryhenry.edu:443/admission/cost-financial-aid/"
+      ],
+      [
+        "Campus visit and advance equestrian tour requests",
+        "https://www.emoryhenry.edu/admission/visit-campus/"
+      ],
+      [
+        "Intermont riding center facilities",
+        "https://www.emoryhenry.edu/academics/equine-studies/equestrian-center/"
+      ],
+      [
+        "Student accessibility registration",
+        "https://www.emoryhenry.edu/office-student-success/disability-support-services/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Study the horse as well as the rider",
+        "Emory & Henry's equine studies curriculum encompasses anatomy, nutrition, horse management, teaching and show operations alongside riding. Investigate the research opportunities if your interests lean toward equine health or behavior, and compare combining the degree with another subject if you hope to manage an equestrian business.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Connect your admissions plans with the equine department",
+        "The university distinguishes first-year and transfer applicants on its admissions page. When you contact a counselor through your applicant category, ask for time with the equine recruitment staff, too. Discuss previous equine courses and whether your desired degree plan includes a separate riding evaluation or placement step.",
+        [
+          1,
+          4
+        ]
+      ],
+      "cost": [
+        "Ask for the current mounted-course budget",
+        "The department posts individual fees for mounted courses and older boarding figures that should not be treated as a current quote. Request the charges for your intended entry year and class sequence. Compare university aid with these costs, and account separately for veterinary and farrier expenses if bringing your own horse.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Arrange travel to Intermont rather than assuming one campus",
+        "The riding center is located off Interstate 81 at exit 10 and has multiple indoor and outdoor training spaces. Ask where your earliest classes and stable responsibilities occur, whether transportation is available and whether your schedule leaves enough time between lessons there and classes on the Emory campus.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Register with accessibility staff before practical instruction",
+        "Student Accessibility Support Services invites students to request accommodations through its registration process. Explain your academic and practical learning settings, including any barriers at the riding center rather than only those on main campus. Ask which office coordinates approved arrangements with the equine department during the semester.",
+        [
+          6
+        ]
+      ],
+      "career": [
+        "Choose experience that supports your career direction",
+        "The department describes opportunities for horse-related research and work at shows. Think about how a research project differs from practical competition or stable operations for your interests. Ask faculty whether a student can combine these activities with courses in areas such as business, teaching or animal science.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Request an equestrian visit ahead of your main tour",
+        "The admissions visit instructions specify that tours at Intermont must be arranged ahead of the main campus visit. Ask to meet the recruitment specialist, observe a lesson if permitted and discuss availability of school horses. A private boarding discussion should cover space and responsibilities, not just the fee.",
+        [
+          4,
+          5
+        ]
+      ]
+    },
+    "description": "Plan Emory & Henry's equine studies degree, Intermont Equestrian Center tour, course fees and student support."
+  },
+  "232043": {
+    "name": "Eastern Mennonite University",
+    "route": "/colleges/virginia/eastern-mennonite-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "Can an Eastern Mennonite University student pursue intercultural learning while staying near Harrisonburg?",
+    "answer": "Yes. EMU describes a local immersion course as one route, alongside semester and summer experiences elsewhere. Ask how the Harrisonburg option satisfies your own degree requirements and how frequently it is available before planning around a semester in town.",
+    "sources": [
+      [
+        "EMU intercultural learning options",
+        "https://emu.edu/intercultural/"
+      ],
+      [
+        "First-year admissions checklist",
+        "https://emu.edu/admissions/first-year"
+      ],
+      [
+        "Net price calculator",
+        "https://emu.edu/financial-aid/estimator"
+      ],
+      [
+        "University financial aid resources",
+        "https://emu.edu/financial-aid/"
+      ],
+      [
+        "Harrisonburg campus and online visits",
+        "https://emu.edu/admissions/campus-visit/"
+      ],
+      [
+        "Office of Academic Access",
+        "https://emu.edu/academics/access/"
+      ],
+      [
+        "Internships, research and practicums",
+        "https://emu.edu/admissions/internships"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Fit intercultural learning to an academic plan",
+        "EMU includes experiential intercultural study among its core learning opportunities. The published options cover a local course, experiences overseas and an internship-centered Washington semester. Discuss how the credit is applied to your program and whether a shorter summer offering or a Harrisonburg-based option is better for your circumstances.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use the first-year checklist to organize your application",
+        "EMU provides a senior-year timeline and an admission checklist for first-year students. Use these to organize your records and questions. If you will arrive with prior college credit, contact the admissions counselor about how those courses are assessed; don't assume that prior language or travel experience automatically meets the intercultural requirement.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare the budget for local and away experiences",
+        "Start with EMU's net-price estimator for the regular academic budget and consult financial aid about the separate intercultural choices. Ask whether program fees, meals, travel or other costs change your award if you select an experience away from campus. A local option might have different costs that should also be checked.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Consider the Harrisonburg community part of the learning setting",
+        "The university describes an on-campus class with engagement in Harrisonburg, not just classroom instruction about other cultures. Ask what the off-campus activities typically involve, when they occur and how transportation is handled. That information is useful for commuters who need to arrange work or family commitments.",
+        [
+          0
+        ]
+      ],
+      "support": [
+        "Request access support before choosing an immersion option",
+        "The Office of Academic Access provides a confidential process to consider disability-related needs and can refer students to local evaluation resources. If you anticipate barriers during a community activity, field placement or trip, discuss them while selecting your intercultural program and ask how accommodations are arranged in that setting.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Compare the Washington semester with local professional experience",
+        "EMU describes internships, research and practicums across academic programs, in addition to its Washington semester. If your aim is to gain experience without relocating permanently, ask your department about local placements and whether an intercultural experience can complement a major-specific internship rather than being counted as one.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Use an individual visit to learn how the core works",
+        "Arrange an on-campus visit in Harrisonburg or an online meeting through admissions. Request an academic conversation about the available immersion formats and how they are scheduled into different majors. Bring a tentative four-year plan and any constraints on travel so the discussion can focus on realistic options.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Eastern Mennonite University's Harrisonburg-based intercultural coursework, internships, admissions, costs and accessibility."
+  },
+  "232089": {
+    "name": "Ferrum College",
+    "route": "/colleges/virginia/ferrum-college/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can students at Ferrum College explore regional folklore through campus resources?",
+    "answer": "Start with the Blue Ridge Institute & Museum and its Heritage Archives. Students can review digital samples of recordings and images, ask about using original research materials, and investigate internships if they want experience documenting and interpreting the region's traditions.",
+    "sources": [
+      [
+        "Blue Ridge Institute and Museum collections",
+        "https://www.ferrum.edu/brim/visit/collections-research/"
+      ],
+      [
+        "Ferrum admissions office",
+        "https://www.ferrum.edu/directory/departments/admissions/"
+      ],
+      [
+        "2026–27 net price calculator",
+        "https://www.ferrum.edu/admissions-aid/financial-aid/net-price-calculator/"
+      ],
+      [
+        "Financial aid steps and award resources",
+        "https://www.ferrum.edu/admissions-aid/financial-aid/"
+      ],
+      [
+        "Blue Ridge Heritage Archives and digital recordings",
+        "https://www.ferrum.edu/brim/about-us/blue-ridge-heritage-archives/"
+      ],
+      [
+        "Campus accessibility services",
+        "https://www.ferrum.edu/directory/departments/academic-accessibility/"
+      ],
+      [
+        "Blue Ridge Institute internship information",
+        "https://www.ferrum.edu/brim/about-us/internships/"
+      ],
+      [
+        "Campus visit and faculty appointments",
+        "https://www.ferrum.edu/admissions-aid/visit-us/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Use regional collections to investigate an academic question",
+        "The institute holds material related to Virginia and Appalachia, from crafts and decorative arts to music and customs. Identify a topic you could study through more than one kind of evidence, and ask a faculty member how the collection might support a class project or independent research.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Connect with admissions before choosing a course of study",
+        "Ferrum's admissions office lists contacts and visit opportunities, including faculty appointments subject to availability. Outline your interests in local history, cultural research or museum work when scheduling that conversation, and ask which current degree plan provides an opportunity to use the institute's resources. Confirm entry and transfer steps for your situation.",
+        [
+          1,
+          7
+        ]
+      ],
+      "cost": [
+        "Make sure the cost estimate matches your entry year",
+        "Ferrum's net price calculator explicitly identifies the 2026–27 year. If you are applying for a later term, use it only as a preliminary reference and obtain an updated estimate. Submit the relevant FAFSA and use the college's aid instructions to check required documents and distinguish grant assistance from borrowing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Explore the digital collection before traveling to an archive",
+        "The Heritage Archives links to the Digital Library of Appalachia for selected music and photographs and maintains a searchable catalog of part of its holdings. Make a list of relevant items before going to the institute. Ask which materials require advance arrangements and whether reproduction restrictions apply to a proposed project.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Discuss access to research materials with campus staff",
+        "Ferrum's Office of Accessibility Services is located in the lower level of Stanley Library. Meet with staff to explore appropriate accommodations and academic strategies. If a course project involves recordings, historical objects or an off-campus visit, describe those formats specifically and ask how accessibility can be coordinated.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Investigate the practical side of museum work",
+        "The institute publishes internship information, including unpaid opportunities shaped by applicant interests and available projects. Think about whether you would rather help document a collection or develop material for visitors. Ask the director which current projects are available and whether an internship can be arranged as academic credit through your department.",
+        [
+          6
+        ]
+      ],
+      "visit": [
+        "Pair a campus tour with an institute conversation",
+        "Ferrum offers admissions tours and information sessions and can arrange faculty appointments when available. Request a separate institute discussion to see how students might use the museum and archives. Verify opening hours and access procedures before travel and leave time to understand both the academic campus and the research setting.",
+        [
+          7,
+          0
+        ]
+      ]
+    },
+    "description": "Plan Ferrum College admissions, financial aid, museum research, archives internships and campus visits in Virginia."
+  },
+  "232186": {
+    "name": "George Mason University",
+    "route": "/colleges/virginia/george-mason-university/",
+    "checked": "2026-12-30",
+    "status": "complete",
+    "question": "How can a George Mason undergraduate prepare for a residential conservation semester?",
+    "answer": "Start on the Fairfax campus and discuss prerequisites for the Smithsonian-Mason School of Conservation before selecting a semester. The residential courses take place in Front Royal, not Fairfax; budget for its housing and mandatory meals while confirming credit and aid eligibility.",
+    "sources": [
+      [
+        "Smithsonian-Mason undergraduate residential semester options",
+        "https://smconservation.gmu.edu/programs/undergraduate-residential-semester-away-programs/"
+      ],
+      [
+        "Non-Mason student admissions",
+        "https://smconservation.gmu.edu/non-mason-student-admissions/"
+      ],
+      [
+        "Smithsonian-Mason Scholars Program",
+        "https://smconservation.gmu.edu/programs/special-programs/smithsonian-mason-scholars-program/"
+      ],
+      [
+        "Front Royal housing requirements and rates",
+        "https://housing.gmu.edu/residence-halls/upper-level-residence-halls/smithsonian"
+      ],
+      [
+        "George Mason financial aid",
+        "https://www.gmu.edu/financial-aid"
+      ],
+      [
+        "George Mason Disability Services",
+        "https://ds.gmu.edu/"
+      ],
+      [
+        "Fairfax campus visits",
+        "https://www.gmu.edu/admissions-aid/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a semester that matches your progress",
+        "The Smithsonian-Mason School offers three residential conservation pathways, including biodiversity and society across fall and spring, wildlife ecology in fall and endangered species conservation in spring. They identify minimum completed credits and different year levels. Compare the eligibility requirements with your planned major and determine which sequence leaves room for required Fairfax courses.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Distinguish degree admission from a semester-away application",
+        "Incoming Mason freshmen may be considered for the invitation-only Scholars program, which connects preparation at Fairfax with a later residential semester. Students from other universities must complete a Mason non-degree application before applying to the conservation semester. Ask an adviser which process applies to your student status and when credit approval is needed.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Compare the residential term's full cost",
+        "For Front Royal housing, the university publishes room rates by semester and year and requires a meal plan. Discuss the full term budget with Financial Aid, including tuition and any changes in disbursement. If your Fairfax living arrangement continues while away, account for that expense separately.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan the move to Front Royal rather than commuting from Fairfax",
+        "The conservation residence sits on Smithsonian grounds in the foothills of the Shenandoah Mountains. Housing describes a required background check that must be completed before move-in. Confirm transportation and access procedures with the program, and leave time for any paperwork before arranging your arrival.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Ask how accommodations travel with you",
+        "Mason Disability Services offers new student connections and academic accommodation requests for connected students. If considering the residential conservation semester, explain its fieldwork and housing setting when discussing your needs. Ask how approved arrangements and emergency planning are coordinated at Front Royal rather than assuming Fairfax procedures apply unchanged.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Connect field skills to a longer-term conservation goal",
+        "Residential students study with Smithsonian and university experts. The Scholars program describes a path for selected incoming freshmen to prepare through coursework at Fairfax before that semester. Ask what skills you should build first and whether electives or research experiences at Fairfax can strengthen your preparation before working at the conservation site.",
+        [
+          0,
+          2
+        ]
+      ],
+      "visit": [
+        "Start at the Fairfax campus and ask about separate site access",
+        "Mason provides in-person and virtual visits for Fairfax, including academic and residential facilities. Use a Fairfax visit to discuss degree milestones with a counselor. If you are specifically interested in Front Royal, contact the conservation program separately about access and whether any tour is available to prospective students.",
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    "description": "Explore George Mason's Fairfax campus and Smithsonian conservation semester in Front Royal, Virginia, including entry, housing and visits."
+  }
+}
