@@ -1,0 +1,761 @@
+{
+  "232423": {
+    "name": "James Madison University",
+    "route": "/colleges/virginia/james-madison-university/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "How can a biology student use JMU's arboretum as more than a place to walk?",
+    "answer": "Begin with the biology degree options and ask about the arboretum's student jobs or interpretive education internships. The facility can connect campus coursework with practical outdoor work, but a place on a team is not automatic.",
+    "sources": [
+      [
+        "Biology degree and research opportunities",
+        "https://www.jmu.edu/academics/undergraduate/majors/biology.shtml"
+      ],
+      [
+        "JMU undergraduate application pathways",
+        "https://www.jmu.edu/admissions/apply/index.shtml"
+      ],
+      [
+        "Undergraduate and graduate net price calculators",
+        "https://www.jmu.edu/financialaid/calculators/index.shtml"
+      ],
+      [
+        "Arboretum access, parking and bus information",
+        "https://www.jmu.edu/arboretum/visit/directions.shtml"
+      ],
+      [
+        "Office of Disability Services",
+        "https://www.jmu.edu/ods/index.shtml"
+      ],
+      [
+        "Arboretum student employment and internships",
+        "https://www.jmu.edu/arboretum/support/student__jobs.shtml"
+      ],
+      [
+        "Admissions and academic visits",
+        "https://www.jmu.edu/admissions/visit/index.shtml"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the biology degree around your interests",
+        "JMU offers both a biology B.A. and B.S. and emphasizes hands-on investigation. If you want to study plants, genetics or wildlife, look beyond the major title: examine the degree requirements and ask faculty how undergraduate researchers gain laboratory or field experience during the Harrisonburg semesters.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Identify the right admission route before selecting courses",
+        "The undergraduate admissions office has separate information for first-year, transfer and international applicants. A student bringing college biology or chemistry credits should gather course descriptions before speaking with an advisor. Find out which prior courses can fit the intended science sequence rather than assuming all credits count toward the major.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Model the cost of studying in Harrisonburg",
+        "Use JMU's undergraduate calculator rather than its graduate tool to estimate aid-adjusted costs. Discuss how living and transportation choices change your personal budget and ask financial aid which expenses are included. Set aside money for field clothing or travel only after learning what your courses supply.",
+        [
+          2
+        ]
+      ],
+      "daily": [
+        "Find the arboretum entrance before the first trip",
+        "The arboretum recommends Lot R5 on University Boulevard for visitors, and it describes nearby bus stops. Its smaller parking areas close at dusk. If you have lectures elsewhere at JMU and outdoor work later, check the walking or bus route during a regular teaching day before accepting a timetable.",
+        [
+          3
+        ]
+      ],
+      "support": [
+        "Ask how accommodations work across learning settings",
+        "JMU has distinct application processes for academic and housing accommodations and uses the Accommodate portal. If you need accessible routes or alternatives during fieldwork, describe the barriers you anticipate as well as classroom needs. Ask when to contact the department and how approved testing arrangements are scheduled.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Build experience with outdoor research and education",
+        "The arboretum advertises student opportunities involving stormwater maintenance and environmental education. Read the current responsibilities and application details before committing hours; some work is largely outdoors and some involves teaching visitors. Consider what tangible evidence of your skills, such as a map or an interpretive project, you could discuss with future employers.",
+        [
+          5
+        ]
+      ],
+      "visit": [
+        "Combine an academic visit with a walk through the arboretum",
+        "JMU offers campus tours and additional academic visit options. Inquire about a biology department visit before the trip, then explore the arboretum separately during open hours. Bring questions about first-year research participation, transportation and the time commitments for student jobs so the visit answers both academic and practical concerns.",
+        [
+          6,
+          3
+        ]
+      ]
+    },
+    "description": "Explore James Madison University's biology degree paths, Harrisonburg arboretum, research opportunities, costs and campus visits."
+  },
+  "232450": {
+    "name": "Brightpoint Community College",
+    "route": "/colleges/virginia/brightpoint-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "Should I visit Chester or Midlothian for Brightpoint's technical theatre degree?",
+    "answer": "Visit Midlothian for the AFA in technical theatre. The college's institutional listing is in Chester, but the program identifies Midlothian as the teaching location. Review the technical portfolio requirements and discuss anticipated transfer destinations with an advisor.",
+    "sources": [
+      [
+        "Technical Theatre AFA program and campus",
+        "https://www.brightpoint.edu/majors/theatre-technical-theatre-major-afa"
+      ],
+      [
+        "Brightpoint admissions and pathways",
+        "https://www.brightpoint.edu/admissions"
+      ],
+      [
+        "Brightpoint tuition and fees",
+        "https://www.brightpoint.edu/paying-for-brightpoint/tuition-and-fees/"
+      ],
+      [
+        "Financial aid information",
+        "https://www.brightpoint.edu/paying-for-brightpoint/financial-aid"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://www.brightpoint.edu/services/student-accessibility-services"
+      ],
+      [
+        "Transfer advising and agreements",
+        "https://www.brightpoint.edu/academics/transfer/"
+      ],
+      [
+        "Chester and Midlothian campus tour options",
+        "https://www.brightpoint.edu/admissions/tours/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Explore the work behind a performance",
+        "The technical theatre associate in fine arts is a two-year transfer-oriented degree with coursework in theatre history alongside practical production skills. Compare set construction, lighting and sound, stage management and costume work to find where you want to specialize. The resulting technical portfolio matters as much as individual course titles.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Talk about transfer expectations before registration",
+        "Brightpoint provides admissions guidance and transfer advising, including agreements with four-year institutions. Ask both Brightpoint and your intended theatre department how the AFA credits and portfolio will be assessed. A college-level transfer agreement does not by itself establish that every design or studio class applies to your next major.",
+        [
+          1,
+          5
+        ]
+      ],
+      "cost": [
+        "Estimate the entire production-degree budget",
+        "Brightpoint assesses tuition and mandatory fees by credit hours and publishes financial aid instructions. Build an estimate for each planned term, including books, materials, transport and rehearsal-related expenses that may be separate from tuition. Check payment dates and whether your actual course load qualifies for your expected aid.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Plan the commute to the correct campus",
+        "Midlothian is listed at 800 Charter Colony Parkway, while the Chester campus is on Route 1. Since technical theatre is based in Midlothian, test that route at the time you would be traveling for classes. Ask how late production-related commitments can run and where to park after dark.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Request support for both technical and classroom work",
+        "Student Accessibility Services has a specialist at each campus, and requests start through an intake process. It asks for documentation before accommodations are needed. If lifting, standing, lighting, sound or work near equipment could create barriers, discuss these with the Midlothian specialist before assuming a testing plan covers practical work.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Use a portfolio to show how you solve problems",
+        "The AFA includes building a portfolio of technical skills. Ask instructors how to document your individual contribution to a set, costume or stage management project, then bring that evidence to transfer advising. This makes conversations about further study more concrete than presenting a list of production credits alone.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Ask for a tour that covers production spaces",
+        "Brightpoint schedules guided campus tours at Chester and Midlothian. Select Midlothian and contact admissions ahead of time to ask how you might see the theatre facilities. Ask to meet the program contact if possible and bring a list of transfer schools whose technical theatre requirements you have reviewed.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Plan a Brightpoint Technical Theatre AFA at Midlothian: transfer options, production skills, tuition and a visit from Chester."
+  },
+  "232575": {
+    "name": "Laurel Ridge Community College",
+    "route": "/colleges/virginia/laurel-ridge-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "Can I combine a business qualification at Laurel Ridge with academic internship credit?",
+    "answer": "Discuss your chosen business pathway and a potential placement with your advisor before beginning work. Laurel Ridge distinguishes experience-based internships from academic internships and specifies an approved project and contact-hour requirements for earning college credit.",
+    "sources": [
+      [
+        "Business and hospitality program pathways",
+        "https://laurelridge.edu/pathways-program/business-and-hospitality/"
+      ],
+      [
+        "Getting started at Laurel Ridge",
+        "https://laurelridge.edu/get-started/"
+      ],
+      [
+        "Laurel Ridge tuition and fees",
+        "https://laurelridge.edu/tuition-rates/"
+      ],
+      [
+        "Academic internships and career preparation",
+        "https://laurelridge.edu/career-skills-preparation/"
+      ],
+      [
+        "Accommodations and Disability Services",
+        "https://laurelridge.edu/disability/"
+      ],
+      [
+        "Campus meetings and enrollment events",
+        "https://laurelridge.edu/discover-your-future-at-laurel-ridge/"
+      ],
+      [
+        "Financial aid resources",
+        "https://laurelridge.edu/financial-aid/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare credentials with different purposes",
+        "At Middletown, Laurel Ridge lists accounting, management and business administration degree pathways with flexible delivery options. Business administration is identified as a transfer pathway; a shorter business certificate can serve another purpose. Compare the credentials against the job or four-year degree you want instead of selecting the fastest one automatically.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with your education history and delivery preference",
+        "Follow Laurel Ridge's enrollment steps and ask which documents apply to your situation. Someone returning to college with previous credit should request a review before enrolling in additional business courses. Check the pathway's location and modality listings, then work with an advisor to identify sections that fit your actual schedule.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for credit attached to an internship",
+        "The Middletown tuition table separates tuition and fees and identifies extra course-specific charges in certain technical fields. An academic internship also carries tuition and fees for the credits. Ask financial aid how internship credit fits your program before accepting an employer's schedule, especially if you are already working part time.",
+        [
+          2,
+          6,
+          3
+        ]
+      ],
+      "daily": [
+        "Make Middletown your starting point, not every classroom",
+        "Laurel Ridge's business listings identify options at Middletown, Fauquier, online and in hybrid formats. If you commute from the Winchester area, filter the program list by Middletown first. Confirm where required classes actually meet each term; do not assume that a program offered nearby has every section there.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Arrange access before the term and internship",
+        "The accommodation office uses an online application and intake conversation for active enrolled students, and sends communications through the college-issued email. Discuss technology needs for hybrid classes as well as barriers you may encounter during a placement. Ask how accommodation arrangements will be communicated outside the ordinary classroom.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Define a worthwhile project with a supervisor",
+        "For academic internship credit Laurel Ridge requires advisor approval, a learning project, a journal and 45 contact hours per credit. Before contacting a northwestern Virginia employer, write down what you want to learn, such as bookkeeping processes or inventory controls, and ask how your performance would be assessed.",
+        [
+          3
+        ]
+      ],
+      "visit": [
+        "Meet an outreach counselor with a concrete plan",
+        "The college offers campus visits and online appointments. Schedule Middletown outreach and bring a draft weekly schedule plus the business programs you are comparing. Ask about the difference between a transfer-oriented plan and a career-focused award, whether internship credit works with either, and which courses are actually available locally.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Match Laurel Ridge's Middletown business programs with internships, credit costs, accommodations, and a campus or online visit."
+  },
+  "232681": {
+    "name": "University of Mary Washington",
+    "route": "/colleges/virginia/university-of-mary-washington/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "What should I look for at UMW if I want a career in historic preservation?",
+    "answer": "Learn how the major combines physical evidence, archival research and field experience. When visiting Fredericksburg, ask faculty which projects fit your interests and how nearby historical sites and internships can contribute to your degree.",
+    "sources": [
+      [
+        "Historic preservation major and fieldwork",
+        "https://www.umw.edu/study/areas/historic-preservation/"
+      ],
+      [
+        "First-year and transfer admission",
+        "https://www.umw.edu/admissions/"
+      ],
+      [
+        "Published tuition and fees",
+        "https://adminfinance.umw.edu/studentaccounts/tuition-and-fees/"
+      ],
+      [
+        "University financial aid information",
+        "https://www.umw.edu/financialaid/"
+      ],
+      [
+        "Office of Disability Resources",
+        "https://academics.umw.edu/disability/"
+      ],
+      [
+        "Historic preservation career resources",
+        "https://www.umw.edu/careercenter/tools-resources/what-can-i-do-with-this-major/historic-preservation/"
+      ],
+      [
+        "Fredericksburg campus visits",
+        "https://www.umw.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Use the breadth of preservation to choose courses",
+        "Mary Washington's historic preservation major includes archaeological investigation, conservation, material culture and planning. An interest in old houses might develop into research about a community rather than restoration itself. Examine the upper-level choices and consider an independent study topic before deciding which part of the field to pursue.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Protect the sequence of advanced preservation coursework",
+        "UMW provides separate first-year and transfer application guidance. If you are coming from a community college, discuss how previous history, design or archaeology classes fit the degree requirements. Ask which department courses are prerequisites for later research and whether incoming transfer students can fit a meaningful field project into their time here.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Distinguish the bill from the project budget",
+        "UMW publishes annual tuition and mandatory fees, with different rates for Virginia residents and nonresidents. Compare the Fredericksburg rate schedule with your own financial aid offer. Make a separate estimate for housing, equipment and transportation to any assigned field sites instead of treating an aid estimate as the whole cost.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Use Fredericksburg itself to test your interest",
+        "The preservation program identifies the region's historic sites as places for fieldwork and work experience. After touring the campus, spend time in downtown Fredericksburg observing changes in streets and buildings. Ask how students get to assigned field sites and whether you would need transportation to projects outside the city.",
+        [
+          0,
+          6
+        ]
+      ],
+      "support": [
+        "Discuss field-access needs with Disability Resources",
+        "UMW's Office of Disability Resources provides a registration form for new students and a portal for ongoing documentation. Before choosing physically demanding fieldwork, talk about specific access needs for walking uneven terrain, handling objects or reviewing historic records. Ask both the office and the department how to plan an accessible learning experience.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Compare career settings before selecting an internship",
+        "The department's career material covers possibilities ranging from cultural resource management to planning and museum work. Review the skills needed for two different roles and use them to shape questions for an internship supervisor. Field documentation and public interpretation, for example, can lead to quite different professional experiences.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Tour the campus and look beyond campus boundaries",
+        "UMW offers guided visits and information sessions, including weekday and some weekend times. Register for a Fredericksburg visit and request a conversation about historic preservation faculty projects. Bring an example of a historic place that interests you, and ask what courses could teach you to investigate it rigorously.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Consider historic preservation at Mary Washington in Fredericksburg: fieldwork, transfer planning, tuition, internships and a campus visit."
+  },
+  "232946": {
+    "name": "Northern Virginia Community College",
+    "route": "/colleges/virginia/northern-virginia-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "Where should an Annandale-area NOVA student go for engineering technology and maker experience?",
+    "answer": "The engineering technology degree lists Loudoun and Manassas, while the Fab Lab is at Manassas. You can use NOVA's Annandale location for general campus services or exploration, but confirm where your specific classes and fabrication work take place.",
+    "sources": [
+      [
+        "NOVA engineering technology degree and certificate",
+        "https://www.nvcc.edu/academics/programs/engineering-technology.html"
+      ],
+      [
+        "NOVA admission and enrollment guidance",
+        "https://www.nvcc.edu/admissions/index.html"
+      ],
+      [
+        "2026–27 tuition and program-related costs",
+        "https://www.nvcc.edu/admissions/tuition/index.html"
+      ],
+      [
+        "Manassas Fab Lab membership and workshops",
+        "https://www.nvcc.edu/academics/divisions/iet/systemic/fablab.html"
+      ],
+      [
+        "Accommodations and Accessibility Services",
+        "https://www.nvcc.edu/student-resources/accessibility/index.html"
+      ],
+      [
+        "Campus tours and locations",
+        "https://www.nvcc.edu/admissions/visit/index.html"
+      ],
+      [
+        "Financial aid resources",
+        "https://www.nvcc.edu/admissions/financialaid/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare a technician credential with the full degree",
+        "NOVA lists an engineering technology AAS and a shorter Engineering Technology Technician career studies certificate. The AAS is listed at Loudoun and Manassas; the certificate is listed at Manassas. Compare the course sequences and ask which pathway best matches the automation, robotics or operations role you are pursuing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Choose the pathway and location before enrolling",
+        "NOVA's admission site provides entry information for different types of students. Before completing registration, work out whether you intend to enter employment after an applied degree or transfer later. Ask an advisor how the engineering technology program at Loudoun or Manassas relates to your plan and previous technical coursework.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Include program-specific and course-material charges",
+        "NOVA publishes tuition and fees by credit hour for the 2026–27 academic year, including course-specific charges for selected career and technical education courses. Its course-materials program also has its own fee and opt-out rules. Use your expected schedule to estimate charges, and consult financial aid before choosing a credit load.",
+        [
+          2,
+          6
+        ]
+      ],
+      "daily": [
+        "Keep the Annandale listing and Manassas workshop distinct",
+        "The Fab Lab is in the Trailside Building at Manassas and is open to NOVA students through its maker process. If you live near Annandale, plan travel to the lab around your other classes. The six-campus college offers location-specific tours; choose the sites relevant to your planned schedule.",
+        [
+          3,
+          5
+        ]
+      ],
+      "support": [
+        "Request accessible equipment and instruction early",
+        "NOVA's accessibility team explains its accommodation process, documentation and portal. When discussing access needs, include specific barriers such as digital modeling tools, equipment controls or transportation between campus locations, not only classroom testing. Check with the program and lab staff which training and equipment arrangements can be made.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Build a demonstrable technical project",
+        "The Fab Lab describes safety training and open sessions for personal projects, including support for digital fabrication and electronics. Use an introductory project to practice translating an idea into a physical prototype. Ask staff about the prerequisite certifications for specific machines before selecting a project that depends on them.",
+        [
+          0,
+          3
+        ]
+      ],
+      "visit": [
+        "Plan a two-location visit around your questions",
+        "NOVA offers tours at its individual campuses. Book a visit to the campus where your engineering courses would meet, and contact the Fab Lab separately to ask about a tour in Manassas. If Annandale is your nearest campus, visit it as well to understand which student services you can access locally.",
+        [
+          5,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Northern Virginia Community College's engineering technology pathways, Annandale listing and Manassas Fab Lab, with costs and visits."
+  },
+  "233374": {
+    "name": "University of Richmond",
+    "route": "/colleges/virginia/university-of-richmond/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "How can I choose a Richmond degree that makes use of the summer fellowship opportunity?",
+    "answer": "Review the university's major options and identify fields where an unpaid internship or faculty-led research would be valuable. Then speak to mentors about possible projects and how the Richmond Guarantee application works for a qualifying summer experience.",
+    "sources": [
+      [
+        "Richmond majors and concentrations",
+        "https://www.richmond.edu/academics/majors/index.html"
+      ],
+      [
+        "Undergraduate application options",
+        "https://admission.richmond.edu//process/index.html"
+      ],
+      [
+        "2026–27 estimate of billed costs",
+        "https://financialaid.richmond.edu/receive/bill-estimate.html"
+      ],
+      [
+        "Richmond Guarantee summer fellowship",
+        "https://www.richmond.edu/guarantee/"
+      ],
+      [
+        "Disability Services",
+        "https://disability.richmond.edu/"
+      ],
+      [
+        "Undergraduate research and mentoring",
+        "https://www.richmond.edu/research/index.html"
+      ],
+      [
+        "Campus tours and information sessions",
+        "https://admission.richmond.edu/tours/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Look for useful combinations of subjects",
+        "Richmond's majors and concentrations span arts and sciences, business and leadership studies. Its academic listing describes ways to combine majors or minors across disciplines. If you are interested in both data and public policy, for example, examine the actual requirements and ask how an interdisciplinary plan can leave room for research.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Decide whether an admission plan limits your options",
+        "Richmond offers binding early decision and nonbinding early action in addition to regular decision, with separate transfer guidance. If reviewing several affordability offers matters to your household, consider the commitment involved before choosing an application plan. Confirm current deadlines directly and allow time to complete the required supporting materials.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Separate the summer fellowship from annual attendance costs",
+        "After receiving an aid offer, use the university's bill-estimation tool to compare housing, dining and tuition choices. The calculator uses full-time undergraduate charges and is not designed for one-term enrollment. The Richmond Guarantee is for an eligible summer experience; do not budget that award as ordinary tuition assistance.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Explore the campus and the surrounding city deliberately",
+        "From the university's Westhampton Way listing address, plan your time around the campus tour rather than a visit downtown alone. Richmond's admissions site provides guided and self-guided options. Ask where students typically study, meet with faculty and live, then reserve time to explore how the city fits your interests.",
+        [
+          6
+        ]
+      ],
+      "support": [
+        "Ask about access needs before choosing courses and projects",
+        "Disability Services is located on Richmond Way and supports access to campus programs and resources. Contact its staff about your particular academic or campus barriers. If you're considering field research or an off-campus summer placement, ask what coordination is needed to avoid discovering a barrier after committing.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Develop a summer project before requesting funding",
+        "Richmond describes eligible unpaid or underpaid internships and faculty-mentored research; the Guarantee offers one fellowship of up to $5,500 to qualifying continuing undergraduates in three named schools. Think through what you would produce, who would supervise you and the costs of living at the project location, then check application requirements.",
+        [
+          3,
+          5
+        ]
+      ],
+      "visit": [
+        "Bring a question for a prospective faculty mentor",
+        "Schedule an admissions tour and inquire about opportunities to speak with faculty or current students. Ask how someone in your intended major finds a research supervisor and how projects begin during the academic year. Follow up on whether summer funding supports the particular type of project you are considering.",
+        [
+          6,
+          5
+        ]
+      ]
+    },
+    "description": "Compare Richmond's academic programs, admission choices, billed costs, undergraduate summer research and campus tours."
+  },
+  "233921": {
+    "name": "Virginia Polytechnic Institute and State University",
+    "route": "/colleges/virginia/virginia-polytechnic-institute-and-state-university/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "Can I switch into a Virginia Tech studio design major without planning for summer study?",
+    "answer": "Students accepted through the internal application for industrial design, interior design or landscape architecture are required to take the foundation design labs during both summer sessions. Review the current change-of-major process before assuming you can work away from Blacksburg that summer.",
+    "sources": [
+      [
+        "School of Design undergraduate programs",
+        "https://design.vt.edu/future-students/programs.html"
+      ],
+      [
+        "Internal major change requirements and dates",
+        "https://design.vt.edu/future-students/internal-major-change.html"
+      ],
+      [
+        "Virginia Tech undergraduate cost of attendance",
+        "https://finaid.vt.edu/undergraduate/coa.html"
+      ],
+      [
+        "Scholarships and financial aid office",
+        "https://finaid.vt.edu/"
+      ],
+      [
+        "Design studios and fabrication workshops",
+        "https://design.vt.edu/experiential-learning/spaces-design-labs-and-workshops.html"
+      ],
+      [
+        "Services for Students with Disabilities",
+        "https://ssd.vt.edu/"
+      ],
+      [
+        "School of Design industry event",
+        "https://design.vt.edu/industry-open-house.html"
+      ],
+      [
+        "Blacksburg School of Design tours",
+        "https://design.vt.edu/future-students/visit.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare design disciplines through their studio work",
+        "Virginia Tech lists industrial design, interior design and landscape architecture as distinct bachelor's pathways. Compare the questions each discipline explores and look at the spaces where students develop their work. Industrial design prototyping and landscape design studios involve different materials and problems even when students collaborate across programs.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Distinguish an internal major change from initial admission",
+        "The School of Design publishes a special process for current Virginia Tech students seeking restricted majors. The listed 2027 application window is January 19 through February 5 for those programs. Check current requirements with the department, especially if you are a new student or transferring from another institution rather than already enrolled.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Account for the two summer studios",
+        "Virginia Tech's undergraduate cost information and scholarship office help students plan aid and expenses. The internal change process may require enrollment in both summer sessions, so estimate summer housing, course charges and time away from work separately. Ask the aid office which funds, if any, can cover that term.",
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "daily": [
+        "Map the spaces where you would actually build things",
+        "The School of Design describes prototyping workshops and industrial and landscape studios in Burchard Hall, interior design studios in Burruss Hall, and additional workshops in Cowgill Hall. Ask which spaces accept beginners and what safety training is needed, then consider how moving between these facilities fits your daily schedule.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Raise studio-specific accommodation questions",
+        "Virginia Tech's disability services works with students to identify individualized accommodations and provides a portal for managing approved arrangements. Discuss studio work involving long periods of making, critiques and use of workshop equipment. Ask how the design program and disability office can coordinate any access needs before the foundation labs start.",
+        [
+          5,
+          4
+        ]
+      ],
+      "career": [
+        "Learn to explain the process behind your designs",
+        "The School of Design's November 2026 industry expo was organized around professional conversations, feedback and practice interviews. Ask about future opportunities to share your own work with designers. Keep sketches, models and records of revisions from studio assignments so you can explain why you made a design decision.",
+        [
+          6,
+          4
+        ]
+      ],
+      "visit": [
+        "Book a discipline-specific visit in Blacksburg",
+        "The school offers Friday tours during the fall and spring semesters, led by faculty and often accompanied by student leaders. Choose the program you actually want to study and confirm the meeting location through the registration process. Bring questions about studio hours, equipment and what the introductory summer labs demand.",
+        [
+          7,
+          4
+        ]
+      ]
+    },
+    "description": "Compare Virginia Tech's Blacksburg design programs, internal change-of-major requirements, studio spaces, summer costs and campus visits."
+  },
+  "233949": {
+    "name": "Virginia Western Community College",
+    "route": "/colleges/virginia/virginia-western-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "What should a prospective dental hygiene student budget for besides tuition at Virginia Western?",
+    "answer": "Review the program's separate cost table before enrolling. It estimates instruments, magnification equipment, uniforms and exam-related costs as well as tuition, and notes that some items may not be covered by aid. Ask the program when you would need to purchase them.",
+    "sources": [
+      [
+        "Dental hygiene AAS and program information",
+        "https://www.virginiawestern.edu/academics/health-professions/dental-hygiene/"
+      ],
+      [
+        "Virginia Western enrollment guidance",
+        "https://www.virginiawestern.edu/get-started/"
+      ],
+      [
+        "Dental hygiene estimated program expenses",
+        "https://www.virginiawestern.edu/academics/health-professions/dental-hygiene/cost/"
+      ],
+      [
+        "Financial aid",
+        "https://www.virginiawestern.edu/financial-aid/"
+      ],
+      [
+        "Roanoke dental hygiene patient clinic",
+        "https://www.virginiawestern.edu/academics/health-professions/dental-hygiene/patient-clinic/"
+      ],
+      [
+        "Office of Disability Services",
+        "https://www.virginiawestern.edu/disability-services/"
+      ],
+      [
+        "Campus tour options",
+        "https://www.virginiawestern.edu/outreach/campus-tours/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Understand the clinical nature of the associate degree",
+        "Virginia Western identifies dental hygiene as a two-year AAS program with specific coursework and clinical experience. If you're considering a health profession, compare the required courses and clinical expectations with other programs. Speak to Health Professions Advising about the academic and practical preparation needed before entering the cohort.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan prerequisites before counting on a cohort start",
+        "General college enrollment is not the same as acceptance into a health professions cohort. Start with Virginia Western's enrollment steps and request the dental hygiene admission requirements from the program. Ask an advisor to review any prior science credits and map the courses you must finish before the application can be considered.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Plan for equipment on a separate timeline",
+        "The dental hygiene expense page lists first-year and second-year costs and explains that the initial instrument kit is needed before classes start. Later purchases can include loupes and additional instruments. Review the marked items that are typically outside aid coverage, then ask financial aid how your actual offer applies.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Make space for longer clinical appointments",
+        "The patient clinic is on campus in Roanoke, where faculty supervise student care. Its description notes that patients often require several extended visits. When considering a class schedule and outside employment, ask about clinical session lengths and responsibilities rather than treating every appointment as a short classroom period.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Discuss access needs in the teaching clinic",
+        "Virginia Western has an Office of Disability Services that works to provide access to education. When meeting its staff, explain the requirements of your planned clinical courses as well as any classroom needs. Ask how the program will address specific tasks and assess reasonable accommodations in the clinical learning environment.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Investigate how clinical learning prepares you for practice",
+        "The program's clinic gives students supervised experience with preventive oral care and explains its scope to patients. Ask instructors how students develop clinical skills, receive feedback and progress toward graduation and professional requirements. Do not assume that the clinic offers restorative treatment or substitutes for a dentist's examination.",
+        [
+          0,
+          4
+        ]
+      ],
+      "visit": [
+        "Ask for a visit that includes health professions",
+        "Virginia Western's outreach office offers campus tours. Arrange a visit and request an appointment with Health Professions Advising to discuss the dental hygiene plan. Bring your prior science coursework and an estimated equipment budget, and ask whether you can see the clinical learning spaces without disrupting patient care.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Plan Virginia Western's Roanoke dental hygiene AAS, with prerequisites, clinical commitments, separate equipment expenses and campus visits."
+  }
+}
