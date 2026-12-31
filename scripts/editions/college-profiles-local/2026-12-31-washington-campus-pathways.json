@@ -1,0 +1,664 @@
+{
+  "234711": {
+    "name": "Big Bend Community College",
+    "route": "/colleges/washington/big-bend-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "What should a future commercial pilot confirm before enrolling at Big Bend?",
+    "answer": "Contact the Aviation Training Center about the next available cohort and request an estimate of flight-related expenses before committing to a schedule. Then compare the commercial pilot applied degree with the transfer option and register for general college enrollment separately.",
+    "sources": [
+      [
+        "Big Bend commercial pilot program and admission requirements",
+        "https://www.bigbend.edu/academics/programs/aviation-commercial-pilot.html"
+      ],
+      [
+        "New student enrollment timelines",
+        "https://www.bigbend.edu/i-am/new-student.html"
+      ],
+      [
+        "Financial aid and application status",
+        "https://www.bigbend.edu/student-center/financial-aid.html"
+      ],
+      [
+        "Tuition and fees",
+        "https://www.bigbend.edu/student-center/tuition-and-fees.html"
+      ],
+      [
+        "Moses Lake maps and directions",
+        "https://www.bigbend.edu/about-us/maps-and-directions.html"
+      ],
+      [
+        "Accommodation and Accessibility Services",
+        "https://www.bigbend.edu/academics/accommodation-accessibility-services.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the degree before planning flight hours",
+        "Big Bend integrates flight training with academic coursework. The college describes both an applied associate degree in commercial piloting and a transfer-oriented Associate in Arts and Science option. Ask an aviation advisor to map the academic requirements alongside pilot certificates so that progress in the cockpit and progress toward graduation stay aligned.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Check whether you have a program seat",
+        "Admission to the college alone is not the aviation application. The commercial pilot page includes a separate application and document submission process, and the new student page lists general quarter timelines and enrollment sessions. Ask the program directly about the next available entry and any waitlist before making housing or employment arrangements.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Build a flight budget beyond classroom tuition",
+        "Start with the college tuition schedule, then request a separate forecast of aviation expenses for each stage of training. Compare the amount payable before flying with the aid available in your ctcLink account, and leave room for changes to your lesson schedule. Confirm which expenses can be covered by financial aid rather than assuming the entire flight budget qualifies.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Find the training center near Grant County Airport",
+        "The Aviation Training Center is in Building 3000 at the Moses Lake campus on Chanute Street. The college directions page approaches the campus from Patton Boulevard toward Grant County Airport. Mark the aviation building and the general enrollment offices separately on your campus map so a meeting with admissions does not take you to the wrong location.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Discuss access needs before training begins",
+        "Big Bend's accommodation office provides an application and can arrange an intake appointment. A student who needs support with coursework should ask about the process early; discuss aviation-specific training requirements separately with the department. Bring any transfer paperwork from an earlier college if you have used accommodations there.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Make the next aviation credential part of the plan",
+        "The program describes training toward a commercial pilot certificate with an instrument rating and outlines professional competencies including aeronautical decisions and teamwork. Ask instructors how students document flight experience, what graduation does and does not qualify them to do immediately, and which further experience a prospective employer expects.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Prepare questions for a Moses Lake visit",
+        "Use the program contact to request a visit to the Aviation Training Center; bring your preferred start quarter and intended career route. Ask to discuss a typical flight and academic week, how weather disruptions are handled, and whether the transfer option would change your course sequencing. Confirm building access in advance.",
+        [
+          0,
+          4
+        ]
+      ]
+    },
+    "description": "Plan commercial pilot training at Big Bend Community College in Moses Lake, including the aviation application, transfer credits, flight expenses and visits."
+  },
+  "234951": {
+    "name": "Clover Park Technical College",
+    "route": "/colleges/washington/clover-park-technical-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "Where should an aviation maintenance student start at Clover Park Technical College?",
+    "answer": "Compare the maintenance degree with the separate airframe and powerplant certificates, then ask about the next available seat. Although the institutional listing is in Lakewood, the aviation labs and hangar you need to see are at South Hill in Puyallup.",
+    "sources": [
+      [
+        "Aviation Maintenance Technician degree and certificate options",
+        "https://www.cptc.edu/programs/aviation"
+      ],
+      [
+        "Clover Park steps to enroll",
+        "https://www.cptc.edu/admissions/apply"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.cptc.edu/tuition"
+      ],
+      [
+        "Student Aid and Scholarships",
+        "https://www.cptc.edu/financial-aid"
+      ],
+      [
+        "South Hill campus directions and room map",
+        "https://www.cptc.edu/about/Locations-South-Hill"
+      ],
+      [
+        "Disability Resources intake process",
+        "https://www.cptc.edu/disability/student"
+      ],
+      [
+        "Lakewood and South Hill campus services",
+        "https://www.cptc.edu/Campuses"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Select a maintenance credential with a purpose",
+        "Clover Park lists an eight-quarter Aviation Maintenance Technician degree and estimated five-quarter airframe or powerplant certificates. Compare the credentials against the repair work you want to learn. The degree includes broader study; verify prerequisites and the program documents rather than assuming a shorter award will match your intended certification route.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use the entry appointment to confirm availability",
+        "The application process includes opening a ctcLink account, arranging payment or aid, placement and meeting an entry coordinator. The maintenance program warns its seats can fill quickly. Bring a tentative quarter and ask when your preferred sequence actually begins, including whether you need to complete any general coursework beforehand.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Separate base tuition from the shop budget",
+        "The 2026–27 schedule distinguishes Washington residents, nonresidents and qualifying waiver rates, with fees additional. Aviation applicants should review program supply and fee documents separately; ask about tools, clothing and any assessment charges. Submit aid paperwork early enough for review, and confirm what you would owe if an award arrives late.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Choose the Puyallup destination for aviation",
+        "South Hill at Thun Field includes a maintenance hangar and dedicated airframe, avionics and powerplant labs. Lakewood is the main campus, with a wider range of services. The directions page identifies parking and the walk from the nearby bus stop; test that journey at the time you would need to reach class.",
+        [
+          4,
+          6
+        ]
+      ],
+      "support": [
+        "Arrange accommodations across the two campuses",
+        "Disability Resources describes an intake interview, documentation and an accommodation letter; it recommends starting several weeks before support is needed. Discuss both classroom and practical-lab participation with the appropriate staff. Students based at South Hill may also use services at Lakewood, so work out where each appointment will take place.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Connect technical training to certification questions",
+        "The curriculum emphasizes troubleshooting, aircraft structures, systems and regulations. Ask the department how the credential paths align with the examinations and experience expected for the type of maintenance job you want. Request information about hands-on assignments and ask how the college supports preparation rather than treating any job placement as guaranteed.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make a South Hill visit count",
+        "Check the campus program map before leaving home. Ask admissions for an appointment appropriate to aviation maintenance rather than relying on a broad Lakewood tour, and ask to see the relevant labs if available. Confirm which spaces are open to guests and compare your travel schedule against the expected lab timetable.",
+        [
+          0,
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Compare Clover Park Technical College aviation maintenance credentials, South Hill training facilities, enrollment, tuition and student support in Pierce County."
+  },
+  "234979": {
+    "name": "Columbia Basin College",
+    "route": "/colleges/washington/columbia-basin-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "How might a student interested in astronomy build toward a science degree at CBC?",
+    "answer": "Use the introductory astronomy and physics course options to test your interest and meet with a transfer advisor about the mathematics and lab sequence your intended university expects. A public observatory event is a helpful introduction but is not a substitute for academic advising.",
+    "sources": [
+      [
+        "CBC Physics courses and educational pathways",
+        "https://www.columbiabasin.edu/learn/discover-your-path/math-science-engineering/physics/index.html"
+      ],
+      [
+        "Columbia Basin College application categories",
+        "https://www.columbiabasin.edu/apply"
+      ],
+      [
+        "Financial aid steps and priority dates",
+        "https://www.columbiabasin.edu/financialaid"
+      ],
+      [
+        "2026–27 tuition and special fees",
+        "https://www.columbiabasin.edu/admission-aid/pay-for-college/tuition-affordability.html"
+      ],
+      [
+        "Moore Observatory and astronomy learning",
+        "https://www.columbiabasin.edu/connect/arts-and-culture/observatory.html"
+      ],
+      [
+        "Disability Support Services",
+        "https://www.columbiabasin.edu/support/student-resources/disability-support-services/index.html"
+      ],
+      [
+        "Campus visit events",
+        "https://connect.columbiabasin.edu/portal/events?tab=on-campus"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Decide between exploration and a transfer sequence",
+        "CBC describes physics courses for students exploring basic scientific ideas and those preparing for science, engineering or allied health pathways. Its observatory also supports occasional guided astronomy labs. Start with the target program at your eventual university and use the physics course list to identify the appropriate level rather than choosing by course title alone.",
+        [
+          0,
+          4
+        ]
+      ],
+      "admission": [
+        "Match your application category to your academic history",
+        "CBC separates new, returning, transfer and international applicants. A student arriving from another institution should bring prior transcripts and discuss placement and course equivalencies. If the goal is transfer into a physics-intensive degree, ask the advisor to verify the math prerequisites in time to avoid postponing the first required lab course.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Allow space for laboratory charges",
+        "CBC publishes an approximate full-time tuition and fee figure for 2026–27 and explains that specialized classes may carry separate charges. Review the actual planned credit load and lab expenses when building your budget. The financial aid instructions describe FAFSA and WASFA applications and document requests; monitor ctcLink for unresolved items.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Distinguish the observatory from the planetarium",
+        "The Moore Observatory at the Pasco campus offers limited public viewings in fall and spring. Telescope viewing depends on conditions, and the college describes an alternate visit if weather or maintenance prevents observation. Tickets for main planetarium shows are separate, so check which facility and type of event you have booked.",
+        [
+          4
+        ]
+      ],
+      "support": [
+        "Plan accessible participation in science labs",
+        "Disability Support Services describes assistance such as adaptive equipment, technology and testing accommodations. Its public Canvas information is available before enrollment. Ask whether the department can coordinate needed support in hands-on experiments, and confirm the observatory visit conditions independently for any accessibility needs during a community event.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Use physics to test a career direction",
+        "The department presents physics as preparation for engineering, scientific research and other fields requiring quantitative reasoning. Compare those possibilities by asking which introductory experiment, mathematics course or later transfer major develops skills relevant to the kind of work you enjoy. An initial CBC course is a foundation, not by itself a professional qualification.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Plan two different conversations in Pasco",
+        "Use the admissions event calendar to ask about a campus visit and request an academic conversation focused on physics. If a public observing evening falls near your trip, reserve it separately. Bring an example transfer major and ask which first-year classes should be taken together to keep your options open.",
+        [
+          0,
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Explore physics and astronomy courses, science transfer planning, tuition, student services and the Moore Observatory at Columbia Basin College in Pasco."
+  },
+  "235167": {
+    "name": "The Evergreen State College",
+    "route": "/colleges/washington/the-evergreen-state-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "How can a student tell whether Evergreen's program-based learning is a good fit?",
+    "answer": "Review a sample multi-subject program and a narrative evaluation, then ask how credits from that program would support your longer-term goals. An Olympia campus visit can help you see how lectures, seminars and collaborative study fit together.",
+    "sources": [
+      [
+        "Evergreen interdisciplinary programs and courses",
+        "https://www.evergreen.edu/our-learning-approach/programs"
+      ],
+      [
+        "First-year and transfer admissions",
+        "https://www.evergreen.edu/admissions-and-aid"
+      ],
+      [
+        "2026–27 cost of attendance and WUE information",
+        "https://www.evergreen.edu/admissions-and-aid/cost-attendance"
+      ],
+      [
+        "Financial aid applications and scholarships",
+        "https://www.evergreen.edu/admissions-and-aid/financial-aid"
+      ],
+      [
+        "Olympia tours and campus environment",
+        "https://www.evergreen.edu/admissions-aid/visit"
+      ],
+      [
+        "Olympia Access Services",
+        "https://www.evergreen.edu/offices-services/access-services-for-students-with-disabilities"
+      ],
+      [
+        "Narrative evaluations and sample records",
+        "https://www.evergreen.edu/our-learning-approach/narrative-evaluations"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Think in themes rather than isolated departments",
+        "Evergreen describes programs integrating several fields for eight to sixteen credits, alongside individual smaller courses. A program may extend across several quarters and involve more than one faculty member. Compare a current program's subject coverage and assessment methods with the way you prefer to learn before selecting your first quarter.",
+        [
+          0,
+          6
+        ]
+      ],
+      "admission": [
+        "Connect your application to a planned credit pathway",
+        "The admissions office provides separate guidance for first-year and transfer applicants. A transfer student should bring a record of completed work and ask how it fits into a program built around a central theme. Discuss required disciplines or prerequisites for a future professional or graduate program before committing to an academic plan.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Compare resident, WUE and nonresident estimates",
+        "The college's 2026–27 cost table separates tuition, mandatory fees, books, housing, food, transport and personal spending. It also identifies the Western Undergraduate Exchange as a possible route to reduced tuition for eligible students. Compare the relevant column with actual living plans, then submit financial aid materials and verify scholarship eligibility.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Make time for the Olympia learning environment",
+        "The Olympia campus is forested with trails to the farm and Puget Sound shoreline. Plan transportation between the campus entrances, classroom buildings and any activities you intend to join. Ask a tour guide how a full interdisciplinary program divides time among seminars, laboratory work and group work rather than expecting a conventional timetable.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Ask how support fits narrative assessment",
+        "Access Services is based at the Olympia campus and coordinates academic accommodations through an interactive process. If writing or discussion is a barrier, explain how it affects the self-evaluation process as well as regular seminars. Contact the office before the term starts and ask how support can be coordinated with program faculty.",
+        [
+          5,
+          6
+        ]
+      ],
+      "career": [
+        "Translate learning into evidence for future applications",
+        "Faculty narratives describe achievement and credit equivalencies rather than relying exclusively on conventional letter grades. Evergreen also has students reflect on accomplishments and future goals. Review the sample evaluations, save representative projects and ask Registration and Records how you would explain your transcript to a graduate admissions office.",
+        [
+          6,
+          0
+        ]
+      ],
+      "visit": [
+        "Use the Olympia visit to compare learning models",
+        "Schedule the Olympia tour instead of the Tacoma location. Ask to discuss a current program and an actual sample assessment with admissions. Take a list of subjects you hope to cover and ask whether the planned program spans them or whether separate courses will be needed to fill gaps.",
+        [
+          4,
+          6
+        ]
+      ]
+    },
+    "description": "Consider Evergreen State College's interdisciplinary programs, narrative evaluations, Olympia campus visits, admissions and resident versus nonresident costs."
+  },
+  "235343": {
+    "name": "Green River College",
+    "route": "/colleges/washington/green-river-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "What should a Green River student decide after starting in forestry?",
+    "answer": "Look at the common forestry foundation and compare the additional courses for the natural resources specialties against the work you want to do. Decide with an advisor whether your goal is employment after an applied degree, the college's applied bachelor's program or transfer elsewhere.",
+    "sources": [
+      [
+        "Green River natural resources pathways and program outcomes",
+        "https://greenriver.edu/students/academics/areas-of-interest/program-maps/trades-industrial-tech-aviation-natural-resources/natural-resources/index.html"
+      ],
+      [
+        "Getting started at Green River",
+        "https://www.greenriver.edu/students/academics/getting-started/"
+      ],
+      [
+        "Lower and upper division tuition rates",
+        "https://www.greenriver.edu/students/academics/getting-started/tuition-fees/index.html"
+      ],
+      [
+        "Green River financial aid",
+        "https://www.greenriver.edu/students/pay-for-college/financial-aid/"
+      ],
+      [
+        "Main campus Welcome Desk and tours",
+        "https://www.greenriver.edu/campus/welcome-desk/index.html"
+      ],
+      [
+        "Disability Support Services",
+        "https://www.greenriver.edu/campus/campus-resources/disability-support-services/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build a path around the kind of fieldwork you want",
+        "The department lists forestry as the associate-track foundation, with additional applied study in wildfire, parks, water quality and GIS. Its Forest Resource Management bachelor's has separate operations and assessment tracks. Compare how much time you want to spend collecting data, interpreting ecosystems or managing field operations before selecting a pathway.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Clarify transfer goals during enrollment",
+        "Use the college's getting-started process and discuss the natural resources AAS-T route if a different four-year university is your eventual destination. Ask how previous credits would fit the program map and whether particular field classes must be taken in sequence. This helps avoid paying for credits that are less useful for your specific objective.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate spending across degree levels",
+        "Green River publishes different lower-level and applied bachelor's tuition tables, with separate residency categories and possible course fees. Make a quarter-by-quarter plan for the credential you actually want, including specialized field supplies. The financial aid page describes ctcLink tasks and awards; verify that aid applies to each planned term.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Start on the Auburn main campus",
+        "The natural resources program maps place the listed tracks at the main campus, combining different instruction modes. Visit the Welcome Desk at that campus and ask where lab classes meet and where field sessions start. Work out the travel time to those gathering points rather than estimating all classes from an online course calendar.",
+        [
+          0,
+          4
+        ]
+      ],
+      "support": [
+        "Discuss field-based access before registration",
+        "Disability Support Services is the starting point for accommodation questions. If you anticipate barriers to collecting outdoor samples, using mapping equipment or attending practical classes, bring examples of the tasks listed in the program outcomes to an advising conversation. Ask how approved accommodations would be coordinated with faculty before committing to field courses.",
+        [
+          5,
+          0
+        ]
+      ],
+      "career": [
+        "Use program outcomes as a portfolio checklist",
+        "Natural resources students are expected to work with field data and convey information accurately through maps, reports and other formats. Compare sample pathways against the workplace tasks that interest you, and ask instructors which assignments demonstrate competence in mapping or ecosystem assessment. Request feedback on what a portfolio should contain.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Take a map and a career question to a tour",
+        "The Welcome Desk offers prospective students individual and group visits. Request a Main Campus tour and a conversation with the natural resources program if possible. Compare the park-management, GIS and forestry maps in advance, then ask which courses share equipment or fieldwork so you can choose a coherent first year.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Plan forestry, water quality, GIS or wildfire studies at Green River College in Auburn, including credential options, costs and campus tours."
+  },
+  "236513": {
+    "name": "Seattle Central College",
+    "route": "/colleges/washington/seattle-central-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "What should a prospective maritime student verify before committing to Seattle Central?",
+    "answer": "Arrange an information session with Seattle Maritime Academy in Ballard to learn about the deck certificate, eligibility documents and internship expectations. The academy has a separate cohort process even though students also enroll through Seattle Central.",
+    "sources": [
+      [
+        "Seattle Maritime Academy Marine Deck Technology certificate",
+        "https://maritime.seattlecentral.edu/programs/marine-deck-technology"
+      ],
+      [
+        "Marine Deck Technology application and eligibility",
+        "https://maritime.seattlecentral.edu/programs/marine-deck-technology/get-started"
+      ],
+      [
+        "Seattle Central general admissions",
+        "https://seattlecentral.edu/get-started/enroll-now/admissions-info"
+      ],
+      [
+        "Seattle Central 2026–27 tuition and fees",
+        "https://seattlecentral.edu/tuition-and-fees"
+      ],
+      [
+        "Seattle Central financial aid office",
+        "https://seattlecentral.edu/financial-aid"
+      ],
+      [
+        "Ballard Maritime Academy tours",
+        "https://maritime.seattlecentral.edu/tours-and-information"
+      ],
+      [
+        "Seattle Central Accessibility Resource Center",
+        "https://seattlecentral.edu/campus-life/student-support-and-services/disability-support"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Understand what a deck certificate prepares you to do",
+        "The Marine Deck Technology program uses classroom instruction, simulators and vessel experience to teach navigation, vessel handling and applied seamanship. The published certificate map estimates four full-time quarters. Compare this route with the daily responsibilities of a ship's deck department and ask how the at-sea internship fits into the training sequence.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Prepare the cohort application early",
+        "Seattle Central's general enrollment is separate from the Marine Deck Technology requirements. The academy describes a fall cohort, directed math and English placement, and required maritime identification and credential documents. Check the current intake and document requirements directly before spending money on application preparations or relocating.",
+        [
+          1,
+          2
+        ]
+      ],
+      "cost": [
+        "Calculate more than ordinary quarterly tuition",
+        "Seattle Central's tuition page distinguishes credit load and residency rates. Ask the academy for a specific estimate of equipment, credential, travel and internship-related expenses before relying on standard tuition figures. The financial aid office at Broadway can explain aid applications and help you understand whether your planned enrollment and expenses are eligible.",
+        [
+          0,
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Visit Shilshole rather than Broadway for maritime labs",
+        "The academy is at 4455 Shilshole Avenue NW in Ballard. Seattle Central's general admissions office is on Broadway, so keep the two destinations distinct for appointment planning. The Ballard information session introduces simulator and classroom facilities and the maritime application process; check the schedule before arranging transport.",
+        [
+          5,
+          2
+        ]
+      ],
+      "support": [
+        "Ask about access and maritime eligibility separately",
+        "The Accessibility Resource Center offers an application, documentation guidance and testing support at Broadway. Explain your learning needs and ask how accommodations would be arranged at the Ballard academy. Any separate training or professional credential eligibility questions should be confirmed with the program; an academic accommodation is not a credential determination.",
+        [
+          6,
+          1
+        ]
+      ],
+      "career": [
+        "Trace the route from practice to the deck department",
+        "The program associates classroom and vessel experience with practical work such as steering, docking support and equipment maintenance. Ask how students are supervised during internship training and which records or certifications they will need for a desired maritime job. Check the appropriate credential requirements with the academy rather than assuming a certificate automatically confers employment.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Attend a program-specific information session",
+        "Use the academy's tour page to RSVP for an information session or ask about an alternative visit. Bring a proposed start date and your questions about the eligibility checklist, the cohort's full-time commitment and the at-sea component. Compare the daily training schedule with your travel and employment obligations.",
+        [
+          5,
+          1
+        ]
+      ]
+    },
+    "description": "Plan Marine Deck Technology at Seattle Central College, with Ballard training, cohort eligibility, tuition, student support and the at-sea internship."
+  },
+  "236656": {
+    "name": "South Puget Sound Community College",
+    "route": "/colleges/washington/south-puget-sound-community-college/",
+    "checked": "2026-12-31",
+    "status": "complete",
+    "question": "How can a working student plan South Puget Sound's craft brewing and distilling degree?",
+    "answer": "Obtain the required Tumwater weekend calendar before enrolling, then compare it with your work schedule, transportation and lodging plans. The college describes mostly online learning paired with onsite instruction, so it is not a fully remote program.",
+    "sources": [
+      [
+        "SPSCC craft brewing and distilling degree and onsite format",
+        "https://spscc.edu/food-beverage-arts-hospitality/craft-brewing-distilling"
+      ],
+      [
+        "South Puget Sound enrollment steps",
+        "https://spscc.edu/apply"
+      ],
+      [
+        "Tuition and fee policies",
+        "https://spscc.edu/financial-services/tuition"
+      ],
+      [
+        "Student Financial Services",
+        "https://spscc.edu/financial-services"
+      ],
+      [
+        "Disability and Access Services",
+        "https://spscc.edu/services-support/access"
+      ],
+      [
+        "Program information sessions and campus tours",
+        "https://spscc.edu/admissions/info-tours"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Evaluate the beverage-production curriculum",
+        "SPSCC lists a Craft Brewing and Distilling Associate in Applied Science transfer degree. Students learn with regional beverage producers and experience different stages of the industry through practical instruction and field trips. Ask how courses balance production processes with quality control and business topics, and whether the credential fits your career goals.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Resolve the in-person dates before registering",
+        "Use the college's enrollment steps and contact program staff for the next degree sequence. The program page specifies three onsite weekends per quarter. A working applicant should ask whether those dates are fixed, whether prerequisites can be completed first and what happens if an unavoidable conflict prevents attendance.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Budget for travel and training in addition to credits",
+        "SPSCC tuition depends on residency and course level, and mandatory fees are approved separately. For someone commuting from outside the Olympia area, add transportation and possible lodging for Tumwater weekends to the standard college budget. Ask Financial Services about the aid or workforce funding for which your circumstances qualify.",
+        [
+          0,
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Separate the Olympia campus tour from Tumwater training",
+        "The institutional campus is listed on Mottman Road in Olympia, while the craft beverage program requires onsite sessions at its Tumwater facility. General tours can help you understand student services, but ask the department which specific location you should visit to learn about practical instruction. Confirm the meeting address before you travel.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Arrange support for both online and onsite teaching",
+        "Access Services describes an appointment and accommodation request process that students should initiate early each quarter. If you need accessible materials online or accommodations in a practical training environment, ask how staff coordinate with the program. Discuss the three required weekend sessions as part of that planning conversation.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Decide which part of the industry you want to enter",
+        "The program describes roles connected to brewing, distilling, beverage operations and business ownership. Talk with faculty about how coursework introduces production at the facility and how field experiences connect to regional employers. If you already work in the industry, ask how the curriculum could deepen your existing skills rather than repeating them.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Prepare for a focused visit or virtual session",
+        "Check upcoming information sessions and request a program-specific conversation about the Tumwater training space. Bring an example work roster and ask staff to walk through a representative quarter, including online assignments and onsite responsibilities. Confirm dates and any travel needs before enrolling so you have a realistic plan.",
+        [
+          0,
+          5
+        ]
+      ]
+    },
+    "description": "Compare craft brewing and distilling study at South Puget Sound Community College, including Tumwater attendance, hybrid classes, costs and student services."
+  }
+}
