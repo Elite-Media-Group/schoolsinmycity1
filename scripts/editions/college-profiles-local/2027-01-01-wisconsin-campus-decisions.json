@@ -1,0 +1,639 @@
+{
+  "239248": {
+    "name": "Milwaukee Area Technical College",
+    "route": "/colleges/wisconsin/milwaukee-area-technical-college/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How can a prospective MATC culinary student see what restaurant training involves before enrolling?",
+    "answer": "Cuisine is a working student-operated culinary training lab. Its public service depends on class size and requires reservations; the published fall 2026 schedule was fully booked. Ask Culinary Arts about future service dates and combine a meal, if available, with a tour of the campus that hosts your program.",
+    "sources": [
+      [
+        "MATC Cuisine culinary training restaurant",
+        "https://www.matc.edu/who-we-are/marketplace/cuisine.html"
+      ],
+      [
+        "MATC admissions and career pathways",
+        "https://www.matc.edu/admissions-registration/"
+      ],
+      [
+        "Financial aid eligibility and enrollment",
+        "https://www.matc.edu/costs-scholarships-aid/financial-aid.html"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.matc.edu/costs-scholarships-aid/tuition-fees.html"
+      ],
+      [
+        "Student Accommodation Services",
+        "https://www.matc.edu/student-life-resources/student-support/student-accommodation-svcs.html"
+      ],
+      [
+        "Campus tours and recruitment",
+        "https://www.matc.edu/visit/index.html"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the credential before choosing the kitchen",
+        "MATC offers associate degrees, technical diplomas and certificates within its academic and career pathways. Cuisine demonstrates restaurant service as part of culinary training, but the credential you choose determines your coursework. Ask a pathway adviser which option matches your interest in food preparation, restaurant operations or further study.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Register around your training sequence",
+        "MATC's admissions process starts with exploring programs, applying and registering with pathway support. Ask about the intake for your chosen culinary credential and which courses must precede practical work. If you have previous college coursework, bring the transcript for evaluation rather than booking a schedule around assumed transfer credits.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Compare credit loads and kitchen expenses",
+        "The 2026–27 fee tables distinguish resident and nonresident charges and associate degree or diploma courses from four-year college parallel coursework. Most financial aid requires at least six credits. Request your program's actual supply, uniform and equipment requirements and build a budget that covers both classroom and practical sessions.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Map the Milwaukee commute to the correct campus",
+        "MATC offers separate tours of Downtown Milwaukee, Mequon, Oak Creek and West Allis. The directory address is downtown; do not assume every course meets there. Confirm your laboratory site, class start times and transport options, then plan a separate restaurant reservation if the current Cuisine schedule permits.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Plan accommodations for a working restaurant",
+        "Student Accommodation Services discusses academic and program-specific needs with students, counselors and faculty. Anyone who needs adaptations for standing, communication or classroom equipment should begin that conversation early. Ask how approved accommodations would operate during both classroom instruction and a student-run restaurant service.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Evaluate the practical responsibilities behind the menu",
+        "Review the current Cuisine menu to see the kinds of dishes students work on. Ask the culinary adviser how students progress from individual food preparation toward coordinating service, timing and sanitation with a team. Compare advertised credentials with the specific skills you want to demonstrate to a future employer.",
+        [
+          1,
+          0
+        ]
+      ],
+      "visit": [
+        "Arrange a visit around actual service dates",
+        "Schedule a downtown tour through MATC recruitment if that is where your intended program meets. For Cuisine, contact the training restaurant separately about the next semester's availability; visitor parking for tours is advertised as free but restaurant seating is not guaranteed by a campus visit.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Milwaukee Area Technical College's downtown campus, culinary training, credential choices, tuition, student accommodations and visit options."
+  },
+  "239318": {
+    "name": "Milwaukee School of Engineering",
+    "route": "/colleges/wisconsin/milwaukee-school-of-engineering/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "What should an MSOE nursing transfer applicant ask before accepting an offer?",
+    "answer": "The traditional BSN has a structured professional sequence spanning six semesters after prerequisites. MSOE says entry is direct and clinical placements are included, but a transfer student's graduation date depends on completed prerequisites. Request a written course-by-course plan before assuming your previous credits shorten the sequence.",
+    "sources": [
+      [
+        "Traditional nursing questions and transfer information",
+        "https://www.msoe.edu/academics/undergraduate-degrees/nursing/bs-in-nursing-traditional-track/common-questions-and-transfer-information/"
+      ],
+      [
+        "MSOE admissions and aid",
+        "https://www.msoe.edu/admissions-aid/"
+      ],
+      [
+        "Financial aid and scholarship counseling",
+        "https://www.msoe.edu/admissions-aid/financial-aid-scholarships/"
+      ],
+      [
+        "Tuition, housing and other fees",
+        "https://www.msoe.edu/admissions-aid/tuition-fees/"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://www.msoe.edu/campus-experience/campus-and-community-resources/student-accessibility-services/"
+      ],
+      [
+        "MSOE campus visit options",
+        "https://www.msoe.edu/admissions-aid/visit-msoe/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Understand where the professional nursing sequence begins",
+        "MSOE reports that first-year entrants start the professional nursing sequence in their sophomore year. The traditional track includes simulation, varied clinical settings and senior critical care coursework. Ask what academic progression requirements apply at the transition from prerequisite coursework to the sequence and whether your plan includes the required clinical preparation.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Have previous courses assessed before selecting an entry term",
+        "Professional nursing courses begin in fall and spring and proceed in sequence. A transfer student should ask admissions and nursing for a prerequisite evaluation and a proposed semester chart. Entering with more credits does not automatically advance you into the later clinical courses.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for the semesters shown on your plan",
+        "MSOE's tuition resources separate undergraduate costs, housing and meal plans, books and parking fees. The financial aid office in Campus Center offers walk-in counseling and remote meetings. Use the actual prerequisite and clinical sequence in your estimate, including transportation and any equipment or clinical charges confirmed by the school.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Consider both the downtown campus and clinical travel",
+        "Campus visits include labs and classrooms, but clinical experiences may take place in a range of healthcare and community settings. Ask the nursing office about how clinical sites and shift times are assigned. If you expect to commute to North Broadway, build a backup travel plan for days when training occurs elsewhere.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access before simulation and placements",
+        "Incoming students can contact Student Accessibility Services before enrolling; the intake form is available to enrolled students and supporting documentation is reviewed individually. Discuss the practical components of nursing, including simulation and clinical environments, with the accessibility and program teams rather than assuming classroom arrangements carry over automatically.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Explore the capstone as evidence of nursing readiness",
+        "The nursing FAQ describes a senior capstone with professional nurse preceptorship and an evidence-based leadership project. Ask how students select projects, receive feedback and prepare for collaboration with other health professions. Evaluate how those opportunities fit your interests without treating graduation, licensure or employment as automatic.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make the tour specific to nursing",
+        "Register for a high school or transfer campus appointment, depending on your circumstances. Request a chance to discuss the simulation complex and clinical sequence with nursing staff. Take a list of completed prerequisites, scheduling constraints and unanswered questions about clinical logistics to your admissions conversation.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Milwaukee School of Engineering's traditional nursing pathway, transfer sequence, clinical experiences, financial planning and downtown Milwaukee campus visits."
+  },
+  "240268": {
+    "name": "University of Wisconsin-Eau Claire",
+    "route": "/colleges/wisconsin/university-of-wisconsin-eau-claire/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How can a new Blugold plan a domestic intercultural immersion around a first-year schedule?",
+    "answer": "Review the Intercultural Immersion Office's program-specific dates, application windows, eligibility and costs before reserving a break or taking time away from work. The winter 2027 Civil Rights Pilgrimage and Hawai'i program are already closed to applications; ask about future offerings rather than assuming spaces remain.",
+    "sources": [
+      [
+        "Domestic intercultural immersion opportunities and schedules",
+        "https://www.uwec.edu/offices-services/intercultural-immersion-office/domestic-intercultural-immersion-experiences"
+      ],
+      [
+        "UW–Eau Claire application pathways",
+        "https://www.uwec.edu/apply"
+      ],
+      [
+        "Financial aid application and updates",
+        "https://www.uwec.edu/tuition-aid/financial-aid"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.uwec.edu/tuition-aid/tuition-fees"
+      ],
+      [
+        "Services for Students with Disabilities",
+        "https://www.uwec.edu/offices-services/student-success-commons/services-students-disabilities"
+      ],
+      [
+        "First-year campus visits",
+        "https://www.uwec.edu/visit/first-year-visits"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Compare learning goals, not just destinations",
+        "UW–Eau Claire's faculty and staff organize domestic experiences across the United States. Some offerings involve preparation, service learning or community engagement. Read each opportunity for its expected assignments and target participants, then discuss how the experience could complement your intended field of study.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Keep university admission separate from immersion selection",
+        "The university has distinct application paths for first-year, transfer and international students. A college application does not reserve a place in an immersion. Once you understand your likely entry term, ask the office which experiences accept students at your year level and when a separate program application opens.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Add immersion charges to the campus budget",
+        "UW–Eau Claire's 2026–27 undergraduate estimate separates tuition, standard double-room housing and dining and identifies Wisconsin, Minnesota reciprocity and other tuition categories. Individual immersion listings specify their own charges; some include travel while meals may be additional. Check with financial aid whether any support applies to your chosen experience.",
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan residence and travel around the academic calendar",
+        "A first-year visit includes a campus overview and a student-led walk through academic, living and dining spaces. If you expect to participate in a trip during winter break, ask whether housing arrangements and departure transport will change. Do not assume a residence contract includes every break or travel date.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Ask about accommodations away from Eau Claire",
+        "Services for Students with Disabilities reviews documented requests for academic, housing and physical access through its online process. If you plan an immersion, describe the specific itinerary and learning environment to the program leader and accessibility team in advance, including any transport or overnight accommodation needs.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Use the experience to deepen an academic interest",
+        "The published immersion examples connect historical sites, cultural perspectives and community engagement with structured reflection. Ask your adviser how to connect those experiences to coursework or a portfolio relevant to your major. Consider whether a short, intensive opportunity makes sense alongside other commitments.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring the immersion calendar to campus",
+        "Reserve a first-year tour or use the separate transfer visit option as appropriate. If an immersion is important to your decision, request a conversation with the office about its next cycle, travel expectations and application timetable. The published winter 2027 itinerary is a starting example, not an invitation to enroll now.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Plan University of Wisconsin–Eau Claire's domestic immersion opportunities, admissions, residency costs, student support and campus tours."
+  },
+  "240444": {
+    "name": "University of Wisconsin-Madison",
+    "route": "/colleges/wisconsin/university-of-wisconsin-madison/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "Can a transfer student build UW–Madison's Undergraduate Research Scholars program into their first year?",
+    "answer": "Potentially. New first-year and transfer students and continuing students entering their second year are listed as eligible. The 2026–27 application is closed and the next is scheduled for May 2027. Plan for the seminar and project workload across both semesters before committing to another activity.",
+    "sources": [
+      [
+        "Undergraduate Research Scholars eligibility and application",
+        "https://urs.ls.wisc.edu/scholars-2/scholars/"
+      ],
+      [
+        "UW–Madison office of admissions",
+        "https://admissions.wisc.edu/"
+      ],
+      [
+        "Financial aid, cost estimates and scholarships",
+        "https://financialaid.wisc.edu/"
+      ],
+      [
+        "McBurney Disability Resource Center",
+        "https://mcburney.wisc.edu/"
+      ],
+      [
+        "UW–Madison visit options and transportation",
+        "https://www.wisc.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose a research or creative practice commitment",
+        "Undergraduate Research Scholars is open across UW–Madison colleges and schools. Its application describes a weekly Wednesday evening seminar and approximately four to six hours of research or creative work each week in both fall and spring. Ask what sorts of projects suit your academic interests and previous experience.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Match the program window to your admission pathway",
+        "Use the university's admissions guidance for your first-year, transfer or reentry category. If transferring, ask how existing credits affect your academic schedule and confirm eligibility directly with URS; the published application describes new summer or fall entrants. Plan for the May 2027 opening separately from your university application.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Set a budget that leaves time for research",
+        "The Office of Student Financial Aid distinguishes the full cost of attendance from tuition and offers FAFSA guidance, cost estimates and scholarship resources through WiSH. When comparing offers, account for the URS time commitment alongside paid work. Ask about the financial arrangements of a specific project before relying on potential income.",
+        [
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Test travel between academic buildings",
+        "UW–Madison's visitor guidance notes that parking near campus is limited and recommends leaving extra time to reach an appointment. The lakeside campus also offers a narrated self-guided tour. Identify your prospective department and ask where the seminar and project meetings would be held before judging a commute.",
+        [
+          4,
+          0
+        ]
+      ],
+      "support": [
+        "Plan support for a seminar and research setting",
+        "The McBurney Disability Resource Center assists prospective students and enrolled students with disability-related accommodations. Discuss the seminar format and the requirements of a potential laboratory or creative project with the program and accessibility office. Arrange needed support before committing to a project schedule.",
+        [
+          3,
+          0
+        ]
+      ],
+      "career": [
+        "Think about the skills you want to practice",
+        "An interest in research does not require you to select a scientific discipline before applying to URS; the eligible schools and colleges span academic fields. Ask how students identify mentors and project roles and whether the work will help you explore a question that matters to your intended degree.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Visit the university with a research question",
+        "UW–Madison lists academic-specific sessions, transfer days and virtual events among its visit options. Choose an appropriate admissions session and contact URS with a specific question about the next application cycle or project expectations. Don't rely on the availability of a mentor during a general campus tour.",
+        [
+          4,
+          0
+        ]
+      ]
+    },
+    "description": "Explore UW–Madison for undergraduate research planning, transfer admission, financial aid, access and campus visits near Lake Mendota."
+  },
+  "240453": {
+    "name": "University of Wisconsin-Milwaukee",
+    "route": "/colleges/wisconsin/university-of-wisconsin-milwaukee/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How should a UWM student approach a faculty member about paid undergraduate research?",
+    "answer": "Start with a department or project that matches your interests and discuss an appropriate role with a potential mentor. UWM's SURF awards are requested by faculty or academic staff to fund undergraduate research wages. Check the relevant cycle, student eligibility and mentor's funding approval before counting on a paid position.",
+    "sources": [
+      [
+        "Support for Undergraduate Research Fellows eligibility",
+        "https://uwm.edu/undergraduate-research/programs/support-for-undergraduate-research-fellows/"
+      ],
+      [
+        "UWM admission options",
+        "https://uwm.edu/admission/"
+      ],
+      [
+        "Student Financial Service Center",
+        "https://uwm.edu/finances/contact/"
+      ],
+      [
+        "UWM cost and financial aid estimates",
+        "https://uwm.edu/cost-aid/"
+      ],
+      [
+        "Accessibility Resource Center",
+        "https://uwm.edu/accessibility-resource-center/"
+      ],
+      [
+        "Undergraduate and graduate campus visits",
+        "https://uwm.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Find a research role with room to grow",
+        "The SURF program favors faculty-led work that exposes undergraduate students to increasingly demanding parts of a project, not simply one repetitive task. Discuss what you would learn, how prior participation might support a future application and whether the mentor can offer a progression from introductory duties.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Confirm degree-seeking status and credit requirements",
+        "UWM has undergraduate, adult and returning, international and other admissions paths. SURF does not include special students; the program normally requires six enrolled credits, with a summer exception. If beginning part-time or transferring to Milwaukee, confirm your intended enrollment meets the funding rules before preparing an application with a mentor.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Calculate school costs without assuming fellowship income",
+        "UWM publishes tuition and living cost estimates by degree level and residency, including Minnesota reciprocity. Financial aid and billing advisers can discuss your individual situation. A research wage requires a successful funding process, so construct a baseline semester budget and treat the prospective wages as separate until confirmed.",
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "daily": [
+        "Fit project hours into a Milwaukee campus day",
+        "Undergraduate tours show classrooms, labs, dining and housing at UWM. The Kenwood Boulevard directory is the main campus rather than a promise about the location of every project. Ask your potential mentor where and when meetings take place, and test the trip from your housing or usual transport stop.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Arrange access to the actual research environment",
+        "UWM's Accessibility Resource Center provides a prospective-student information request option for those without an active UWM email; current students can apply for academic or housing accommodations. Describe prospective research duties to the center and mentor so that requirements and possible accommodations can be discussed for that environment.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Approach a mentor with a substantive proposal",
+        "The SURF page describes funding for students whose research activities develop across a project. Instead of asking only for a paid position, identify a technique, question or kind of evidence you would like to study. Discuss relevant coursework and how your responsibilities might become more independent over time.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use a campus visit to identify departments",
+        "Book an undergraduate campus tour and ask admissions where your departments of interest are located. Contact the Office of Undergraduate Research separately to learn about mentor connections and the fall, spring or summer funding cycle. The general visit is not a fellowship interview or an award confirmation.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore University of Wisconsin–Milwaukee's undergraduate research assistant funding, campus admissions, costs, accommodations and Milwaukee tours."
+  },
+  "240462": {
+    "name": "University of Wisconsin-Platteville",
+    "route": "/colleges/wisconsin/university-of-wisconsin-platteville/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How can a prospective engineering student use UW–Platteville's Senior Design Open House to compare majors?",
+    "answer": "Review the posted project schedule and attend a public presentation if the next open house fits your visit. The December 2026 event included computer, electrical, industrial and systems, and mechanical engineering teams. Notice how projects address different problems, then ask an adviser which degree prepares students for the work that interests you.",
+    "sources": [
+      [
+        "Senior Design Open House and engineering presentations",
+        "https://www.uwplatt.edu/senior-design"
+      ],
+      [
+        "UW–Platteville admission categories",
+        "https://www.uwplatt.edu/admission"
+      ],
+      [
+        "Financial Aid and Scholarships",
+        "https://www.uwplatt.edu/department/financial-aid-scholarships"
+      ],
+      [
+        "Cost of attendance estimates",
+        "https://www.uwplatt.edu/department/financial-aid-scholarships/cost-attendance"
+      ],
+      [
+        "Disability Access Center",
+        "https://www.uwplatt.edu/department/disability-access-center"
+      ],
+      [
+        "Platteville campus visit scheduler",
+        "https://www.uwplatt.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Use actual design problems to compare disciplines",
+        "The December 2026 showcase listed projects ranging from a robotic surface explorer to a factory heat-removal system. Consider whether you are drawn to controls, system efficiency, mechanical design or software and hardware integration. Ask faculty to explain the coursework students complete before joining a senior project.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Ask how your admission pathway fits engineering prerequisites",
+        "Platteville distinguishes freshman, transfer, reentry and other admissions routes. A student with previous math or technical coursework should request guidance on credit evaluation and prerequisite sequencing. Discuss which introductory courses help you explore engineering disciplines before choosing a concentration or a capstone direction.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Look beyond tuition when comparing programs",
+        "The cost-of-attendance guide accounts for housing, transportation, supplies and other expenses; residency, credits and degree type affect the estimate. Platteville's financial aid office provides scholarship information and appointments for new students. Ask whether your intended engineering curriculum involves separate material or equipment costs before accepting an aid offer.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Plan a visit around Busby Hall or the relevant lab",
+        "The December 2026 open house listed several presentation rooms in Busby Hall. The next event may use different facilities, so confirm the current schedule. For an ordinary tour make sure you select Platteville rather than a separate campus appointment and ask which laboratories may be included.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access to design learning early",
+        "The Disability Access Center uses an online application, documentation review and an intake appointment with a specialist. If you anticipate accommodations in a technical lab or during team presentations, explain the intended degree and work environment. Ask about arrangements for learning, testing and accessible participation before your first semester.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Evaluate collaboration with employers through projects",
+        "Several December 2026 projects listed industry mentors or external sponsors. Attend a presentation to observe how students explain design choices, tests and tradeoffs to an audience. Ask how teams are formed, how mentoring works and whether the area of engineering you are considering offers similar opportunities, without assuming a sponsor leads to employment.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Pair a campus appointment with the design showcase",
+        "Use the official visit scheduler to check appointments and virtual options. If traveling during finals week, request the next public Senior Design Open House dates separately. Take notes on two or three projects from different disciplines and discuss those observations with an admissions adviser afterward.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore University of Wisconsin–Platteville's engineering senior design projects, admission pathways, attendance costs and campus visit planning."
+  },
+  "240471": {
+    "name": "University of Wisconsin-River Falls",
+    "route": "/colleges/wisconsin/university-of-wisconsin-river-falls/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "What does the Mann Valley Farm and Falcon Creamery connection mean for a prospective UWRF dairy student?",
+    "answer": "The university's November 2025 announcement says the Burnett Dairy Cooperative partnership preserves access to Mann Valley Farm milk for student-led Falcon Creamery work. Ask Animal and Food Science faculty which courses, research activities or student positions involve the farm or creamery and how participation is arranged.",
+    "sources": [
+      [
+        "2025 Burnett Dairy partnership and Falcon Creamery",
+        "https://www.uwrf.edu/newsroom/2025/11/uwrf-and-burnett-dairy-cooperative-announce-strategic-partnership"
+      ],
+      [
+        "UWRF admission pathways and scholarships",
+        "https://www.uwrf.edu/admissions"
+      ],
+      [
+        "Financial aid guidance and enrollment changes",
+        "https://students.uwrf.edu/financial-aid"
+      ],
+      [
+        "2026–27 tuition and residency estimates",
+        "https://www.uwrf.edu/paying-for-college/tuition-and-fees"
+      ],
+      [
+        "Disability Resource Center",
+        "https://students.uwrf.edu/drc"
+      ],
+      [
+        "River Falls tours and Campus Connection visits",
+        "https://www.uwrf.edu/admissions/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow the path from farm to production",
+        "The dairy partnership links the university farm, creamery and external cooperative to opportunities in education, product development and research. Ask the College of Agriculture, Food and Environmental Science how courses connect farm management, milk handling and food production. Identify which components are part of your intended degree rather than assuming every student works at the creamery.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Use the right application route for your background",
+        "River Falls offers first-year, transfer and other admission options. A student arriving with agricultural experience or college science courses should ask how earlier credits apply to the intended program. Discuss the semester in which hands-on requirements are normally introduced and which classes must be completed first.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare cross-border tuition and enrollment plans",
+        "The 2026–27 fee table separates Wisconsin residency, Minnesota approved reciprocity and other nonresident categories; special course charges are excluded. Financial aid warns that changing credit loads may affect funding. Confirm your tuition classification and any lab, field or equipment costs before deciding whether full-time or part-time study is practical.",
+        [
+          3,
+          2
+        ]
+      ],
+      "daily": [
+        "Distinguish campus learning from farm transportation",
+        "The on-campus Falcon Creamery receives milk from Mann Valley Farm under the arrangement described by UWRF. Ask the department where each hands-on activity meets, how transport is handled and which classes use the farm. Do not assume the South Third Street mailing address is the entrance to a farm facility.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Plan practical access across learning environments",
+        "UWRF's Disability Resource Center provides information on requesting accommodations and campus barrier reporting. It also describes an opt-in facilities alert list for equipment outages affecting mobility. Ask the center and program about the physical learning environment, including campus labs or agricultural facilities, before registering for a practical course.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Explore dairy careers through the partnership's specific aims",
+        "The announcement describes planned research collaboration between the cooperative's R&D team and Animal and Food Science. Ask which learning opportunities are currently available, how students contribute and what prior coursework is useful. Treat planned industry collaboration as a question to investigate rather than a guarantee of employment or placement.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Use a faculty-focused visit to examine the pathway",
+        "The campus visit page offers weekday tours and Campus Connection appointments that can involve faculty or student resources. Request a conversation with an agriculture or food science professor and ask whether a creamery or farm visit is available independently of the general tour. Begin at the confirmed Rodli Hall appointment location.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore University of Wisconsin–River Falls for dairy and agricultural learning, Minnesota reciprocity, financial aid, student support and campus visits."
+  }
+}
