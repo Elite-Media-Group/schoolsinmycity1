@@ -1,0 +1,655 @@
+{
+  "238263": {
+    "name": "Madison Area Technical College",
+    "route": "/colleges/wisconsin/madison-area-technical-college/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How should a parent plan a college schedule at Madison College's Truax campus?",
+    "answer": "Check when your specific program admits new students and which campus hosts its classes. Contact Truax's Early Learning Campus about space and hours for your child before committing to a timetable, then compare your expected credit load against financial aid eligibility.",
+    "sources": [
+      [
+        "Truax campus services and Early Learning Campus",
+        "https://madisoncollege.edu/student-experience/campuses/madison-truax/campus-services"
+      ],
+      [
+        "Madison College program application checklist",
+        "https://madisoncollege.edu/get-started/apply?utm_source=print&utm_medium=vanity-url&utm_campaign=apply"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://madisoncollege.edu/paying-for-college/tuition"
+      ],
+      [
+        "Financial aid eligibility and application",
+        "https://madisoncollege.edu/paying-for-college/financial-aid?utm_source=print&utm_medium=vanity-url&utm_campaign=financial-aid"
+      ],
+      [
+        "Disability Resource Services",
+        "https://madisoncollege.edu/student-experience/support/disability-resources"
+      ],
+      [
+        "Truax and branch campus visits",
+        "https://madisoncollege.edu/get-started/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Start with the program and the care schedule",
+        "Madison College offers degrees, technical diplomas, certificates and apprenticeships. The right credential depends on your career or transfer goal. Truax has a child care center for students and staff with children from six weeks to five years old; ask about availability rather than assuming enrollment assures a place.",
+        [
+          1,
+          0
+        ]
+      ],
+      "admission": [
+        "Match the application to the start term",
+        "The application checklist distinguishes general admission from program-specific requirements, which can include tests, prerequisites or background checks. Some programs do not admit each semester. Before arranging care, check the entry term and course sequence with the recruiter, and request any required previous school transcripts.",
+        [
+          1
+        ]
+      ],
+      "cost": [
+        "Calculate the cost of the schedule you can sustain",
+        "Madison College charges different per-credit tuition for career-focused and university-transfer coursework; its 2026–27 schedule also identifies separate fees. Most aid requires at least half-time enrollment. Ask whether your desired program qualifies and what an affordable part-time timetable would mean for your aid and child care expenses.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Make a realistic Truax campus routine",
+        "The Wright Street location has dining, a bookstore, a library and Student Achievement Centers as well as the Early Learning Campus. Walk the route between your likely classroom and the care facility to test whether your planned pickup window makes sense, especially on laboratory days.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Arrange disability and academic support before classes",
+        "Disability Resource Services offers both remote and in-person case management, including interpreting and captioning requests. Truax's achievement centers also offer tutoring and technology support. Ask about accommodations early and identify where you could get coursework assistance between classes rather than adding another trip.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Choose a credential that serves your next step",
+        "If you intend to transfer to a university, discuss which university-transfer courses align with your destination's requirements. If employment is the goal, review technical or apprenticeship offerings instead. Madison College's recruiter appointments cover career choices and admission requirements, which can help narrow your options before application.",
+        [
+          1,
+          5
+        ]
+      ],
+      "visit": [
+        "Book the right visit and ask about child care",
+        "Reserve the one-hour Truax walking tour if your classes will be there; the college also offers separate branch campus tours. Ask independently about child care enrollment and whether a visit to the center can be arranged. Bring your work, travel and childcare constraints to a recruiter meeting.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Madison College's Truax campus in Madison, Wisconsin, with practical guidance for student parents, program admissions, tuition, child care, and campus tours."
+  },
+  "238458": {
+    "name": "Carroll University",
+    "route": "/colleges/wisconsin/carroll-university/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "Can Carroll students build a cross-cultural experience around a job or family obligation in Waukesha?",
+    "answer": "Ask Global Education about local-community and on-campus courses that meet the Pioneer Core cross-cultural experience. Compare their current meeting times, assignments and additional charges with the travel-based choices before planning your work or family commitments.",
+    "sources": [
+      [
+        "Pioneer Core cross-cultural experience options",
+        "https://carrollu.edu/academics/pioneer-core/cross-cultural-experience/travel-course/"
+      ],
+      [
+        "Carroll University admission pathways",
+        "https://carrollu.edu/admission/"
+      ],
+      [
+        "Financial aid and scholarship advising",
+        "https://carrollu.edu/financial-aid/"
+      ],
+      [
+        "Carroll net price calculator",
+        "https://carrollu.edu/financial-aid/net-price-calculator/"
+      ],
+      [
+        "Student Accessibility Services",
+        "https://carrollu.edu/student-services/accessibility-services/"
+      ],
+      [
+        "Campus visit and Voorhees Hall directions",
+        "https://carrollu.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose an experience that fits the degree",
+        "Carroll's cross-cultural options include faculty-led travel, engagement with a local community and study conducted on campus. Global Education courses are open across majors. Find out which offerings are scheduled for your anticipated term and how that experience fits alongside the requirements of your intended program.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Identify your admission category first",
+        "Carroll distinguishes first-year admission from transfer, previous-degree and part-time admission among other routes. If applying after college coursework, ask how your earlier credits will apply to the Pioneer Core and whether you still need its cross-cultural experience, rather than assuming a previous trip fulfills it.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for both tuition and the chosen experience",
+        "Start with the university's net price calculator and financial aid advising for your entry category. Then request an itemized estimate for the cross-cultural course. Compare travel costs, any additional fees and potential loss of work income with options close to campus; ask about CCE-specific scholarships.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Use the Waukesha location as a planning anchor",
+        "Undergraduate admission visits begin at Voorhees Hall on North East Avenue. The campus visit page provides parking directions. If considering a local immersion course, ask where off-campus meetings actually take place and whether you must arrange your own transportation instead of assuming every activity meets on campus.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access across different learning settings",
+        "Student Accessibility Services is located in the Center for Student Life and Wellness on North East Avenue and handles classroom and housing accommodation requests. If the cross-cultural experience involves community sites or travel, raise access requirements before selecting the course so you can understand the arrangements.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Connect the experience to your professional interests",
+        "The cross-cultural curriculum is designed to develop cultural understanding through academic study, regardless of major. Consider which course would challenge you to work with people or perspectives relevant to your career, and ask the instructor what projects or reflective assignments could demonstrate your learning.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Put global education on the visit agenda",
+        "Book the undergraduate visit through Carroll's visit office. Ask for a conversation about current Pioneer Core offerings and request information about scholarships or charges for the options that interest you. A campus tour alone will not settle whether a particular experience fits your timetable or budget.",
+        [
+          5,
+          0,
+          2
+        ]
+      ]
+    },
+    "description": "Plan a Carroll University visit in Waukesha, Wisconsin, and compare its cross-cultural course options, admission pathways, aid, access and travel commitments."
+  },
+  "238476": {
+    "name": "Carthage College",
+    "route": "/colleges/wisconsin/carthage-college/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How should a first-year Carthage student decide between an on-campus J-Term course and a study tour?",
+    "answer": "Review actual January Term offerings and space availability with the college. A first-year student may be able to travel on a study tour, but most remain on campus for their first January; compare course relevance, costs, access needs and the time involved.",
+    "sources": [
+      [
+        "First-year January Term experiences",
+        "https://www.carthage.edu/academics/experiential-learning/january-term/first-year-experiences/"
+      ],
+      [
+        "Carthage undergraduate admission",
+        "https://www.carthage.edu/admissions/"
+      ],
+      [
+        "2026–27 tuition, housing and parking costs",
+        "https://www.carthage.edu/admissions/undergraduate-students/undergraduate-tuition-and-fees/"
+      ],
+      [
+        "Undergraduate scholarships",
+        "https://www.carthage.edu/admissions/undergraduate-students/undergraduate-scholarships/"
+      ],
+      [
+        "Learning Accessibility Services",
+        "https://www.carthage.edu/academics/advising-support/learning-accessibility-services/"
+      ],
+      [
+        "Individual and virtual campus visits",
+        "https://www.carthage.edu/admissions/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Use January Term to explore a specific subject",
+        "Carthage's first-year J-Term examples include an intensive microbiology course for students interested in health professions. Other courses and study tours explore different subjects. Ask which offerings complement your intended program and what prerequisite knowledge or preparation would help you benefit from a concentrated month of study.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Plan the term as part of your admission conversation",
+        "Contact Carthage undergraduate admissions about the entry process and intended major. When you discuss your first-year academic schedule, ask when J-Term course selection begins, how first-year spaces on study tours are allocated and what backup on-campus class would make sense if a tour fills.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Make a separate estimate for January",
+        "Carthage publishes per-semester tuition, standard double-room and meal-plan charges, and different parking costs for residents and commuters. Its undergraduate scholarship office can help assess aid. Ask which costs for the J-Term course are already included and which travel or materials charges you must cover separately.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Compare residence and commuter logistics",
+        "The campus is on Alford Park Drive in Kenosha. A January course can change your usual commuting or residential routine. During a visit, examine residence and classroom locations and ask whether housing, parking and meal arrangements differ during the intensive term from your normal semester.",
+        [
+          5,
+          0,
+          2
+        ]
+      ],
+      "support": [
+        "Prepare accommodations for an intensive schedule",
+        "Learning Accessibility Services asks enrolled students to register with current documentation and then discuss accommodations before sharing the instructor form. If you're interested in a J-Term course or tour, discuss how approved arrangements will be implemented under its specific schedule or off-campus conditions.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Treat the intensive term as a career exploration opportunity",
+        "First-year examples show how immersion in a single subject can connect an introductory course to possible future study. Choose a course for the experience or skill you want to test, not just its travel destination. Ask how to reflect on completed work with your academic adviser.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Turn the admissions visit into a January planning session",
+        "Carthage's individual campus visits normally pair a tour with a meeting with the admissions and financial aid director. Bring a short list of J-Term subjects and questions about costs, eligibility and space. If you cannot travel to Kenosha, a virtual individual appointment is another option.",
+        [
+          5,
+          0,
+          3
+        ]
+      ]
+    },
+    "description": "Compare Carthage College in Kenosha, Wisconsin, for first-year January Term planning, campus visits, residence costs, financial aid and academic accessibility."
+  },
+  "238722": {
+    "name": "Fox Valley Technical College",
+    "route": "/colleges/wisconsin/fox-valley-technical-college/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "What should a prospective FVTC pilot student verify before planning training in Oshkosh?",
+    "answer": "Check the Aeronautics–Pilot Training program's current residency restriction: it says it is not accepting out-of-state applicants. Eligible students should discuss flight scheduling, qualification requirements and total training expenses with the program, not assume Appleton is the location for flight instruction.",
+    "sources": [
+      [
+        "Aeronautics–Pilot Training degree and residency notice",
+        "https://fvtc.edu/program/aviation/10-402-1/aeronautics-pilot-training"
+      ],
+      [
+        "Fox Valley Technical College admissions steps",
+        "https://www.fvtc.edu/admissions"
+      ],
+      [
+        "2026–27 tuition and fees",
+        "https://www.fvtc.edu/paying-for-college/tuition"
+      ],
+      [
+        "Financial aid resources",
+        "https://www.fvtc.edu/paying-for-college/financial-aid"
+      ],
+      [
+        "Disability-Related Services",
+        "https://www.fvtc.edu/student-services/academic-support/disability-related-services"
+      ],
+      [
+        "Campus visits and career planning",
+        "https://www.fvtc.edu/visit-us"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Understand the aviation credential",
+        "FVTC lists the 60-credit Aeronautics–Pilot Training associate degree at its Oshkosh location. The training includes private pilot, instrument and commercial multi-engine qualification work, with part-time and full-time options listed. Ask advisors about the sequence of flight training as well as academic courses and instructor certificate opportunities.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Resolve eligibility before sending an application",
+        "The official program currently notes that out-of-state applications are not being accepted because of demand and licensure and residency considerations. Review that notice alongside the general admissions steps. Eligible applicants should ask about program availability, waitlist rules and any aviation-specific requirements before making travel or housing commitments.",
+        [
+          0,
+          1
+        ]
+      ],
+      "cost": [
+        "Ask for the aviation-specific budget",
+        "FVTC's 2026–27 tuition page lists standard per-credit charges, materials and other fees, while the pilot program also identifies estimated program costs and eligibility for financial aid. Request a complete flight-course estimate and clarify what it includes, including expenses beyond the general tuition schedule and potential additional training.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Distinguish the institutional address from flight instruction",
+        "This directory places the college at Bluemound Drive in Appleton, its reported institutional address. Oshkosh is the listed location for pilot training, so base your commuting plan on the program's location. Ask which courses require travel and how weather-related scheduling changes might affect your week.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Ask about access in classrooms and training",
+        "FVTC's Disability-Related Services collaborates with students and staff to arrange access to educational activities. If you need accommodations, contact it before classes begin and ask aviation staff about any distinct licensing or flight safety standards. The two sets of requirements are not interchangeable.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Compare the training path with your career goal",
+        "The program describes preparation for commercial pilot and instructor qualifications. Ask which certificates are included in the degree and what experience remains necessary for your intended aviation job. FVTC also offers career planning sessions that may help compare aviation with other technical programs.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Request the visit at the program's actual location",
+        "FVTC arranges guided visits at campuses and regional centers. Specify the Oshkosh aviation program when contacting admissions and ask if you can see relevant facilities, speak with program staff and clarify training costs. If you are affected by the residency restriction, ask about alternatives before scheduling a visit.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Evaluate Fox Valley Technical College's aviation degree, Oshkosh training location, applicant restrictions, Appleton district address, tuition and financial aid in Wisconsin."
+  },
+  "238759": {
+    "name": "Gateway Technical College",
+    "route": "/colleges/wisconsin/gateway-technical-college/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How can an aspiring maker use Gateway's Fab Lab to explore technical training?",
+    "answer": "The Fab Lab welcomes community members interested in prototypes and offers introductory workshops. Ask the lab team about equipment access and staffed sessions, then use Gateway's admissions resources to find a credential aligned with the skills you want to develop.",
+    "sources": [
+      [
+        "Community members and employers using Gateway's Fab Lab",
+        "https://www.gtc.edu/business-community/business-workforce-training/fab-lab/community-members-and-employers-fab-lab"
+      ],
+      [
+        "Gateway admission pathways",
+        "https://www.gtc.edu/admissions"
+      ],
+      [
+        "Financial aid and finance workshops",
+        "https://www.gtc.edu/paying-college/financial-aid/financial-aid"
+      ],
+      [
+        "Gateway net price calculator",
+        "https://www.gtc.edu/sites/default/files/NetPriceCalculator/index.html"
+      ],
+      [
+        "Student Accommodations and Accessibility Services",
+        "https://www.gtc.edu/campus-life/learning-success/student-accommodations-and-accessibility-services"
+      ],
+      [
+        "Campus and center visit options",
+        "https://www.gtc.edu/admissions/explore"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Connect a prototype project to a technical program",
+        "Gateway's Fab Lab introduces users to processes including laser engraving, CNC routing, vinyl cutting and 3D printing. Its community workshops are a way to investigate those processes before selecting a program. Discuss your project goals with admissions to determine which technical curriculum offers appropriate deeper training.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Distinguish community access from college admission",
+        "You can contact the Fab Lab about workshops without treating that inquiry as a degree application. Gateway's college admission office offers support through College Access Navigators and has pathways for adults, transfer applicants and single-course takers. Ask which application route is appropriate for your desired credential.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Estimate school and project expenses independently",
+        "Gateway's net price calculator estimates a full-time year of attendance, and its finance workshops can help students understand their options. Ask whether workshop use, materials or specialized project costs are separate from your tuition estimate. Confirm aid eligibility for the program rather than assuming open-lab activity qualifies.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Find the facility you actually intend to use",
+        "Gateway has multiple campus and center locations, with its listed institutional address on 30th Avenue in Kenosha. Do not assume every technical course or Fab Lab session occurs at that address. Confirm the site for your machines, program classes and any staffed open-lab booking before arranging travel.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss equipment access and accommodation needs",
+        "Gateway's Student Accommodations and Accessibility Services offers consultations in several formats and individualized accommodations for documented disabilities. If you need assistance with lab-based learning, ask the coordinator and Fab Lab staff about your specific activity before a session; a workshop request and a college accommodation request are separate.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Use the lab to test an idea before committing",
+        "The lab serves community projects and employers interested in prototyping and innovation. Bring a sketch or description of what you want to make and ask what introductory skills are useful. Gateway's career exploration resources can help you connect those interests to a longer-term educational plan.",
+        [
+          0,
+          5
+        ]
+      ],
+      "visit": [
+        "Schedule a program visit as well as a lab inquiry",
+        "Use Gateway's campus tour options to visit the campus or center associated with your intended program. Separately contact the Fab Lab team to identify staffed sessions and workshop availability. Ask what can be accomplished in a first session so you can plan the materials and time involved.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Gateway Technical College in Kenosha, Wisconsin, including Fab Lab access, technical program choice, financial aid, accommodations and campus visits."
+  },
+  "238980": {
+    "name": "Lakeland University",
+    "route": "/colleges/wisconsin/lakeland-university/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How can a main-campus Lakeland applicant compare college costs while working toward co-op credit?",
+    "answer": "Bring an outline of your current or desired employment to the cooperative education team. Ask what work may count toward your intended degree, how it fits into your academic plan, and how co-op wages and scholarship eligibility affect your estimated college expenses.",
+    "sources": [
+      [
+        "Cooperative education and career readiness",
+        "https://lakeland.edu/coop"
+      ],
+      [
+        "Main-campus and adult admission pathways",
+        "https://lakeland.edu/admissions"
+      ],
+      [
+        "Traditional undergraduate aid and co-op scholarships",
+        "https://lakeland.edu/traditional-undergraduate-financial-aid"
+      ],
+      [
+        "Traditional undergraduate net price calculator",
+        "https://lakeland.edu/traditional-undergraduate-financial-aid/net-price-calculator"
+      ],
+      [
+        "Disability Services and ADA accommodations",
+        "https://lakeland.edu/student-experience/academic-services/disability-services"
+      ],
+      [
+        "Main-campus visits and preview days",
+        "https://lakeland.edu/visit"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose the appropriate cooperative learning pathway",
+        "Lakeland offers cooperative education for main-campus students and different arrangements for other learners. The main-campus route offers up to 30 credits toward graduation for approved work experience, including full- or part-time roles and work outside the major. Ask the adviser to map your intended major, proposed work credits and required classroom courses before assuming a job will shorten your program.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Separate Plymouth admission from evening or online entry",
+        "Lakeland distinguishes traditional undergraduate admission at its main campus from adult, online and graduate options. Select the pathway that matches the campus and schedule you actually want. Ask how any prior learning or proposed work credit will be evaluated and when you need to provide supporting information.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Compare your award with actual work income",
+        "The traditional undergraduate aid office describes a co-op scholarship and an option for students to apply employment income toward tuition. Use the net price calculator to estimate costs; ask how a change in hours, employer or scholarship eligibility would affect your budget. Do not count wages that are not secured.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Plan travel from the rural main campus to work",
+        "Lakeland's main-campus address is on South Drive in Plymouth, in Sheboygan County. Ask the cooperative education team where potential placements are based and how schedules interact with classes. A visit should help you judge whether the travel and housing arrangement is practical, not assume every employer is nearby.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Coordinate academic accommodations and placement questions",
+        "Lakeland's ADA services provide an educational accommodation request process. Discuss academic or residential arrangements before you enroll. If you also need adjustments at work, ask the cooperative education team about the employer's separate process rather than assuming the university's accommodation arrangements automatically cover employment.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Use career readiness services before selecting work",
+        "Lakeland's Cooperative Education and Career Readiness team offers career counseling, résumé reviews, mock interviews and connections to job shadowing or mentors. Ask the team to help identify which experiences will strengthen your intended skills and what documentation or reflection is required to receive academic credit.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Build your main-campus visit around work and finances",
+        "The visit page offers campus tours, preview days and virtual options. Request time to speak with a cooperative education adviser and financial aid representative. Bring your proposed work and class timetable and ask for a realistic comparison with a degree schedule that does not assume the same work hours.",
+        [
+          5,
+          0,
+          2
+        ]
+      ]
+    },
+    "description": "Plan Lakeland University's Plymouth, Wisconsin, main-campus experience around cooperative education, work credits, aid, accessibility and a campus visit."
+  },
+  "239105": {
+    "name": "Marquette University",
+    "route": "/colleges/wisconsin/marquette-university/",
+    "checked": "2027-01-01",
+    "status": "complete",
+    "question": "How does a Marquette engineering student fit paid co-op terms into a degree plan?",
+    "answer": "The Opus College of Engineering describes co-ops as paid, full-time work after sophomore year, with options to alternate semesters or work a full calendar year. Work out the course sequence, recruiting lead time and financial arrangements with the college before accepting a placement.",
+    "sources": [
+      [
+        "Opus College of Engineering co-op and internship schedules",
+        "https://www.marquette.edu/engineering/industry-relations/about-co-op-and-internships.php"
+      ],
+      [
+        "Marquette undergraduate admission routes",
+        "https://www.marquette.edu/admissions/"
+      ],
+      [
+        "Applying for financial aid",
+        "https://www.marquette.edu/central/financial-aid/applying-for-aid/"
+      ],
+      [
+        "Tuition and financial aid",
+        "https://www.marquette.edu/tuition-financial-aid/index.php"
+      ],
+      [
+        "Office of Disability Services",
+        "https://www.marquette.edu/disability-services/"
+      ],
+      [
+        "Marquette visitor information",
+        "https://www.marquette.edu/visit/"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Distinguish co-op from summer internship experience",
+        "Marquette engineering students may seek internships during their studies, whereas co-ops become available after sophomore year. Co-op participants work full time without taking classes during the work term and can earn academic credit. Ask which work pattern fits your intended engineering major and desired graduation timeline.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Discuss course sequencing early in admission",
+        "Marquette has dedicated undergraduate admission routes for first-year and transfer applicants. If pursuing engineering, ask how the required course sequence will interact with potential work terms and how transferred prerequisites would count. You can start thinking about co-op timing early without assuming a particular employer will offer a placement.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Plan a budget for study and paid work terms",
+        "Marquette's financial aid materials explain that offers can include grants, scholarships, loans and employment. Co-op terms are paid work, but the academic and aid schedule can differ from a regular semester. Request an estimate of charges, aid disbursement and housing expenses across the actual proposed schedule.",
+        [
+          2,
+          3,
+          0
+        ]
+      ],
+      "daily": [
+        "Consider Milwaukee study and possible work locations",
+        "The university's campus is on West Wisconsin Avenue in Milwaukee; the engineering industry relations office works with employers across many states. Before committing to a co-op, find out where the placement is located and plan transportation or housing separately from your time attending classes in Milwaukee.",
+        [
+          0,
+          5
+        ]
+      ],
+      "support": [
+        "Discuss academic and workplace arrangements separately",
+        "Marquette's Office of Disability Services handles requests for academic accommodations and communicates approved arrangements through AccessODS. If you need accommodations for a co-op, ask the engineering placement team how to initiate the employer's own process before the work term starts, in addition to your campus arrangements.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Understand recruitment lead time and academic credit",
+        "The engineering co-op office recommends recruiting well in advance of work terms and describes a credit per co-op term, with three credit hours potentially satisfying one technical elective. Ask how these credits apply to your degree and whether particular employers can support the schedule you need.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make the campus visit relevant to engineering",
+        "Use Marquette's visit information to arrange an undergraduate campus experience, and request a meeting with engineering staff about work-integrated learning. Ask about recruitment timing, prerequisite courses before co-op and how students return to classes afterward. Obtain answers before building an alternating study-and-work calendar.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Marquette University in Milwaukee, Wisconsin, with guidance on engineering co-op scheduling, paid work terms, admission, financial aid, accommodations and campus visits."
+  }
+}
