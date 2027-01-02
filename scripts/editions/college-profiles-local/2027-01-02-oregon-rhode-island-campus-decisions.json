@@ -1,0 +1,284 @@
+{
+  "420556": {
+    "name": "Columbia Gorge Community College",
+    "route": "/colleges/oregon/columbia-gorge-community-college/",
+    "checked": "2027-01-02",
+    "status": "complete",
+    "question": "How can I prepare for Columbia Gorge Community College's electro-mechanical degree in The Dalles?",
+    "answer": "Review the 97-credit AAS plan before selecting classes. The program starts with circuits, industrial mechanical systems and math, then advances into programmable controllers, semiconductors and power generation. Meet with an advisor about the sequence and confirm which labs are offered each term at The Dalles.",
+    "sources": [
+      [
+        "Electro-Mechanical Technology AAS requirements and course map",
+        "https://www.cgcc.edu/em-tech"
+      ],
+      [
+        "CGCC credit admissions and registration",
+        "https://www.cgcc.edu/Admissions"
+      ],
+      [
+        "2026–27 CGCC cost of attendance budgets",
+        "https://www.cgcc.edu/COA"
+      ],
+      [
+        "CGCC financial aid and funding options",
+        "https://www.cgcc.edu/finaid"
+      ],
+      [
+        "Disability Resources and accommodation timing",
+        "https://www.cgcc.edu/disability"
+      ],
+      [
+        "The Dalles campus location",
+        "https://www.cgcc.edu/dalles-campus-location"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Plan a two-year technical sequence",
+        "The EM-Tech curriculum pairs electrical analysis with mechanics rather than treating renewable energy as a stand-alone skill. Before starting, check the algebra and writing placement requirements. The first recommended spring includes motor control and mechatronics; the second-year plan moves into digital logic and PLCs. Ask which courses must be taken in sequence if you need to attend part time.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Get registration permission before choosing labs",
+        "CGCC asks credit students to obtain an advisor's clearance before registering. Degree seekers may need placement results or previous transcripts, and prospective aid recipients need proof of high school completion. Bring your transcript and work schedule to advising so the technical prerequisites and your actual hours of availability can be considered together.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for a Gorge commute and training supplies",
+        "The 2026–27 standard budget groups Oregon with Washington, Idaho, Nevada and California for its resident cost tables. For full-time students in that group, the three-term on-campus estimate is $25,179 before aid, including books, transportation and other living expenses. Compare the separate housing budgets and ask financial aid how your own circumstances affect the estimate.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Confirm the right campus for a shop class",
+        "CGCC lists its The Dalles campus at 400 East Scenic Drive. Because the college also has a Hood River center, ask which location appears in your actual class schedule before committing to travel. A student fitting electrical labs around a shift should check arrival time, the building and where a student checks in.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Arrange lab accommodations early",
+        "Start with the Disability Resources application in AIM, followed by an intake appointment. CGCC advises requesting services at least two weeks before the term, or four weeks for some specialized support. Discuss the particular laboratory tasks and whether assistive equipment or additional planning is needed before classes begin.",
+        [
+          4
+        ]
+      ],
+      "career": [
+        "Choose between immediate technical work and transfer",
+        "The degree lists skills such as industrial maintenance, programming controllers and electronic troubleshooting. The college also describes engineering-related transfer pathways with Oregon Institute of Technology and Embry-Riddle Aeronautical University. If a bachelor's degree is your goal, ask both advisors after your first year how the proposed transfer plan applies to the specific destination program.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Bring three practical questions to The Dalles",
+        "Use the campus contact page to arrange a visit, then ask to discuss the EM-Tech lab sequence: Which courses need consecutive terms, which equipment will students actually use, and what expenses are outside tuition? If working in wind or hydro is the goal, ask how the curriculum prepares students for other industrial maintenance settings as well.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Explore Columbia Gorge Community College in The Dalles, with its electro-mechanical degree sequence, Oregon and border-state budgets, advising and campus planning."
+  },
+  "440828": {
+    "name": "Oregon State University-Cascades Campus",
+    "route": "/colleges/oregon/oregon-state-university-cascades-campus/",
+    "checked": "2027-01-02",
+    "status": "complete",
+    "question": "Can outdoor product design students test and prototype their ideas at OSU-Cascades in Bend?",
+    "answer": "Yes. The Outdoor Products bachelor's program covers product research, design, production and marketing, and the OP:EN Studio in Edward J. Ray Hall opened in 2026 to support class projects and industry-linked capstone work. Ask a Bend admissions advisor how studio practice fits into the degree sequence.",
+    "sources": [
+      [
+        "OSU-Cascades Outdoor Products degree and transfer guidance",
+        "https://osucascades.edu/academics/outdoor-products"
+      ],
+      [
+        "May 2026 OP:EN Studio launch and equipment",
+        "https://osucascades.edu/news/osu-cascades-launches-open-prototyping-studio-support-outdoor-product-engineering-students"
+      ],
+      [
+        "Bend admissions pathways",
+        "https://osucascades.edu/admissions"
+      ],
+      [
+        "Oregon State 2026–27 Cascades campus cost estimates",
+        "https://financialaid.oregonstate.edu/cost-attendance"
+      ],
+      [
+        "OSU-Cascades scholarships and aid",
+        "https://osucascades.edu/admissions/scholarships-aid"
+      ],
+      [
+        "Bend Disability Access Services and testing",
+        "https://osucascades.edu/student-success/services-students-disabilities"
+      ],
+      [
+        "OSU-Cascades campus tour options",
+        "https://osucascades.edu/visit/campus-tours"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Follow a product from problem to prototype",
+        "The Bend campus offers an Outdoor Products BS and a separate minor. Courses extend beyond sketching equipment: the published list includes product failure, engineering graphics and modeling, branding and sales. Compare the four-year plan with a minor if you prefer another primary major but want to learn how outdoor goods are developed.",
+        [
+          0,
+          1
+        ]
+      ],
+      "admission": [
+        "Separate first-year and transfer planning",
+        "OSU-Cascades describes transfer applicants as students with at least 24 quarter or 16 semester graded transferable credits from a regionally accredited institution. Its Outdoor Products page also lists Oregon community-college transfer guides. Ask a Bend advisor to map your completed credits against actual major requirements instead of assuming every accepted credit moves the graduation date forward.",
+        [
+          2,
+          0
+        ]
+      ],
+      "cost": [
+        "Use Bend's budget rather than Corvallis's",
+        "For 2026–27 OSU's Cascades resident undergraduate estimate is $15,111 in tuition and fees for three terms at 15 credits each, with a total budget of $37,665 before assistance. These are financial-aid estimates, not guaranteed bills. Review the separate resident and nonresident scholarship opportunities and ScholarDollars before making a funding decision.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "See the facilities where products take shape",
+        "A prospective student can attend an information session followed by a guided campus tour. The OP:EN Studio is housed in Edward J. Ray Hall and has sewing, three-dimensional printing and product-testing equipment. Ask when a visitor can see the studio rather than assuming the general tour includes a workshop demonstration.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Plan for accessible studio and testing work",
+        "The studio announcement describes adjustable cutting tables and a fabric carousel as accessibility features. Students who need academic accommodations can contact Bend's Disability Access Services in Tykeson Hall. The office asks for alternative testing reservations at least five business days before an exam. Discuss studio activities separately from testing accommodations.",
+        [
+          5,
+          1
+        ]
+      ],
+      "career": [
+        "Compare capstone responsibilities with career goals",
+        "The curriculum identifies development, product design, technical sales and supply chain roles among potential outcomes. The studio supports senior project teams working on client problems. When comparing programs, find out whether your intended capstone role involves designing, manufacturing or testing, and what documentation you can produce to demonstrate that work to employers.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Choose the visit that matches your entry point",
+        "The campus provides distinct tour options for first-year and transfer prospects, with graduate tours also offered. If interested in the Outdoor Products sequence, take your community-college course list or high-school preparation plan to the visit and ask about progression requirements, quarter-credit scheduling and access to practical equipment.",
+        [
+          6,
+          0
+        ]
+      ]
+    },
+    "description": "Compare Oregon State University–Cascades in Bend, including the Outdoor Products degree, OP:EN Studio, campus-specific costs, transfers and visits."
+  },
+  "409616": {
+    "name": "Roger Williams University School of Law",
+    "route": "/colleges/rhode-island/roger-williams-university-school-of-law/",
+    "checked": "2027-01-02",
+    "status": "complete",
+    "question": "What should I know about Roger Williams Law's clinical guarantee before choosing the Bristol campus?",
+    "answer": "The school guarantees qualifying students an opportunity for at least one semester-long clinical experience, not a particular placement or term. Its current policy specifies a cumulative GPA of at least 2.2 at registration, program selection requirements and a formal application no later than the fourth-semester deadline.",
+    "sources": [
+      [
+        "RWU Law Clinical Guarantee overview",
+        "https://law.rwu.edu/why-rwu-law/clinical-guarantee"
+      ],
+      [
+        "Clinics and clinical externships, eligibility and deadlines",
+        "https://law.rwu.edu/academics/juris-doctor/clinics-and-clinical-externships"
+      ],
+      [
+        "RWU Law application pathways",
+        "https://law.rwu.edu/admission"
+      ],
+      [
+        "2027–28 School of Law tuition and fee rates",
+        "https://law.rwu.edu/admission/financing-your-legal-education/school-law-tuition-and-fee-rates-2027-28"
+      ],
+      [
+        "Financing your legal education",
+        "https://law.rwu.edu/admission/financing-your-legal-education"
+      ],
+      [
+        "School of Law academic accommodation policy",
+        "https://law.rwu.edu/student-experience/student-support-rwu-school-law/school-law-academic-accommodations"
+      ],
+      [
+        "Bristol visits and information sessions",
+        "https://law.rwu.edu/admission/experience-rwu-law"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Distinguish clinic models before planning electives",
+        "RWU Law describes in-house clinics, field clinics and clinical externships for second- and third-year students. The in-house clinic offices are in downtown Providence, while other placements occur away from the law school. Explore the different supervision arrangements and prerequisites before choosing between case responsibility and work in an outside legal organization.",
+        [
+          1
+        ]
+      ],
+      "admission": [
+        "Apply through the appropriate graduate pathway",
+        "First-year, transfer and international J.D. applicants have distinct admissions routes. The Master of Studies in Law is another path for those seeking legal knowledge in their existing work rather than a J.D. If transferring, discuss timing carefully: the clinical opportunity has its own application and selection criteria even after law school admission.",
+        [
+          2,
+          1
+        ]
+      ],
+      "cost": [
+        "Estimate legal education costs beyond tuition",
+        "The published 2027–28 J.D. tuition is $49,798 for the year for full-time enrollment of 12–16 credits each semester. That figure excludes living costs and other expenses. RWU Law's financial aid office describes funding sources and a broader attendance budget. Compare actual scholarship terms and the cost of housing, food and transportation before committing.",
+        [
+          3,
+          4
+        ]
+      ],
+      "daily": [
+        "Plan between Bristol and Providence",
+        "The main law school visit takes place in Bristol, but the in-house clinics operate in Providence. If a clinical placement is important to you, ask when students travel to Providence or an outside office. Walk the Bristol campus and map the separate journeys before estimating how much time a commute might add to your week.",
+        [
+          6,
+          1
+        ]
+      ],
+      "support": [
+        "Request law-school accommodations ahead of time",
+        "The law school directs students seeking accommodations to its student life and operations office with current supporting documentation. Its policy requires requests at least 30 days before the date the accommodation is needed. Incoming students can ask about timing for exams, class participation and the process for other academic settings.",
+        [
+          5
+        ]
+      ],
+      "career": [
+        "Use the guarantee to plan, not to assume a placement",
+        "The guarantee does not assure a specific clinic or semester. Rising third-year students who haven't participated receive priority, and tracks require formal selection; the school describes a 50-hour pro bono experiential learning requirement as well. Ask early about the fourth-semester application date and how the desired placement relates to your long-term legal interests.",
+        [
+          0,
+          1
+        ]
+      ],
+      "visit": [
+        "Visit the Bristol law school with a practical checklist",
+        "The school lists in-person visits to its main campus plus virtual tours and admissions information sessions. Put your questions about the first-year curriculum, the J.D. application route and clinical application deadlines on that visit agenda. Ask when a prospective student can speak to current students about balancing classes and travel between academic and practice settings.",
+        [
+          6,
+          2
+        ]
+      ]
+    },
+    "description": "Explore Roger Williams University School of Law in Bristol, RI: clinical guarantee conditions, J.D. admissions, graduate tuition and campus visits."
+  }
+}
