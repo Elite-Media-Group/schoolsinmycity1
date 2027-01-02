@@ -1,0 +1,184 @@
+{
+  "240620": {
+    "name": "Laramie County Community College",
+    "route": "/colleges/wyoming/laramie-county-community-college/",
+    "checked": "2027-01-02",
+    "status": "complete",
+    "question": "Is LCCC's wind energy training a one-semester path straight from high school?",
+    "answer": "The wind energy diploma takes one semester after the required Foundations of Skilled Trades diploma. Plan around both terms before committing to a start date. The Cheyenne program includes practice maintaining a turbine assembly and learning safe climbing techniques.",
+    "sources": [
+      [
+        "Cheyenne Wind Energy Technology credit diploma",
+        "https://www.lccc.wy.edu/pathways/tradesTechnical/windEnergyProgram/index.aspx"
+      ],
+      [
+        "LCCC application and enrollment instructions",
+        "https://www.lccc.wy.edu/admissions/"
+      ],
+      [
+        "2026–27 cost of attendance and residency classifications",
+        "https://www.lccc.wy.edu/services/financialaid/CostofAttendance/index.aspx"
+      ],
+      [
+        "LCCC financial assistance and scholarship instructions",
+        "https://www.lccc.wy.edu/services/financialAid/"
+      ],
+      [
+        "Office of Student Accommodations",
+        "https://www.lccc.wy.edu/services/disability/index.aspx"
+      ],
+      [
+        "Cheyenne and Laramie campus tour choices",
+        "https://www.lccc.wy.edu/admissions/campustours/index.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Build a two-term sequence around skilled trades",
+        "The technical diploma at Cheyenne combines classroom instruction in electrical, mechanical and fluid power systems with work in a turbine laboratory. Foundations of Skilled Trades comes first. If your interest started with wind farms, ask how the foundational semester could also prepare you for other trades and how the two credentials appear on your transcript.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Show your previous coursework before assuming a shorter route",
+        "LCCC separates applicants pursuing a credential from those taking individual classes, and recommends submitting prior college transcripts for transfer evaluation. Tell your Student Success Coach that you're targeting wind energy rather than general enrollment. Ask whether prior electrical or mechanical training can satisfy any requirements and when the next foundation cohort begins.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Check the border-state tuition rules and lab fees",
+        "The 2026–27 attendance estimates distinguish Wyoming residents, Western Undergraduate Exchange rates and out-of-state students. The Edge program also lists Colorado, Nebraska and South Dakota residents at the in-state rate. Course fees aren't included in the general estimates. Ask for your full training-sequence cost and complete the FAFSA and Foundation scholarship application before choosing a credit load.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Choose the Cheyenne tour, not the Laramie branch",
+        "The wind energy diploma is listed at the main campus on East College Drive in Cheyenne. The Laramie branch has its own tour but does not offer residence halls. For your first visit, choose Cheyenne; plan enough time to see the learning spaces and ask whether you can view the turbine equipment without disrupting a class.",
+        [
+          5,
+          0
+        ]
+      ],
+      "support": [
+        "Discuss access to technical training before lab enrollment",
+        "LCCC's accommodations office offers appointments in person, by phone and virtually without charging students for the process. Since wind training involves climbing and work around equipment, explain the specific access needs for both classroom and hands-on sessions early. Ask the accessibility office and program faculty how accommodations and required safety competencies are handled.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Connect troubleshooting practice to technician work",
+        "The program includes maintenance, mechanical drawings, electrical schematics and troubleshooting as well as climb-safety exercises. Ask an instructor to explain how a student progresses from reading a diagram to diagnosing a fault, and what employers expect of new technicians. Do not assume the diploma guarantees a job or prepares everyone for the same specialty.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Book a longer visit if you have pathway questions",
+        "LCCC's main-campus Tour Plus offers an adviser meeting and a program-area faculty experience; the college asks visitors to schedule it three weeks ahead. Bring questions about the length of both diplomas, protective equipment costs, lab scheduling and any physical requirements. Compare your expected commute or residence-hall costs with the campus-based sequence.",
+        [
+          5,
+          0,
+          2
+        ]
+      ]
+    },
+    "description": "Explore Laramie County Community College in Cheyenne: wind energy training prerequisites, tuition residency options, financial aid, campus tours and student support."
+  },
+  "199421": {
+    "name": "Randolph Community College",
+    "route": "/colleges/north-carolina/randolph-community-college/",
+    "checked": "2027-01-02",
+    "status": "complete",
+    "question": "Can an adult with a day job start Randolph's photography degree in evening classes?",
+    "answer": "The Photographic Technology AAS includes photography courses that meet during the day, though some other required courses may have more flexible formats. Discuss a part-time plan or the introductory certificate with the program before changing work hours.",
+    "sources": [
+      [
+        "Randolph Photographic Technology program and curriculum",
+        "https://www.randolph.edu/academics/college-majors/photographic-technology/index.aspx"
+      ],
+      [
+        "RCC admissions categories and career advising",
+        "https://www.randolph.edu/admissions/index.aspx"
+      ],
+      [
+        "Spring 2027 expenses and payment options",
+        "https://www.randolph.edu/admissions/expenses.aspx"
+      ],
+      [
+        "RCC Financial Assistance",
+        "https://www.randolph.edu/financial-assistance/index.aspx"
+      ],
+      [
+        "Randolph Accessibility Services process",
+        "https://www.randolph.edu/student-success/accessibility-services.aspx"
+      ],
+      [
+        "Asheboro campus and building map",
+        "https://www.randolph.edu/about-us/campus-locations-maps.aspx"
+      ]
+    ],
+    "sections": {
+      "path": [
+        "Choose between introductory study and the full AAS",
+        "The college's Photographic Technology curriculum spans studio work, location photography, image editing and visual storytelling. The Picturing Light certificate introduces three photography courses across fall and spring, while the associate degree extends that foundation across a larger sequence. Compare the two if you are testing a career move and want to understand lab time before committing.",
+        [
+          0
+        ]
+      ],
+      "admission": [
+        "Start with the correct admissions category and semester",
+        "The admissions page distinguishes new and returning students, visiting students and international applicants. If you already have college credits and want the AAS, ask the registrar about evaluation before booking general education courses. Discuss the fall entry sequence and prerequisites with photography faculty; many later classes build on those opening studio courses.",
+        [
+          1,
+          0
+        ]
+      ],
+      "cost": [
+        "Budget for studio supplies alongside the tuition bill",
+        "RCC's expenses page lists separate instructional technology, activity and parking/security fees, with updated amounts for spring 2027. Lab fees vary by course, and supplies depend on the program. Ask which camera or storage equipment you must provide yourself and what the college supplies. Review financial assistance and payment-plan terms before relying on installment billing.",
+        [
+          2,
+          3
+        ]
+      ],
+      "daily": [
+        "Use the main Asheboro campus map",
+        "The campus guide identifies the photography studio within the Administration/Education Center at 629 Industrial Park Avenue. Begin at the Ann Hoover Welcome Center, which is the designated first stop for visitors. Don't confuse the main campus with the Archdale Center or Emergency Services Training Center. Check parking and walking directions before visiting the studio.",
+        [
+          5
+        ]
+      ],
+      "support": [
+        "Talk through access to studio and computer work",
+        "The accessibility office asks for an accommodations request separate from the application to RCC. In photography, consider the lighting environment, managing equipment, screen-based editing and working in studio or outdoor locations. Review the program's technical standards and arrange an early meeting about potential support rather than assuming testing accommodations cover practical assignments.",
+        [
+          4,
+          0
+        ]
+      ],
+      "career": [
+        "Use projects to explore how you want to work",
+        "The photography program combines camera and lighting skills with digital production, portfolio assignments and internship opportunities. Ask how students document their projects and receive critique, and which internships fit commercial images, portraits, journalism or multimedia interests. Consider whether the finished work will demonstrate the kind of assignments you hope to pursue after graduation.",
+        [
+          0
+        ]
+      ],
+      "visit": [
+        "Make your visit about the lab schedule",
+        "Ask the photography department whether a faculty conversation and studio visit can be arranged before driving to Asheboro. Bring your weekly work timetable and a few questions about access to equipment outside lessons, course sequencing and portfolio feedback. The campus map locates the learning facility; verify the current timetable with the department rather than assuming evening availability.",
+        [
+          5,
+          0
+        ]
+      ]
+    },
+    "description": "Plan a Randolph Community College photography credential in Asheboro, including daytime studio labs, admissions, Spring 2027 expenses, access and industry preparation."
+  }
+}
